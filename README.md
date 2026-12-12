@@ -33,6 +33,11 @@ Each film has its own production approach. Many educational films pair a female 
 | 23 | **Euphoria** | an original piano waltz in a palace above the clouds | 2:20 | [`euphoria-video`](euphoria-video/) | Codex | `gpt-6.3-astra` | Finished |
 | 24 | **Daybreak** | a courier races to relight an orbital sun | 2:00 | [`daybreak-video`](daybreak-video/) | Codex | `gpt-6.3-astra` | Finished |
 | 25 | **Lightspan** | two worlds build interstellar gates, a rotating city and a Dyson swarm | 2:00 | [`lightspan-video`](lightspan-video/) | Codex | `GPT-6` | Finished |
+| 26 | **Glasswing** | a piano figure sets a clockwork garden in motion | 2:40 | [`glasswing-video`](glasswing-video/) | Codex | `GPT-6` | Finished |
+
+### Glasswing
+
+A glass butterfly stirs among silver strings and jeweled dials. A broken bass rhythm tears the garden apart before the theme returns in gold. See [the music video and production notes](glasswing-video/).
 
 ### Lightspan
 
