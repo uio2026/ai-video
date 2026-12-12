@@ -32,6 +32,11 @@ Each film has its own production approach. Many educational films pair a female 
 | 22 | **Meridian** | a solo piano performance across a changing Earth | 2:33 | [`meridian-video`](meridian-video/) | Codex | `GPT-6` | Finished |
 | 23 | **Euphoria** | an original piano waltz in a palace above the clouds | 2:20 | [`euphoria-video`](euphoria-video/) | Codex | `gpt-6.3-astra` | Finished |
 | 24 | **Daybreak** | a courier races to relight an orbital sun | 2:00 | [`daybreak-video`](daybreak-video/) | Codex | `gpt-6.3-astra` | Finished |
+| 25 | **Lightspan** | two worlds build a passage across fourteen light-years | 1:15 | [`lightspan-video`](lightspan-video/) | Codex | `GPT-6` | Finished |
+
+### Lightspan
+
+Fourteen light-years apart, two fleets weld the last sections of their orbital gates. A field of solar collectors unfolds for the first crossing. See [the film and production notes](lightspan-video/).
 
 ### Daybreak
 
