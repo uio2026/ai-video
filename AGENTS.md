@@ -64,3 +64,4 @@ Keep each video true to its goal and language when rebuilding or editing it.
 | 24 | `daybreak-video` | Daybreak | A courier carries a spark through an asteroid belt to restart an orbital sun | None | None | Finished |
 | 25 | `lightspan-video` | Lightspan | Two worlds build paired gates, deploy solar collectors and construct a rotating city and a Dyson swarm | None | None | Finished |
 | 26 | `glasswing-video` | Glasswing | An electronic instrumental brings a glass butterfly to life inside a clockwork garden | None | None | Finished |
+| 27 | `what-is-art-video` | What Is Art? | Show how a small story changes the meaning of a lit window | English, female voice | English-Chinese | Finished |

@@ -34,6 +34,11 @@ Each film has its own production approach. Many educational films pair a female 
 | 24 | **Daybreak** | a courier races to relight an orbital sun | 2:00 | [`daybreak-video`](daybreak-video/) | Codex | `gpt-6.3-astra` | Finished |
 | 25 | **Lightspan** | two worlds build interstellar gates, a rotating city and a Dyson swarm | 2:00 | [`lightspan-video`](lightspan-video/) | Codex | `GPT-6` | Finished |
 | 26 | **Glasswing** | a piano figure sets a clockwork garden in motion | 2:40 | [`glasswing-video`](glasswing-video/) | Codex | `GPT-6` | Finished |
+| 27 | **What Is Art?** · 什么是艺术？ | a personal answer in a rainy city | 1:50 | [`what-is-art-video`](what-is-art-video/) | Codex | `GPT-6` | Finished |
+
+### What Is Art?
+
+A light comes on above a railway bridge. By the time the last train passes, the same window means something different. See [the film and production notes](what-is-art-video/).
 
 ### Glasswing
 
