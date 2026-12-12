@@ -11,7 +11,8 @@ import moderngl as gl
 import numpy as np
 from PIL import Image, ImageDraw
 
-from cut import BRIDGE, TAU, camera, ease, layout, settings
+from cut import BRIDGE, TAU, camera, ease, layout, settings, standard_shot
+from frontier import model
 from yard import Kit, Z, frame, turn, v
 
 os.chdir(Path(__file__).resolve().parent)
@@ -100,7 +101,7 @@ void main(){
 vb = ctx.buffer(reserve=4000000, dynamic=True)
 bill = ctx.vertex_array(spark, [(vb, "3f 3f 1f 3f /i", "p", "q", "size", "color")])
 parts = []
-for j in range(7):
+for j in range(14):
     kit = Kit(j)
     if j < 3:
         kit.sector(j)
@@ -110,8 +111,10 @@ for j in range(7):
         kit.ship()
     elif j == 5:
         kit.sail()
-    else:
+    elif j == 6:
         kit.tower()
+    else:
+        model(kit, j)
     geo = ctx.buffer(data(kit.v))
     idx = ctx.buffer(np.array(kit.i, "u4").tobytes())
     inst = ctx.buffer(reserve=65536, dynamic=True)
@@ -181,9 +184,11 @@ class Camera:
         self.glow, self.bright = target(w // 2, h // 2, "f2")
         self.output, self.image = target(w, h, "f1")
 
-    def draw(self, t, poster=False, read=True):
+    def draw(self, t, poster=False, read=True, extended=True):
         w, h = self.w, self.h
-        i, u, eye, focus, cam, k, ext, planet, radius, sun, key = settings(t)
+        i, u, eye, focus, cam, k, ext, planet, radius, sun, key = (
+            settings(t) if extended or t < 72 else standard_shot(t - BRIDGE)
+        )
         if i < 10 and t >= 32:
             t -= BRIDGE
         if poster and h > w:
@@ -219,7 +224,8 @@ class Camera:
             sun=sun,
             lens=(k * aspect, k),
             radius=radius,
-            red=int(i in [2, 3, 9]),
+            red=int(i in [2, 3, 9, 12, 13, 15]),
+            shot=int(i),
             time=t,
             gate=gate,
             burst=burst,
@@ -227,7 +233,18 @@ class Camera:
         )
         space.render(vertices=3)
         depth.use(1)
-        put(hull, eye=eye, key=key, light=lp, vp=vp, depth=1, time=t, gate=gate, burst=burst)
+        put(
+            hull,
+            shot=int(i),
+            eye=eye,
+            key=key,
+            light=lp,
+            vp=vp,
+            depth=1,
+            time=t,
+            gate=gate,
+            burst=burst,
+        )
         for j, group in items.items():
             if group:
                 parts[j][1].render(instances=len(group))
@@ -255,6 +272,11 @@ class Camera:
         if i >= 10:
             flash = 0.009 * ease((t - 40.2) * 1.8)
         fade = ease(t / 0.92) * ease((64 - t) / 1.85)
+        if i >= 12:
+            fade = ease((120 - t) / 2.34)
+            flash = 0.08 * math.exp(-abs(t - 83.5) * 2.7) + 0.13 * math.exp(-abs(t - 112.7) * 2)
+            if i >= 16 or i == 14:
+                sunlit = 0.0
         if poster:
             fade = 1
         put(

@@ -6,7 +6,7 @@ uniform mat3 cam,anchor;
 uniform vec3 planet,sun,eye;
 uniform vec2 lens;
 uniform float radius,time,gate,burst;
-uniform int red;
+uniform int red,shot;
 uniform mat4 vp;
 const float PI=3.14159265;
 float hash(vec2 p){
@@ -53,7 +53,7 @@ vec3 heaven(vec3 d){
  float big=stars(p*27.,.022,.88);
  c+=mix(vec3(.57,.76,1),vec3(1,.7,.38),hash(floor(p*84.)))*(s*1.06+big*4.);
  c+=vec3(.22,.43,.85)*stars(p*27.,.071,.88)*.18;
- c+=vec3(1.,.56,.29)*(.0035/(a*a+.00038)+.14*exp(-a*5.)+36.*exp(-a*a*5200.));
+ if(shot<16 && shot!=14)c+=vec3(1.,.56,.29)*(.0035/(a*a+.00038)+.14*exp(-a*5.)+36.*exp(-a*a*5200.));
  return c;
 }
 vec3 globe(vec3 d,vec3 bg){
@@ -116,10 +116,35 @@ vec3 aperture(vec2 p){
  c+=vec3(.48,.12,.83)*pow(max(0.,m*1.4),6.)*smoothstep(.1,.75,r)*.49;
  return c;
 }
+vec3 star(vec3 d,vec3 bg){
+ float along=-dot(eye,d);
+ vec3 edge=eye+d*along;
+ float size=length(edge)/42.;
+ if(along<0.)return bg;
+ vec3 n=normalize(edge);
+ float t=time*.094;
+ float ray=cloud(n*13.+t);
+ float wisps=cloud(n*59.+vec3(ray*2.,time*.21,size*3.));
+ float halo=exp(-max(size-1.,0.)*(6.7-4.5*ray));
+ vec3 corona=vec3(1.,.232,.028)*(pow(wisps*1.6,4.)*.53+.29)*halo;
+ if(size>=1.)return bg+corona+vec3(1.6,.51,.068)*exp(-39.*(size-1.));
+ vec3 p=edge-d*sqrt(42.*42.-dot(edge,edge));
+ vec4 clip=vp*vec4(p,1.);
+ gl_FragDepth=.5+.5*clip.z/clip.w;
+ vec3 q=p*.104+vec3(.0,.0,t*.68);
+ float eddy=cloud(q*1.8);
+ float cells=cloud(q*6.6+eddy*3.3+vec3(.0,t,.0));
+ float granules=cloud(q*37.+cells*6.2);
+ float heat=smoothstep(.24,.76,.32*eddy+.43*cells+.25*granules);
+ vec3 color=mix(vec3(.31,.012,.001),vec3(2.75,.82,.077),heat*heat);
+ color+=vec3(2.6,1.5,.34)*pow(heat,8.)+vec3(.34,.056,.008)*(1.-size);
+ return color+corona*.15+vec3(2.,.86,.15)*pow(size,23.);
+}
 void main(){
  vec3 d=normalize(cam*vec3((uv*2.-1.)*lens,-1.));
- vec3 c=globe(d,heaven(d));
  gl_FragDepth=1.;
+ vec3 c=shot>=16?star(d,heaven(d)*.64):globe(d,heaven(d));
+ if(shot==14)c=vec3(.009,.063,.14)+heaven(d)*.84;
  if(gate>0.&&d.z<0.&&eye.z>0.){
   vec3 p=eye-d*(eye.z/d.z);
   float r=length(p.xy)/86.;

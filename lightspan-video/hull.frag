@@ -3,6 +3,7 @@ in vec3 wp,local,norm,axis;
 flat in vec4 alloy;
 out vec4 frag;
 uniform vec3 key,eye;
+uniform int shot;
 uniform mat4 light;
 uniform sampler2DShadow depth;
 uniform float gate,burst,time;
@@ -80,6 +81,40 @@ void main(){
   vec3 gold=mix(vec3(.59,.124,.022),vec3(1.,.58,.11),tint);
   rgb=grid*gold*(.21+sheen*1.34+alloy.w*1.91)*alloy.y;
   rgb+=vec3(.56,.23,.016)*pow(tint,9.)+sun*spec;
+ }
+ if(id==10){
+  float river=abs(local.x-1.27*sin(wp.z*.226+sin(wp.z*.48)*.43));
+  float shore=smoothstep(.8,1.18,river+.19*microcell+.19*h);
+  vec3 grass=mix(vec3(.008,.057,.022),vec3(.29,.49,.069),.48*microcell+.52*h);
+  vec3 water=mix(vec3(.008,.048,.124),vec3(.04,.38,.57),.36*microcell+.64*abs(r.z));
+  float meadow=.61+.14*sin(local.x*3.+wp.z)+.25*hash(floor(st*1.63));
+  float roads=smoothstep(2.34,2.5,abs(local.x));
+  grass*=mix(meadow,.54,roads);
+  rgb=mix(water,grass,shore)*(.14+hot*.95);
+  rgb+=vec3(.76,.69,.54)*pow(abs(dot(r,normalize(vec3(-wp.xy,.5)))),54.)*(1.-shore);
+ }
+ if(id==11)rgb=mix(vec3(.14,.16,.19),vec3(4.,3.35,1.98),hot);
+ if(shot==14){
+   if(id<=4)rgb+=col*(.24+.61*max(0.,dot(n,-rad)))*vec3(1.,.96,.87)*panel;
+   float air=1.-exp(-.0067*length(wp-eye));
+   rgb=mix(rgb,vec3(.106,.251,.45),air*.78);
+   rgb+=vec3(1.,.75,.42)*exp(-length(wp.xy)*.22)*1.33;
+ }
+ if(id==12){
+  vec2 u=local.xy;
+  float grid=length(u)*120.;
+  float core=pow(max(dot(r,normalize(vec3(.42,.6,.58))),0.),16.);
+  float cell=hash(floor(u*32.));
+  rgb=mix(vec3(.009,.019,.051),vec3(.045,.093,.18),cell);
+  rgb+=vec3(.031,.12,.21)*pow(abs(sin(grid)),12.);
+  rgb+=vec3(.33,.13,.029)*max(0.,dot(n,-normalize(wp)))+vec3(.57,.41,.13)*core;
+  rgb+=vec3(.005,.079,.17)*hot*(.42+.68*cell)+vec3(.36,.09,.016)*alloy.w;
+ }
+ if(shot>=16){
+  if(id!=5 && id!=7 && id!=8)rgb*=.28+.85*smoothstep(-.85,.58,dot(normalize(wp),normalize(vec3(-.7,.65,.08))));
+ }
+ if(shot>=16 && id<5){
+  rgb+=vec3(1.24,.22,.027)*max(0.,dot(n,-normalize(wp)))*panel;
  }
  if(id==8)rgb=vec3(6.,.045,.004);
  frag=vec4(rgb,1.);

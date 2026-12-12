@@ -5,6 +5,9 @@ from math import cos, pi, sin
 
 import numpy as np
 
+from assembly import assemble
+from frontier import SHOTS as NEW_SHOTS
+from frontier import TIMES
 from yard import O, X, Y, Z, frame, turn, unit, v
 
 BRIDGE = 16 / 1.5
@@ -174,16 +177,25 @@ SHOTS = [
 ]
 
 
+SHOTS.extend(NEW_SHOTS)
+
+
 def camera(i, u):
     a, b, c, d, fov, r, s, world, sun, extent = SHOTS[i]
     eye = mix(v(*a), v(*b), u)
     focus = mix(v(*c), v(*d), u)
     basis = frame(eye - focus) @ turn(Z, mix(r, s, u))
     k = math.tan(fov * pi / 360)
+    if i == 14:
+        spin = turn(Z, 0.113 * (84 + u * 6 - 81.5))
+        eye, focus, basis = spin @ eye, spin @ focus, spin @ basis
     return eye, focus, basis, k, extent
 
 
 def settings(t):
+    if t >= TIMES[0]:
+        j = min(len(TIMES) - 2, np.searchsorted(TIMES, t, side="right") - 1)
+        return view(12 + j, (t - TIMES[j]) / (TIMES[j + 1] - TIMES[j]))
     if 32 <= t < 32 + BRIDGE:
         step = (t - 32) * 1.5 / 8
         i = 10 + int(step)
@@ -215,7 +227,7 @@ def view(i, u):
 
 
 def layout(t, i, u):
-    items = {j: [] for j in range(7)}
+    items = {j: [] for j in range(14)}
     lights = []
     beams = []
 
@@ -253,6 +265,9 @@ def layout(t, i, u):
                 h = p + vel * age
                 line(h, h - vel * min(0.052, age), 0.055, fire * (1 - age / life) * 3.2)
 
+    if i >= 12:
+        assemble(t, i, u, ease, part, tug, line, point, weld)
+        return items, lights, beams
     if i >= 10:
         stage = (i - 10) + u
         for j in range(13):

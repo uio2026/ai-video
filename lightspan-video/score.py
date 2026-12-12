@@ -1,6 +1,8 @@
 """Two Shores. Original 90 bpm score, synthesis, sound design and stereo mix."""
 
 import os
+import sys
+from math import cos, sin
 from pathlib import Path
 
 import numpy as np
@@ -8,6 +10,11 @@ from scipy import signal
 from scipy.io.wavfile import write
 
 from cut import DURATION
+from frontier import TIMES
+
+extended = "extended" in sys.argv
+if extended:
+    DURATION = TIMES[-1]
 
 os.chdir(Path(__file__).resolve().parent)
 Path("out").mkdir(exist_ok=True)
@@ -279,6 +286,102 @@ for sec, amp in [
     (69.33, 0.29),
 ]:
     boom(sec, amp, 37)
+if extended:
+    # Keep the hall impulse from the original recording unchanged.
+    room_state = rng.bit_generator.state
+    changes = [
+        (112, 5, 22, [50, 53, 57, 65]),
+        (117, 5, 24, [48, 52, 55, 62]),
+        (122, 4, 26, [50, 53, 57, 64]),
+        (126, 5, 29, [48, 53, 57, 64]),
+        (131, 4, 24, [48, 52, 55, 62]),
+        (135, 5, 22, [46, 53, 57, 62]),
+        (140, 4, 24, [48, 52, 55, 60]),
+        (144, 5, 26, [50, 53, 57, 64]),
+        (149, 4, 19, [46, 50, 55, 62]),
+        (153, 5, 22, [50, 53, 57, 60]),
+        (158, 4, 24, [48, 52, 55, 62]),
+        (162, 5, 26, [50, 53, 57, 64]),
+        (167, 3, 21, [49, 52, 57, 64]),
+        (170, 5, 26, [50, 54, 57, 64]),
+        (175, 5, 26, [50, 54, 57, 62]),
+    ]
+    for b, d, root, notes in changes:
+        f = np.interp(
+            b,
+            [112, 122, 126, 135, 144, 162, 170, 175],
+            [0.76, 0.94, 0.57, 0.85, 1.15, 0.95, 1.24, 0.55],
+        )
+        arc(b, root, d - 0.14, 0.154 * f, "bass")
+        for j, n in enumerate(notes):
+            arc(b + 0.046 * j, n, d - 0.14, 0.071 * f, "string")
+        for j in range(d * 2):
+            n = notes[[0, 1, 3, 2, 1, 2][j % 6]]
+            bell(b + j * 0.5, n + 12, 0.049 * f, cos(j * 1.72) * 0.57, True)
+            if j % 3 == 0 and (b < 126 or 140 <= b < 170):
+                bell(b + 0.5 * j, root + 12, 0.18 * f, 0, True)
+                boom((b + 0.5 * j) * beat, 0.129 * f, 46)
+    for b, n, d in [
+        (112, 62, 2.42),
+        (115, 65, 1.7),
+        (117, 67, 4.2),
+        (122, 69, 3.6),
+        (126, 69, 2),
+        (128, 76, 1),
+        (129, 74, 2),
+        (131, 72, 3.7),
+        (135, 69, 4.3),
+        (140, 67, 3.4),
+        (144, 62, 4.7),
+        (149, 67, 3.7),
+        (153, 69, 2.75),
+        (156, 76, 2),
+        (158, 74, 3.9),
+        (162, 77, 4.4),
+        (167, 76, 2.4),
+        (170, 78, 3.5),
+        (174, 76, 1),
+        (175, 74, 4),
+    ]:
+        arc(b, n, d, 0.073, "string")
+        if b < 126 or b >= 140:
+            arc(b, n - 12, d, 0.102 if b < 140 else 0.143, "brass")
+    for b, pitches in [
+        (108, [69, 76, 74, 65]),
+        (126, [69, 76, 74, 65]),
+        (135, [65, 72, 69, 62]),
+        (162, [69, 76, 74, 65]),
+        (171, [69, 76, 74, 66]),
+        (175, [62, 69, 74, 78]),
+    ]:
+        for j, (off, n) in enumerate(zip([0, 1.5, 2, 3.5], pitches)):
+            bell(b + off, n, 0.093, 0.22 * j - 0.34)
+    for s in [72, 78, 81.56, 84, 90, 96, 102, 108, 113.5]:
+        boom(s, 0.36 if s in (81.56, 96, 113.5) else 0.2, 37)
+    for j, s in enumerate([73.33, 74.66, 76.0, 77.33, 81.56, 81.63, 104.9, 106.58, 107.23]):
+        weld(s, 0.185 if 81 < s < 82 else 0.097, (-1) ** j * 0.56)
+    for s, d, gain in [
+        (70, 3.9, 0.06),
+        (73, 4, 0.071),
+        (77.7, 3.9, 0.076),
+        (81.7, 3.64, 0.094),
+        (85.3, 3.7, 0.062),
+        (88.4, 3.59, 0.06),
+        (93, 5.8, 0.146),
+        (98, 6.2, 0.088),
+        (102.5, 4.1, 0.104),
+        (106.8, 3.3, 0.063),
+        (110.5, 6.0, 0.138),
+    ]:
+        sweep(s, d, gain, 0.78, sin(s))
+    # Slow arcs of noise and subharmonics under the stellar close-up.
+    t = times(19)
+    env = gate(t, 2, 15, 4)
+    for pan in (-0.77, 0.77):
+        fire = wind(t, 36, 130) + 0.22 * wind(t, 360, 1860)
+        put(94, fire * env * (0.67 + 0.29 * np.cos(t * 1.5 + pan)), 0.052, pan, 0.29)
+    rng.bit_generator.state = room_state
+
 # Long diffuse tails and short asymmetrical early reflections.
 mix = dry.copy()
 for ch in range(2):
@@ -292,11 +395,15 @@ for ch in range(2):
     mix[ch] = filt(mix[ch], 27, "highpass")
 t = times(DURATION)
 envelope = gate(t, 1.28, DURATION - 3.87, 3.87)
-for sec in (53.333, 64):
+for sec in [53.333, 64, 96, 113.5] if extended else [53.333, 64]:
     envelope *= np.interp(
         t, [0, sec - 0.8, sec - 0.35, sec - 0.04, sec + 0.044, DURATION], [1, 1, 0.18, 0.13, 1, 1]
     )
 mix *= envelope
 mix = np.tanh(mix * 1.59) * 0.804
 print("peak / rms dB", 20 * np.log10(abs(mix).max()), 10 * np.log10((mix**2).mean()))
-write("out/Two Shores.wav", sr, np.round(mix.T * 32767).astype("int16"))
+write(
+    "out/Two Shores - Extended.wav" if extended else "out/Two Shores.wav",
+    sr,
+    np.round(mix.T * 32767).astype("int16"),
+)
