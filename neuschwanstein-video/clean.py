@@ -1,0 +1,19 @@
+from pathlib import Path
+
+root = Path(__file__).resolve().parent
+files = [
+    "cover.jpg",
+    "cover-vertical.jpg",
+    "out/Neuschwanstein.mp4",
+    "out/Neuschwanstein-compact.mp4",
+    "out/en.srt",
+    "out/zh.srt",
+    "out/Ridge.wav",
+    "build/film.mp4",
+    "build/sample.jpg",
+]
+for name in files:
+    p = root / name
+    if p.is_symlink() or p.resolve() != p:
+        raise ValueError(name)
+    p.unlink(missing_ok=True)

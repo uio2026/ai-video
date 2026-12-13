@@ -35,6 +35,11 @@ Each film has its own production approach. Many educational films pair a female 
 | 25 | **Lightspan** | two worlds build interstellar gates, a rotating city and a Dyson swarm | 2:00 | [`lightspan-video`](lightspan-video/) | Codex | `GPT-6` | Finished |
 | 26 | **Glasswing** | a piano figure sets a clockwork garden in motion | 2:40 | [`glasswing-video`](glasswing-video/) | Codex | `GPT-6` | Finished |
 | 27 | **What Is Art?** · 什么是艺术？ | a personal answer in a rainy city | 1:50 | [`what-is-art-video`](what-is-art-video/) | Codex | `GPT-6` | Finished |
+| 28 | **Building Neuschwanstein** · 新天鹅堡的建造 | the construction of a Bavarian castle from the foundations up | 2:55 | [`neuschwanstein-video`](neuschwanstein-video/) | Codex | `GPT-6` | Finished |
+
+### Building Neuschwanstein
+
+How deep does the white limestone go? Six animated construction studies and period images trace the castle from a ridge in 1868 to the last towers. See [the film and production notes](neuschwanstein-video/).
 
 ### What Is Art?
 

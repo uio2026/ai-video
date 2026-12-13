@@ -65,3 +65,4 @@ Keep each video true to its goal and language when rebuilding or editing it.
 | 25 | `lightspan-video` | Lightspan | Two worlds build paired gates, deploy solar collectors and construct a rotating city and a Dyson swarm | None | None | Finished |
 | 26 | `glasswing-video` | Glasswing | An electronic instrumental brings a glass butterfly to life inside a clockwork garden | None | None | Finished |
 | 27 | `what-is-art-video` | What Is Art? | Show how a small story changes the meaning of a lit window | English, female voice | English-Chinese | Finished |
+| 28 | `neuschwanstein-video` | Building Neuschwanstein | Follow the construction from the ridge to the steel frame of the Throne Hall | English, female voice | English-Chinese | Finished |
