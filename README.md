@@ -36,6 +36,11 @@ Each film has its own production approach. Many educational films pair a female 
 | 26 | **Glasswing** | a piano figure sets a clockwork garden in motion | 2:40 | [`glasswing-video`](glasswing-video/) | Codex | `GPT-6` | Finished |
 | 27 | **What Is Art?** · 什么是艺术？ | a personal answer in a rainy city | 1:50 | [`what-is-art-video`](what-is-art-video/) | Codex | `GPT-6` | Finished |
 | 28 | **Building Neuschwanstein** · 新天鹅堡的建造 | the construction of a Bavarian castle from the foundations up | 2:55 | [`neuschwanstein-video`](neuschwanstein-video/) | Codex | `GPT-6` | Finished |
+| 29 | **Second Sun** | a comet strikes a salt basin at dawn | 0:30 | [`second-sun-video`](second-sun-video/) | Codex | `GPT-6` | Finished |
+
+### Second Sun
+
+A comet turns from blue ice to fire on its way to a salt basin. A brief silence gives way to an explosion visible from orbit. See the [4K film and production notes](second-sun-video/).
 
 ### Building Neuschwanstein
 
