@@ -67,3 +67,4 @@ Keep each video true to its goal and language when rebuilding or editing it.
 | 27 | `what-is-art-video` | What Is Art? | Show how a small story changes the meaning of a lit window | English, female voice | English-Chinese | Finished |
 | 28 | `neuschwanstein-video` | Building Neuschwanstein | Follow the construction from the ridge to the steel frame of the Throne Hall | English, female voice | English-Chinese | Finished |
 | 29 | `second-sun-video` | Second Sun | Follow a comet from orbit to a salt basin and watch its blast spread across Earth | None | None | Finished |
+| 30 | `france-video` | Twelve Days in France · 法国十二日 | A practical first-trip guide to France by train (Paris, Strasbourg, Lyon, Avignon, Nice): when to go, what to book, what to eat, with a polished look built on real photographs, footage and a relief map | English, female voice | English-Chinese | Finished |
