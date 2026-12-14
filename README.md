@@ -40,6 +40,11 @@ Each film has its own production approach. Many educational films pair a female 
 | 30 | **Twelve Days in France** · 法国十二日 | a travel guide: Paris to Nice by train in five stops | 5:01 | [`france-video`](france-video/) | Claude Code | Claude Opus 5.5 | Finished |
 | 31 | **If the Cuckoo Won't Sing** · 鳴かぬなら | Japan's three unifiers: Nobunaga, Hideyoshi and Ieyasu, in the records and in legend | 12:16 | [`tenkabito-video`](tenkabito-video/) | Claude Code | Claude Opus 5.5 | Finished |
 | 32 | **The Standard Model** · 标准模型 | particle physics from the electron to the Higgs boson, built up to read one real collision | 13:49 | [`standard-model-video`](standard-model-video/) | Claude Code | Claude Opus 5.5 | Finished |
+| 33 | **Le Nom effacé** · 被抹去的名字 | the life and legacy of Napoleon, in French, followed through the name he kept rewriting | 35:46 | [`napoleon-video`](napoleon-video/) | Claude Code | Claude Opus 5.5 | Finished |
+
+### Le Nom effacé · 被抹去的名字
+
+Beethoven scratched Bonaparte's name off a title page so hard that the paper tore. This French-narrated film, with French and Chinese captions, follows that name from Corsica to the blank stone on Saint Helena, sets the bulletins against the records, and gives the Civil Code and the slavery he restored equal light. Painted lead soldiers, one for every thousand men, play out Austerlitz, Russia and Waterloo on maps and modelled ground, to the *Eroica* itself. See [the film and production notes](napoleon-video/).
 
 ### The Standard Model · 标准模型
 
