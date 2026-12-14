@@ -38,6 +38,11 @@ Each film has its own production approach. Many educational films pair a female 
 | 28 | **Building Neuschwanstein** · 新天鹅堡的建造 | the construction of a Bavarian castle from the foundations up | 2:55 | [`neuschwanstein-video`](neuschwanstein-video/) | Codex | `GPT-6` | Finished |
 | 29 | **Second Sun** | a comet strikes a salt basin at dawn | 0:30 | [`second-sun-video`](second-sun-video/) | Codex | `GPT-6` | Finished |
 | 30 | **Twelve Days in France** · 法国十二日 | a travel guide: Paris to Nice by train in five stops | 5:01 | [`france-video`](france-video/) | Claude Code | Claude Opus 5.5 | Finished |
+| 31 | **If the Cuckoo Won't Sing** · 鳴かぬなら | Japan's three unifiers: Nobunaga, Hideyoshi and Ieyasu, in the records and in legend | 12:16 | [`tenkabito-video`](tenkabito-video/) | Claude Code | Claude Opus 5.5 | Finished |
+
+### If the Cuckoo Won't Sing · 鳴かぬなら
+
+Three famous verses say how Nobunaga, Hideyoshi and Ieyasu would each treat a bird that will not sing. None of the three men wrote them. This Japanese-narrated film, with Japanese and Chinese captions, follows the records instead, from Okehazama to the fall of Osaka Castle, and stamps a seal wherever legend takes over. Painted screens by lamplight, gold clouds and a relief map carry the story. See [the film and production notes](tenkabito-video/).
 
 ### Twelve Days in France · 法国十二日
 
@@ -222,7 +227,7 @@ For compatible productions, [the shared script generator](tools/gen-scripts.mjs)
 
 ## Credits
 
-The mathematics, algebra, stardust, puzzle, quintic and IELTS films are generated entirely by code. The art, civilization, Norse, Adeline, Ren An, Li Sao and France films also use artworks, photographs and data from public sources such as Wikimedia Commons, credited on screen and in [`art-video/CREDITS.md`](art-video/CREDITS.md), [`civilization-video/CREDITS.md`](civilization-video/CREDITS.md), [`norse-video/CREDITS.md`](norse-video/CREDITS.md), [`adeline-video/CREDITS.md`](adeline-video/CREDITS.md), [`ren-an-video/CREDITS.md`](ren-an-video/CREDITS.md) [`li-sao-video/CREDITS.md`](li-sao-video/CREDITS.md) and [`france-video/CREDITS.md`](france-video/CREDITS.md). The Attention film shows figures and tables from the paper it explains (Vaswani et al., 2017), credited on screen and reproduced with Google's permission for scholarly use; the paper itself is not in this repository. The music of the Adeline film, *Ballade pour Adeline* by Paul de Senneville (1976), is under copyright and is not in this repository; the builder supplies a recording of it.
+The mathematics, algebra, stardust, puzzle, quintic and IELTS films are generated entirely by code. The art, civilization, Norse, Adeline, Ren An, Li Sao, France and Cuckoo films also use artworks, photographs and data from public sources such as Wikimedia Commons, credited on screen and in [`art-video/CREDITS.md`](art-video/CREDITS.md), [`civilization-video/CREDITS.md`](civilization-video/CREDITS.md), [`norse-video/CREDITS.md`](norse-video/CREDITS.md), [`adeline-video/CREDITS.md`](adeline-video/CREDITS.md), [`ren-an-video/CREDITS.md`](ren-an-video/CREDITS.md) [`li-sao-video/CREDITS.md`](li-sao-video/CREDITS.md), [`france-video/CREDITS.md`](france-video/CREDITS.md) and [`tenkabito-video/CREDITS.md`](tenkabito-video/CREDITS.md). The Attention film shows figures and tables from the paper it explains (Vaswani et al., 2017), credited on screen and reproduced with Google's permission for scholarly use; the paper itself is not in this repository. The music of the Adeline film, *Ballade pour Adeline* by Paul de Senneville (1976), is under copyright and is not in this repository; the builder supplies a recording of it.
 
 ## License
 
