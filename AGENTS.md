@@ -4,15 +4,19 @@ These rules apply to all coding agents working in this repository. Follow the us
 
 ## Creative direction
 
-Choose the tools, narrative structure and visual language that best serve each film. Prioritize storytelling, originality, natural movement, sound and emotional impact. Reuse earlier techniques when they fit. Combine footage, original imagery, animation, simulation, code or editing tools freely. Use image generation when it improves a scene.
+Choose the narrative structure and visual language that best serve each film. Prioritize storytelling, originality, natural movement, sound and emotional impact.
+
+Use any tool or technique that suits the film's theme or gives a better result: live footage, 2D or 3D animation, simulation, shaders, compositing, image, video or music generation, code or editing software. Choose them afresh for each film and combine them freely. Learn or install a new one when it serves the film better, and reuse earlier techniques only when they are still the best fit.
+
+Fetch any resource that improves the film: footage, photographs, artwork, music, sound effects, 3D models, maps, datasets, fonts, references and research. Search widely, choose the strongest material and download the highest quality available. Sources are not limited to public-domain or Creative Commons collections. Record the source and terms of each item, and tell the user before delivery about any whose terms may limit publishing the film.
 
 ## Public repository
 
 - Everything committed may become public. Keep credentials, tokens, passwords and personal information such as emails, local paths and account details out of Git.
 - Code follows [MIT](LICENSE). Films, covers, scripts, subtitles and music follow [CC BY-NC 4.0](LICENSE-CONTENT.md). Preserve third-party terms.
-- Commit only shareable original work and material licensed for redistribution. Record third-party sources and licences in the film's `CREDITS.md`. Use public-domain or appropriately licensed Creative Commons images for downloaded illustrations in explainers.
+- Commit only shareable original work and material licensed for redistribution. Record third-party sources and licences in the film's `CREDITS.md`.
 - Keep media binaries, covers and build output outside Git. Preserve unique assets separately and document how to obtain them, including names and locations. Share them only as permitted.
-- Prefer freely available tools. Document any paid dependencies, access requirements and alternatives in the film README. Obtain authorization before incurring costs.
+- Use the tools that give the best result, free or paid. Document paid dependencies and access requirements in the film README. Obtain authorization before incurring costs.
 
 ## Delivering a film
 
