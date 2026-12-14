@@ -1,0 +1,1200 @@
+1
+00:00:05,200 --> 00:00:08,098
+On the sixth of September, 2012,
+2012年9月6日，
+
+2
+00:00:08,098 --> 00:00:11,990
+at forty-five minutes and twenty-seven seconds past noon,
+中午12点45分27秒，
+
+3
+00:00:11,990 --> 00:00:16,317
+two swarms of protons met a hundred metres beneath France.
+两团质子在法国地下一百米处相遇。
+
+4
+00:00:17,017 --> 00:00:18,789
+These are the tracks they left,
+这是它们留下的径迹，
+
+5
+00:00:18,789 --> 00:00:21,186
+drawn from the detector's own record.
+依照探测器的原始记录绘制，
+
+6
+00:00:21,186 --> 00:00:23,374
+There are a hundred and sixty-eight of them.
+一共一百六十八条。
+
+7
+00:00:23,874 --> 00:00:25,808
+Four may be the last trace of something
+其中四条，也许是某个东西最后的痕迹，
+
+8
+00:00:25,808 --> 00:00:29,423
+that lived for less than a billionth of a trillionth of a second.
+它存在的时间不到十万亿亿分之一秒。
+
+9
+00:00:30,123 --> 00:00:33,015
+To read this picture you need a theory.
+要读懂这幅图，需要一个理论。
+
+10
+00:00:33,015 --> 00:00:35,309
+It took most of a century to build,
+人们花了大半个世纪才把它建成，
+
+11
+00:00:35,309 --> 00:00:38,552
+and it has one of the dullest names in science.
+而它的名字，在科学里算得上最平淡的一类。
+
+12
+00:00:46,552 --> 00:00:49,228
+The Standard Model of particle physics.
+粒子物理的标准模型。
+
+13
+00:00:49,228 --> 00:00:52,089
+Seventeen kinds of particle, three forces,
+十七种粒子，三种力，
+
+14
+00:00:52,089 --> 00:00:54,765
+and rules short enough to carve on a stone.
+外加一套短得能刻在石头上的规则。
+
+15
+00:00:55,165 --> 00:00:57,095
+Let's build it one piece at a time,
+让我们一块一块把它搭起来，
+
+16
+00:00:57,095 --> 00:00:59,658
+then come back to that collision and read it.
+再回到那次碰撞，把它读懂。
+
+17
+00:01:04,958 --> 00:01:08,094
+The first piece was found in 1897.
+第一块在1897年找到。
+
+18
+00:01:08,094 --> 00:01:11,767
+J. J. Thomson bent a ray inside a glass tube
+汤姆孙让玻璃管中的射线发生偏转，
+
+19
+00:01:11,767 --> 00:01:14,228
+and showed that it was a stream of particles,
+证明它是一股粒子流，
+
+20
+00:01:14,228 --> 00:01:16,383
+far lighter than any atom.
+比任何原子都轻得多。
+
+21
+00:01:16,733 --> 00:01:17,837
+The electron.
+电子。
+
+22
+00:01:17,837 --> 00:01:20,685
+It has mass, charge and spin.
+它有质量、电荷和自旋。
+
+23
+00:01:20,685 --> 00:01:24,255
+As far as anyone can measure, it has no size at all.
+就目前的测量而言，它完全没有大小。
+
+24
+00:01:24,855 --> 00:01:29,601
+In 1911 Ernest Rutherford worked out where the rest of the atom is.
+1911年，卢瑟福弄清了原子其余的部分在哪里。
+
+25
+00:01:29,601 --> 00:01:32,564
+Nearly all of its mass sits in a nucleus,
+几乎全部质量都集中在原子核里，
+
+26
+00:01:32,564 --> 00:01:35,445
+tens of thousands of times smaller than the whole.
+而核的尺寸只有整个原子的几万分之一。
+
+27
+00:01:35,795 --> 00:01:39,178
+Inside the nucleus are protons and neutrons.
+原子核里是质子和中子。
+
+28
+00:01:39,178 --> 00:01:40,633
+And inside those?
+那么它们里面呢？
+
+29
+00:01:40,933 --> 00:01:45,470
+From 1968, at a two-mile accelerator in California,
+1968年起，在加州一台三公里长的加速器上，
+
+30
+00:01:45,470 --> 00:01:48,318
+electrons were fired into protons.
+人们用电子轰击质子。
+
+31
+00:01:48,318 --> 00:01:52,079
+Some bounced back hard, off something small inside.
+有些电子被猛烈弹开，说明里面有很小的东西。
+
+32
+00:01:52,429 --> 00:01:56,652
+Murray Gell-Mann and George Zweig had already proposed the pieces.
+盖尔曼和茨威格早已提出过这些组成部分。
+
+33
+00:01:56,652 --> 00:01:58,439
+Gell-Mann called them quarks.
+盖尔曼给它们取名“夸克”。
+
+34
+00:01:58,789 --> 00:02:01,154
+Two kinds are enough to build you.
+组成你，只需要两种。
+
+35
+00:02:01,154 --> 00:02:03,937
+Two ups and a down make a proton.
+两个上夸克加一个下夸克，是质子。
+
+36
+00:02:03,937 --> 00:02:07,005
+Two downs and an up make a neutron.
+两个下夸克加一个上夸克，是中子。
+
+37
+00:02:07,355 --> 00:02:10,682
+The up quark has two thirds of a unit of charge.
+上夸克带三分之二个单位的电荷，
+
+38
+00:02:10,682 --> 00:02:13,569
+The down quark has minus one third.
+下夸克带负三分之一。
+
+39
+00:02:13,569 --> 00:02:16,970
+So the proton carries one, and the neutron none.
+所以质子带一个单位电荷，中子不带电。
+
+40
+00:02:17,570 --> 00:02:19,729
+One piece was still missing.
+还缺一块。
+
+41
+00:02:19,729 --> 00:02:24,175
+In a common kind of radioactivity, energy seemed to vanish.
+在一种常见的放射性衰变中，能量似乎凭空消失了。
+
+42
+00:02:24,175 --> 00:02:28,801
+In 1930 Wolfgang Pauli suggested, as a desperate remedy,
+1930年，泡利提出一个他自称“绝望的补救办法”：
+
+43
+00:02:28,801 --> 00:02:30,776
+a particle nobody could see.
+存在一种谁也看不见的粒子。
+
+44
+00:02:31,126 --> 00:02:32,299
+The neutrino.
+中微子。
+
+45
+00:02:32,299 --> 00:02:34,825
+It took twenty-six years to catch one.
+人们用了二十六年才捕捉到它。
+
+46
+00:02:34,825 --> 00:02:38,085
+About sixty billion of them, from the Sun alone,
+单是来自太阳的中微子，
+
+47
+00:02:38,085 --> 00:02:41,031
+pass through your thumbnail every second.
+每秒就有大约六百亿个穿过你的拇指指甲。
+
+48
+00:02:41,531 --> 00:02:44,708
+Electron, neutrino, up, down.
+电子、中微子、上夸克、下夸克。
+
+49
+00:02:44,708 --> 00:02:46,667
+Four kinds of particle.
+四种粒子。
+
+50
+00:02:46,667 --> 00:02:49,994
+Three of them make every atom you have ever touched.
+你碰过的每一个原子，都由其中三种组成。
+
+51
+00:02:55,394 --> 00:02:58,438
+So far this sounds like a box of tiny balls.
+听到这里，它像是一盒小球。
+
+52
+00:02:58,438 --> 00:03:00,835
+The theory says something quite different.
+理论说的却完全是另一回事。
+
+53
+00:03:01,235 --> 00:03:05,102
+When physicists joined quantum mechanics to Einstein's relativity,
+当物理学家把量子力学和爱因斯坦的相对论结合起来，
+
+54
+00:03:05,102 --> 00:03:07,627
+particles stopped being the basic things.
+粒子就不再是最基本的东西了。
+
+55
+00:03:07,627 --> 00:03:09,934
+What fills the world is fields.
+充满世界的，是场。
+
+56
+00:03:10,284 --> 00:03:14,033
+There is one electron field, and it is everywhere.
+电子场只有一个，而且无处不在。
+
+57
+00:03:14,033 --> 00:03:15,876
+An electron is a ripple in it,
+电子就是它上面的一道涟漪，
+
+58
+00:03:15,876 --> 00:03:18,489
+the smallest ripple the field allows.
+是这个场所允许的最小的涟漪。
+
+59
+00:03:18,839 --> 00:03:22,881
+That is why every electron is exactly like every other.
+所以每个电子都和其他电子一模一样。
+
+60
+00:03:22,881 --> 00:03:25,227
+They are all ripples in the same thing.
+它们都是同一个东西上的涟漪。
+
+61
+00:03:25,827 --> 00:03:29,919
+In 1928 Paul Dirac wrote down an equation for the electron,
+1928年，狄拉克写下了电子的方程，
+
+62
+00:03:29,919 --> 00:03:32,897
+and found that it had a second set of solutions.
+却发现它还有另外一组解。
+
+63
+00:03:33,247 --> 00:03:37,710
+Four years later, this photograph was taken in a cloud chamber.
+四年后，云室里拍到了这张照片。
+
+64
+00:03:37,710 --> 00:03:42,066
+The track is as thin as an electron's, but it bends the wrong way.
+这条径迹和电子的一样细，弯的方向却相反。
+
+65
+00:03:42,066 --> 00:03:44,519
+It was a positron: antimatter.
+它是正电子，也就是反物质。
+
+66
+00:03:44,869 --> 00:03:48,179
+Every particle in this film has an antiparticle.
+这部片子里的每种粒子都有反粒子。
+
+67
+00:03:48,179 --> 00:03:50,826
+A few, like the photon, are their own.
+少数几种，比如光子，反粒子就是它自己。
+
+68
+00:03:51,326 --> 00:03:53,534
+Fields come in two families.
+场分为两大家族。
+
+69
+00:03:53,534 --> 00:03:57,619
+In the matter family, no two particles can share the same state.
+在物质这一族里，两个粒子不能处于同一个状态。
+
+70
+00:03:57,619 --> 00:03:59,732
+That is why atoms take up room,
+正因如此，原子才会占据空间，
+
+71
+00:03:59,732 --> 00:04:02,108
+and why you don't sink through the floor.
+你才不会陷进地板里。
+
+72
+00:04:02,458 --> 00:04:04,972
+The other family has no such rule.
+另一族没有这条规矩。
+
+73
+00:04:04,972 --> 00:04:07,111
+Its particles can pile up together,
+它们的粒子可以聚在一起，
+
+74
+00:04:07,111 --> 00:04:08,901
+and they carry the forces.
+并且负责传递力。
+
+75
+00:04:14,301 --> 00:04:16,336
+Where do forces come from?
+力从哪里来？
+
+76
+00:04:16,336 --> 00:04:19,917
+The theory's answer is one word: symmetry.
+理论的回答只有一个词：对称。
+
+77
+00:04:20,267 --> 00:04:23,427
+In 1918 the mathematician Emmy Noether proved
+1918年，数学家埃米·诺特证明：
+
+78
+00:04:23,427 --> 00:04:26,223
+that each continuous symmetry in the laws of nature
+自然定律中每有一种连续对称，
+
+79
+00:04:26,223 --> 00:04:28,555
+comes with something that is conserved.
+就有一个守恒量与之相伴。
+
+80
+00:04:28,555 --> 00:04:32,997
+The laws don't change with time, so energy is never lost.
+定律不随时间改变，所以能量不会消失。
+
+81
+00:04:33,497 --> 00:04:36,967
+The electron field has a symmetry of its own.
+电子场也有自己的对称。
+
+82
+00:04:36,967 --> 00:04:41,232
+At every point it carries a phase, like the hand of a clock.
+它在每一点都带有一个相位，就像钟表的指针。
+
+83
+00:04:41,232 --> 00:04:45,093
+Turn every hand by the same amount, and nothing changes.
+把所有指针转过同样的角度，什么都不会改变。
+
+84
+00:04:45,443 --> 00:04:48,708
+Now let each point turn its hand as it likes.
+现在，让每一点随意转动自己的指针。
+
+85
+00:04:48,708 --> 00:04:51,942
+Neighbours disagree, and the equations break.
+相邻的点彼此不一致，方程就坏掉了。
+
+86
+00:04:51,942 --> 00:04:54,416
+To mend them, you must add a new field
+要修好它，必须加上一个新的场，
+
+87
+00:04:54,416 --> 00:04:56,590
+that keeps track of the differences.
+由它来记录这些差别。
+
+88
+00:04:56,940 --> 00:04:58,417
+That field is light.
+这个场就是光。
+
+89
+00:04:58,417 --> 00:05:00,634
+Ask for the freedom to turn the clocks,
+只要求指针可以自由转动，
+
+90
+00:05:00,634 --> 00:05:02,530
+and the photon comes with it.
+光子就随之出现。
+
+91
+00:05:04,530 --> 00:05:06,989
+This is quantum electrodynamics.
+这就是量子电动力学。
+
+92
+00:05:06,989 --> 00:05:10,688
+It predicts how strongly an electron behaves as a magnet,
+它能预言电子的磁性有多强，
+
+93
+00:05:10,688 --> 00:05:14,150
+and the measurement agrees to about one part in a trillion.
+而测量结果与预言相符，精确到大约一万亿分之一。
+
+94
+00:05:14,950 --> 00:05:19,582
+Quarks carry a second kind of charge, and it comes in three varieties.
+夸克还带有第二种荷，分为三类。
+
+95
+00:05:19,582 --> 00:05:23,345
+They are named after colours: red, green and blue.
+它们以颜色命名：红、绿、蓝，
+
+96
+00:05:23,345 --> 00:05:26,051
+They have nothing to do with real colour.
+和真正的颜色毫无关系。
+
+97
+00:05:26,401 --> 00:05:29,897
+Ask for the same freedom here, and you need eight new fields.
+在这里要求同样的自由，就需要八个新的场。
+
+98
+00:05:29,897 --> 00:05:33,753
+Their particles are gluons, and they carry the strong force.
+它们的粒子叫胶子，传递强力。
+
+99
+00:05:34,103 --> 00:05:38,470
+Light carries no electric charge. Gluons do carry colour,
+光不带电荷，胶子却带有色荷，
+
+100
+00:05:38,470 --> 00:05:39,990
+so they pull on one another,
+所以胶子之间也互相吸引，
+
+101
+00:05:39,990 --> 00:05:44,105
+and the field between two quarks is squeezed into a narrow tube.
+两个夸克之间的场被挤成一根细管。
+
+102
+00:05:44,455 --> 00:05:48,443
+Pull the quarks apart, and the tube stores more and more energy,
+把夸克拉开，管子储存的能量越来越多，
+
+103
+00:05:48,443 --> 00:05:53,031
+until it snaps, and a new quark and antiquark appear at the ends.
+直到它断开，断口处生出一对新的夸克和反夸克。
+
+104
+00:05:53,031 --> 00:05:55,578
+No one has ever seen a quark alone.
+从来没有人见过单独的夸克。
+
+105
+00:05:55,928 --> 00:06:00,695
+This picture, made in Hamburg around 1980, shows the gluon at work.
+这幅图于1980年前后在汉堡得到，显示了胶子的踪迹。
+
+106
+00:06:00,695 --> 00:06:02,680
+Three sprays of particles:
+三股粒子喷流：
+
+107
+00:06:02,680 --> 00:06:07,237
+one from a quark, one from an antiquark, one from a gluon.
+一股来自夸克，一股来自反夸克，一股来自胶子。
+
+108
+00:06:07,587 --> 00:06:10,183
+Inside a proton, the quarks' own masses
+在质子内部，夸克自身的质量
+
+109
+00:06:10,183 --> 00:06:13,044
+account for only about one percent of the whole.
+只占总质量的大约百分之一。
+
+110
+00:06:13,044 --> 00:06:17,490
+The rest is the energy of their motion and of the gluon field.
+其余都是夸克运动和胶子场的能量。
+
+111
+00:06:17,490 --> 00:06:21,041
+When you step on a scale, that is mostly what you are weighing.
+你站上体重秤时，称的主要就是它。
+
+112
+00:06:21,841 --> 00:06:24,208
+The third force is the odd one.
+第三种力很特别。
+
+113
+00:06:24,208 --> 00:06:27,327
+The weak force can turn one particle into another.
+弱力能把一种粒子变成另一种。
+
+114
+00:06:27,677 --> 00:06:31,785
+A down quark becomes an up quark, and gives off a W.
+一个下夸克变成上夸克，放出一个W玻色子。
+
+115
+00:06:31,785 --> 00:06:35,470
+The W becomes an electron and an antineutrino.
+W再变成一个电子和一个反中微子。
+
+116
+00:06:35,470 --> 00:06:38,100
+What was a neutron is now a proton.
+原来的中子，现在成了质子。
+
+117
+00:06:38,450 --> 00:06:41,950
+Run another way, it turns protons into neutrons.
+反过来，它也能把质子变成中子。
+
+118
+00:06:41,950 --> 00:06:44,666
+Without that step, the Sun could not burn.
+没有这一步，太阳就无法燃烧。
+
+119
+00:06:45,166 --> 00:06:49,144
+In 1956 Chien-Shiung Wu chilled radioactive cobalt
+1956年，吴健雄把放射性的钴
+
+120
+00:06:49,144 --> 00:06:53,010
+almost to absolute zero, and lined up its nuclei.
+冷却到接近绝对零度，让原子核排列整齐。
+
+121
+00:06:53,010 --> 00:06:55,947
+The electrons came out mostly on one side.
+飞出的电子大多偏向一侧。
+
+122
+00:06:56,297 --> 00:06:59,621
+In a mirror, the experiment would come out differently.
+在镜子里，这个实验会得出不同的结果。
+
+123
+00:06:59,621 --> 00:07:01,683
+Nature can tell left from right.
+自然界分得清左和右。
+
+124
+00:07:01,683 --> 00:07:04,609
+The W acts only on left-handed matter.
+W只作用于左手性的物质。
+
+125
+00:07:05,109 --> 00:07:08,688
+And the force seems weak because its carriers are heavy.
+这种力之所以显得弱，是因为传递它的粒子很重。
+
+126
+00:07:08,688 --> 00:07:12,976
+The W and the Z are some ninety times heavier than a proton.
+W和Z大约有质子的九十倍重。
+
+127
+00:07:13,326 --> 00:07:14,659
+That was a problem.
+这就成了问题。
+
+128
+00:07:14,659 --> 00:07:18,216
+By the rules of symmetry, they should have no mass at all.
+按照对称的规则，它们本该完全没有质量。
+
+129
+00:07:18,216 --> 00:07:19,505
+We'll come back to it.
+这一点我们稍后再谈。
+
+130
+00:07:24,905 --> 00:07:29,360
+In 1936 a new particle turned up in cosmic rays.
+1936年，宇宙射线里出现了一种新粒子。
+
+131
+00:07:29,360 --> 00:07:32,001
+The muon behaves just like an electron,
+缪子的行为和电子一样，
+
+132
+00:07:32,001 --> 00:07:35,478
+except that it is two hundred and seven times as heavy.
+只是重了二百零七倍。
+
+133
+00:07:35,828 --> 00:07:39,114
+The physicist Isidor Rabi is said to have asked:
+据说物理学家拉比问道：
+
+134
+00:07:39,114 --> 00:07:40,344
+who ordered that?
+这是谁点的？
+
+135
+00:07:41,044 --> 00:07:42,519
+Then came more.
+接着又来了更多。
+
+136
+00:07:42,519 --> 00:07:45,444
+The strange quark. The charm quark.
+奇夸克，粲夸克，
+
+137
+00:07:45,444 --> 00:07:48,099
+A still heavier electron, called the tau.
+一种更重的“电子”，叫陶子，
+
+138
+00:07:48,099 --> 00:07:49,385
+The bottom quark.
+还有底夸克。
+
+139
+00:07:49,985 --> 00:07:52,365
+You can watch them appear in real data.
+你可以在真实数据里看着它们出现。
+
+140
+00:07:52,365 --> 00:07:56,579
+Here are a hundred thousand pairs of muons recorded by CMS,
+这是CMS记录的十万对缪子，
+
+141
+00:07:56,579 --> 00:08:00,418
+each dropped onto the scale at the pair's combined mass.
+每一对都落在它们总质量对应的刻度上。
+
+142
+00:08:00,768 --> 00:08:04,733
+This spike is a charm quark bound to its own antiquark.
+这个尖峰，是一个粲夸克和它的反夸克束缚在一起。
+
+143
+00:08:04,733 --> 00:08:09,539
+Two teams announced it on the same day, in November 1974.
+1974年11月，两个团队在同一天宣布了它。
+
+144
+00:08:09,889 --> 00:08:14,122
+These are bottom quarks, first seen in 1977.
+这几个是底夸克，1977年首次发现。
+
+145
+00:08:14,122 --> 00:08:16,821
+And this, far out to the right, is the Z.
+右边远处的这个，是Z。
+
+146
+00:08:17,171 --> 00:08:21,691
+The top quark was found last, at Fermilab, in 1995.
+顶夸克是夸克中最后被发现的，1995年，在费米实验室。
+
+147
+00:08:21,691 --> 00:08:24,616
+It weighs as much as a whole atom of tungsten,
+它和一整个钨原子一样重，
+
+148
+00:08:24,616 --> 00:08:28,062
+and it falls apart before it can join any other quark.
+还来不及与别的夸克结合，就已经衰变。
+
+149
+00:08:28,412 --> 00:08:32,507
+When the tau neutrino was seen in 2000, the set was complete.
+2000年发现陶子中微子后，这一套就齐了。
+
+150
+00:08:32,507 --> 00:08:36,345
+Three generations, the same in everything but mass.
+三代粒子，除了质量，其他全都相同。
+
+151
+00:08:36,845 --> 00:08:38,344
+Could there be a fourth?
+会不会有第四代？
+
+152
+00:08:38,344 --> 00:08:42,352
+In the 1990s, CERN made seventeen million Z particles
+1990年代，欧洲核子研究中心制造了一千七百万个Z粒子，
+
+153
+00:08:42,352 --> 00:08:44,452
+and studied how they fall apart.
+研究它们怎样衰变，
+
+154
+00:08:44,452 --> 00:08:49,437
+The answer is a count of light neutrinos: 2.996.
+由此数出轻中微子的种类：2.996。
+
+155
+00:08:49,787 --> 00:08:51,858
+No one knows why there are three.
+没有人知道为什么是三代。
+
+156
+00:08:51,858 --> 00:08:56,201
+But in 1973 Makoto Kobayashi and Toshihide Maskawa
+但在1973年，小林诚和益川敏英
+
+157
+00:08:56,201 --> 00:08:58,430
+showed what three makes possible:
+指出了三代所带来的可能：
+
+158
+00:08:58,430 --> 00:09:01,711
+quarks and antiquarks that don't behave quite alike.
+夸克和反夸克的行为可以略有不同。
+
+159
+00:09:07,111 --> 00:09:09,196
+Now, back to the problem.
+现在回到那个问题。
+
+160
+00:09:09,196 --> 00:09:10,807
+The symmetry behind the weak force
+弱力背后的对称性说，
+
+161
+00:09:10,807 --> 00:09:13,909
+says that the W and the Z should weigh nothing.
+W和Z应该没有质量。
+
+162
+00:09:14,259 --> 00:09:18,698
+In 1964 three groups of theorists found the same way out.
+1964年，三组理论家找到了同一条出路。
+
+163
+00:09:18,698 --> 00:09:20,437
+The laws can keep their symmetry,
+定律可以保持对称，
+
+164
+00:09:20,437 --> 00:09:22,504
+even if empty space does not.
+即使真空并不对称。
+
+165
+00:09:22,854 --> 00:09:27,132
+Picture a ball on top of a round hill, with a valley all about it.
+想象一个小球停在圆形山丘的顶上，四周是一圈山谷。
+
+166
+00:09:27,132 --> 00:09:29,143
+Every direction is the same.
+每个方向都一样。
+
+167
+00:09:29,143 --> 00:09:30,805
+But the ball must roll somewhere,
+但小球总要滚向某处，
+
+168
+00:09:30,805 --> 00:09:33,908
+and once it has, one direction is special.
+而它一旦滚下，就有一个方向变得特殊。
+
+169
+00:09:34,258 --> 00:09:37,626
+Just after the Big Bang, the Higgs field did the same.
+大爆炸后的一瞬间，希格斯场也是如此。
+
+170
+00:09:37,626 --> 00:09:39,534
+It has been switched on ever since,
+从那以后它一直开启着，
+
+171
+00:09:39,534 --> 00:09:43,595
+at the same strength, in every corner of empty space.
+在真空的每个角落，强度都相同。
+
+172
+00:09:43,945 --> 00:09:47,897
+The more strongly a particle feels this field, the more it weighs.
+一种粒子对这个场的感受越强，它就越重。
+
+173
+00:09:47,897 --> 00:09:51,287
+The electron feels it faintly, the top quark strongly,
+电子感受得很微弱，顶夸克很强烈，
+
+174
+00:09:51,287 --> 00:09:53,063
+and the photon not at all.
+光子则毫无感觉。
+
+175
+00:09:53,663 --> 00:09:57,386
+Steven Weinberg and Abdus Salam saw what this could do.
+温伯格和萨拉姆看出了它的用处。
+
+176
+00:09:57,386 --> 00:10:00,414
+They joined it to an idea of Sheldon Glashow's:
+他们把它和格拉肖的一个想法结合起来：
+
+177
+00:10:00,414 --> 00:10:04,968
+that electromagnetism and the weak force are two sides of one thing.
+电磁力和弱力，是同一事物的两面。
+
+178
+00:10:05,318 --> 00:10:07,406
+Their theory made promises.
+这个理论许下了一些承诺。
+
+179
+00:10:07,406 --> 00:10:11,942
+A new kind of neutrino collision: seen in 1973.
+一种新的中微子碰撞：1973年看到了。
+
+180
+00:10:11,942 --> 00:10:17,371
+The W and the Z, at the predicted weights: found in 1983.
+W和Z，重量与预言相符：1983年找到了。
+
+181
+00:10:17,721 --> 00:10:19,135
+That left one.
+还剩最后一个。
+
+182
+00:10:19,135 --> 00:10:23,181
+If the field is real, it should be possible to make it ripple.
+如果这个场真的存在，就应该能让它起涟漪。
+
+183
+00:10:23,181 --> 00:10:25,495
+That ripple is the Higgs boson.
+这道涟漪，就是希格斯玻色子。
+
+184
+00:10:25,845 --> 00:10:29,437
+So CERN built a ring twenty-seven kilometres around,
+于是欧洲核子研究中心建起一座周长27公里的环，
+
+185
+00:10:29,437 --> 00:10:32,826
+and brought protons together at almost the speed of light.
+让质子以接近光速的速度对撞。
+
+186
+00:10:32,826 --> 00:10:35,962
+About one collision in a billion makes a Higgs.
+大约每十亿次碰撞，才产生一个希格斯玻色子。
+
+187
+00:10:36,312 --> 00:10:40,282
+These are real collisions from that search, weighed one by one.
+这些是那次搜寻中的真实碰撞，逐个称出质量。
+
+188
+00:10:40,282 --> 00:10:43,065
+The pile at ninety-one is the Z.
+91处的这一堆，是Z。
+
+189
+00:10:43,065 --> 00:10:46,655
+The small one, at a hundred and twenty-five, is the Higgs.
+125处这小小的一堆，是希格斯。
+
+190
+00:10:47,005 --> 00:10:51,377
+The discovery was announced on the fourth of July, 2012.
+2012年7月4日，发现对外公布。
+
+191
+00:10:51,377 --> 00:10:53,503
+Peter Higgs was in the room.
+彼得·希格斯就坐在会场里。
+
+192
+00:10:53,503 --> 00:10:55,771
+He had waited forty-eight years.
+他已经等了四十八年。
+
+193
+00:11:01,171 --> 00:11:02,701
+Here it is, in the short form
+这就是它的全部，简写的形式，
+
+194
+00:11:02,701 --> 00:11:05,631
+carved on a stone in the grounds of CERN.
+刻在欧洲核子研究中心院子里的一块石头上。
+
+195
+00:11:06,031 --> 00:11:08,236
+The first line is the forces.
+第一行是力。
+
+196
+00:11:08,236 --> 00:11:11,354
+The second is matter, and how it feels them.
+第二行是物质，以及物质怎样感受力。
+
+197
+00:11:11,354 --> 00:11:14,318
+The third is how matter gets its mass.
+第三行是物质怎样获得质量。
+
+198
+00:11:14,318 --> 00:11:16,857
+The last is the Higgs field itself.
+最后一行是希格斯场本身。
+
+199
+00:11:17,357 --> 00:11:18,648
+Six quarks.
+六种夸克。
+
+200
+00:11:18,648 --> 00:11:24,073
+Six leptons: the electron, its heavier cousins, and their neutrinos.
+六种轻子：电子、它较重的亲属，以及它们的中微子。
+
+201
+00:11:24,073 --> 00:11:25,774
+Four carriers of force.
+四种传递力的粒子。
+
+202
+00:11:25,774 --> 00:11:26,990
+And the Higgs.
+还有希格斯。
+
+203
+00:11:27,490 --> 00:11:31,931
+All through this film, each has sounded a note set by its mass.
+在这部片子里，每种粒子都按自己的质量发出一个音。
+
+204
+00:11:31,931 --> 00:11:35,668
+The photon and the gluon have no mass, so they have no note.
+光子和胶子没有质量，所以没有音。
+
+205
+00:11:35,668 --> 00:11:38,993
+The neutrinos have one, but nobody knows it yet.
+中微子有，但还没有人知道是哪个音。
+
+206
+00:11:38,993 --> 00:11:42,204
+Here are the others, from the electron to the top.
+这是其余的粒子，从电子到顶夸克。
+
+207
+00:11:53,004 --> 00:11:55,594
+The Standard Model is not the whole story.
+标准模型并不是故事的全部。
+
+208
+00:11:55,594 --> 00:11:57,624
+It says nothing about gravity.
+它完全没有谈到引力。
+
+209
+00:11:57,974 --> 00:12:02,111
+Galaxies turn as if something unseen were holding them together.
+星系旋转的样子，仿佛有看不见的东西拉住它们。
+
+210
+00:12:02,111 --> 00:12:06,299
+Ordinary matter is only about five percent of the universe.
+普通物质只占宇宙的大约百分之五。
+
+211
+00:12:06,299 --> 00:12:08,585
+About the rest, the theory is silent.
+关于其余的部分，这个理论一言不发。
+
+212
+00:12:08,935 --> 00:12:12,314
+In 1998, under a mountain in Japan,
+1998年，在日本的一座山下，
+
+213
+00:12:12,314 --> 00:12:16,812
+neutrinos were found to change from one kind to another as they travel.
+人们发现中微子会在途中从一种变成另一种。
+
+214
+00:12:16,812 --> 00:12:18,964
+That means they have mass.
+这说明它们有质量，
+
+215
+00:12:18,964 --> 00:12:21,241
+The original theory gave them none.
+而最初的理论认为它们没有。
+
+216
+00:12:21,591 --> 00:12:25,174
+The Big Bang should have made as much antimatter as matter,
+大爆炸本应产生同样多的物质和反物质，
+
+217
+00:12:25,174 --> 00:12:27,326
+and the two should have wiped each other out.
+两者本应彼此湮灭，什么都不剩。
+
+218
+00:12:27,326 --> 00:12:30,535
+About one particle in a billion was left over.
+结果大约每十亿个粒子里，有一个留了下来。
+
+219
+00:12:30,535 --> 00:12:32,797
+The theory can't explain why.
+这个理论解释不了原因。
+
+220
+00:12:33,147 --> 00:12:37,881
+And at least nineteen numbers must be measured and put in by hand.
+另外，至少有十九个数字必须靠测量得到，再手工填进去。
+
+221
+00:12:37,881 --> 00:12:41,991
+Nothing in the theory says why they are what they are.
+理论没有说明它们为什么是这些值。
+
+222
+00:12:42,341 --> 00:12:44,476
+Physicists keep looking for a crack.
+物理学家一直在寻找裂缝。
+
+223
+00:12:44,476 --> 00:12:48,716
+In 2022 one experiment found the W too heavy.
+2022年，一个实验测得W偏重。
+
+224
+00:12:48,716 --> 00:12:51,899
+Newer ones put it back where the theory says.
+更新的实验又把它放回了理论所说的位置。
+
+225
+00:12:51,899 --> 00:12:54,687
+So far, the Standard Model holds.
+到目前为止，标准模型依然成立。
+
+226
+00:12:58,787 --> 00:13:01,572
+So, back to that moment in September.
+那么，回到九月的那个瞬间。
+
+227
+00:13:01,572 --> 00:13:03,556
+Most of these lines are debris,
+这些线条大多是碎屑，
+
+228
+00:13:03,556 --> 00:13:06,296
+from several collisions that happened at once.
+来自同时发生的好几次碰撞。
+
+229
+00:13:06,646 --> 00:13:09,850
+But these four are electrons and positrons.
+但这四条，是电子和正电子。
+
+230
+00:13:09,850 --> 00:13:11,975
+This pair came from a Z.
+这一对来自一个Z。
+
+231
+00:13:11,975 --> 00:13:15,313
+This pair came from another, lighter than usual,
+这一对来自另一个Z，比通常的轻，
+
+232
+00:13:15,313 --> 00:13:17,344
+which quantum rules allow.
+而量子规则允许这样。
+
+233
+00:13:17,694 --> 00:13:21,965
+Put all four together, and the mass is a hundred and twenty-five.
+把四条加在一起，质量是125。
+
+234
+00:13:22,765 --> 00:13:26,921
+One event proves nothing. Other things can look like this.
+单独一次事件证明不了什么，别的过程也可能留下同样的图样。
+
+235
+00:13:26,921 --> 00:13:29,330
+But if this one was real, then for an instant
+但如果它是真的，那么在那一瞬间，
+
+236
+00:13:29,330 --> 00:13:33,121
+the field that fills all of empty space rang, once.
+充满整个真空的场响了一声。
+
+237
+00:13:33,821 --> 00:13:35,329
+And the piece we found last
+我们最后找到的那一块，
+
+238
+00:13:35,329 --> 00:13:38,637
+was written in tracks of the piece we found first.
+是由我们最先找到的那一块写下的。
+
+239
+00:13:41,037 --> 00:13:44,144
+This video was created by Uio and Claude.
+本片由 Uio 和 Claude 制作。
+
+240
+00:13:44,144 --> 00:13:45,429
+Thanks for watching!
+感谢观看！
+

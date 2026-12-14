@@ -1,0 +1,158 @@
+{
+ "thomson": {
+  "file": "Jj-thomson2.jpg",
+  "note": "J. J. Thomson"
+ },
+ "rutherford": {
+  "file": "Sir Ernest Rutherford LCCN2014716719 - restoration1.jpg",
+  "note": "Ernest Rutherford"
+ },
+ "slac": {
+  "file": "Stanford-linear-accelerator-usgs-ortho-kaminski-5900.jpg",
+  "note": "Stanford Linear Accelerator from the air"
+ },
+ "gellmann": {
+  "file": "Murray Gell-Mann 1965.png",
+  "note": "Murray Gell-Mann, 1965"
+ },
+ "solvay": {
+  "file": "Solvay conference 1927.jpg",
+  "note": "Fifth Solvay Conference, 1927"
+ },
+ "reines": {
+  "file": "Clyde Cowan and Frederick Reines.jpg",
+  "note": "Clyde Cowan and Frederick Reines"
+ },
+ "sun": {
+  "file": "Sun - August 1, 2010.jpg",
+  "note": "The Sun in extreme ultraviolet, 2010"
+ },
+ "positron": {
+  "file": "PositronDiscovery.jpg",
+  "note": "The first positron, 1932"
+ },
+ "noether": {
+  "file": "Noether.jpg",
+  "note": "Emmy Noether"
+ },
+ "feynman": {
+  "file": "Feynman-richard p.jpg",
+  "note": "Richard Feynman"
+ },
+ "tasso": {
+  "file": "1980-09-22 TASSO-Event Gluon Entdeckung sw.jpg",
+  "note": "Three jets in the TASSO detector, DESY"
+ },
+ "wu": {
+  "file": "Chien-Shiung Wu (1912-1997) in 1963 - Restoration.jpg",
+  "note": "Chien-Shiung Wu, 1963"
+ },
+ "hess": {
+  "file": "Hessballon.jpg",
+  "note": "Victor Hess after a balloon flight, 1912"
+ },
+ "fermilab": {
+  "file": "Fermilab.jpg",
+  "note": "Fermilab from the air"
+ },
+ "maskawa": {
+  "file": "Maskawa (33258491213).jpg",
+  "note": "Toshihide Maskawa"
+ },
+ "higgs": {
+  "file": "Peter W. Higgs (50372668271) (cropped).jpg",
+  "note": "Peter Higgs, 2013"
+ },
+ "sakurai": {
+  "file": "AIP-Sakurai-best.JPG",
+  "note": "Kibble, Guralnik, Hagen, Englert and Brout, 2010"
+ },
+ "weinberg": {
+  "file": "Steven Weinberg 1983.jpg",
+  "note": "Steven Weinberg, 1983"
+ },
+ "salam": {
+  "file": "Abdus Salam 1987.jpg",
+  "note": "Abdus Salam, 1987"
+ },
+ "glashow": {
+  "file": "Physics Nobel laureates Sheldon Glashow and Jerome Isaac Friedman.jpg",
+  "note": "Sheldon Glashow"
+ },
+ "gargamelle": {
+  "file": "Gargamelle bubble chamber, CERN 1970.jpg",
+  "note": "The Gargamelle bubble chamber, 1970"
+ },
+ "neutral": {
+  "file": "Leptonic event in Gargamelle bubble chamber.jpg",
+  "note": "A neutral-current event in Gargamelle"
+ },
+ "rubbia": {
+  "file": "Carlo Rubbia Seminar at Fermilab.jpg",
+  "note": "Carlo Rubbia at Fermilab"
+ },
+ "tunnel": {
+  "file": "Views of the LHC tunnel sector 3-4, tirage 2.jpg",
+  "note": "The LHC tunnel"
+ },
+ "cms2": {
+  "file": "CERN LHC CMS 11.jpg",
+  "note": "The CMS detector"
+ },
+ "stone": {
+  "file": "Standard model stone in CERN.jpg",
+  "note": "The Standard Model on a stone at CERN",
+  "blur": [
+   [
+    0.02,
+    0.335,
+    0.074,
+    0.369
+   ],
+   [
+    0.214,
+    0.338,
+    0.248,
+    0.363
+   ],
+   [
+    0.672,
+    0.317,
+    0.702,
+    0.346
+   ],
+   [
+    0.866,
+    0.285,
+    0.897,
+    0.312
+   ],
+   [
+    0.955,
+    0.327,
+    0.987,
+    0.351
+   ]
+  ]
+ },
+ "andromeda": {
+  "file": "Andromeda galaxy 2.jpg",
+  "note": "The Andromeda Galaxy in ultraviolet"
+ },
+ "bullet": {
+  "file": "Bullet Cluster (Webb and Chandra Image) (2025-128).png",
+  "note": "The Bullet Cluster, with dark matter mapped in blue"
+ },
+ "superk": {
+  "file": "Super-Kamiokande Detector.jpg",
+  "note": "Super-Kamiokande, Japan"
+ },
+ "chamber1": {
+  "file": "HD.6B.235 (11069100644).jpg",
+  "note": "Tracks in the 30-inch hydrogen bubble chamber, Fermilab, 1972"
+ },
+ "chamber2": {
+  "file": "HD.6B.237 (11069058305).jpg",
+  "note": "Tracks in the 30-inch hydrogen bubble chamber, Fermilab, 1972"
+ }
+}
