@@ -1,0 +1,9 @@
+{
+  "name": "toefl-video",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The TOEFL, Mapped: a code-generated guide for TOEFL iBT test takers.",
+  "dependencies": {
+    "puppeteer-core": "^26.0.0"
+  }
+}

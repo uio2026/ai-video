@@ -42,6 +42,11 @@ Each film has its own production approach. Many educational films pair a female 
 | 32 | **The Standard Model** · 标准模型 | particle physics from the electron to the Higgs boson, built up to read one real collision | 13:49 | [`standard-model-video`](standard-model-video/) | Claude Code | Claude Opus 5.5 | Finished |
 | 33 | **Le Nom effacé** · 被抹去的名字 | the life and legacy of Napoleon, in French, followed through the name he kept rewriting | 35:46 | [`napoleon-video`](napoleon-video/) | Claude Code | Claude Opus 5.5 | Finished |
 | 34 | **Maxwell's Equations** · 麦克斯韦方程组 | the four equations of electromagnetism, read one at a time, and how together they make light | 11:00 | [`maxwell-video`](maxwell-video/) | Claude Code | Claude Opus 5.5 | Finished |
+| 35 | **The TOEFL, Mapped** · 托福考试路线图 | a guide for test takers: the 2026 TOEFL iBT, every task type, the 1–6 scores and how to prepare | 10:12 | [`toefl-video`](toefl-video/) | Claude Code | Claude Opus 5.5 | Finished |
+
+### The TOEFL, Mapped · 托福考试路线图
+
+The TOEFL iBT changed on 21 January 2026, and many prep books still describe the old test. This guide maps the new one as a train line, one colour per section. It works through every task type with an example, from Complete the Words to the interview, and shows the adaptive modules as a junction where the line splits. It explains the 1–6 score scale, its CEFR levels and the old 0–120 scale, then lays out a six-step study plan, booking, ID rules and test day. See [the film and production notes](toefl-video/).
 
 ### Maxwell's Equations · 麦克斯韦方程组
 

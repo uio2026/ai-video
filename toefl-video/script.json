@@ -1,0 +1,141 @@
+{
+  "title": {"en": "The TOEFL, Mapped", "zh": "托福考试路线图"},
+  "subtitle": {"en": "The 2026 test, and how to prepare for it", "zh": "2026 新版托福，以及如何备考"},
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "-4%",
+  "gap": 0.5,
+  "scenes": [
+    {
+      "id": "intro", "pre": 0.8, "post": 0.4,
+      "lines": [
+        {"shot": "route-open", "en": "Somewhere between where you are now | and the university you want to study at, | there is a stop called TOEFL.", "zh": "在你现在的位置|和你想就读的大学之间，|有一站叫做托福。"},
+        {"shot": "numbers-open", "en": "Four sections. | Just under two hours. | One score from one to six.", "zh": "四个部分。|不到两小时。|一个从一到六的分数。"},
+        {"shot": "route-plan", "en": "This video maps the whole route: | what the test is, | how each section works, | how it is scored, | and how to prepare for it.", "zh": "本视频将画出整条路线：|考试是什么，|每个部分怎么考，|怎样评分，|以及如何备考。"}
+      ]
+    },
+    {
+      "id": "what", "pre": 2.6, "post": 0.4,
+      "chapter": {"num": "01", "en": "What TOEFL is", "zh": "托福是什么"},
+      "lines": [
+        {"shot": "ets", "en": "TOEFL stands for the Test of English as a Foreign Language. | It is made by ETS, | a non-profit testing organization in the United States.", "say": ["TOEFL stands for the Test of English as a Foreign Language.", "It is made by E.T.S.,", "a non-profit testing organization in the United States."], "zh": "TOEFL 的全称是“作为外语的英语考试”。|它由 ETS 研发，|ETS 是美国的一家非营利考试机构。"},
+        {"shot": "history", "en": "The first TOEFL was given in 1964. | The internet-based test, the TOEFL iBT, | arrived in 2005, | and it is the version most people take today.", "say": ["The first TOEFL was given in nineteen sixty-four.", "The internet-based test, the TOEFL I.B.T.,", "arrived in two thousand and five,", "and it is the version most people take today."], "zh": "第一次托福考试于 1964 年举行。|基于互联网的托福 iBT|于 2005 年推出，|也是如今大多数人参加的版本。"},
+        {"shot": "accept", "en": "More than 13,500 institutions in over 160 countries accept TOEFL scores. | Most of them are universities, | checking whether your English is ready for a degree taught in English.", "say": ["More than thirteen thousand five hundred institutions in over a hundred and sixty countries accept TOEFL scores.", "Most of them are universities,", "checking whether your English is ready for a degree taught in English."], "zh": "160 多个国家和地区的 13,500 多家机构接受托福成绩，|其中大多数是大学，|用它判断你的英语能否应对英语授课的学业。"},
+        {"shot": "two-ways", "en": "You can take it on a computer at a test center, | or at home with the TOEFL iBT Home Edition, | watched by a live human proctor.", "say": ["You can take it on a computer at a test center,", "or at home with the TOEFL I.B.T. Home Edition,", "watched by a live human proctor."], "zh": "你可以在考点用电脑参加考试，|也可以在家参加托福家考，|由真人监考官远程监考。"},
+        {"shot": "update-2026", "en": "On the 21st of January 2026, the test changed. | New, shorter tasks replaced the old ones, | Reading and Listening became adaptive, | and scores moved to a new scale from one to six.", "say": ["On the twenty-first of January, twenty twenty-six, the test changed.", "New, shorter tasks replaced the old ones,", "Reading and Listening became adaptive,", "and scores moved to a new scale from one to six."], "zh": "2026 年 1 月 21 日，考试改版了。|更短的新题型取代了旧题型，|阅读和听力变为自适应，|分数也改用新的一到六分制。"},
+        {"shot": "check-old", "en": "If you study from older books, | you will find long passages and integrated tasks. | Those are gone. | Make sure your materials are written for the 2026 test.", "say": ["If you study from older books,", "you will find long passages and integrated tasks.", "Those are gone.", "Make sure your materials are written for the twenty twenty-six test."], "zh": "如果你用的是旧教材，|会看到长篇文章和综合任务，|这些都已取消。|请确认你的备考材料是为 2026 新版考试编写的。"}
+      ]
+    },
+    {
+      "id": "shape", "pre": 2.6, "post": 0.4,
+      "chapter": {"num": "02", "en": "The shape of the test", "zh": "考试的结构"},
+      "lines": [
+        {"shot": "four-stations", "en": "The test has four sections, in this order: | Reading, | Listening, | Writing, | and Speaking.", "zh": "考试分为四个部分，依次是：|阅读、|听力、|写作|和口语。"},
+        {"shot": "timing", "en": "The timed work adds up to about an hour and a half. | With directions, the test takes just under two hours, | so plan for two and a half with check-in.", "zh": "计时作答部分合计约一个半小时。|加上说明时间，整场考试不到两小时，|算上签到，请预留两个半小时。"},
+        {"shot": "no-break", "en": "There is no scheduled break, | so arrive rested, | and eat and drink before you start.", "zh": "考试中没有安排休息，|所以要养足精神，|开考前吃好喝好。"},
+        {"shot": "adaptive", "en": "Reading and Listening are adaptive, in two stages. | Everyone starts with the same kind of first module. | How you do there decides whether your second module is easier or harder.", "zh": "阅读和听力是两阶段自适应的。|所有人先做同一类第一模块，|表现决定第二模块是更简单还是更难。"},
+        {"shot": "adaptive-tip", "en": "You cannot see which route you are on, | and you do not need to. | Give every question your best, | especially in the first module.", "zh": "你看不到自己走的是哪条路线，|也不需要知道。|认真对待每一道题，|第一模块尤其如此。"},
+        {"shot": "linear", "en": "Writing and Speaking are not adaptive: | everyone gets the same set of tasks, | typed on a keyboard | and spoken into a microphone.", "zh": "写作和口语不是自适应的：|所有人做同一组任务，|在键盘上打字作答，|对着麦克风录音作答。"},
+        {"shot": "notes", "en": "You may take notes in every section. | At a test center you get paper and a pencil. | At home you use a small whiteboard, | or paper in a clear plastic sheet protector.", "zh": "每个部分都可以记笔记。|在考点会发纸和铅笔。|在家考试则使用小白板，|或装在透明保护套里的纸。"}
+      ]
+    },
+    {
+      "id": "reading", "pre": 2.6, "post": 0.4,
+      "chapter": {"num": "03", "en": "Reading", "zh": "阅读"},
+      "lines": [
+        {"shot": "reading-overview", "en": "Reading has about fifty questions | and takes roughly half an hour. | There are three kinds of task.", "zh": "阅读约有五十道题，|用时约半小时，|共有三种题型。"},
+        {"shot": "ctw-demo", "en": "First, Complete the Words. | In a short paragraph, some words have letters missing. | You type the letters to finish each word.", "zh": "第一种：单词补全。|在一小段文字中，有些单词缺了字母，|你要输入字母，把每个单词补完整。"},
+        {"shot": "ctw-tip", "en": "Use the whole sentence. | Grammar tells you the form: | a plural, a past tense, an adverb. | Meaning tells you the word.", "zh": "利用整个句子。|语法告诉你词形：|复数、过去式，还是副词；|意思告诉你是哪个词。"},
+        {"shot": "daily-life", "en": "Second, Read in Daily Life: | short everyday texts like notices, messages and posts, | each followed by two or three questions.", "zh": "第二种：日常阅读：|通知、消息、帖子等简短的日常文本，|每篇后面有两到三道题。"},
+        {"shot": "daily-tip", "en": "Read the question first, | then scan for the detail it asks about: | a time, a place, a reason.", "zh": "先读题，|再扫读文本，找出题目问到的细节：|时间、地点或原因。"},
+        {"shot": "academic-passage", "en": "Third, Read an Academic Passage: | a short text of up to about two hundred words, | like a page from a university course.", "zh": "第三种：学术文章阅读：|一篇最多约两百词的短文，|就像大学课程里的一页。"},
+        {"shot": "academic-tip", "en": "Questions ask for the main idea and key details, | what is implied, | and how ideas connect. | The text stays on screen, so check each answer against it.", "zh": "题目考查主旨和关键细节、|隐含的意思，|以及观点之间的联系。|原文一直显示在屏幕上，每道题都可以回到原文核对。"}
+      ]
+    },
+    {
+      "id": "listening", "pre": 2.6, "post": 0.4,
+      "chapter": {"num": "04", "en": "Listening", "zh": "听力"},
+      "lines": [
+        {"shot": "listening-overview", "en": "Listening has about forty-seven questions in roughly half an hour. | Each recording plays only once.", "zh": "听力约有四十七道题，用时约半小时。|每段录音只播放一次。"},
+        {"shot": "choose-response", "en": "In Listen and Choose a Response, | you hear one line, | and pick the most natural reply.", "zh": "在“选择回应”题中，|你会听到一句话，|然后选出最自然的回答。"},
+        {"shot": "response-tip", "en": "Watch out for replies that just repeat a word you heard. | They are often traps. | Choose the reply that fits the purpose.", "zh": "小心那些只是重复你听到的词的选项，|它们往往是陷阱。|要选符合说话意图的回答。"},
+        {"shot": "longer-listening", "en": "Then come longer recordings: | a conversation about campus life, | an announcement in a class or on campus, | and an academic talk by a professor.", "zh": "接下来是较长的录音：|关于校园生活的对话、|课堂或校园里的通知，|以及教授的学术讲座。"},
+        {"shot": "notes-tip", "en": "Take short notes: | who, what, why, and what happens next. | Listen for signals like “however”, “the main reason” | and “so what this means is”.", "zh": "简要记笔记：|谁、什么、为什么、接下来会怎样。|留意 however、the main reason|和 so what this means is 这类信号词。"},
+        {"shot": "accents", "en": "You will hear North American, British and Australian accents, | so practice with all of them.", "zh": "你会听到北美、英国和澳大利亚口音，|所以各种口音都要练。"}
+      ]
+    },
+    {
+      "id": "writing", "pre": 2.6, "post": 0.4,
+      "chapter": {"num": "05", "en": "Writing", "zh": "写作"},
+      "lines": [
+        {"shot": "writing-overview", "en": "Writing takes about twenty-three minutes | for twelve tasks: | ten short sentences to build, an email, and a discussion post.", "zh": "写作约二十三分钟，|共十二道题：|十道连词成句、一封邮件和一篇讨论帖。"},
+        {"shot": "build-sentence", "en": "In Build a Sentence, | you put words and phrases in order | to make a correct sentence or question.", "zh": "在“连词成句”中，|你要把单词和短语排好顺序，|组成一个正确的句子或问句。"},
+        {"shot": "build-tip", "en": "Watch the word order in indirect questions: | not “where is the lab”, | but “where the lab is”.", "zh": "注意间接疑问句的语序：|不是 where is the lab，|而是 where the lab is。"},
+        {"shot": "email", "en": "In Write an Email, | you respond to a situation: | making a request, giving information, or solving a problem.", "zh": "在“写邮件”中，|你要针对一个情境作答：|提出请求、提供信息或解决问题。"},
+        {"shot": "email-tip", "en": "Cover every point the task lists, | in order, | with a clear opening, a polite tone and a short closing.", "zh": "逐条回应题目列出的每个要点，|按顺序写，|开头清楚、语气礼貌、结尾简短。"},
+        {"shot": "discussion", "en": "In Write for an Academic Discussion, | a professor posts a question, | two classmates reply, | and you add your own post.", "zh": "在“学术讨论写作”中，|教授发布一个问题，|两位同学先回复，|然后你发表自己的帖子。"},
+        {"shot": "discussion-tip", "en": "State your view in the first sentence, | give a reason with a specific example, | and add something new, | not a copy of what your classmates said. | Aim for at least a hundred words.", "zh": "第一句就亮明观点，|给出理由，并配上具体例子，|再提出新的内容，|而不是重复同学说过的话。|争取写到一百词以上。"},
+        {"shot": "no-templates", "en": "Write fresh words for every task: | ETS treats memorized answers | as a violation of its testing policies.", "say": ["Write fresh words for every task:", "E.T.S. treats memorized answers", "as a violation of its testing policies."], "zh": "每道题都要用自己的话来写：|ETS 将背诵的现成答案|视为违反考试规定。"}
+      ]
+    },
+    {
+      "id": "speaking", "pre": 2.6, "post": 0.4,
+      "chapter": {"num": "06", "en": "Speaking", "zh": "口语"},
+      "lines": [
+        {"shot": "speaking-overview", "en": "Speaking is the shortest section: | about eight minutes, | eleven responses, | recorded through your microphone.", "zh": "口语是最短的部分：|约八分钟，|十一次作答，|通过麦克风录音。"},
+        {"shot": "repeat", "en": "In Listen and Repeat, | you hear seven sentences, | each one usually longer than the last, | and repeat each exactly as you heard it.", "zh": "在“听后复述”中，|你会听到七个句子，|通常一句比一句长，|你要把每句原样复述出来。"},
+        {"shot": "repeat-tip", "en": "Don't try to memorize sounds. | Hold the meaning in chunks, | and copy the rhythm and stress you heard.", "zh": "不要死记声音，|按意群记住意思，|并模仿你听到的节奏和重音。"},
+        {"shot": "interview", "en": "In Take an Interview, | an interviewer asks you four questions | about your experiences and opinions, | and they become more demanding as you go.", "zh": "在“模拟面试”中，|面试官会问你四个问题，|关于你的经历和观点，|难度逐题递增。"},
+        {"shot": "interview-tip", "en": "Answer directly, | give a reason, | then an example. | Keep talking clearly until the time runs out.", "zh": "直接回答，|给出理由，|再举一个例子。|清晰地说下去，直到时间结束。"},
+        {"shot": "ai-scored", "en": "ETS scores the writing and speaking tasks with AI, | looking at features such as fluency, coherence and grammar.", "say": ["E.T.S. scores the writing and speaking tasks with A.I.,", "looking at features such as fluency, coherence and grammar."], "zh": "ETS 用人工智能为写作和口语任务评分，|考察流利度、连贯性和语法等方面。"}
+      ]
+    },
+    {
+      "id": "scores", "pre": 2.6, "post": 0.4,
+      "chapter": {"num": "07", "en": "How scores work", "zh": "分数怎么算"},
+      "lines": [
+        {"shot": "band-scale", "en": "Each section gets a score from one to six, | in steps of a half.", "zh": "每个部分得到一个一到六分的分数，|以半分为单位。"},
+        {"shot": "overall-average", "en": "Your overall score is the average of the four, | rounded to the nearest half. | An average of 5.25 becomes 5.5; | an average of 5.125 becomes 5.", "say": ["Your overall score is the average of the four,", "rounded to the nearest half.", "An average of five point two five becomes five point five;", "an average of five point one two five becomes five."], "zh": "总分是四个部分的平均分，|四舍五入到最接近的半分。|平均 5.25 分记为 5.5 分；|平均 5.125 分记为 5 分。"},
+        {"shot": "cefr", "en": "Every score lines up with a level of the CEFR, the European language framework. | Four means B2, | five means C1, | and six means C2.", "say": ["Every score lines up with a level of the C.E.F.R., the European language framework.", "Four means B two,", "five means C one,", "and six means C two."], "zh": "每个分数都对应欧洲语言共同参考框架（CEFR）的一个等级。|4 分对应 B2，|5 分对应 C1，|6 分对应 C2。"},
+        {"shot": "old-scale", "en": "Many universities still state requirements on the old scale from zero to 120. | Until January 2028, | your report also shows a comparable score on that scale.", "say": ["Many universities still state requirements on the old scale from zero to a hundred and twenty.", "Until January twenty twenty-eight,", "your report also shows a comparable score on that scale."], "zh": "很多大学仍按旧的 0 到 120 分制列出要求。|在 2028 年 1 月之前，|成绩单上还会附上旧分制下的对照分数。"},
+        {"shot": "requirements", "en": "There is no pass or fail. | Each program sets its own minimum, | often for the overall score and for each section. | Check both before you book.", "zh": "托福没有及格与不及格之分。|每个项目自定最低要求，|往往既有总分要求，也有单项要求。|报名前两者都要查清楚。"},
+        {"shot": "score-timing", "en": "You see unofficial Reading and Listening scores as soon as you finish. | Official scores reach your ETS account about three days later, | and they stay valid for two years.", "say": ["You see unofficial Reading and Listening scores as soon as you finish.", "Official scores reach your E.T.S. account about three days later,", "and they stay valid for two years."], "zh": "考试一结束，你就能看到阅读和听力的非官方成绩。|官方成绩约三天后出现在你的 ETS 账户中，|有效期为两年。"},
+        {"shot": "mybest", "en": "Your report also shows MyBest scores: | your best result in each section across your valid tests. | Not every school accepts them, so check first.", "say": ["Your report also shows My Best scores:", "your best result in each section across your valid tests.", "Not every school accepts them, so check first."], "zh": "成绩单上还有 MyBest 成绩：|你在各次有效考试中每个部分的最好成绩。|并非所有学校都接受，请先确认。"},
+        {"shot": "free-reports", "en": "Your fee includes up to four free score reports to institutions, | so have your list ready by test day.", "zh": "报名费包含最多四份寄送院校的免费成绩单，|所以在考试当天前准备好院校名单。"}
+      ]
+    },
+    {
+      "id": "prepare", "pre": 2.6, "post": 0.4,
+      "chapter": {"num": "08", "en": "How to prepare", "zh": "如何备考"},
+      "lines": [
+        {"shot": "prep-route", "en": "Now, the route to your score, | in six steps.", "zh": "现在来规划通往目标分数的路线，|一共六步。"},
+        {"shot": "step-target", "en": "Step one: set your target. | Write down the overall and section minimums for every program you want, | and keep the highest of each.", "zh": "第一步：确定目标。|写下每个目标项目的总分和单项最低要求，|每一项取其中最高的。"},
+        {"shot": "step-diagnose", "en": "Step two: find your starting point. | Take an official ETS sample test under timed conditions, | and see which section is furthest from your target.", "say": ["Step two: find your starting point.", "Take an official E.T.S. sample test under timed conditions,", "and see which section is furthest from your target."], "zh": "第二步：找到起点。|在限时条件下做一套 ETS 官方样题，|看看哪个部分离目标最远。"},
+        {"shot": "step-plan", "en": "Step three: plan backwards from your test date. | Many people need several weeks to a few months. | Give the weakest section the most time.", "zh": "第三步：从考试日期倒推制定计划。|很多人需要几周到几个月。|把最多的时间留给最弱的部分。"},
+        {"shot": "step-foundation", "en": "Step four: build the foundation. | Complete the Words and Build a Sentence reward vocabulary, spelling and grammar, | so learn words in phrases and sentences, not in lists.", "zh": "第四步：打好基础。|单词补全和连词成句考查词汇、拼写和语法，|所以要在短语和句子中记单词，而不是死背词表。"},
+        {"shot": "step-daily", "en": "Step five: practice every skill, a little, every day. | Read a short article. | Listen to a lecture or podcast and take notes. | Write one email or discussion post against a timer. | Shadow a speaker, and record your answers.", "zh": "第五步：每天每项技能都练一点。|读一篇短文章。|听一段讲座或播客并记笔记。|限时写一封邮件或一篇讨论帖。|跟读一段录音，并录下自己的回答。"},
+        {"shot": "shadowing", "en": "Shadowing means repeating right after a speaker, phrase by phrase. | It is direct training for Listen and Repeat, | and it improves your rhythm in the interview.", "zh": "跟读就是紧跟说话人，一个短语一个短语地复述。|这是对听后复述的直接训练，|也能改善你在面试题中的语言节奏。"},
+        {"shot": "step-mock", "en": "Step six: rehearse. | In the last weeks, take full practice tests in one sitting, | without breaks, | and keep a log of every mistake and why you made it.", "zh": "第六步：模拟演练。|最后几周，一次性做完整套模拟考试，|中间不休息，|并记录每一个错误及其原因。"},
+        {"shot": "mistake-log", "en": "That log becomes your best study guide: | a few patterns usually cause most of the lost points.", "zh": "这份错题记录会成为你最好的学习指南：|丢分往往集中在少数几种问题上。"}
+      ]
+    },
+    {
+      "id": "booking", "pre": 2.6, "post": 0.4,
+      "chapter": {"num": "09", "en": "Booking and test day", "zh": "报名与考试当天"},
+      "lines": [
+        {"shot": "register", "en": "Register through your ETS account. | The fee depends on where you take the test, | and appointments are offered up to six days a week.", "say": ["Register through your E.T.S. account.", "The fee depends on where you take the test,", "and appointments are offered up to six days a week."], "zh": "通过你的 ETS 账户报名。|费用因考试地点而异，|每周最多有六天可以预约考试。"},
+        {"shot": "id", "en": "Your ID must be original, physical and valid, | and the name on it must exactly match your registration.", "zh": "你的身份证件必须是原件、实体且在有效期内，|证件上的姓名必须与报名信息完全一致。"},
+        {"shot": "home-check", "en": "For the Home Edition, | check your computer, camera, microphone and room well in advance. | Phones and headphones are not allowed.", "zh": "如果参加家考，|请提前检查好电脑、摄像头、麦克风和房间。|不允许使用手机和耳机。"},
+        {"shot": "retake", "en": "If it does not go to plan, you can retake it | as often as you like, | but not more than once in any three days. | Leave time before your deadlines.", "zh": "如果没考好，可以重考，|次数不限，|但三天内最多考一次。|请在截止日期前留足时间。"},
+        {"shot": "on-the-day", "en": "On the day, sleep well and arrive early. | Read each set of directions once, | and keep a steady pace. | One hard question is never the whole test.", "zh": "考试当天，睡好觉，早点到。|每组说明读一遍，|保持稳定的节奏。|一道难题永远不是整场考试。"}
+      ]
+    },
+    {
+      "id": "outro", "pre": 1.0, "post": 3.2,
+      "lines": [
+        {"shot": "route-recap", "en": "So that is the route: | four sections, | a score from one to six, | and a plan that starts today.", "zh": "这就是整条路线：|四个部分，|一个一到六分的分数，|以及从今天开始的计划。"},
+        {"shot": "check-ets", "en": "Rules and fees change, | so check the official TOEFL pages at ets.org before you book. | Good luck!", "say": ["Rules and fees change,", "so check the official TOEFL pages at ets.org before you book.", "Good luck!"], "zh": "规则和费用会变化，|所以报名前请查阅 ets.org 上的官方托福页面。|祝你好运！"},
+        {"shot": "credit", "en": "This video was created by Uio and Claude Code. | Thanks for watching!", "say": ["This video was created by Yoo-ee-oh and Claude Code.", "Thanks for watching!"], "zh": "本视频由 Uio 和 Claude Code 制作。|感谢观看！"}
+      ]
+    }
+  ]
+}

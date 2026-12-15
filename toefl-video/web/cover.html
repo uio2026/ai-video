@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The TOEFL, Mapped · cover</title>
+<style>
+  html, body { margin: 0; width: 100vw; height: 100vh; overflow: hidden; }
+  body { position: relative; background: #f3eee3; color: #1d2433; font-family: Bahnschrift, "DIN Alternate", "Segoe UI", Arial, sans-serif;
+    background-image: linear-gradient(#e6dfcf 1px, transparent 1px), linear-gradient(90deg, #e6dfcf 1px, transparent 1px); background-size: 60px 60px; }
+  svg.map { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .title { position: absolute; left: 110px; top: 120px; }
+  .kicker { display: inline-block; background: #172038; color: #fff; font-weight: 700; letter-spacing: 4px; font-size: 24px; padding: 10px 22px; border-radius: 30px; }
+  h1 { margin: 26px 0 0; font-weight: 700; font-size: 150px; line-height: .95; letter-spacing: -1px; }
+  h1 span { color: #2a6fdb; }
+  .zh { font-family: "Microsoft YaHei", "PingFang SC", sans-serif; font-weight: 700; font-size: 64px; letter-spacing: 12px; margin-top: 22px; }
+  .sub { font-size: 32px; font-weight: 600; color: #6b7385; margin-top: 18px; }
+  .band { position: absolute; left: 0; right: 0; bottom: 0; height: 96px; background: #172038; color: #f3d79b; display: flex; align-items: center; justify-content: center;
+    font-size: 30px; font-weight: 600; letter-spacing: 6px; }
+  .band::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 8px; background: linear-gradient(90deg, #2a6fdb 0 25%, #12a37a 25% 50%, #ef6a32 50% 75%, #8e5bd8 75%); }
+  .badge { position: absolute; width: 190px; height: 190px; border-radius: 50%; background: #fff; border: 16px solid #e0a21b; box-sizing: border-box;
+    display: flex; flex-direction: column; align-items: center; justify-content: center; box-shadow: 0 16px 40px rgba(40,30,10,.18); }
+  .badge b { font-size: 62px; line-height: 1; }
+  .badge i { font-style: normal; font-size: 18px; letter-spacing: 3px; font-weight: 700; color: #6b7385; margin-top: 6px; }
+  .land { right: 150px; top: 120px; }
+  .port { display: none; }
+  @media (orientation: portrait) {
+    .title { left: 80px; top: 140px; right: 80px; }
+    h1 { font-size: 148px; }
+    .zh { font-size: 70px; }
+    .sub { font-size: 34px; }
+    .land, .land-map { display: none; }
+    .port { display: block; }
+    svg.port { transform: translateY(-90px); }
+    .badge.port { display: flex; }
+    .badge { right: 120px; top: 1400px; }
+    .band { height: 120px; font-size: 30px; letter-spacing: 4px; }
+  }
+</style>
+</head>
+<body>
+  <!-- landscape map -->
+  <svg class="map land-map" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice" id="mapL">
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M80 930 H560 Q620 930 660 890 L780 770 Q820 730 880 730 H1840" stroke="#ddd4c2" stroke-width="34"/>
+      <path d="M80 930 H560 Q620 930 660 890 L780 770 Q820 730 880 730 H1080" stroke="#2a6fdb" stroke-width="30"/>
+      <path d="M1080 730 H1340" stroke="#12a37a" stroke-width="30"/>
+      <path d="M1340 730 H1580" stroke="#ef6a32" stroke-width="30"/>
+      <path d="M1580 730 H1740" stroke="#8e5bd8" stroke-width="30"/>
+    </g>
+    <g stroke-width="10" fill="#fff">
+      <circle cx="80" cy="930" r="26" stroke="#172038"/>
+      <circle cx="960" cy="730" r="34" stroke="#2a6fdb"/>
+      <circle cx="1210" cy="730" r="34" stroke="#12a37a"/>
+      <circle cx="1460" cy="730" r="34" stroke="#ef6a32"/>
+      <circle cx="1660" cy="730" r="34" stroke="#8e5bd8"/>
+      <circle cx="1840" cy="730" r="30" stroke="#172038"/>
+    </g>
+    <g font-family="Bahnschrift, Arial" font-weight="600" font-size="34" fill="#1d2433" text-anchor="middle">
+      <text x="960" y="820">Reading</text><text x="1210" y="820">Listening</text><text x="1460" y="820">Writing</text><text x="1660" y="820">Speaking</text>
+    </g>
+    <g font-family="Microsoft YaHei, sans-serif" font-weight="500" font-size="24" fill="#6b7385" text-anchor="middle">
+      <text x="960" y="860">阅读</text><text x="1210" y="860">听力</text><text x="1460" y="860">写作</text><text x="1660" y="860">口语</text>
+    </g>
+  </svg>
+  <!-- portrait map -->
+  <svg class="map port" viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice">
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M140 1720 V1560 Q140 1500 200 1500 H420 Q480 1500 480 1440 V940" stroke="#ddd4c2" stroke-width="34"/>
+      <path d="M140 1720 V1560 Q140 1500 200 1500 H420 Q480 1500 480 1440 V1360" stroke="#2a6fdb" stroke-width="30"/>
+      <path d="M480 1360 V1220" stroke="#12a37a" stroke-width="30"/>
+      <path d="M480 1220 V1080" stroke="#ef6a32" stroke-width="30"/>
+      <path d="M480 1080 V960" stroke="#8e5bd8" stroke-width="30"/>
+    </g>
+    <g stroke-width="10" fill="#fff">
+      <circle cx="140" cy="1720" r="26" stroke="#172038"/>
+      <circle cx="480" cy="1400" r="32" stroke="#2a6fdb"/>
+      <circle cx="480" cy="1260" r="32" stroke="#12a37a"/>
+      <circle cx="480" cy="1120" r="32" stroke="#ef6a32"/>
+      <circle cx="480" cy="980" r="32" stroke="#8e5bd8"/>
+    </g>
+    <g font-family="Bahnschrift, Arial" font-weight="600" font-size="40" fill="#1d2433">
+      <text x="540" y="1414">Reading</text><text x="540" y="1274">Listening</text><text x="540" y="1134">Writing</text><text x="540" y="994">Speaking</text>
+    </g>
+    <g font-family="Microsoft YaHei, sans-serif" font-weight="500" font-size="30" fill="#6b7385">
+      <text x="760" y="1414">阅读</text><text x="760" y="1274">听力</text><text x="760" y="1134">写作</text><text x="760" y="994">口语</text>
+    </g>
+  </svg>
+  <div class="title">
+    <div class="kicker">THE 2026 TEST · 2026 新版</div>
+    <h1>The TOEFL<span>,</span><br>Mapped</h1>
+    <div class="zh">托福考试路线图</div>
+    <div class="sub">Format · scores · how to prepare</div>
+  </div>
+  <div class="badge land"><b>1–6</b><i>SCORE</i></div>
+  <div class="badge port"><b>1–6</b><i>SCORE</i></div>
+  <div class="band">FORMAT · SCORES · PREPARATION · 考试 · 评分 · 备考</div>
+</body>
+</html>
