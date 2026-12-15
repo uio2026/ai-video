@@ -41,6 +41,11 @@ Each film has its own production approach. Many educational films pair a female 
 | 31 | **If the Cuckoo Won't Sing** · 鳴かぬなら | Japan's three unifiers: Nobunaga, Hideyoshi and Ieyasu, in the records and in legend | 12:16 | [`tenkabito-video`](tenkabito-video/) | Claude Code | Claude Opus 5.5 | Finished |
 | 32 | **The Standard Model** · 标准模型 | particle physics from the electron to the Higgs boson, built up to read one real collision | 13:49 | [`standard-model-video`](standard-model-video/) | Claude Code | Claude Opus 5.5 | Finished |
 | 33 | **Le Nom effacé** · 被抹去的名字 | the life and legacy of Napoleon, in French, followed through the name he kept rewriting | 35:46 | [`napoleon-video`](napoleon-video/) | Claude Code | Claude Opus 5.5 | Finished |
+| 34 | **Maxwell's Equations** · 麦克斯韦方程组 | the four equations of electromagnetism, read one at a time, and how together they make light | 11:00 | [`maxwell-video`](maxwell-video/) | Claude Code | Claude Opus 5.5 | Finished |
+
+### Maxwell's Equations · 麦克斯韦方程组
+
+A compass needle, a charged balloon and a candle flame turn out to be one thing. This explainer reads Maxwell's four equations one at a time, in plain words, from Gauss's bubbles and Faraday's iron ring to the capacitor that forced Maxwell to add one term. Then it lets them shake a charge and watch light break away at the speed they predict. Every field on screen is calculated and drawn as flowing iron filings, gold for electric and blue for magnetic. See [the film and production notes](maxwell-video/).
 
 ### Le Nom effacé · 被抹去的名字
 

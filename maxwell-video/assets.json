@@ -1,0 +1,52 @@
+{
+ "maxwell": {
+  "file": "James Clerk Maxwell, G.J. Stodart, 1890.jpg",
+  "note": "James Clerk Maxwell, engraving by G. J. Stodart"
+ },
+ "faraday": {
+  "file": "Michael Faraday sitting crop.jpg",
+  "note": "Michael Faraday, 1850s"
+ },
+ "filings": {
+  "file": "Field lines around magnets.jpg",
+  "note": "Iron filings around magnets"
+ },
+ "coulomb": {
+  "file": "Balance de Charles Augustin de Coulomb.png",
+  "note": "Coulomb's torsion balance, 1785"
+ },
+ "ring": {
+  "file": "Faradays transformer.png",
+  "note": "Faraday's induction ring"
+ },
+ "ampere": {
+  "file": "Ampere Andre 1825.jpg",
+  "note": "André-Marie Ampère, 1825"
+ },
+ "fizeau": {
+  "file": "Hippolyte Fizeau.jpg",
+  "note": "Hippolyte Fizeau",
+  "by": "Charles Reutlinger"
+ },
+ "hertz": {
+  "file": "HEINRICH HERTZ.JPG",
+  "note": "Heinrich Hertz, about 1890",
+  "by": "Robert Krewaldt, Bonn"
+ },
+ "hertzspark": {
+  "file": "Hertz drawing of his spark transmitter 1888.png",
+  "note": "Hertz's drawing of his spark transmitter, 1888",
+  "by": "Heinrich Hertz, redrawn by Chetvorno"
+ },
+ "heaviside": {
+  "file": "Oliver Heaviside2.jpg",
+  "note": "Oliver Heaviside",
+  "by": "photographer unknown, uploaded by SuperGirl"
+ },
+ "paper": {
+  "file": "A Dynamical Theory of the Electromagnetic Field.pdf",
+  "page": 1,
+  "note": "Maxwell, A Dynamical Theory of the Electromagnetic Field, 1865, first page",
+  "by": "James Clerk Maxwell"
+ }
+}

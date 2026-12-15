@@ -1,0 +1,8 @@
+edge-tts==7.4.2
+numpy>=1.24
+scipy>=1.10
+Pillow>=10.1
+opencv-python>=4.8
+moderngl>=5.8
+matplotlib>=3.8
+fonttools

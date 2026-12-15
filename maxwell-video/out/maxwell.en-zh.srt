@@ -1,0 +1,890 @@
+1
+00:00:03,000 --> 00:00:07,936
+Switch on a current, and a compass needle beside the wire swings round.
+接通电流，导线旁的指南针会转过来。
+
+2
+00:00:07,936 --> 00:00:11,688
+Rub a balloon on your hair, and the hair rises to meet it.
+气球在头发上蹭几下，头发就会飘起来贴向它。
+
+3
+00:00:11,688 --> 00:00:15,545
+Light a candle, and its light crosses the room to your eye.
+点一支蜡烛，它的光会穿过房间来到你眼里。
+
+4
+00:00:16,145 --> 00:00:19,684
+For most of history these looked like three different things.
+在人类历史的大部分时间里，这像是三件毫不相干的事。
+
+5
+00:00:19,684 --> 00:00:23,000
+In the 1860s, one man showed that they are one.
+19世纪60年代，有一个人证明了它们本是一回事。
+
+6
+00:00:23,500 --> 00:00:29,463
+James Clerk Maxwell wrote the laws of electricity and magnetism as a handful of equations.
+詹姆斯·克拉克·麦克斯韦把电和磁的规律写成了几个方程。
+
+7
+00:00:29,463 --> 00:00:31,177
+Out of them came a wave,
+从这些方程里推出了一种波，
+
+8
+00:00:31,177 --> 00:00:33,646
+and the wave travelled at the speed of light.
+而这种波的速度，正是光速。
+
+9
+00:00:40,446 --> 00:00:42,382
+Maxwell's equations.
+麦克斯韦方程组。
+
+10
+00:00:42,382 --> 00:00:43,322
+Four short lines
+短短四行，
+
+11
+00:00:43,322 --> 00:00:48,605
+behind every radio, every electric motor and every ray of light.
+背后是每一台收音机、每一台电动机和每一束光。
+
+12
+00:00:49,105 --> 00:00:51,061
+Let's read them one at a time,
+我们一行一行地读，
+
+13
+00:00:51,061 --> 00:00:53,522
+see what each one says in plain words,
+看看每一行用大白话说的是什么，
+
+14
+00:00:53,522 --> 00:00:55,319
+and then watch them make light.
+再看它们怎样造出光来。
+
+15
+00:01:00,319 --> 00:01:01,957
+Start with charge.
+从电荷说起。
+
+16
+00:01:01,957 --> 00:01:05,605
+Rub amber with fur, and it picks up bits of straw.
+用毛皮摩擦琥珀，它就能吸起碎草屑。
+
+17
+00:01:05,605 --> 00:01:10,326
+The Greek word for amber, elektron, gave electricity its name.
+希腊语里的“琥珀”一词 elektron，就是“电”这个词的来源。
+
+18
+00:01:10,676 --> 00:01:14,192
+There are two kinds of charge, positive and negative.
+电荷有两种：正电荷和负电荷。
+
+19
+00:01:14,192 --> 00:01:18,999
+Like charges push each other away, and opposite charges pull together.
+同种电荷相互排斥，异种电荷相互吸引。
+
+20
+00:01:18,999 --> 00:01:24,952
+In 1785 Charles-Augustin de Coulomb measured the force with a twisting thread:
+1785年，库仑用一根会扭转的细丝测出了这个力：
+
+21
+00:01:24,952 --> 00:01:27,731
+it falls off with the square of the distance.
+它与距离的平方成反比。
+
+22
+00:01:28,081 --> 00:01:31,545
+But how does one charge know that the other is there?
+可是，一个电荷怎么“知道”另一个电荷在那里？
+
+23
+00:01:31,545 --> 00:01:37,473
+Michael Faraday, a bookbinder's apprentice who became the finest experimenter of his age,
+法拉第原本是装订书籍的学徒，后来成了那个时代最杰出的实验家。
+
+24
+00:01:37,473 --> 00:01:38,990
+answered with a picture.
+他用一幅图回答了这个问题。
+
+25
+00:01:39,490 --> 00:01:44,447
+Scatter iron filings around a magnet, and they line up along curves.
+在磁铁周围撒上铁屑，它们会沿着一条条曲线排列。
+
+26
+00:01:44,447 --> 00:01:46,818
+Faraday called them lines of force.
+法拉第把这些曲线叫作“力线”。
+
+27
+00:01:46,818 --> 00:01:48,583
+He believed they were real,
+他相信它们真实存在，
+
+28
+00:01:48,583 --> 00:01:52,690
+something filling the space between the magnet and whatever it pulls.
+充满了磁铁与它所吸引的东西之间的空间。
+
+29
+00:01:53,040 --> 00:01:54,979
+Today we call this a field.
+今天我们把它叫作“场”。
+
+30
+00:01:54,979 --> 00:01:58,446
+At every point in space the electric field is an arrow,
+在空间的每一点，电场都是一个箭头，
+
+31
+00:01:58,446 --> 00:02:01,979
+showing the push that a small positive charge would feel there.
+表示一个小正电荷在那里会受到的推力。
+
+32
+00:02:02,329 --> 00:02:07,457
+In this film electric fields are drawn in gold, and magnetic fields in blue.
+在这部影片里，电场画成金色，磁场画成蓝色。
+
+33
+00:02:07,457 --> 00:02:09,944
+The grain runs the way the arrows point,
+纹理顺着箭头的方向流动，
+
+34
+00:02:09,944 --> 00:02:12,940
+and glows brighter where the field is stronger.
+场越强的地方，纹理越亮。
+
+35
+00:02:13,440 --> 00:02:15,919
+Faraday knew almost no mathematics.
+法拉第几乎不懂数学。
+
+36
+00:02:15,919 --> 00:02:21,409
+Maxwell, forty years younger, set out to turn his pictures into equations.
+比他小四十岁的麦克斯韦，决心把他的图景变成方程。
+
+37
+00:02:21,409 --> 00:02:24,525
+The four that came out of it are the subject of this film.
+由此得到的四个方程，就是这部影片要讲的内容。
+
+38
+00:02:29,525 --> 00:02:34,579
+The first equation is about where electric field lines start and where they stop.
+第一个方程讲的是：电场线从哪里开始，又在哪里结束。
+
+39
+00:02:34,979 --> 00:02:39,269
+Draw a closed surface, a bubble around some part of space.
+画一个封闭的曲面，就像把一块空间罩住的气泡。
+
+40
+00:02:39,269 --> 00:02:41,808
+Add up the field passing outward through it,
+把穿出曲面的场加起来，
+
+41
+00:02:41,808 --> 00:02:44,462
+and subtract the field passing inward.
+再减去穿进来的场，
+
+42
+00:02:44,462 --> 00:02:46,561
+The total is called the flux.
+得到的总量叫作“通量”。
+
+43
+00:02:46,911 --> 00:02:50,333
+Gauss's law says that the flux out of any closed surface
+高斯定律说：穿出任何封闭曲面的电通量，
+
+44
+00:02:50,333 --> 00:02:52,227
+equals the charge inside it,
+等于曲面内部的电荷，
+
+45
+00:02:52,227 --> 00:02:56,043
+divided by a constant of nature called epsilon nought.
+再除以一个叫作 ε₀ 的自然常数。
+
+46
+00:02:56,393 --> 00:03:00,381
+Put the bubble around a positive charge, and field streams out.
+把气泡罩在正电荷外面，场向外涌出。
+
+47
+00:03:00,381 --> 00:03:03,191
+Around a negative charge, it streams in.
+罩在负电荷外面，场向内涌入。
+
+48
+00:03:03,191 --> 00:03:09,545
+Around an equal pair of opposite charges, all that leaves comes back, and the total is zero.
+罩住一对等量异号的电荷，出去多少就回来多少，总量为零。
+
+49
+00:03:09,895 --> 00:03:13,296
+Move the bubble somewhere with no charge inside.
+把气泡移到里面没有电荷的地方。
+
+50
+00:03:13,296 --> 00:03:16,878
+Field lines pass through it, in on one side and out the other,
+场线从一边进、另一边出，
+
+51
+00:03:16,878 --> 00:03:18,903
+and the flux is zero again.
+通量又是零。
+
+52
+00:03:19,253 --> 00:03:22,057
+Now shrink the bubble down to a single point.
+现在把气泡缩小到一个点。
+
+53
+00:03:22,057 --> 00:03:24,738
+The same rule becomes a local one.
+同样的规律就变成了“局部”的规律。
+
+54
+00:03:24,738 --> 00:03:27,689
+The divergence, written nabla dot E,
+散度，写作“∇·E”，
+
+55
+00:03:27,689 --> 00:03:30,790
+measures how much field spreads out from each point.
+衡量的是场从每一点向外发散了多少。
+
+56
+00:03:31,140 --> 00:03:36,081
+So the first line says: electric field lines begin on positive charge,
+所以第一行说的是：电场线从正电荷出发，
+
+57
+00:03:36,081 --> 00:03:37,473
+end on negative charge,
+终止于负电荷，
+
+58
+00:03:37,473 --> 00:03:38,950
+and nowhere else.
+除此之外，没有别的起点和终点。
+
+59
+00:03:39,450 --> 00:03:42,248
+Coulomb's law is hiding inside it.
+库仑定律就藏在其中。
+
+60
+00:03:42,248 --> 00:03:45,418
+The flux from one charge spreads over a sphere,
+一个电荷发出的通量分布在一个球面上，
+
+61
+00:03:45,418 --> 00:03:48,589
+whose area grows with the square of the radius.
+而球面的面积随半径的平方增大。
+
+62
+00:03:48,589 --> 00:03:51,867
+So the field must fall with the square of the distance.
+所以电场必然随距离的平方减弱。
+
+63
+00:03:56,867 --> 00:03:59,915
+The second equation looks almost the same.
+第二个方程看上去几乎一样。
+
+64
+00:03:59,915 --> 00:04:02,041
+It is about the magnetic field, B,
+它讲的是磁场 B，
+
+65
+00:04:02,041 --> 00:04:04,520
+and on the right-hand side there is a zero.
+而等号右边是零。
+
+66
+00:04:04,920 --> 00:04:07,943
+A magnet has a north pole and a south pole.
+磁铁有北极，也有南极。
+
+67
+00:04:07,943 --> 00:04:11,268
+Cut it in half, and you do not get a north on its own.
+把它切成两半，你得不到一个单独的北极，
+
+68
+00:04:11,268 --> 00:04:15,035
+You get two smaller magnets, each with both poles.
+而是得到两块小磁铁，各自都有两极。
+
+69
+00:04:15,385 --> 00:04:19,878
+No one has ever found a magnetic charge, a so-called monopole,
+从来没有人找到过“磁荷”，也就是所谓的磁单极子，
+
+70
+00:04:19,878 --> 00:04:23,202
+though physicists have been looking for one for nearly a century.
+尽管物理学家已经找了将近一百年。
+
+71
+00:04:23,552 --> 00:04:28,067
+So the flux of B out of any closed surface is always zero.
+所以穿出任何封闭曲面的磁通量永远是零。
+
+72
+00:04:28,067 --> 00:04:31,624
+Magnetic field lines have no beginning and no end.
+磁感线没有起点，也没有终点。
+
+73
+00:04:31,624 --> 00:04:34,588
+They run through the magnet and back around the outside,
+它们穿过磁铁内部，再从外面绕回来，
+
+74
+00:04:34,588 --> 00:04:36,243
+and close on themselves.
+自己首尾相接。
+
+75
+00:04:41,243 --> 00:04:43,381
+Now the fields begin to move.
+现在，场开始动起来了。
+
+76
+00:04:43,381 --> 00:04:46,963
+On the twenty-ninth of August, 1831,
+1831年8月29日，
+
+77
+00:04:46,963 --> 00:04:51,916
+Faraday wound two coils of wire on opposite sides of an iron ring.
+法拉第在一个铁环的两侧各绕了一组线圈。
+
+78
+00:04:52,266 --> 00:04:54,809
+When he connected a battery to one coil,
+他把电池接到一组线圈上时，
+
+79
+00:04:54,809 --> 00:04:58,662
+a needle on the other coil twitched, and then fell still.
+另一组线圈上的指针抖了一下，随即回到原位。
+
+80
+00:04:58,662 --> 00:05:02,037
+When he disconnected it, the needle twitched the other way.
+断开电池时，指针又朝另一边抖了一下。
+
+81
+00:05:02,387 --> 00:05:04,930
+A steady magnetic field did nothing.
+稳定的磁场什么也不做，
+
+82
+00:05:04,930 --> 00:05:07,534
+Only a changing one made a current flow.
+只有变化的磁场才能让电流流动。
+
+83
+00:05:07,534 --> 00:05:11,219
+Push a magnet into a coil and the meter swings.
+把磁铁推进线圈，电表的指针就会摆动；
+
+84
+00:05:11,219 --> 00:05:14,659
+Hold the magnet still, and it falls back to zero.
+让磁铁停住，指针又回到零。
+
+85
+00:05:15,009 --> 00:05:17,759
+The third equation says what is going on.
+第三个方程说明了其中的道理：
+
+86
+00:05:17,759 --> 00:05:20,826
+A changing magnetic field creates an electric field
+变化的磁场会产生电场，
+
+87
+00:05:20,826 --> 00:05:23,640
+that curls around it, like a whirlpool.
+这个电场绕着它打转，就像一个旋涡。
+
+88
+00:05:23,990 --> 00:05:26,590
+Curl, written nabla cross E,
+旋度，写作“∇×E”，
+
+89
+00:05:26,590 --> 00:05:30,636
+measures how strongly a field circulates around each point.
+衡量场绕着每一点旋转得有多强。
+
+90
+00:05:30,636 --> 00:05:33,819
+Drop a tiny paddle wheel into the field.
+想象把一个小小的桨轮放进场里，
+
+91
+00:05:33,819 --> 00:05:36,326
+The curl is how fast it would spin.
+旋度就是它会转得多快。
+
+92
+00:05:36,676 --> 00:05:38,966
+The minus sign gives the direction.
+负号给出了方向：
+
+93
+00:05:38,966 --> 00:05:42,664
+The current that is induced pushes back against the change that made it,
+感应出来的电流，总是反抗引起它的那个变化。
+
+94
+00:05:42,664 --> 00:05:46,162
+a rule found by Emil Lenz in 1834.
+这条规律是楞次在1834年发现的。
+
+95
+00:05:46,512 --> 00:05:49,823
+Almost all the world's electricity is made this way.
+世界上几乎所有的电都是这样发出来的。
+
+96
+00:05:49,823 --> 00:05:54,282
+In a power station a turbine spins a magnet inside coils of wire,
+在发电站里，涡轮带动磁体在线圈中旋转，
+
+97
+00:05:54,282 --> 00:05:58,650
+and the field through the coils reverses fifty or sixty times a second.
+穿过线圈的磁场每秒反转五十次或六十次。
+
+98
+00:05:59,000 --> 00:06:02,786
+Transformers, induction hobs and wireless chargers
+变压器、电磁炉、无线充电器，
+
+99
+00:06:02,786 --> 00:06:05,115
+all run on this one line.
+靠的都是这一行。
+
+100
+00:06:10,115 --> 00:06:13,184
+The fourth equation began with a compass.
+第四个方程始于一个指南针。
+
+101
+00:06:13,184 --> 00:06:16,947
+In 1820 Hans Christian Ørsted showed that an electric current
+1820年，奥斯特证明了电流
+
+102
+00:06:16,947 --> 00:06:19,442
+turns a compass needle placed nearby.
+能让旁边的指南针转动。
+
+103
+00:06:19,792 --> 00:06:23,722
+A current is wrapped in a magnetic field that circles the wire.
+电流周围环绕着一圈圈磁场。
+
+104
+00:06:23,722 --> 00:06:28,117
+Within weeks André-Marie Ampère had begun to turn this into a law:
+几周之内，安培就开始把它总结成定律：
+
+105
+00:06:28,117 --> 00:06:31,694
+the curl of B is set by the current passing through.
+B 的旋度由穿过的电流决定。
+
+106
+00:06:32,044 --> 00:06:34,143
+Maxwell found a hole in it.
+麦克斯韦发现这条定律有个漏洞。
+
+107
+00:06:34,143 --> 00:06:37,815
+Charge a capacitor, two metal plates with a gap between them.
+给电容器充电，它是两块中间隔着空隙的金属板。
+
+108
+00:06:37,815 --> 00:06:39,465
+Current flows along the wire,
+电流沿着导线流动，
+
+109
+00:06:39,465 --> 00:06:42,575
+but across the gap, no charge flows at all.
+可是在空隙里，根本没有电荷流过。
+
+110
+00:06:42,925 --> 00:06:46,400
+Draw a loop around the wire and stretch a surface across it.
+在导线周围画一个圈，再在圈上绷一个曲面。
+
+111
+00:06:46,400 --> 00:06:50,420
+If the surface cuts through the wire, a current passes through it.
+如果曲面切过导线，就有电流穿过它；
+
+112
+00:06:50,420 --> 00:06:54,248
+Balloon the same surface out between the plates, and none does.
+把同一个曲面鼓成气球，从两板之间穿过，就没有电流穿过。
+
+113
+00:06:54,248 --> 00:06:56,828
+The same loop gives two different answers.
+同一个圈，得出了两个不同的答案。
+
+114
+00:06:57,178 --> 00:07:00,072
+Maxwell's answer was to add one term.
+麦克斯韦的办法是加上一项。
+
+115
+00:07:00,072 --> 00:07:02,946
+Between the plates the electric field is growing.
+在两板之间，电场正在增强。
+
+116
+00:07:02,946 --> 00:07:07,315
+A changing electric field, he said, also makes a magnetic field,
+他说：变化的电场也会产生磁场，
+
+117
+00:07:07,315 --> 00:07:09,346
+just as if a current were flowing.
+就好像那里有电流在流动一样。
+
+118
+00:07:09,696 --> 00:07:11,855
+He called it the displacement current.
+他把这一项叫作“位移电流”。
+
+119
+00:07:11,855 --> 00:07:15,901
+With it, the field around the gap matches the field around the wire,
+有了它，空隙周围的磁场和导线周围的磁场完全衔接，
+
+120
+00:07:15,901 --> 00:07:19,533
+and the law gives the same answer for every surface.
+无论选哪个曲面，定律给出的答案都一样。
+
+121
+00:07:19,883 --> 00:07:22,617
+Now the last two lines mirror each other.
+现在，最后两行互为镜像：
+
+122
+00:07:22,617 --> 00:07:26,444
+A changing magnetic field makes an electric field.
+变化的磁场产生电场，
+
+123
+00:07:26,444 --> 00:07:29,841
+A changing electric field makes a magnetic field.
+变化的电场产生磁场。
+
+124
+00:07:34,841 --> 00:07:36,924
+That mirror has a consequence.
+这种镜像关系带来了一个后果。
+
+125
+00:07:36,924 --> 00:07:41,138
+Shake a charge up and down, and its electric field changes.
+让一个电荷上下振动，它的电场就会变化。
+
+126
+00:07:41,138 --> 00:07:43,315
+The change makes a magnetic field,
+变化的电场产生磁场，
+
+127
+00:07:43,315 --> 00:07:46,626
+and the change in that makes an electric field again.
+磁场的变化又产生电场。
+
+128
+00:07:46,976 --> 00:07:51,683
+The disturbance breaks away from the charge and travels on by itself,
+这个扰动脱离电荷，独自向前传播，
+
+129
+00:07:51,683 --> 00:07:54,247
+each field keeping the other alive.
+两种场彼此维持着对方。
+
+130
+00:07:54,247 --> 00:07:57,121
+Gold and blue, at right angles to each other
+金色与蓝色，彼此垂直，
+
+131
+00:07:57,121 --> 00:07:59,135
+and to the direction they move.
+也都垂直于前进的方向。
+
+132
+00:07:59,485 --> 00:08:02,559
+Maxwell could work out how fast it goes.
+麦克斯韦能算出它跑得多快。
+
+133
+00:08:02,559 --> 00:08:06,360
+In empty space his equations combine into a wave equation,
+在真空中，他的方程可以合并成一个波动方程，
+
+134
+00:08:06,360 --> 00:08:11,236
+and the speed of the wave is one over the square root of mu nought times epsilon nought.
+波速等于 μ₀ 乘以 ε₀ 的平方根的倒数。
+
+135
+00:08:11,586 --> 00:08:15,572
+Those two constants come from experiments on a laboratory bench,
+这两个常数来自实验台上的实验，
+
+136
+00:08:15,572 --> 00:08:18,458
+with charged plates and coils of wire.
+用的是带电的金属板和线圈。
+
+137
+00:08:18,458 --> 00:08:21,064
+Nothing in them has anything to do with light.
+它们和光毫无关系。
+
+138
+00:08:21,414 --> 00:08:23,561
+With the values measured in his day,
+用当时测得的数值代入，
+
+139
+00:08:23,561 --> 00:08:28,058
+the formula gave about three hundred and ten thousand kilometres a second.
+算出来大约是每秒三十一万公里。
+
+140
+00:08:28,058 --> 00:08:33,340
+Hippolyte Fizeau had timed light itself at about three hundred and fifteen thousand.
+而菲佐实测的光速，大约是每秒三十一万五千公里。
+
+141
+00:08:33,690 --> 00:08:36,414
+The match was too close to be chance.
+如此接近，不可能是巧合。
+
+142
+00:08:36,414 --> 00:08:40,925
+Maxwell concluded that light itself is an electromagnetic wave.
+麦克斯韦得出结论：光本身就是一种电磁波。
+
+143
+00:08:40,925 --> 00:08:47,239
+Today's values give two hundred and ninety-nine thousand, seven hundred and ninety-two kilometres a second,
+用今天的数值来算，结果是每秒二十九万九千七百九十二公里，
+
+144
+00:08:47,239 --> 00:08:48,506
+the speed of light.
+正是光速。
+
+145
+00:08:49,106 --> 00:08:56,678
+Maxwell died in 1879, at forty-eight, before anyone had made such a wave on purpose.
+麦克斯韦于1879年去世，年仅四十八岁，那时还没有人有意造出过这种波。
+
+146
+00:08:56,678 --> 00:09:00,801
+In 1887 Heinrich Hertz made a spark jump across a gap,
+1887年，赫兹让一个火花跳过间隙，
+
+147
+00:09:00,801 --> 00:09:05,067
+and a few metres away, in a loop of wire connected to nothing,
+几米之外，一个不与任何东西相连的金属线圈上，
+
+148
+00:09:05,067 --> 00:09:07,222
+a second tiny spark appeared.
+也闪出了一个微小的火花。
+
+149
+00:09:07,572 --> 00:09:09,139
+He measured the waves' length,
+他测量了这种波的波长，
+
+150
+00:09:09,139 --> 00:09:13,315
+showed that they reflect, bend and polarize just like light,
+证明它们像光一样能反射、折射和偏振，
+
+151
+00:09:13,315 --> 00:09:16,570
+and found them moving at the speed Maxwell had predicted.
+并发现它们的速度正是麦克斯韦预言的速度。
+
+152
+00:09:16,920 --> 00:09:19,292
+Hertz saw no practical use for them.
+赫兹觉得这些波没有什么实际用途。
+
+153
+00:09:19,292 --> 00:09:23,839
+Within a decade, Guglielmo Marconi was sending messages with them.
+不到十年，马可尼就用它们传送起了电报。
+
+154
+00:09:24,339 --> 00:09:30,224
+Radio, microwaves, infrared, visible light, ultraviolet, X-rays and gamma rays
+无线电波、微波、红外线、可见光、紫外线、X射线和伽马射线，
+
+155
+00:09:30,224 --> 00:09:33,330
+are all the same wave, with different wavelengths.
+都是同一种波，只是波长不同。
+
+156
+00:09:33,330 --> 00:09:34,863
+The colours your eyes can see
+你的眼睛能看到的颜色，
+
+157
+00:09:34,863 --> 00:09:37,764
+span less than a single octave of it.
+在其中只占不到一个八度。
+
+158
+00:09:42,764 --> 00:09:46,054
+Maxwell himself never wrote these four lines.
+麦克斯韦本人从没写过这四行。
+
+159
+00:09:46,054 --> 00:09:50,887
+His paper of 1865 used twenty equations in twenty unknowns.
+他1865年的论文里，用的是含有二十个未知量的二十个方程。
+
+160
+00:09:51,237 --> 00:09:56,087
+In the 1880s Oliver Heaviside, a self-taught telegraph engineer,
+19世纪80年代，自学成才的电报工程师亥维赛
+
+161
+00:09:56,087 --> 00:09:58,046
+rewrote them in the language of vectors,
+用矢量的语言改写了它们，
+
+162
+00:09:58,046 --> 00:10:00,435
+and they took the shape that we use today.
+才有了我们今天使用的形式。
+
+163
+00:10:00,785 --> 00:10:03,401
+Two of them say where fields come from.
+其中两行说的是场从哪里来，
+
+164
+00:10:03,401 --> 00:10:07,009
+Two say how a change in one field makes the other.
+另外两行说的是一种场的变化如何产生另一种场。
+
+165
+00:10:07,009 --> 00:10:10,231
+Together with the force that fields exert on charges,
+再加上场对电荷的作用力，
+
+166
+00:10:10,231 --> 00:10:15,020
+they contain all of classical electricity, magnetism and light.
+它们涵盖了全部经典的电、磁和光。
+
+167
+00:10:15,370 --> 00:10:17,467
+They held one more surprise.
+它们还藏着一个惊喜。
+
+168
+00:10:17,467 --> 00:10:20,340
+In them the speed of light is simply a constant,
+在这些方程里，光速只是一个常数，
+
+169
+00:10:20,340 --> 00:10:24,013
+with no mention of who is moving or how fast.
+根本不管谁在运动、运动得多快。
+
+170
+00:10:24,013 --> 00:10:28,807
+Taking that seriously led Albert Einstein to relativity in 1905.
+认真对待这一点，让爱因斯坦在1905年走向了相对论。
+
+171
+00:10:29,157 --> 00:10:33,755
+Einstein kept pictures of Faraday and Maxwell on the wall of his study.
+爱因斯坦在书房的墙上挂着法拉第和麦克斯韦的画像。
+
+172
+00:10:33,755 --> 00:10:38,574
+Richard Feynman guessed that, seen from ten thousand years in the future,
+费曼猜想，从一万年后回头看，
+
+173
+00:10:38,574 --> 00:10:43,812
+Maxwell's discovery would stand as the most important event of the nineteenth century.
+麦克斯韦的发现将是十九世纪最重要的事件。
+
+174
+00:10:44,512 --> 00:10:46,656
+Every time your phone finds a signal,
+每当你的手机找到信号，
+
+175
+00:10:46,656 --> 00:10:47,571
+a motor turns,
+每当一台电动机转动，
+
+176
+00:10:47,571 --> 00:10:49,839
+or sunlight warms your face,
+每当阳光晒暖你的脸，
+
+177
+00:10:49,839 --> 00:10:51,726
+these four lines are at work.
+这四行都在起作用。
+
+178
+00:10:53,126 --> 00:10:58,096
+This video was created by Uio and Claude Code. Thanks for watching!
+本视频由 Uio 与 Claude Code 制作。感谢观看！
+

@@ -1,0 +1,712 @@
+1
+00:00:03,000 --> 00:00:07,936
+Switch on a current, and a compass needle beside the wire swings round.
+
+2
+00:00:07,936 --> 00:00:11,688
+Rub a balloon on your hair, and the hair rises to meet it.
+
+3
+00:00:11,688 --> 00:00:15,545
+Light a candle, and its light crosses the room to your eye.
+
+4
+00:00:16,145 --> 00:00:19,684
+For most of history these looked like three different things.
+
+5
+00:00:19,684 --> 00:00:23,000
+In the 1860s, one man showed that they are one.
+
+6
+00:00:23,500 --> 00:00:29,463
+James Clerk Maxwell wrote the laws of electricity and magnetism as a handful of equations.
+
+7
+00:00:29,463 --> 00:00:31,177
+Out of them came a wave,
+
+8
+00:00:31,177 --> 00:00:33,646
+and the wave travelled at the speed of light.
+
+9
+00:00:40,446 --> 00:00:42,382
+Maxwell's equations.
+
+10
+00:00:42,382 --> 00:00:43,322
+Four short lines
+
+11
+00:00:43,322 --> 00:00:48,605
+behind every radio, every electric motor and every ray of light.
+
+12
+00:00:49,105 --> 00:00:51,061
+Let's read them one at a time,
+
+13
+00:00:51,061 --> 00:00:53,522
+see what each one says in plain words,
+
+14
+00:00:53,522 --> 00:00:55,319
+and then watch them make light.
+
+15
+00:01:00,319 --> 00:01:01,957
+Start with charge.
+
+16
+00:01:01,957 --> 00:01:05,605
+Rub amber with fur, and it picks up bits of straw.
+
+17
+00:01:05,605 --> 00:01:10,326
+The Greek word for amber, elektron, gave electricity its name.
+
+18
+00:01:10,676 --> 00:01:14,192
+There are two kinds of charge, positive and negative.
+
+19
+00:01:14,192 --> 00:01:18,999
+Like charges push each other away, and opposite charges pull together.
+
+20
+00:01:18,999 --> 00:01:24,952
+In 1785 Charles-Augustin de Coulomb measured the force with a twisting thread:
+
+21
+00:01:24,952 --> 00:01:27,731
+it falls off with the square of the distance.
+
+22
+00:01:28,081 --> 00:01:31,545
+But how does one charge know that the other is there?
+
+23
+00:01:31,545 --> 00:01:37,473
+Michael Faraday, a bookbinder's apprentice who became the finest experimenter of his age,
+
+24
+00:01:37,473 --> 00:01:38,990
+answered with a picture.
+
+25
+00:01:39,490 --> 00:01:44,447
+Scatter iron filings around a magnet, and they line up along curves.
+
+26
+00:01:44,447 --> 00:01:46,818
+Faraday called them lines of force.
+
+27
+00:01:46,818 --> 00:01:48,583
+He believed they were real,
+
+28
+00:01:48,583 --> 00:01:52,690
+something filling the space between the magnet and whatever it pulls.
+
+29
+00:01:53,040 --> 00:01:54,979
+Today we call this a field.
+
+30
+00:01:54,979 --> 00:01:58,446
+At every point in space the electric field is an arrow,
+
+31
+00:01:58,446 --> 00:02:01,979
+showing the push that a small positive charge would feel there.
+
+32
+00:02:02,329 --> 00:02:07,457
+In this film electric fields are drawn in gold, and magnetic fields in blue.
+
+33
+00:02:07,457 --> 00:02:09,944
+The grain runs the way the arrows point,
+
+34
+00:02:09,944 --> 00:02:12,940
+and glows brighter where the field is stronger.
+
+35
+00:02:13,440 --> 00:02:15,919
+Faraday knew almost no mathematics.
+
+36
+00:02:15,919 --> 00:02:21,409
+Maxwell, forty years younger, set out to turn his pictures into equations.
+
+37
+00:02:21,409 --> 00:02:24,525
+The four that came out of it are the subject of this film.
+
+38
+00:02:29,525 --> 00:02:34,579
+The first equation is about where electric field lines start and where they stop.
+
+39
+00:02:34,979 --> 00:02:39,269
+Draw a closed surface, a bubble around some part of space.
+
+40
+00:02:39,269 --> 00:02:41,808
+Add up the field passing outward through it,
+
+41
+00:02:41,808 --> 00:02:44,462
+and subtract the field passing inward.
+
+42
+00:02:44,462 --> 00:02:46,561
+The total is called the flux.
+
+43
+00:02:46,911 --> 00:02:50,333
+Gauss's law says that the flux out of any closed surface
+
+44
+00:02:50,333 --> 00:02:52,227
+equals the charge inside it,
+
+45
+00:02:52,227 --> 00:02:56,043
+divided by a constant of nature called epsilon nought.
+
+46
+00:02:56,393 --> 00:03:00,381
+Put the bubble around a positive charge, and field streams out.
+
+47
+00:03:00,381 --> 00:03:03,191
+Around a negative charge, it streams in.
+
+48
+00:03:03,191 --> 00:03:09,545
+Around an equal pair of opposite charges, all that leaves comes back, and the total is zero.
+
+49
+00:03:09,895 --> 00:03:13,296
+Move the bubble somewhere with no charge inside.
+
+50
+00:03:13,296 --> 00:03:16,878
+Field lines pass through it, in on one side and out the other,
+
+51
+00:03:16,878 --> 00:03:18,903
+and the flux is zero again.
+
+52
+00:03:19,253 --> 00:03:22,057
+Now shrink the bubble down to a single point.
+
+53
+00:03:22,057 --> 00:03:24,738
+The same rule becomes a local one.
+
+54
+00:03:24,738 --> 00:03:27,689
+The divergence, written nabla dot E,
+
+55
+00:03:27,689 --> 00:03:30,790
+measures how much field spreads out from each point.
+
+56
+00:03:31,140 --> 00:03:36,081
+So the first line says: electric field lines begin on positive charge,
+
+57
+00:03:36,081 --> 00:03:37,473
+end on negative charge,
+
+58
+00:03:37,473 --> 00:03:38,950
+and nowhere else.
+
+59
+00:03:39,450 --> 00:03:42,248
+Coulomb's law is hiding inside it.
+
+60
+00:03:42,248 --> 00:03:45,418
+The flux from one charge spreads over a sphere,
+
+61
+00:03:45,418 --> 00:03:48,589
+whose area grows with the square of the radius.
+
+62
+00:03:48,589 --> 00:03:51,867
+So the field must fall with the square of the distance.
+
+63
+00:03:56,867 --> 00:03:59,915
+The second equation looks almost the same.
+
+64
+00:03:59,915 --> 00:04:02,041
+It is about the magnetic field, B,
+
+65
+00:04:02,041 --> 00:04:04,520
+and on the right-hand side there is a zero.
+
+66
+00:04:04,920 --> 00:04:07,943
+A magnet has a north pole and a south pole.
+
+67
+00:04:07,943 --> 00:04:11,268
+Cut it in half, and you do not get a north on its own.
+
+68
+00:04:11,268 --> 00:04:15,035
+You get two smaller magnets, each with both poles.
+
+69
+00:04:15,385 --> 00:04:19,878
+No one has ever found a magnetic charge, a so-called monopole,
+
+70
+00:04:19,878 --> 00:04:23,202
+though physicists have been looking for one for nearly a century.
+
+71
+00:04:23,552 --> 00:04:28,067
+So the flux of B out of any closed surface is always zero.
+
+72
+00:04:28,067 --> 00:04:31,624
+Magnetic field lines have no beginning and no end.
+
+73
+00:04:31,624 --> 00:04:34,588
+They run through the magnet and back around the outside,
+
+74
+00:04:34,588 --> 00:04:36,243
+and close on themselves.
+
+75
+00:04:41,243 --> 00:04:43,381
+Now the fields begin to move.
+
+76
+00:04:43,381 --> 00:04:46,963
+On the twenty-ninth of August, 1831,
+
+77
+00:04:46,963 --> 00:04:51,916
+Faraday wound two coils of wire on opposite sides of an iron ring.
+
+78
+00:04:52,266 --> 00:04:54,809
+When he connected a battery to one coil,
+
+79
+00:04:54,809 --> 00:04:58,662
+a needle on the other coil twitched, and then fell still.
+
+80
+00:04:58,662 --> 00:05:02,037
+When he disconnected it, the needle twitched the other way.
+
+81
+00:05:02,387 --> 00:05:04,930
+A steady magnetic field did nothing.
+
+82
+00:05:04,930 --> 00:05:07,534
+Only a changing one made a current flow.
+
+83
+00:05:07,534 --> 00:05:11,219
+Push a magnet into a coil and the meter swings.
+
+84
+00:05:11,219 --> 00:05:14,659
+Hold the magnet still, and it falls back to zero.
+
+85
+00:05:15,009 --> 00:05:17,759
+The third equation says what is going on.
+
+86
+00:05:17,759 --> 00:05:20,826
+A changing magnetic field creates an electric field
+
+87
+00:05:20,826 --> 00:05:23,640
+that curls around it, like a whirlpool.
+
+88
+00:05:23,990 --> 00:05:26,590
+Curl, written nabla cross E,
+
+89
+00:05:26,590 --> 00:05:30,636
+measures how strongly a field circulates around each point.
+
+90
+00:05:30,636 --> 00:05:33,819
+Drop a tiny paddle wheel into the field.
+
+91
+00:05:33,819 --> 00:05:36,326
+The curl is how fast it would spin.
+
+92
+00:05:36,676 --> 00:05:38,966
+The minus sign gives the direction.
+
+93
+00:05:38,966 --> 00:05:42,664
+The current that is induced pushes back against the change that made it,
+
+94
+00:05:42,664 --> 00:05:46,162
+a rule found by Emil Lenz in 1834.
+
+95
+00:05:46,512 --> 00:05:49,823
+Almost all the world's electricity is made this way.
+
+96
+00:05:49,823 --> 00:05:54,282
+In a power station a turbine spins a magnet inside coils of wire,
+
+97
+00:05:54,282 --> 00:05:58,650
+and the field through the coils reverses fifty or sixty times a second.
+
+98
+00:05:59,000 --> 00:06:02,786
+Transformers, induction hobs and wireless chargers
+
+99
+00:06:02,786 --> 00:06:05,115
+all run on this one line.
+
+100
+00:06:10,115 --> 00:06:13,184
+The fourth equation began with a compass.
+
+101
+00:06:13,184 --> 00:06:16,947
+In 1820 Hans Christian Ørsted showed that an electric current
+
+102
+00:06:16,947 --> 00:06:19,442
+turns a compass needle placed nearby.
+
+103
+00:06:19,792 --> 00:06:23,722
+A current is wrapped in a magnetic field that circles the wire.
+
+104
+00:06:23,722 --> 00:06:28,117
+Within weeks André-Marie Ampère had begun to turn this into a law:
+
+105
+00:06:28,117 --> 00:06:31,694
+the curl of B is set by the current passing through.
+
+106
+00:06:32,044 --> 00:06:34,143
+Maxwell found a hole in it.
+
+107
+00:06:34,143 --> 00:06:37,815
+Charge a capacitor, two metal plates with a gap between them.
+
+108
+00:06:37,815 --> 00:06:39,465
+Current flows along the wire,
+
+109
+00:06:39,465 --> 00:06:42,575
+but across the gap, no charge flows at all.
+
+110
+00:06:42,925 --> 00:06:46,400
+Draw a loop around the wire and stretch a surface across it.
+
+111
+00:06:46,400 --> 00:06:50,420
+If the surface cuts through the wire, a current passes through it.
+
+112
+00:06:50,420 --> 00:06:54,248
+Balloon the same surface out between the plates, and none does.
+
+113
+00:06:54,248 --> 00:06:56,828
+The same loop gives two different answers.
+
+114
+00:06:57,178 --> 00:07:00,072
+Maxwell's answer was to add one term.
+
+115
+00:07:00,072 --> 00:07:02,946
+Between the plates the electric field is growing.
+
+116
+00:07:02,946 --> 00:07:07,315
+A changing electric field, he said, also makes a magnetic field,
+
+117
+00:07:07,315 --> 00:07:09,346
+just as if a current were flowing.
+
+118
+00:07:09,696 --> 00:07:11,855
+He called it the displacement current.
+
+119
+00:07:11,855 --> 00:07:15,901
+With it, the field around the gap matches the field around the wire,
+
+120
+00:07:15,901 --> 00:07:19,533
+and the law gives the same answer for every surface.
+
+121
+00:07:19,883 --> 00:07:22,617
+Now the last two lines mirror each other.
+
+122
+00:07:22,617 --> 00:07:26,444
+A changing magnetic field makes an electric field.
+
+123
+00:07:26,444 --> 00:07:29,841
+A changing electric field makes a magnetic field.
+
+124
+00:07:34,841 --> 00:07:36,924
+That mirror has a consequence.
+
+125
+00:07:36,924 --> 00:07:41,138
+Shake a charge up and down, and its electric field changes.
+
+126
+00:07:41,138 --> 00:07:43,315
+The change makes a magnetic field,
+
+127
+00:07:43,315 --> 00:07:46,626
+and the change in that makes an electric field again.
+
+128
+00:07:46,976 --> 00:07:51,683
+The disturbance breaks away from the charge and travels on by itself,
+
+129
+00:07:51,683 --> 00:07:54,247
+each field keeping the other alive.
+
+130
+00:07:54,247 --> 00:07:57,121
+Gold and blue, at right angles to each other
+
+131
+00:07:57,121 --> 00:07:59,135
+and to the direction they move.
+
+132
+00:07:59,485 --> 00:08:02,559
+Maxwell could work out how fast it goes.
+
+133
+00:08:02,559 --> 00:08:06,360
+In empty space his equations combine into a wave equation,
+
+134
+00:08:06,360 --> 00:08:11,236
+and the speed of the wave is one over the square root of mu nought times epsilon nought.
+
+135
+00:08:11,586 --> 00:08:15,572
+Those two constants come from experiments on a laboratory bench,
+
+136
+00:08:15,572 --> 00:08:18,458
+with charged plates and coils of wire.
+
+137
+00:08:18,458 --> 00:08:21,064
+Nothing in them has anything to do with light.
+
+138
+00:08:21,414 --> 00:08:23,561
+With the values measured in his day,
+
+139
+00:08:23,561 --> 00:08:28,058
+the formula gave about three hundred and ten thousand kilometres a second.
+
+140
+00:08:28,058 --> 00:08:33,340
+Hippolyte Fizeau had timed light itself at about three hundred and fifteen thousand.
+
+141
+00:08:33,690 --> 00:08:36,414
+The match was too close to be chance.
+
+142
+00:08:36,414 --> 00:08:40,925
+Maxwell concluded that light itself is an electromagnetic wave.
+
+143
+00:08:40,925 --> 00:08:47,239
+Today's values give two hundred and ninety-nine thousand, seven hundred and ninety-two kilometres a second,
+
+144
+00:08:47,239 --> 00:08:48,506
+the speed of light.
+
+145
+00:08:49,106 --> 00:08:56,678
+Maxwell died in 1879, at forty-eight, before anyone had made such a wave on purpose.
+
+146
+00:08:56,678 --> 00:09:00,801
+In 1887 Heinrich Hertz made a spark jump across a gap,
+
+147
+00:09:00,801 --> 00:09:05,067
+and a few metres away, in a loop of wire connected to nothing,
+
+148
+00:09:05,067 --> 00:09:07,222
+a second tiny spark appeared.
+
+149
+00:09:07,572 --> 00:09:09,139
+He measured the waves' length,
+
+150
+00:09:09,139 --> 00:09:13,315
+showed that they reflect, bend and polarize just like light,
+
+151
+00:09:13,315 --> 00:09:16,570
+and found them moving at the speed Maxwell had predicted.
+
+152
+00:09:16,920 --> 00:09:19,292
+Hertz saw no practical use for them.
+
+153
+00:09:19,292 --> 00:09:23,839
+Within a decade, Guglielmo Marconi was sending messages with them.
+
+154
+00:09:24,339 --> 00:09:30,224
+Radio, microwaves, infrared, visible light, ultraviolet, X-rays and gamma rays
+
+155
+00:09:30,224 --> 00:09:33,330
+are all the same wave, with different wavelengths.
+
+156
+00:09:33,330 --> 00:09:34,863
+The colours your eyes can see
+
+157
+00:09:34,863 --> 00:09:37,764
+span less than a single octave of it.
+
+158
+00:09:42,764 --> 00:09:46,054
+Maxwell himself never wrote these four lines.
+
+159
+00:09:46,054 --> 00:09:50,887
+His paper of 1865 used twenty equations in twenty unknowns.
+
+160
+00:09:51,237 --> 00:09:56,087
+In the 1880s Oliver Heaviside, a self-taught telegraph engineer,
+
+161
+00:09:56,087 --> 00:09:58,046
+rewrote them in the language of vectors,
+
+162
+00:09:58,046 --> 00:10:00,435
+and they took the shape that we use today.
+
+163
+00:10:00,785 --> 00:10:03,401
+Two of them say where fields come from.
+
+164
+00:10:03,401 --> 00:10:07,009
+Two say how a change in one field makes the other.
+
+165
+00:10:07,009 --> 00:10:10,231
+Together with the force that fields exert on charges,
+
+166
+00:10:10,231 --> 00:10:15,020
+they contain all of classical electricity, magnetism and light.
+
+167
+00:10:15,370 --> 00:10:17,467
+They held one more surprise.
+
+168
+00:10:17,467 --> 00:10:20,340
+In them the speed of light is simply a constant,
+
+169
+00:10:20,340 --> 00:10:24,013
+with no mention of who is moving or how fast.
+
+170
+00:10:24,013 --> 00:10:28,807
+Taking that seriously led Albert Einstein to relativity in 1905.
+
+171
+00:10:29,157 --> 00:10:33,755
+Einstein kept pictures of Faraday and Maxwell on the wall of his study.
+
+172
+00:10:33,755 --> 00:10:38,574
+Richard Feynman guessed that, seen from ten thousand years in the future,
+
+173
+00:10:38,574 --> 00:10:43,812
+Maxwell's discovery would stand as the most important event of the nineteenth century.
+
+174
+00:10:44,512 --> 00:10:46,656
+Every time your phone finds a signal,
+
+175
+00:10:46,656 --> 00:10:47,571
+a motor turns,
+
+176
+00:10:47,571 --> 00:10:49,839
+or sunlight warms your face,
+
+177
+00:10:49,839 --> 00:10:51,726
+these four lines are at work.
+
+178
+00:10:53,126 --> 00:10:58,096
+This video was created by Uio and Claude Code. Thanks for watching!
+
