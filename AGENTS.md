@@ -29,7 +29,7 @@ Fetch any resource that improves the film: footage, photographs, artwork, music,
 ## Language, narration and credits
 
 - Use the requested language for narration, captions, on-screen text, covers and closing lines. For languages the user may not read, include a side-by-side English and Chinese script in `translation.md`.
-- For educational films default to natural female English narration and bilingual English-Chinese subtitles. Use text-to-speech and subtitles when they aid understanding. For other films choose speech, sound effects, music and silence to suit the brief.
+- For educational films default to natural English narration and bilingual English-Chinese subtitles. Unless the brief names a voice, pick a male or female narrator at random for each new film, for example with a coin-flip command, and keep that voice on rebuilds. Use text-to-speech and subtitles when they aid understanding. For other films choose speech, sound effects, music and silence to suit the brief.
 - When producing or changing captions, follow the [subtitle guidance](docs/production/subtitles.md). Keep them readable, synchronized and clear of essential details. Verify font coverage for all displayed languages.
 - Choose a closing that suits the film. The optional spoken or visual credit is "This video was created by Uio and <tool>. Thanks for watching!" Substitute the tool name and translate when appropriate. Subtitle it when spoken in a captioned film.
 
