@@ -1,0 +1,60 @@
+{
+ "lovelace": {
+  "file": "Ada Lovelace portrait.jpg",
+  "note": "Ada Lovelace, watercolour by Alfred Edward Chalon, about 1840"
+ },
+ "engine": {
+  "file": "Babbages Analytical Engine, 1834-1871. (9660574685).jpg",
+  "note": "Babbage's Analytical Engine (trial piece), Science Museum, London",
+  "by": "Science Museum London / Science and Society Picture Library"
+ },
+ "loom": {
+  "file": "Jacquard loom p1040320.jpg",
+  "note": "Jacquard loom with punched cards",
+  "by": "David Monniaux"
+ },
+ "turing": {
+  "file": "Alan Turing Aged 16.jpg",
+  "note": "Alan Turing, aged 16"
+ },
+ "simon": {
+  "file": "Herbert simon red complete.jpg",
+  "note": "Herbert Simon, portrait by Richard Rappaport",
+  "by": "Richard Rappaport"
+ },
+ "perceptron": {
+  "file": "Mark I Perceptron, Figure 2 of operator's manual.png",
+  "note": "Mark I Perceptron, figure from its operator's manual, 1960",
+  "by": "John C. Hay, Albert E. Murray"
+ },
+ "lisp": {
+  "file": "LISP machine.jpg",
+  "note": "A Lisp machine at the MIT Museum",
+  "by": "Jszigetvari"
+ },
+ "servers": {
+  "file": "Wikimedia Foundation Servers-8055 35.jpg",
+  "note": "Server racks in a data centre",
+  "by": "Victor Grigas"
+ },
+ "hinton": {
+  "file": "Geoffrey Hinton at UBC.jpg",
+  "note": "Geoffrey Hinton",
+  "by": "Eviatar Bach"
+ },
+ "hassabis": {
+  "file": "Demis Hassabis Royal Society.jpg",
+  "note": "Demis Hassabis at the Royal Society",
+  "by": "Duncan Hull"
+ },
+ "bletchley": {
+  "file": "Bletchley Park Mansion.jpg",
+  "note": "The mansion at Bletchley Park",
+  "by": "DeFacto"
+ },
+ "wave": {
+  "file": "Tsunami by hokusai 19th century.jpg",
+  "note": "Katsushika Hokusai, The Great Wave off Kanagawa, about 1831",
+  "by": "Katsushika Hokusai"
+ }
+}

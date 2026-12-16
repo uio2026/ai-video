@@ -43,6 +43,11 @@ Each film has its own production approach. Many educational films pair a female 
 | 33 | **Le Nom effacé** · 被抹去的名字 | the life and legacy of Napoleon, in French, followed through the name he kept rewriting | 35:46 | [`napoleon-video`](napoleon-video/) | Claude Code | Claude Opus 5.5 | Finished |
 | 34 | **Maxwell's Equations** · 麦克斯韦方程组 | the four equations of electromagnetism, read one at a time, and how together they make light | 11:00 | [`maxwell-video`](maxwell-video/) | Claude Code | Claude Opus 5.5 | Finished |
 | 35 | **The TOEFL, Mapped** · 托福考试路线图 | a guide for test takers: the 2026 TOEFL iBT, every task type, the 1–6 scores and how to prepare | 10:12 | [`toefl-video`](toefl-video/) | Claude Code | Claude Opus 5.5 | Finished |
+| 36 | **The Age of AI** · 智能时代 | AI's history, the boom of 2022–2026 and what it may mean for work, science and society | 15:27 | [`ai-age-video`](ai-age-video/) | Claude Code | Claude Opus 5.5 | Finished |
+
+### The Age of AI · 智能时代
+
+Every picture in this film is made of the same 64,000 points of light, and each one settles out of noise the way a diffusion model's images do. The history comes first, told as two ideas, giving the machine rules or letting it learn, from Lovelace's loom to the Transformer. Then the boom, dated to December 2026: ChatGPT's first months, compute growing four to five times a year, agents, $345 billion of private investment and the electricity behind it. Last come work, science, schools, art, risks and rules, with a speculation tag on every forecast. See [the film and production notes](ai-age-video/).
 
 ### The TOEFL, Mapped · 托福考试路线图
 

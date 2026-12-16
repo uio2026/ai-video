@@ -1,0 +1,995 @@
+1
+00:00:02,500 --> 00:00:06,853
+Every week, hundreds of millions of people ask a machine a question,
+每周都有数亿人向一台机器提问，
+
+2
+00:00:06,853 --> 00:00:09,270
+and it answers in their own language.
+而它用提问者自己的语言回答。
+
+3
+00:00:09,520 --> 00:00:15,191
+It writes code, drafts letters, reads medical scans and paints pictures from a sentence.
+它会写代码、起草信件、读医学影像，还能凭一句话画出图来。
+
+4
+00:00:15,191 --> 00:00:18,406
+Fifteen years ago, almost none of this worked.
+十五年前，这些几乎都做不到。
+
+5
+00:00:18,856 --> 00:00:20,237
+How did we get here?
+我们是怎么走到这一步的？
+
+6
+00:00:20,237 --> 00:00:22,230
+What is really happening now?
+眼下真正发生着什么？
+
+7
+00:00:22,230 --> 00:00:26,195
+And what might it mean for how we work, learn and live together?
+它又可能怎样改变我们的工作、学习和共同生活？
+
+8
+00:00:29,545 --> 00:00:30,856
+The age of AI.
+智能时代。
+
+9
+00:00:30,856 --> 00:00:32,497
+Seventy years of ideas,
+七十年的思想，
+
+10
+00:00:32,497 --> 00:00:33,864
+four years of boom,
+四年的热潮，
+
+11
+00:00:33,864 --> 00:00:35,972
+and the questions they leave us.
+以及它们留给我们的问题。
+
+12
+00:00:41,522 --> 00:00:48,520
+In 1843, Ada Lovelace wrote that Charles Babbage's Analytical Engine could weave algebraic patterns,
+1843年，阿达·洛芙莱斯写道：查尔斯·巴贝奇的分析机能编织代数的图案，
+
+13
+00:00:48,520 --> 00:00:51,284
+the way a loom weaves flowers and leaves.
+就像织布机织出花朵和叶子。
+
+14
+00:00:51,634 --> 00:00:54,604
+But it could not originate anything, she added.
+但她补充说，它不能创造任何东西，
+
+15
+00:00:54,604 --> 00:00:58,104
+It could only do what we know how to order it to perform.
+只能执行我们知道如何命令它去做的事。
+
+16
+00:00:58,654 --> 00:01:04,598
+A century later, Alan Turing called this Lady Lovelace's objection, and argued with it.
+一个世纪后，艾伦·图灵把这称为“洛芙莱斯夫人的异议”，并与之争辩。
+
+17
+00:01:04,598 --> 00:01:08,156
+In 1950 he asked whether machines can think.
+1950年，他提出了一个问题：机器能思考吗？
+
+18
+00:01:08,506 --> 00:01:11,571
+Instead of programming an adult mind, he suggested,
+他建议，与其编写一个成年人的头脑，
+
+19
+00:01:11,571 --> 00:01:13,355
+why not build a child's mind,
+何不造一个孩子的头脑，
+
+20
+00:01:13,355 --> 00:01:14,560
+and teach it?
+再去教它？
+
+21
+00:01:15,110 --> 00:01:17,499
+Those two thoughts hold the whole story.
+这两种想法贯穿了整个故事：
+
+22
+00:01:17,499 --> 00:01:19,218
+Tell the machine the rules,
+把规则告诉机器，
+
+23
+00:01:19,218 --> 00:01:21,763
+or let it learn them from experience.
+还是让它从经验中自己学会。
+
+24
+00:01:27,113 --> 00:01:31,947
+In the summer of 1956, a small group met at Dartmouth College.
+1956年夏天，一小群人聚在达特茅斯学院。
+
+25
+00:01:31,947 --> 00:01:37,702
+Their proposal, by John McCarthy, Marvin Minsky, Nathaniel Rochester and Claude Shannon,
+他们的提案出自约翰·麦卡锡、马文·明斯基、纳撒尼尔·罗切斯特和克劳德·香农之手，
+
+26
+00:01:37,702 --> 00:01:39,486
+gave the field its name:
+为这个领域起了名字：
+
+27
+00:01:39,486 --> 00:01:41,458
+artificial intelligence.
+人工智能。
+
+28
+00:01:41,808 --> 00:01:44,909
+For thirty years the leading approach was symbolic.
+此后三十年，主流方法是“符号主义”：
+
+29
+00:01:44,909 --> 00:01:46,967
+Describe the world in symbols,
+用符号描述世界，
+
+30
+00:01:46,967 --> 00:01:49,665
+and thinking as rules for combining them.
+把思考看作组合这些符号的规则。
+
+31
+00:01:50,015 --> 00:01:54,461
+Programs proved theorems, played checkers and solved algebra problems.
+程序证明了定理，下了跳棋，解出了代数题。
+
+32
+00:01:54,461 --> 00:01:59,239
+In 1965, Herbert Simon predicted that within twenty years,
+1965年，赫伯特·西蒙预言：二十年内，
+
+33
+00:01:59,239 --> 00:02:02,613
+machines would be able to do any work a man can do.
+机器将能做人能做的任何工作。
+
+34
+00:02:03,163 --> 00:02:04,343
+They could not.
+它们做不到。
+
+35
+00:02:04,343 --> 00:02:08,445
+The real world was too large and too messy for hand-written rules.
+真实世界太大、太杂乱，手写的规则应付不来。
+
+36
+00:02:08,445 --> 00:02:13,250
+In the 1970s, funding was cut in Britain and the United States.
+20世纪70年代，英国和美国削减了经费。
+
+37
+00:02:13,250 --> 00:02:16,355
+The cold years became known as an AI winter.
+那段寒冷的岁月后来被称为“AI 寒冬”。
+
+38
+00:02:16,905 --> 00:02:20,904
+In the 1980s, AI came back as expert systems:
+20世纪80年代，AI 以“专家系统”的面目回归：
+
+39
+00:02:20,904 --> 00:02:24,315
+thousands of if-then rules collected from specialists.
+成千上万条从专家那里收集来的“如果……就……”规则。
+
+40
+00:02:24,315 --> 00:02:29,016
+One, at Digital Equipment Corporation, configured computer orders,
+数字设备公司的一个系统负责配置计算机订单，
+
+41
+00:02:29,016 --> 00:02:33,405
+and was reported to save the company tens of millions of dollars a year.
+据报道每年为公司节省数千万美元。
+
+42
+00:02:33,755 --> 00:02:37,904
+But rules break at their edges, and people have to write every one.
+可是规则一到边界就会失灵，而且每一条都得有人来写。
+
+43
+00:02:37,904 --> 00:02:42,865
+When the market for specialised AI computers collapsed in 1987,
+1987年，专用 AI 计算机的市场崩溃，
+
+44
+00:02:42,865 --> 00:02:44,762
+a second winter set in.
+第二次寒冬随之到来。
+
+45
+00:02:50,112 --> 00:02:52,698
+The other idea never quite disappeared.
+另一种思路从未真正消失。
+
+46
+00:02:52,698 --> 00:02:58,050
+In 1958, Frank Rosenblatt's perceptron learned to tell simple shapes apart
+1958年，弗兰克·罗森布拉特的感知机学会了区分简单的图形，
+
+47
+00:02:58,050 --> 00:03:02,358
+by adjusting the strengths of connections between artificial neurons.
+靠的是调整人工神经元之间连接的强弱。
+
+48
+00:03:02,708 --> 00:03:10,369
+In 1986, David Rumelhart, Geoffrey Hinton and Ronald Williams showed how networks with several layers could learn:
+1986年，戴维·鲁梅尔哈特、杰弗里·辛顿和罗纳德·威廉姆斯展示了多层网络如何学习：
+
+49
+00:03:10,369 --> 00:03:11,802
+pass the error backwards,
+把误差向后传递，
+
+50
+00:03:11,802 --> 00:03:14,015
+and nudge every connection a little.
+再把每一个连接都微调一点点。
+
+51
+00:03:14,365 --> 00:03:21,704
+By the late 1990s, networks built by Yann LeCun and his colleagues were reading handwritten numbers on bank cheques.
+到20世纪90年代末，杨立昆和同事们打造的网络已经在识别银行支票上的手写数字。
+
+52
+00:03:22,054 --> 00:03:23,674
+What was missing was data,
+缺的是数据，
+
+53
+00:03:23,674 --> 00:03:26,333
+and the computing power to learn from it.
+以及从数据中学习所需的算力。
+
+54
+00:03:26,883 --> 00:03:32,289
+Fei-Fei Li's ImageNet project gathered more than fourteen million labelled photographs.
+李飞飞的 ImageNet 项目收集了一千四百多万张标注好的照片。
+
+55
+00:03:32,289 --> 00:03:37,614
+In 2012, a network called AlexNet, trained on two graphics cards,
+2012年，一个名为 AlexNet 的网络在两块显卡上训练，
+
+56
+00:03:37,614 --> 00:03:40,738
+won the ImageNet challenge by a wide margin.
+以巨大的优势赢得了 ImageNet 挑战赛。
+
+57
+00:03:41,088 --> 00:03:46,770
+Within a few years, deep learning took over speech recognition, translation and vision.
+短短几年内，深度学习接管了语音识别、翻译和视觉。
+
+58
+00:03:46,770 --> 00:03:53,449
+In 2016, AlphaGo defeated Lee Sedol, one of the strongest Go players in the world.
+2016年，AlphaGo 战胜了世界顶尖围棋棋手之一李世石。
+
+59
+00:03:53,999 --> 00:04:01,057
+Then, in 2017, eight researchers at Google published a paper called Attention Is All You Need.
+接着在2017年，谷歌的八位研究者发表了论文《Attention Is All You Need》。
+
+60
+00:04:01,057 --> 00:04:06,187
+Their Transformer lets every word in a passage look at every other word at once,
+他们提出的 Transformer 让一段文字里的每个词同时关注其他所有词，
+
+61
+00:04:06,187 --> 00:04:10,169
+and it can be trained in parallel on enormous amounts of text.
+还能在海量文本上并行训练。
+
+62
+00:04:10,519 --> 00:04:13,327
+And researchers noticed something surprising.
+研究者们还注意到一件出人意料的事：
+
+63
+00:04:13,327 --> 00:04:20,241
+As models, data and computing grew together, performance improved along smooth, predictable curves.
+当模型、数据和算力一起增长时，性能沿着平滑、可预测的曲线提升。
+
+64
+00:04:20,241 --> 00:04:22,803
+Scale itself became a strategy.
+“规模”本身成了一种策略。
+
+65
+00:04:28,353 --> 00:04:35,076
+In 2020, GPT-3, with a hundred and seventy-five billion parameters, wrote fluent paragraphs
+2020年，拥有1750亿个参数的 GPT-3 能写出流畅的段落，
+
+66
+00:04:35,076 --> 00:04:38,149
+and picked up new tasks from a few examples.
+还能从几个例子中学会新任务。
+
+67
+00:04:38,149 --> 00:04:40,918
+Outside the field, few people noticed.
+但在圈子之外，很少有人注意到。
+
+68
+00:04:41,268 --> 00:04:48,117
+On the thirtieth of November 2022, OpenAI released ChatGPT as a free research preview.
+2022年11月30日，OpenAI 把 ChatGPT 作为免费的研究预览版发布。
+
+69
+00:04:48,117 --> 00:04:52,505
+Within about two months it was estimated to have a hundred million users,
+大约两个月后，它的用户估计已达一亿，
+
+70
+00:04:52,505 --> 00:04:55,508
+then the fastest start of any consumer app.
+是当时增长最快的消费类应用。
+
+71
+00:04:55,858 --> 00:05:01,580
+By October 2025, OpenAI reported eight hundred million weekly users.
+到2025年10月，OpenAI 公布的周用户数达到八亿。
+
+72
+00:05:01,580 --> 00:05:03,247
+Rivals came quickly:
+竞争者接踵而至：
+
+73
+00:05:03,247 --> 00:05:07,466
+Google's Gemini, Anthropic's Claude, Meta's open Llama models,
+谷歌的 Gemini、Anthropic 的 Claude、Meta 开放的 Llama 模型，
+
+74
+00:05:07,466 --> 00:05:10,840
+and from China, DeepSeek and Alibaba's Qwen.
+还有来自中国的 DeepSeek 和阿里巴巴的通义千问。
+
+75
+00:05:16,190 --> 00:05:19,451
+Behind the chatbots is a race for computing power.
+聊天机器人背后，是一场算力竞赛。
+
+76
+00:05:19,451 --> 00:05:26,652
+Since 2010, the computation used to train the largest models has grown four to five times every year.
+自2010年以来，训练最大模型所用的计算量每年增长四到五倍，
+
+77
+00:05:26,652 --> 00:05:29,994
+That is roughly ten thousand times in six years.
+六年下来大约是一万倍。
+
+78
+00:05:30,344 --> 00:05:34,137
+At the same time, using AI became far cheaper.
+与此同时，使用 AI 变得便宜得多。
+
+79
+00:05:34,137 --> 00:05:39,657
+The price of answers at the level of GPT-3.5 fell more than two hundred and eighty times
+达到 GPT-3.5 水平的回答，价格下降了两百八十多倍，
+
+80
+00:05:39,657 --> 00:05:43,285
+between late 2022 and late 2024.
+时间仅在2022年底到2024年底之间。
+
+81
+00:05:43,634 --> 00:05:50,777
+In January 2025, the Chinese lab DeepSeek released R1, a reasoning model with open weights,
+2025年1月，中国实验室 DeepSeek 发布了开放权重的推理模型 R1，
+
+82
+00:05:50,777 --> 00:05:54,904
+said to match leading American systems at a fraction of the cost.
+据称以一小部分成本达到了美国领先系统的水平。
+
+83
+00:05:54,904 --> 00:06:00,530
+In a single day, Nvidia lost nearly six hundred billion dollars in market value.
+英伟达的市值一天之内蒸发了近六千亿美元。
+
+84
+00:06:00,880 --> 00:06:03,913
+Models also learned to think before they answer.
+模型还学会了先思考、再回答。
+
+85
+00:06:03,913 --> 00:06:10,059
+Reasoning models, trained with reinforcement learning, work through a problem step by step.
+经过强化学习训练的推理模型，会一步一步地解决问题。
+
+86
+00:06:10,059 --> 00:06:18,644
+In July 2025, systems from Google DeepMind and OpenAI reached gold-medal level at the International Mathematical Olympiad.
+2025年7月，谷歌 DeepMind 和 OpenAI 的系统在国际数学奥林匹克竞赛中达到了金牌水平。
+
+87
+00:06:23,994 --> 00:06:27,148
+The same methods learned pictures, sound and video.
+同样的方法也学会了图像、声音和视频。
+
+88
+00:06:27,148 --> 00:06:33,528
+A diffusion model starts from pure noise, and removes it step by step until an image appears.
+扩散模型从纯粹的噪声出发，一步步去掉噪声，直到图像浮现。
+
+89
+00:06:33,528 --> 00:06:37,985
+Every picture in this film settles out of noise in the same spirit.
+这部影片里的每一幅画面，也都以同样的方式从噪声中沉淀成形。
+
+90
+00:06:38,335 --> 00:06:43,704
+In 2024, video models made a minute of moving scenes from a sentence.
+2024年，视频模型能凭一句话生成一分钟的动态画面。
+
+91
+00:06:43,704 --> 00:06:49,710
+In 2025, Google's Veo 3 generated video with matching dialogue and sound.
+2025年，谷歌的 Veo 3 生成的视频已经带有同步的对白和声音。
+
+92
+00:06:55,060 --> 00:06:56,885
+The next step was action.
+下一步是行动。
+
+93
+00:06:56,885 --> 00:07:00,192
+An AI agent is a model that uses tools:
+AI 智能体就是会使用工具的模型：
+
+94
+00:07:00,192 --> 00:07:03,929
+it can search the web, run code, operate a computer,
+它能搜索网络、运行代码、操作电脑，
+
+95
+00:07:03,929 --> 00:07:05,994
+and keep working towards a goal.
+并朝着目标持续工作。
+
+96
+00:07:06,344 --> 00:07:08,230
+Software changed first.
+软件业最先改变。
+
+97
+00:07:08,230 --> 00:07:12,306
+Coding agents write, test and fix large parts of programs.
+编程智能体能编写、测试和修复程序的大部分内容。
+
+98
+00:07:12,306 --> 00:07:19,682
+In Stack Overflow's 2025 survey, eighty-four percent of developers used or planned to use AI tools.
+在 Stack Overflow 2025年的调查中，84%的开发者正在或打算使用 AI 工具。
+
+99
+00:07:20,032 --> 00:07:27,094
+The research group METR measures how long a task, in human working time, an agent can complete half the time.
+研究机构 METR 衡量的是：智能体有一半把握完成的任务，换成人来做需要多长时间。
+
+100
+00:07:27,094 --> 00:07:34,360
+From 2019 to 2025, that length doubled about every seven months, and lately faster.
+从2019年到2025年，这个时长大约每七个月翻一番，最近还更快。
+
+101
+00:07:34,360 --> 00:07:38,458
+Yet agents still make mistakes that a careful person would not.
+然而，智能体仍会犯一些细心的人不会犯的错误。
+
+102
+00:07:43,808 --> 00:07:44,997
+Money followed.
+资本随之涌入。
+
+103
+00:07:44,997 --> 00:07:52,432
+Stanford's AI Index counts three hundred and forty-five billion dollars of private investment in AI in 2025,
+据斯坦福《AI 指数》统计，2025年全球 AI 私人投资达3450亿美元，
+
+104
+00:07:52,432 --> 00:07:54,411
+more than double the year before.
+是前一年的两倍多，
+
+105
+00:07:54,411 --> 00:07:58,527
+Eighty-three percent of it went to companies in the United States.
+其中83%流向了美国公司。
+
+106
+00:07:58,877 --> 00:08:02,273
+The largest firms are building on an industrial scale.
+大公司正以工业规模大兴土木。
+
+107
+00:08:02,273 --> 00:08:09,890
+From July to September 2026, Microsoft alone spent thirty-nine billion dollars on data centres and equipment,
+2026年7月到9月，仅微软一家就在数据中心和设备上花了390亿美元，
+
+108
+00:08:09,890 --> 00:08:12,039
+twice as much as a year earlier.
+是一年前的两倍。
+
+109
+00:08:12,039 --> 00:08:18,527
+In October 2025, Nvidia became the first company valued at five trillion dollars.
+2025年10月，英伟达成为第一家市值达到五万亿美元的公司。
+
+110
+00:08:18,877 --> 00:08:24,791
+In 2024, data centres used about one and a half percent of the world's electricity.
+2024年，数据中心消耗了全球约1.5%的电力。
+
+111
+00:08:24,791 --> 00:08:30,156
+The International Energy Agency expects their demand to more than double by 2030,
+国际能源署预计，到2030年这一需求将增长一倍以上，
+
+112
+00:08:30,156 --> 00:08:32,314
+driven mostly by AI.
+主要由 AI 推动。
+
+113
+00:08:32,664 --> 00:08:38,925
+Some investors warn of a bubble, like the railway mania of the 1840s or the dot-com years.
+有投资者警告这是泡沫，就像19世纪40年代的铁路狂热或互联网泡沫时期。
+
+114
+00:08:38,925 --> 00:08:41,113
+Others say the demand is real.
+也有人说需求是真实的。
+
+115
+00:08:41,113 --> 00:08:42,701
+Both can be true:
+两者可能都对：
+
+116
+00:08:42,701 --> 00:08:47,262
+a technology can change the world and still be overvalued for a while.
+一项技术可以改变世界，同时在一段时间里被高估。
+
+117
+00:08:52,612 --> 00:08:59,098
+In 2025, eighty-eight percent of organisations surveyed said they used AI somewhere in their work,
+2025年，88%的受访机构表示在工作中的某个环节使用了 AI，
+
+118
+00:08:59,098 --> 00:09:02,111
+up from fifty-five percent two years earlier.
+两年前这一比例是55%。
+
+119
+00:09:02,461 --> 00:09:04,032
+But use is uneven.
+但普及并不均衡。
+
+120
+00:09:04,032 --> 00:09:08,550
+Rich countries and younger, more educated workers adopted first,
+富裕国家，以及更年轻、受教育程度更高的劳动者率先采用，
+
+121
+00:09:08,550 --> 00:09:11,930
+and many companies are still looking for a clear return.
+许多公司仍在寻找明确的回报。
+
+122
+00:09:12,280 --> 00:09:14,550
+And the systems remain strange.
+而且这些系统依然古怪。
+
+123
+00:09:14,550 --> 00:09:18,925
+They can solve olympiad problems and still miscount the letters in a word.
+它们能解奥数题，却可能数错一个单词里有几个字母。
+
+124
+00:09:18,925 --> 00:09:21,418
+They can sound certain while being wrong.
+它们可能一本正经地说错话。
+
+125
+00:09:26,968 --> 00:09:29,497
+What happens next is not yet written.
+接下来会发生什么，尚无定论。
+
+126
+00:09:29,497 --> 00:09:33,833
+From here on, we separate what has been measured from what is forecast,
+从这里开始，我们会把已经测量到的和预测的分开，
+
+127
+00:09:33,833 --> 00:09:36,630
+and mark speculation as speculation.
+并把推测明确标注为推测。
+
+128
+00:09:37,380 --> 00:09:38,718
+Start with work.
+先说工作。
+
+129
+00:09:38,718 --> 00:09:46,726
+In 2024, the International Monetary Fund estimated that almost forty percent of jobs worldwide are exposed to AI,
+2024年，国际货币基金组织估计，全球近40%的工作岗位会受到 AI 影响，
+
+130
+00:09:46,726 --> 00:09:49,942
+and about sixty percent in advanced economies.
+在发达经济体中约为60%。
+
+131
+00:09:49,942 --> 00:09:52,220
+Exposed does not mean replaced:
+受影响不等于被取代：
+
+132
+00:09:52,220 --> 00:09:55,750
+some jobs will be helped, others partly automated.
+有些工作会得到助力，有些则会被部分自动化。
+
+133
+00:09:56,100 --> 00:09:58,219
+The early evidence is mixed.
+早期证据好坏参半。
+
+134
+00:09:58,219 --> 00:10:06,813
+In one study, an AI assistant raised the productivity of customer-support agents by fourteen percent, and most for newer workers.
+一项研究发现，AI 助手让客服人员的效率提高了14%，新手提高得最多。
+
+135
+00:10:06,813 --> 00:10:15,146
+But by mid-2026, employment of 22 to 25 year olds in the most exposed jobs, such as software development,
+但到2026年年中，在软件开发等受影响最大的职业中，22到25岁年轻人的就业
+
+136
+00:10:15,146 --> 00:10:19,049
+was nineteen percent behind that of their peers in other jobs.
+比其他职业的同龄人落后了19%。
+
+137
+00:10:19,399 --> 00:10:22,447
+Economists disagree about what comes next.
+经济学家对接下来的走向看法不一。
+
+138
+00:10:22,447 --> 00:10:28,320
+Some expect a slow change, like electricity, which took decades to reshape factories.
+有人预计变化会很缓慢，就像电力花了几十年才改造了工厂。
+
+139
+00:10:28,320 --> 00:10:32,721
+Others think AI able to do most office work could arrive within years,
+也有人认为，能胜任大部分办公室工作的 AI 可能几年内就会出现，
+
+140
+00:10:32,721 --> 00:10:35,244
+and that societies should prepare now.
+社会应当现在就做好准备。
+
+141
+00:10:40,594 --> 00:10:44,076
+In science, AI has already changed one field.
+在科学领域，AI 已经改变了一门学科。
+
+142
+00:10:44,076 --> 00:10:47,826
+AlphaFold predicts the shape of a protein from its sequence,
+AlphaFold 能根据蛋白质的序列预测它的形状，
+
+143
+00:10:47,826 --> 00:10:52,757
+and its public database holds more than two hundred million predicted structures.
+它的公共数据库收录了两亿多个预测结构。
+
+144
+00:10:53,107 --> 00:11:00,625
+In 2024, Demis Hassabis and John Jumper shared the Nobel Prize in Chemistry for it, with David Baker.
+2024年，德米斯·哈萨比斯和约翰·江珀因此与戴维·贝克分享了诺贝尔化学奖。
+
+145
+00:11:00,625 --> 00:11:05,482
+The same year, John Hopfield and Geoffrey Hinton won the Nobel Prize in Physics,
+同一年，约翰·霍普菲尔德和杰弗里·辛顿获得诺贝尔物理学奖，
+
+146
+00:11:05,482 --> 00:11:08,166
+for the foundations of neural networks.
+以表彰他们为神经网络奠定的基础。
+
+147
+00:11:08,516 --> 00:11:15,042
+In medicine, the US Food and Drug Administration has authorised more than a thousand AI-enabled devices,
+在医学领域，美国食品药品监督管理局已批准了一千多种 AI 医疗器械，
+
+148
+00:11:15,042 --> 00:11:17,840
+most of them for reading medical images.
+其中大多数用于解读医学影像。
+
+149
+00:11:18,190 --> 00:11:25,462
+Optimists imagine AI that designs drugs, runs experiments and compresses decades of research into years.
+乐观者设想，AI 将设计药物、开展实验，把几十年的研究压缩到几年。
+
+150
+00:11:25,462 --> 00:11:28,170
+That is a hope, not yet a result.
+这是一种希望，还不是成果。
+
+151
+00:11:28,170 --> 00:11:31,844
+Discoveries still need laboratories, trials and time.
+发现仍然离不开实验室、临床试验和时间。
+
+152
+00:11:37,194 --> 00:11:40,909
+A patient tutor is now within reach of anyone with a phone.
+如今，任何有手机的人都能找到一位耐心的家教。
+
+153
+00:11:40,909 --> 00:11:46,235
+In a World Bank pilot in Nigeria, six weeks of after-school tutoring with an AI model
+在世界银行于尼日利亚开展的一项试点中，六周的课后 AI 辅导
+
+154
+00:11:46,235 --> 00:11:51,196
+produced gains the researchers compared to up to two years of typical schooling.
+带来的进步，被研究者比作最多两年的常规学习。
+
+155
+00:11:51,546 --> 00:11:55,044
+But a tutor that gives answers can also replace thinking.
+可是，直接给出答案的家教也可能取代思考。
+
+156
+00:11:55,044 --> 00:12:02,935
+The 2026 International AI Safety Report notes early evidence that relying on AI can weaken critical thinking.
+2026年《国际 AI 安全报告》指出，已有初步证据表明，依赖 AI 可能削弱批判性思维。
+
+157
+00:12:03,285 --> 00:12:07,467
+For artists, AI is both a new instrument and a new competitor.
+对艺术家来说，AI 既是新乐器，也是新对手。
+
+158
+00:12:07,467 --> 00:12:11,178
+This film was written, drawn and scored in code by an AI,
+这部影片的文字、画面和配乐都由 AI 用代码完成，
+
+159
+00:12:11,178 --> 00:12:13,014
+directed by a person.
+导演则是一个人。
+
+160
+00:12:13,364 --> 00:12:19,992
+Writers, artists and news organisations have gone to court over the use of their work for training without permission.
+作家、艺术家和新闻机构因作品未经许可被用于训练而诉诸法庭。
+
+161
+00:12:19,992 --> 00:12:25,547
+Judges in several countries are still deciding what the law allows a machine to learn from.
+多个国家的法官仍在裁定：法律允许机器从什么中学习。
+
+162
+00:12:30,897 --> 00:12:32,783
+Some harms are already here.
+有些危害已经出现。
+
+163
+00:12:32,783 --> 00:12:36,963
+Cloned voices and fake images are used for fraud and harassment.
+克隆的声音和伪造的图像被用于诈骗和骚扰。
+
+164
+00:12:36,963 --> 00:12:41,984
+Models can repeat the biases in their data, and spread confident mistakes.
+模型可能复制数据中的偏见，并传播自信满满的错误。
+
+165
+00:12:42,334 --> 00:12:50,500
+The International AI Safety Report, written with more than a hundred experts, also finds AI being used in real cyberattacks,
+由一百多位专家参与撰写的《国际 AI 安全报告》还发现，AI 已被用于真实的网络攻击，
+
+166
+00:12:50,500 --> 00:12:54,419
+and concern that it could help someone develop biological weapons,
+并担忧它可能帮助有人研制生物武器，
+
+167
+00:12:54,419 --> 00:12:58,609
+while stressing deep uncertainty about how much these risks have grown.
+同时强调，这些风险究竟增加了多少，仍有很大的不确定性。
+
+168
+00:12:58,959 --> 00:13:00,883
+There are quieter risks too:
+还有一些不那么显眼的风险：
+
+169
+00:13:00,883 --> 00:13:04,295
+power and wealth gathered in a few companies and countries,
+权力和财富集中到少数公司和国家手中，
+
+170
+00:13:04,295 --> 00:13:07,555
+and the energy and water that data centres consume.
+以及数据中心消耗的能源和水。
+
+171
+00:13:07,905 --> 00:13:10,323
+Further out lies a deeper question.
+更远处，还有一个更深的问题：
+
+172
+00:13:10,323 --> 00:13:17,406
+If AI systems come to surpass people at most tasks, will we still be able to understand and control them?
+如果 AI 系统在大多数任务上超过了人，我们还能理解并控制它们吗？
+
+173
+00:13:17,406 --> 00:13:21,937
+Some leading researchers count this among the most serious risks we face.
+一些顶尖研究者认为这是人类面临的最严重风险之一。
+
+174
+00:13:21,937 --> 00:13:24,944
+Others think it is distant, or overstated.
+也有人认为它还很遥远，或者被夸大了。
+
+175
+00:13:30,294 --> 00:13:35,179
+Safety research tries to make systems honest, robust and controllable:
+安全研究致力于让系统诚实、可靠、可控：
+
+176
+00:13:35,179 --> 00:13:37,679
+testing them for dangerous abilities,
+测试它们是否具备危险能力，
+
+177
+00:13:37,679 --> 00:13:40,401
+looking inside the network to see how it works,
+深入网络内部看它如何运作，
+
+178
+00:13:40,401 --> 00:13:43,502
+and training models to follow clear principles.
+并训练模型遵循清晰的原则。
+
+179
+00:13:43,852 --> 00:13:45,932
+Governments have begun to act.
+各国政府已开始行动。
+
+180
+00:13:45,932 --> 00:13:54,474
+The European Union's AI Act came into force in 2024, banning some uses and setting duties for general-purpose models.
+欧盟《人工智能法》于2024年生效，禁止了某些用途，并为通用模型规定了义务。
+
+181
+00:13:54,474 --> 00:14:00,920
+In 2026, its rules for high-risk uses were postponed to the end of 2027.
+2026年，其中针对高风险用途的规则被推迟到2027年底。
+
+182
+00:14:01,270 --> 00:14:07,311
+Since September 2025, China has required AI-generated content to be labelled.
+自2025年9月起，中国要求对 AI 生成的内容进行标识。
+
+183
+00:14:07,311 --> 00:14:15,409
+In the United States, federal policy has favoured speed and voluntary standards, while some states write their own laws.
+在美国，联邦政策偏重速度和自愿标准，一些州则自行立法。
+
+184
+00:14:15,409 --> 00:14:21,659
+Summits from Bletchley Park in 2023 to New Delhi in 2026 keep governments talking,
+从2023年的布莱奇利园到2026年的新德里，一次次峰会让各国保持对话，
+
+185
+00:14:21,659 --> 00:14:23,922
+but there is no global agreement.
+但全球性的协议仍未达成。
+
+186
+00:14:29,472 --> 00:14:31,014
+So where does this go?
+那么，这一切会走向哪里？
+
+187
+00:14:31,014 --> 00:14:32,771
+Picture three paths.
+设想三条路。
+
+188
+00:14:32,771 --> 00:14:39,204
+In one, progress slows, and AI becomes an ordinary, useful technology, like the spreadsheet.
+第一条：进步放缓，AI 成为一项普通而有用的技术，就像电子表格。
+
+189
+00:14:39,204 --> 00:14:45,349
+In another, it keeps accelerating, and transforms science and the economy within a decade.
+第二条：它持续加速，在十年内改变科学和经济。
+
+190
+00:14:45,349 --> 00:14:49,650
+In a third, accidents, misuse or a backlash force a pause.
+第三条：事故、滥用或强烈反弹迫使它暂停。
+
+191
+00:14:50,200 --> 00:14:55,100
+Experts disagree about which is most likely, and honest forecasts are wide.
+哪条路最有可能，专家们意见不一，诚实的预测区间都很宽。
+
+192
+00:14:55,100 --> 00:14:58,420
+What is clear is that the outcome depends on choices:
+清楚的是，结局取决于选择：
+
+193
+00:14:58,420 --> 00:15:00,347
+what we build, how we test it,
+我们造什么，怎样检验它，
+
+194
+00:15:00,347 --> 00:15:02,735
+who benefits, and who gets a say.
+谁从中受益，谁有发言权。
+
+195
+00:15:06,085 --> 00:15:10,001
+At the end of his 1950 paper, Alan Turing wrote:
+在1950年那篇论文的结尾，艾伦·图灵写道：
+
+196
+00:15:10,001 --> 00:15:12,409
+We can only see a short distance ahead,
+“我们只能看到前方不远的地方，
+
+197
+00:15:12,409 --> 00:15:15,422
+but we can see plenty there that needs to be done.
+但已能看到那里有许多事情需要去做。”
+
+198
+00:15:17,372 --> 00:15:20,619
+This video was created by Uio and Claude Code.
+本视频由 Uio 和 Claude Code 制作。
+
+199
+00:15:20,619 --> 00:15:22,202
+Thanks for watching!
+感谢观看！
+
