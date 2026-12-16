@@ -8,14 +8,14 @@ The local exports are `out/The Other Sky.mp4` (1080p) and `out/The Other Sky - 4
 
 ## Render
 
-The production machine ran Windows with Python 3.10, a GPU supporting OpenGL 4.3, FFmpeg with libx264 and AAC on PATH, and the Windows fonts Constantia and Segoe UI Light. Run the following from this folder.
+The production machine ran Windows with Python 3.10, a GPU supporting OpenGL 4.3, FFmpeg with libx264 and AAC on PATH, and the Windows fonts Constantia and Segoe UI Light. Supported platforms: Windows (tested), and macOS or Linux with the two fonts supplied through `FONT_DIR`. The code reads the fonts from `C:/Windows/Fonts`. Elsewhere, set `FONT_DIR` to a folder holding `constan.ttf` and `segoeuisl.ttf`. Run the following from this folder.
 
 ```powershell
 python -m pip install -r requirements.txt
-python make.py
+.\build.ps1
 ```
 
-For the native 3840 × 2160 edition, run `python make.py --uhd`. The default edition renders at 2560 × 1440 and downsamples to 1920 × 1080. Each command also creates the two covers and renders the stereo effects. The intermediate picture and sound files live under `build/`.
+On macOS, Linux or Git Bash, run `./build.sh` instead. Both call `python make.py`. For the native 3840 × 2160 edition, run `.\build.ps1 -Uhd` or `./build.sh --uhd`. `-MuxOnly` (`--mux-only`) repackages the existing picture and sound. The default edition renders at 2560 × 1440 and downsamples to 1920 × 1080. Each command also creates the two covers and renders the stereo effects. The intermediate picture and sound files live under `build/`. Run `.\clean.ps1` or `./clean.sh` to remove `build/`, both editions and the covers. Other files in `out/` are left alone.
 
 To explore individual shots, try `python render.py --width 1280 --stills 5 40 47 61 78 95 131`. Frame times are in seconds. The stills appear in `build/`.
 

@@ -128,6 +128,10 @@ An animated Ragnarök without narration, in luminous shadow play. The gods' gold
 
 A bird skims a tidal marsh, rides an updraft through a conifer valley and follows a flock through the arches of a canal city and past floating garden domes above the clouds. Beyond the atmosphere, its last wingbeat carries it over the rings of a distant world.
 
+### The Other Sky
+
+A small survey probe follows a manta ray into a part of the ocean where the stars lie below it. This wordless short builds its probe, reef, sea creatures and light shafts from procedural models and shaders, with a stereo soundscape synthesized from noise, bubbles and impacts. It renders in Full HD or native 4K. See [`the-other-sky`](the-other-sky/).
+
 ### Why Is the Sky Blue? · 为什么天空是蓝色的？
 
 Follow sunlight through a molecule of air, calculate how strongly blue and red light scatter, and see how our eyes turn a spectrum into sky blue. The [planetary tour](sky-colors-video/) visits Mercury through Neptune and distinguishes views from orbit, lander observations and hypothetical views inside the giant planets.
@@ -245,9 +249,11 @@ Uio supplies the creative brief. The selected production agent chooses the tools
 
 For compatible productions, [the shared script generator](tools/gen-scripts.mjs) can create build and cleanup scripts from a film's entry. Run `node tools/gen-scripts.mjs . <name>-video` for that entry. Other productions can supply their own scripts.
 
+Before committing, run `npm run check`. [The repository check](tools/check-repo.mjs) confirms that the two film tables agree and that every film has its README, credits, build and cleanup scripts, a summary here and valid covers. It also confirms that no media, local paths or e-mail addresses are tracked.
+
 ## Credits
 
-The mathematics, algebra, stardust, puzzle, quintic and IELTS films are generated entirely by code. The art, civilization, Norse, Adeline, Ren An, Li Sao, France, Cuckoo and Standard Model films also use artworks, photographs and data from public sources such as Wikimedia Commons, credited on screen and in [`art-video/CREDITS.md`](art-video/CREDITS.md), [`civilization-video/CREDITS.md`](civilization-video/CREDITS.md), [`norse-video/CREDITS.md`](norse-video/CREDITS.md), [`adeline-video/CREDITS.md`](adeline-video/CREDITS.md), [`ren-an-video/CREDITS.md`](ren-an-video/CREDITS.md) [`li-sao-video/CREDITS.md`](li-sao-video/CREDITS.md), [`france-video/CREDITS.md`](france-video/CREDITS.md), [`tenkabito-video/CREDITS.md`](tenkabito-video/CREDITS.md) and [`standard-model-video/CREDITS.md`](standard-model-video/CREDITS.md). The Attention film shows figures and tables from the paper it explains (Vaswani et al., 2017), credited on screen and reproduced with Google's permission for scholarly use; the paper itself is not in this repository. The music of the Adeline film, *Ballade pour Adeline* by Paul de Senneville (1976), is under copyright and is not in this repository; the builder supplies a recording of it.
+Every film folder has a `CREDITS.md` listing its sources, narration voice, fonts and tools. The mathematics, algebra, stardust, puzzle, quintic and IELTS films are generated entirely by code. The art, civilization, Norse, Adeline, Ren An, Li Sao, France, Cuckoo and Standard Model films also use artworks, photographs and data from public sources such as Wikimedia Commons, credited on screen and in [`art-video/CREDITS.md`](art-video/CREDITS.md), [`civilization-video/CREDITS.md`](civilization-video/CREDITS.md), [`norse-video/CREDITS.md`](norse-video/CREDITS.md), [`adeline-video/CREDITS.md`](adeline-video/CREDITS.md), [`ren-an-video/CREDITS.md`](ren-an-video/CREDITS.md) [`li-sao-video/CREDITS.md`](li-sao-video/CREDITS.md), [`france-video/CREDITS.md`](france-video/CREDITS.md), [`tenkabito-video/CREDITS.md`](tenkabito-video/CREDITS.md) and [`standard-model-video/CREDITS.md`](standard-model-video/CREDITS.md). The Attention film shows figures and tables from the paper it explains (Vaswani et al., 2017), credited on screen and reproduced with Google's permission for scholarly use; the paper itself is not in this repository. The music of the Adeline film, *Ballade pour Adeline* by Paul de Senneville (1976), is under copyright and is not in this repository; the builder supplies a recording of it.
 
 ## License
 

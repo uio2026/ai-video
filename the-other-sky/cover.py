@@ -1,10 +1,10 @@
 """A separate camera setup for the theatrical key art."""
-from render import Renderer,Image,ImageDraw,ImageFont
+from render import Renderer,Image,ImageDraw,ImageFont,FONT_DIR
 from geometry import *
 def lettering(w,h,vertical):
     image=Image.new('L',(w,h));d=ImageDraw.Draw(image)
     def write(s,y,size,gap):
-        font=ImageFont.truetype('C:/Windows/Fonts/constan.ttf',int(size*w))
+        font=ImageFont.truetype(FONT_DIR+'/constan.ttf',int(size*w))
         advance=[d.textlength(c,font=font) for c in s]
         x=(w-sum(advance)-gap*w*(len(s)-1))/2
         for c,m in zip(s,advance):

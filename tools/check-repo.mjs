@@ -1,0 +1,146 @@
+// Checks the repository against the rules in AGENTS.md that a script can verify.
+// Usage (from anywhere):  node tools/check-repo.mjs [--covers]      or  npm run check
+//   --covers  also fail when a finished film's cover.jpg or cover-vertical.jpg is missing locally
+//             (covers are kept out of Git, so a fresh clone has none; without the flag that is a warning).
+// Exit code 0 means no errors. Warnings never fail the check.
+import fs from 'node:fs';
+import path from 'node:path';
+import { execFileSync } from 'node:child_process';
+import { fileURLToPath } from 'node:url';
+
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const requireCovers = process.argv.includes('--covers');
+const errors = [], warnings = [];
+const err = m => errors.push(m), warn = m => warnings.push(m);
+const read = f => fs.readFileSync(path.join(root, f), 'utf8');
+const exists = f => fs.existsSync(path.join(root, f));
+
+// ---------- the two film tables ----------
+const STATUSES = ['Not started', 'In progress', 'Finished'];
+function table(file, heading) {
+  const lines = read(file).split('\n');
+  const start = lines.findIndex(l => l.trim() === heading);
+  if (start < 0) { err(`${file}: no "${heading}" section`); return []; }
+  const rows = [];
+  let header = null;
+  for (const line of lines.slice(start + 1)) {
+    if (/^#{1,3} /.test(line) && rows.length) break;
+    if (!line.startsWith('|')) { if (header && rows.length) break; continue; }
+    const cells = line.split('|').slice(1, -1).map(c => c.trim());
+    if (!header) { header = cells.map(c => c.toLowerCase()); continue; }
+    if (/^-+$/.test(cells[0].replace(/:/g, ''))) continue;
+    const get = name => cells[header.indexOf(name)];
+    const folder = (get('folder') || '').match(/`([^`]+)`/)?.[1];
+    const title = (get('film') || get('video') || '').match(/\*\*(.+?)\*\*/)?.[1] || (get('video') || '').split(' · ')[0];
+    rows.push({ no: Number(get('no.')), folder, title, status: get('status'), file });
+  }
+  return rows;
+}
+const agents = table('AGENTS.md', '## Videos in this repository');
+const readme = table('README.md', '## The films');
+
+for (const rows of [agents, readme]) {
+  rows.forEach((r, i) => {
+    if (r.no !== i + 1) err(`${r.file}: row ${i + 1} is numbered ${r.no}; numbers must run 1, 2, 3 ... without gaps`);
+    if (!r.folder) err(`${r.file}: row ${r.no} has no \`folder\` in its Folder column`);
+    if (!STATUSES.includes(r.status)) err(`${r.file}: row ${r.no} has status "${r.status}" (use ${STATUSES.join(', ')})`);
+  });
+}
+if (agents.length !== readme.length) err(`AGENTS.md lists ${agents.length} films, README.md lists ${readme.length}`);
+for (let i = 0; i < Math.min(agents.length, readme.length); i++) {
+  const a = agents[i], b = readme[i];
+  if (a.folder !== b.folder) err(`film ${a.no}: folder is \`${a.folder}\` in AGENTS.md but \`${b.folder}\` in README.md`);
+  if (a.status !== b.status) err(`film ${a.no} (${a.folder}): status is "${a.status}" in AGENTS.md but "${b.status}" in README.md`);
+}
+
+// ---------- film folders ----------
+const listed = new Map(agents.map(r => [r.folder, r]));
+const IGNORE = new Set(['node_modules', 'docs', 'tools', 'music', 'papers', 'test']);
+const dirs = fs.readdirSync(root, { withFileTypes: true })
+  .filter(d => d.isDirectory() && !d.name.startsWith('.') && !IGNORE.has(d.name)).map(d => d.name);
+for (const d of dirs) if (!listed.has(d)) err(`${d}/ is not in the film tables (or add it to IGNORE in tools/check-repo.mjs)`);
+
+const readmeText = read('README.md');
+const REQUIRED = ['README.md', 'CREDITS.md', 'build.ps1', 'build.sh', 'clean.ps1', 'clean.sh'];
+for (const r of agents) {
+  if (!r.folder) continue;
+  if (!exists(r.folder)) { err(`film ${r.no}: folder ${r.folder}/ does not exist`); continue; }
+  if (r.status === 'Not started') continue;
+  if (!/-video$/.test(r.folder) && r.no >= 16) warn(`${r.folder}/: new film folders are named <topic>-video`);
+  for (const f of REQUIRED) if (!exists(`${r.folder}/${f}`)) err(`${r.folder}/${f} is missing`);
+  // The root README has the table row and a short summary under a heading with the film's title.
+  const title = readme[r.no - 1]?.title;
+  if (title && !readmeText.split('\n').some(l => l.startsWith('### ') && l.slice(4).split(' · ')[0].trim() === title))
+    err(`README.md: no "### ${title}" summary for ${r.folder}`);
+  if (r.status === 'Finished') checkCovers(r.folder);
+}
+
+// ---------- npm workspaces ----------
+const pkg = JSON.parse(read('package.json'));
+const ws = new Set(pkg.workspaces || []);
+for (const w of ws) if (!exists(`${w}/package.json`)) err(`package.json: workspace ${w} has no package.json`);
+for (const d of dirs) if (exists(`${d}/package.json`) && !ws.has(d)) err(`package.json: ${d} has a package.json but is not in "workspaces"`);
+
+// ---------- covers: 1920x1080 and 1080x1920, baseline/progressive JPEG with 4:4:4 chroma ----------
+function jpegInfo(file) {
+  const b = fs.readFileSync(file);
+  if (b[0] !== 0xff || b[1] !== 0xd8) return null;
+  for (let i = 2; i + 9 < b.length;) {
+    if (b[i] !== 0xff) { i++; continue; }
+    const m = b[i + 1];
+    if (m === 0xd8 || m === 0x01 || (m >= 0xd0 && m <= 0xd7) || m === 0xff) { i += m === 0xff ? 1 : 2; continue; }
+    const len = b.readUInt16BE(i + 2);
+    if ((m >= 0xc0 && m <= 0xcf) && m !== 0xc4 && m !== 0xc8 && m !== 0xcc) {
+      const h = b.readUInt16BE(i + 5), w = b.readUInt16BE(i + 7), n = b[i + 9];
+      const factors = [];
+      for (let c = 0; c < n; c++) factors.push(b[i + 11 + c * 3]);
+      return { w, h, subsampled: new Set(factors).size > 1 };
+    }
+    i += 2 + len;
+  }
+  return null;
+}
+function checkCovers(folder) {
+  for (const [name, w, h] of [['cover.jpg', 1920, 1080], ['cover-vertical.jpg', 1080, 1920]]) {
+    const f = path.join(root, folder, name);
+    if (!fs.existsSync(f)) { (requireCovers ? err : warn)(`${folder}/${name} is missing (covers are built locally)`); continue; }
+    const info = jpegInfo(f);
+    if (!info) { err(`${folder}/${name} is not a readable JPEG`); continue; }
+    if (info.w !== w || info.h !== h) err(`${folder}/${name} is ${info.w}x${info.h}, expected ${w}x${h}`);
+    if (info.subsampled) err(`${folder}/${name} uses chroma subsampling; save it as 4:4:4`);
+  }
+}
+
+// ---------- tracked files: no binaries, no personal paths or e-mail addresses ----------
+const tracked = execFileSync('git', ['ls-files', '-z'], { cwd: root, encoding: 'utf8' }).split('\0').filter(Boolean);
+const MEDIA = /\.(mp4|mov|mkv|webm|m4a|mp3|wav|flac|ogg|png|jpe?g|gif|webp|tiff?|zip|7z)$/i;
+const PERSONAL = [
+  [/\b[A-Za-z]:[\\/]+Users[\\/]+(?!Public\b)[^\\/\s'"`]+/, 'a local user path'],
+  [/(?<![\w.])\/(?:Users|home)\/(?!runner\b|user\b|you\b|<)[a-z][\w.-]+\//, 'a local user path'],
+  [/[\w.+-]+@[\w-]+\.(?:com|net|org|cn|io|me|edu)\b/i, 'an e-mail address'],
+];
+const ALLOWED_MAIL = /noreply@|no-reply@|@example\.|@users\.noreply\./i;
+for (const f of tracked) {
+  if (MEDIA.test(f)) { err(`${f}: media files stay out of Git`); continue; }
+  const full = path.join(root, f);
+  if (!fs.existsSync(full) || fs.statSync(full).size > 2_000_000) continue;
+  const text = fs.readFileSync(full, 'utf8');
+  if (text.includes('\0')) continue;
+  for (const [re, what] of PERSONAL) {
+    const g = new RegExp(re.source, re.flags.includes('g') ? re.flags : re.flags + 'g');
+    for (const m of text.matchAll(g)) {
+      if (what === 'an e-mail address' && ALLOWED_MAIL.test(m[0])) continue;
+      const line = text.slice(0, m.index).split('\n').length;
+      err(`${f}:${line}: contains ${what}`);
+      break;
+    }
+  }
+  // Windows PowerShell 5.1 misreads non-ASCII text in a .ps1 saved without a BOM.
+  if (f.endsWith('.ps1') && /[^\x00-\x7f]/.test(text) && !text.startsWith('﻿')) err(`${f}: non-ASCII text in a .ps1 without a BOM`);
+}
+
+// ---------- report ----------
+for (const w of warnings) console.log(`warning: ${w}`);
+for (const e of errors) console.log(`error:   ${e}`);
+console.log(`${agents.length} films checked: ${errors.length} error(s), ${warnings.length} warning(s)`);
+process.exit(errors.length ? 1 : 0);

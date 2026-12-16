@@ -5,6 +5,8 @@ import moderngl as gl
 from PIL import Image,ImageFont,ImageDraw
 from geometry import *
 from film import shot, DURATION
+# FONT_DIR points elsewhere on macOS or Linux; the Windows font folder is the default.
+FONT_DIR=os.environ.get('FONT_DIR','C:/Windows/Fonts').rstrip('/\\')
 os.chdir(Path(__file__).resolve().parent)
 for d in ['build','out']:Path(d).mkdir(exist_ok=True)
 def read(s):return Path(s).read_text(encoding='utf-8-sig')
@@ -43,7 +45,7 @@ def titlecard(w,h,mode):
         for ch,width in zip(s,widths):
             draw.text((x,h*y),ch,fill=255,font=font,anchor='lm')
             x+=width+gap
-    serif='C:/Windows/Fonts/constan.ttf';sans='C:/Windows/Fonts/segoeuisl.ttf'
+    serif=FONT_DIR+'/constan.ttf';sans=FONT_DIR+'/segoeuisl.ttf'
     if mode==1:
         line('THE OTHER SKY',.739,103,26,serif)
     else:

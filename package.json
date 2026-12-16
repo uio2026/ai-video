@@ -4,6 +4,9 @@
   "private": true,
   "description": "AI-assisted films directed by Uio, with shared dependencies for JavaScript-based productions.",
   "license": "MIT",
+  "scripts": {
+    "check": "node tools/check-repo.mjs"
+  },
   "workspaces": [
     "algebra-video",
     "art-video",
@@ -16,6 +19,10 @@
     "attention-video",
     "adeline-video",
     "ren-an-video",
-    "li-sao-video"
+    "li-sao-video",
+    "ai-video-tools-video",
+    "ai-history-video",
+    "ielts-video",
+    "toefl-video"
   ]
 }

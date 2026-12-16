@@ -25,6 +25,7 @@ Fetch any resource that improves the film: footage, photographs, artwork, music,
 - Verify the final export for visual defects, motion, sound, synchronization and technical correctness as applicable. Use direct video or audio review where appropriate. Inspect individual frames or use technical probes when precise checks help.
 - Provide reproducible build and cleanup scripts for Windows (`.ps1`) and macOS/Linux (`.sh`) where supported. Protect original assets during cleanup. In the film README introduce the film, list prerequisites and supported platforms, and explain how to reproduce the export, including manual steps and a one-command build where practical.
 - Add a short summary to the root README and use the same next sequence number in both film tables. Keep statuses aligned. Use `Not started` for planned work, `In progress` during production and `Finished` after building and checking the rendered film.
+- Run `npm run check` (or `node tools/check-repo.mjs`) before committing. It checks that the two film tables agree, that each film has its README, credits, build and cleanup scripts and summary, the npm workspaces, the local covers' size and 4:4:4 chroma, and that no media, local paths or e-mail addresses are tracked. Add `--covers` to fail on missing covers.
 
 ## Language, narration and credits
 

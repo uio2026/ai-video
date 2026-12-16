@@ -26,7 +26,9 @@ facts={
 50:'SATURN   /   Cassini observations',51:'SATURN   /   Seasonal haze',
 52:'URANUS   /   Methane and haze',54:'NEPTUNE   /   Methane and haze',57:'ICE GIANTS   /   Hypothetical view',
 61:'Earth   /   A clear afternoon'}
-fonts=['C:/Windows/Fonts/segoeui.ttf','C:/Windows/Fonts/seguisb.ttf','C:/Windows/Fonts/msyhbd.ttc','C:/Windows/Fonts/constan.ttf']
+# FONT_DIR points elsewhere on macOS or Linux; the Windows font folder is the default.
+font_dir=os.environ.get('FONT_DIR','C:/Windows/Fonts')
+fonts=[os.path.join(font_dir,f) for f in ('segoeui.ttf','seguisb.ttf','msyhbd.ttc','constan.ttf')]
 @lru_cache(None)
 def font(i,size):
     return ImageFont.truetype(fonts[i],size)
