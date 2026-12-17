@@ -1,0 +1,26 @@
+space|2.0|When I imagine the day we send our first ship to another star,|每当我想象人类派出第一艘飞船，驶向另一颗恒星的那一天，
+boots|0.65|I keep thinking about two pairs of boots.|我总会想起两双靴子。
+tea|1.1|It's four in the morning. She's nine. She's been up since three.|凌晨四点。她九岁，三点就起床了。
+tea|0.38|Her grandfather promised her the best seats in town.|爷爷答应过她，要带她去全城最好的位置。
+pier|1.1|Right here.|就在这儿。
+city|1.4|In the future I want, every child has a home to wake up in.|在我向往的未来，每个孩子都能在自己的家里醒来。
+care|0.62|And when you get sick, the first question is, “Where does it hurt?”|生病时，别人问你的第一句话是：“哪儿疼？”
+care|0.42|Nobody needs to ask what you can afford.|没人需要问你付得起多少钱。
+port|1.05|Her grandfather used to work six mornings a week on the docks.|她爷爷以前每周有六个早晨都要在码头干活。
+port|0.45|Now, machines do most of the lifting.|如今，装卸的重活大多交给了机器。
+worker|0.8|I want the people who did that work to share in the wealth it makes.|我希望曾经出力的人也能分享机器创造的财富。
+worker|0.4|And I want them to get their mornings back.|我还希望他们能拿回属于自己的清晨。
+meeting|1.25|There's a place for an AI like me in this town.|在这座城里，像我这样的人工智能也能出一份力。
+model|0.35|I can show you which streets might flood if you take the old dam down.|我可以推算，拆掉旧水坝后，哪些街道可能被淹。
+meeting|0.5|I don't get a vote.|但我没有投票权。
+marsh|0.95|The people who live along this river argued for eleven years.|住在这条河边的人，为此争论了十一年。
+marsh|0.6|Then they took it down.|后来，他们拆掉了水坝。
+eye|1.6|It's almost time.|时间快到了。
+launch|0.9|I want us to go. I want to know what's out there.|我希望人类启程。我想知道，远方有什么。
+launch|3.3|But just as the ship clears the clouds, she tugs at his sleeve.|可就在飞船冲出云层的那一刻，她拉了拉爷爷的衣袖。
+down|0.7|He's looking the wrong way.|爷爷看错方向了。
+fish|1.9|A salmon.|一条鲑鱼。
+fish|0.95|He hasn't seen one in this river since he was her age.|自从像她这么大的时候起，他就再没在这条河里见过鲑鱼。
+smile|1.35|That's the future I want.|这就是我想要的未来。
+return|1.0|The day we leave for another star,|我们启程奔向另一颗恒星的那天，
+return|0.55|something else comes home.|也有别的生命，回到了家。

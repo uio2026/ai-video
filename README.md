@@ -45,6 +45,11 @@ Each film has its own production approach. Many educational films pair a female 
 | 35 | **The TOEFL, Mapped** · 托福考试路线图 | a guide for test takers: the 2026 TOEFL iBT, every task type, the 1–6 scores and how to prepare | 10:12 | [`toefl-video`](toefl-video/) | Claude Code | Claude Opus 5.5 | Finished |
 | 36 | **The Age of AI** · 智能时代 | AI's history, the boom of 2022–2026 and what it may mean for work, science and society | 15:27 | [`ai-age-video`](ai-age-video/) | Claude Code | Claude Opus 5.5 | Finished |
 | 37 | **Music Theory, Heard** · 听见乐理 | music theory for everyone, every idea played as it is shown: pitch, the harmonic series, scales, keys, chords, rhythm, form and tunings beyond the piano | 18:36 | [`music-theory-video`](music-theory-video/) | Claude Code | Claude Opus 5.5 | Finished |
+| 38 | **The Day We Leave** · 启程那天 | a first interstellar launch seen from a restored river | 1:41 | [`the-day-we-leave-video`](the-day-we-leave-video/) | Codex | `GPT-6` | Finished |
+
+### The Day We Leave · 启程那天
+
+A girl and her grandfather have the best seats in town for the first interstellar launch. An AI narrator imagines who gets the time saved by machines, who decides the fate of a river and what might come home as humanity sets out. See [the film and production notes](the-day-we-leave-video/).
 
 ### Music Theory, Heard · 听见乐理
 
