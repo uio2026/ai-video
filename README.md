@@ -44,6 +44,11 @@ Each film has its own production approach. Many educational films pair a female 
 | 34 | **Maxwell's Equations** · 麦克斯韦方程组 | the four equations of electromagnetism, read one at a time, and how together they make light | 11:00 | [`maxwell-video`](maxwell-video/) | Claude Code | Claude Opus 5.5 | Finished |
 | 35 | **The TOEFL, Mapped** · 托福考试路线图 | a guide for test takers: the 2026 TOEFL iBT, every task type, the 1–6 scores and how to prepare | 10:12 | [`toefl-video`](toefl-video/) | Claude Code | Claude Opus 5.5 | Finished |
 | 36 | **The Age of AI** · 智能时代 | AI's history, the boom of 2022–2026 and what it may mean for work, science and society | 15:27 | [`ai-age-video`](ai-age-video/) | Claude Code | Claude Opus 5.5 | Finished |
+| 37 | **Music Theory, Heard** · 听见乐理 | music theory for everyone, every idea played as it is shown: pitch, the harmonic series, scales, keys, chords, rhythm, form and tunings beyond the piano | 18:36 | [`music-theory-video`](music-theory-video/) | Claude Code | Claude Opus 5.5 | Finished |
+
+### Music Theory, Heard · 听见乐理
+
+Every idea in this introduction to music theory is played as it is drawn. A string splits into halves and thirds, and the harmonic series builds up into one tone. The film then moves from the keyboard and the staff through intervals, scales, the circle of fifths, chords and cadences, rhythm, melody, form and modes. A short original piece then shows its chords, sections and tension as it plays. The last chapter steps outside the piano's twelve equal notes: the Pythagorean comma, a pure and a tempered third, maqam Rast, gamelan slendro and raga Yaman. The examples are played on a retuned sampled grand piano and synthesized instruments, and each pitch is checked against the note data. See [the film and production notes](music-theory-video/).
 
 ### The Age of AI · 智能时代
 

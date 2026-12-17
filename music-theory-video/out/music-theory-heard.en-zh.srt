@@ -1,0 +1,1230 @@
+1
+00:00:13,229 --> 00:00:15,419
+Every song you have ever loved
+你爱过的每一首歌
+
+2
+00:00:15,419 --> 00:00:18,245
+is built from a handful of simple ideas.
+都由几个简单的想法搭建而成。
+
+3
+00:00:18,845 --> 00:00:21,499
+Music theory is the name we give them.
+乐理就是我们给这些想法起的名字。
+
+4
+00:00:21,499 --> 00:00:23,149
+It is not a book of rules,
+它不是一本规则手册，
+
+5
+00:00:23,149 --> 00:00:26,213
+but a description of what our ears already know.
+而是对耳朵早已知道的事情的描述。
+
+6
+00:00:26,813 --> 00:00:28,320
+So in this film,
+所以在这部影片里，
+
+7
+00:00:28,320 --> 00:00:30,240
+every idea you see,
+你看到的每一个概念，
+
+8
+00:00:30,240 --> 00:00:31,637
+you will also hear.
+也都会亲耳听到。
+
+9
+00:00:41,237 --> 00:00:42,938
+Sound is vibration.
+声音是振动。
+
+10
+00:00:42,938 --> 00:00:47,912
+A string, a reed or a voice pushes the air back and forth,
+琴弦、簧片或人声推动空气来回运动，
+
+11
+00:00:47,912 --> 00:00:50,333
+and those ripples of pressure reach your ear.
+这些压力的涟漪传到你的耳朵。
+
+12
+00:00:50,933 --> 00:00:54,296
+How fast it vibrates is its frequency,
+振动的快慢叫作频率，
+
+13
+00:00:54,296 --> 00:00:55,585
+counted in hertz,
+单位是赫兹，
+
+14
+00:00:55,585 --> 00:00:57,077
+cycles per second.
+也就是每秒振动的次数。
+
+15
+00:00:57,677 --> 00:00:59,549
+This is two hundred and twenty.
+这是二百二十赫兹。
+
+16
+00:01:02,399 --> 00:01:05,183
+Double the speed, and the pitch rises.
+速度加倍，音高就升高了。
+
+17
+00:01:08,033 --> 00:01:10,468
+A bigger swing makes a louder sound,
+振幅更大，声音更响，
+
+18
+00:01:10,468 --> 00:01:11,825
+but the same note.
+但还是同一个音。
+
+19
+00:01:15,725 --> 00:01:17,799
+And the same note on different instruments
+同一个音在不同乐器上
+
+20
+00:01:17,799 --> 00:01:19,307
+has a different colour,
+有不同的色彩，
+
+21
+00:01:19,307 --> 00:01:20,813
+which we call timbre.
+我们称之为音色。
+
+22
+00:01:27,763 --> 00:01:29,940
+The difference is in the overtones,
+区别在于泛音，
+
+23
+00:01:29,940 --> 00:01:32,105
+fainter, faster vibrations
+那些更弱、更快的振动，
+
+24
+00:01:32,105 --> 00:01:34,003
+riding on top of the main one.
+叠加在主振动之上。
+
+25
+00:01:38,403 --> 00:01:40,091
+Listen to two notes,
+听两个音，
+
+26
+00:01:40,091 --> 00:01:44,595
+one vibrating exactly twice as fast as the other.
+其中一个的振动速度恰好是另一个的两倍。
+
+27
+00:01:50,545 --> 00:01:53,483
+They sound so alike that we give them the same name.
+它们听起来如此相似，我们给它们起了同一个名字。
+
+28
+00:01:53,483 --> 00:01:55,918
+This doubling is the octave,
+这种加倍就是八度，
+
+29
+00:01:55,918 --> 00:01:58,177
+and most musical cultures hear it.
+大多数音乐文化都能听出它。
+
+30
+00:01:58,777 --> 00:02:00,465
+Now watch a single string.
+现在看一根弦。
+
+31
+00:02:00,465 --> 00:02:02,179
+It vibrates as a whole,
+它整体振动，
+
+32
+00:02:02,179 --> 00:02:06,577
+and at the same time in halves, thirds, quarters and more.
+同时也分成二分之一、三分之一、四分之一乃至更小的段振动。
+
+33
+00:02:07,177 --> 00:02:08,878
+Each part adds a higher note,
+每一段都加上一个更高的音，
+
+34
+00:02:08,878 --> 00:02:13,246
+at two, three, four, five times the frequency.
+频率是原来的二倍、三倍、四倍、五倍。
+
+35
+00:02:13,246 --> 00:02:15,913
+This ladder is the harmonic series.
+这架梯子就是泛音列。
+
+36
+00:02:24,813 --> 00:02:28,795
+Its rungs give us the intervals music is made of.
+梯子的横档给了我们构成音乐的音程。
+
+37
+00:02:28,795 --> 00:02:31,173
+Three to two is a perfect fifth.
+三比二是纯五度。
+
+38
+00:02:35,673 --> 00:02:38,265
+Four to three, a perfect fourth.
+四比三，纯四度。
+
+39
+00:02:42,765 --> 00:02:45,165
+Five to four, a major third.
+五比四，大三度。
+
+40
+00:02:49,665 --> 00:02:53,466
+Simple ratios like these sound smooth and stable.
+这样简单的比例听起来平滑而稳定。
+
+41
+00:02:53,466 --> 00:02:54,801
+We call them consonant.
+我们称之为协和。
+
+42
+00:02:59,201 --> 00:03:03,054
+Western music divides the octave into twelve steps.
+西方音乐把一个八度分成十二步。
+
+43
+00:03:03,054 --> 00:03:06,481
+On a keyboard, they are the white and black keys
+在键盘上，它们就是
+
+44
+00:03:06,481 --> 00:03:08,105
+of one repeating pattern.
+一组不断重复的黑白键。
+
+45
+00:03:13,995 --> 00:03:15,953
+Each step is a semitone.
+每一步是一个半音。
+
+46
+00:03:15,953 --> 00:03:18,099
+Two semitones make a whole tone.
+两个半音构成一个全音。
+
+47
+00:03:18,699 --> 00:03:21,018
+The white keys take seven letters,
+白键用七个字母命名，
+
+48
+00:03:21,018 --> 00:03:22,035
+A to G.
+从 A 到 G。
+
+49
+00:03:22,635 --> 00:03:25,147
+A black key borrows a neighbour's name,
+黑键借用邻居的名字，
+
+50
+00:03:25,147 --> 00:03:26,281
+with a sharp to raise it
+用升号表示升高，
+
+51
+00:03:26,281 --> 00:03:27,963
+or a flat to lower it.
+或用降号表示降低。
+
+52
+00:03:28,563 --> 00:03:32,211
+So the same key is both C sharp and D flat.
+所以同一个键既是升 C，也是降 D。
+
+53
+00:03:36,611 --> 00:03:37,989
+To write pitch down,
+要把音高写下来，
+
+54
+00:03:37,989 --> 00:03:40,154
+we use a staff of five lines.
+我们用五条线组成的五线谱。
+
+55
+00:03:40,154 --> 00:03:42,011
+Higher notes sit higher.
+音越高，位置越高。
+
+56
+00:03:42,611 --> 00:03:44,840
+A clef fixes the names.
+谱号确定音名。
+
+57
+00:03:44,840 --> 00:03:47,946
+The treble clef curls around the line for G,
+高音谱号盘绕在 G 所在的线上，
+
+58
+00:03:47,946 --> 00:03:51,107
+and middle C sits on a short line of its own.
+中央 C 则坐在自己的一条短加线上。
+
+59
+00:03:51,707 --> 00:03:53,717
+Here is a melody you may know,
+这是一段你可能熟悉的旋律，
+
+60
+00:03:53,717 --> 00:03:56,036
+from Beethoven's Ninth Symphony:
+出自贝多芬的第九交响曲：
+
+61
+00:03:56,036 --> 00:03:57,395
+the Ode to Joy.
+《欢乐颂》。
+
+62
+00:04:14,333 --> 00:04:15,776
+Read it left to right.
+从左往右读。
+
+63
+00:04:15,776 --> 00:04:18,199
+The height of each note gives its pitch,
+每个音符的高低表示音高，
+
+64
+00:04:18,199 --> 00:04:20,117
+and its shape gives its length.
+它的形状表示时值。
+
+65
+00:04:24,517 --> 00:04:27,648
+The distance between two notes is an interval,
+两个音之间的距离叫音程，
+
+66
+00:04:27,648 --> 00:04:29,317
+counted in semitones.
+以半音来计算。
+
+67
+00:04:29,917 --> 00:04:32,649
+Here are the main ones, all from C,
+下面是主要的几种，都从 C 开始，
+
+68
+00:04:32,649 --> 00:04:34,195
+played one after the other,
+先依次弹奏，
+
+69
+00:04:34,195 --> 00:04:35,413
+then together.
+再同时弹奏。
+
+70
+00:04:56,113 --> 00:04:58,020
+Some sound open and calm,
+有些听起来开阔平静，
+
+71
+00:04:58,020 --> 00:05:00,198
+like the fifth and the octave.
+比如五度和八度。
+
+72
+00:05:00,198 --> 00:05:02,234
+Others clash and want to move,
+另一些则互相冲突、想要移动，
+
+73
+00:05:02,234 --> 00:05:04,417
+like the minor second and the tritone.
+比如小二度和三全音。
+
+74
+00:05:05,017 --> 00:05:06,318
+That wish to move
+这种想要移动的愿望，
+
+75
+00:05:06,318 --> 00:05:08,689
+is where musical motion begins.
+正是音乐运动的起点。
+
+76
+00:05:13,089 --> 00:05:15,743
+A scale picks seven of the twelve notes.
+音阶从十二个音中选出七个。
+
+77
+00:05:15,743 --> 00:05:18,785
+The major scale follows one pattern of steps:
+大调音阶遵循一种步伐模式：
+
+78
+00:05:18,785 --> 00:05:24,225
+whole, whole, half, whole, whole, whole, half.
+全、全、半、全、全、全、半。
+
+79
+00:05:30,155 --> 00:05:31,972
+Start the same pattern on G,
+从 G 开始同样的模式，
+
+80
+00:05:31,972 --> 00:05:34,059
+and one note must change.
+就必须改动一个音。
+
+81
+00:05:34,059 --> 00:05:35,939
+F becomes F sharp.
+F 变成了升 F。
+
+82
+00:05:40,329 --> 00:05:42,545
+A scale defines a key:
+音阶确定了一个调：
+
+83
+00:05:42,545 --> 00:05:44,710
+a family of notes around a home note,
+围绕一个“家”音的一组音，
+
+84
+00:05:44,710 --> 00:05:45,705
+the tonic.
+这个家音叫主音。
+
+85
+00:05:46,305 --> 00:05:49,257
+Climb the scale and stop on the seventh note.
+沿音阶往上走，停在第七个音上。
+
+86
+00:05:54,597 --> 00:05:56,439
+It feels unfinished.
+感觉没有结束。
+
+87
+00:05:56,439 --> 00:05:57,669
+It wants to go home.
+它想回家。
+
+88
+00:06:00,419 --> 00:06:03,267
+The natural minor scale uses a different pattern,
+自然小调音阶用另一种模式：
+
+89
+00:06:03,267 --> 00:06:08,421
+whole, half, whole, whole, half, whole, whole,
+全、半、全、全、半、全、全，
+
+90
+00:06:08,421 --> 00:06:10,259
+and it often sounds darker.
+听起来往往更暗。
+
+91
+00:06:16,189 --> 00:06:19,573
+Here is one tune, first in major,
+同一首曲子，先用大调，
+
+92
+00:06:29,123 --> 00:06:30,995
+then in minor.
+再用小调。
+
+93
+00:06:40,545 --> 00:06:42,787
+Same rhythm, same shape.
+节奏相同，轮廓相同。
+
+94
+00:06:42,787 --> 00:06:46,233
+Only the third and sixth notes of the scale changed.
+只有音阶的第三音和第六音变了。
+
+95
+00:06:46,833 --> 00:06:49,178
+Five-note scales are older still.
+五声音阶的历史还要更久。
+
+96
+00:06:49,178 --> 00:06:50,802
+Play only the black keys,
+只弹黑键，
+
+97
+00:06:50,802 --> 00:06:52,593
+and you have a pentatonic scale.
+你就得到一个五声音阶。
+
+98
+00:06:53,193 --> 00:06:55,822
+It is heard in folk music around the world.
+世界各地的民间音乐里都能听到它。
+
+99
+00:06:55,822 --> 00:06:56,981
+In China its notes are called
+在中国，这五个音叫作
+
+100
+00:06:56,981 --> 00:07:00,993
+gong, shang, jue, zhi and yu.
+宫、商、角、徵、羽。
+
+101
+00:07:16,593 --> 00:07:19,209
+Climb by perfect fifths from C,
+从 C 开始按纯五度往上爬，
+
+102
+00:07:19,209 --> 00:07:20,742
+and you visit all twelve notes
+你会走遍全部十二个音，
+
+103
+00:07:20,742 --> 00:07:22,041
+before you come home.
+然后回到起点。
+
+104
+00:07:29,481 --> 00:07:30,988
+Laid out in a circle,
+把它们排成一个圆，
+
+105
+00:07:30,988 --> 00:07:32,896
+they map every key.
+就是所有调的地图。
+
+106
+00:07:32,896 --> 00:07:35,666
+Each step clockwise adds a sharp,
+顺时针每走一步多一个升号，
+
+107
+00:07:35,666 --> 00:07:38,145
+each step the other way adds a flat.
+逆时针每走一步多一个降号。
+
+108
+00:07:38,745 --> 00:07:42,108
+Neighbours on the circle share six of their seven notes,
+圆上相邻的调共享七个音中的六个，
+
+109
+00:07:42,108 --> 00:07:44,840
+so moving between them feels natural.
+所以在它们之间转换很自然。
+
+110
+00:07:44,840 --> 00:07:47,433
+Keys across the circle are distant.
+圆上相对的调则相距遥远。
+
+111
+00:07:48,033 --> 00:07:50,906
+Every major key also has a relative minor
+每个大调还有一个关系小调，
+
+112
+00:07:50,906 --> 00:07:52,826
+that uses the same notes:
+用的是同样的音：
+
+113
+00:07:52,826 --> 00:07:54,609
+A minor for C major.
+C 大调的关系小调是 A 小调。
+
+114
+00:07:59,009 --> 00:08:01,199
+Stack one third on top of another,
+把一个三度叠在另一个三度上，
+
+115
+00:08:01,199 --> 00:08:03,094
+play the three notes together,
+三个音同时弹奏，
+
+116
+00:08:03,094 --> 00:08:05,249
+and you have a triad, the basic chord.
+就得到三和弦，最基本的和弦。
+
+117
+00:08:09,449 --> 00:08:12,078
+A major third with a minor third on top
+大三度上面叠一个小三度，
+
+118
+00:08:12,078 --> 00:08:15,209
+makes a major chord, bright and settled.
+构成大三和弦，明亮而安定。
+
+119
+00:08:18,109 --> 00:08:20,749
+Swap them, and it becomes minor.
+把它们对调，就成了小三和弦。
+
+120
+00:08:23,649 --> 00:08:27,969
+Two minor thirds make a diminished chord, tense and narrow.
+两个小三度构成减三和弦，紧张而狭窄。
+
+121
+00:08:30,869 --> 00:08:33,768
+Two major thirds make an augmented chord,
+两个大三度构成增三和弦，
+
+122
+00:08:33,768 --> 00:08:35,549
+which seems to hang in the air.
+仿佛悬在半空。
+
+123
+00:08:38,449 --> 00:08:41,567
+Build a triad on every note of the scale,
+在音阶的每个音上搭一个三和弦，
+
+124
+00:08:41,567 --> 00:08:44,016
+and a key gives you seven chords,
+一个调就给你七个和弦，
+
+125
+00:08:44,016 --> 00:08:45,889
+numbered in Roman numerals.
+用罗马数字编号。
+
+126
+00:08:54,149 --> 00:08:56,494
+Capitals mark the major chords,
+大写表示大三和弦，
+
+127
+00:08:56,494 --> 00:08:58,733
+small letters the minor ones.
+小写表示小三和弦。
+
+128
+00:09:03,133 --> 00:09:05,557
+Three chords do most of the work.
+三个和弦承担了大部分工作。
+
+129
+00:09:06,157 --> 00:09:07,948
+The tonic, one, is home.
+主和弦，一级，是家。
+
+130
+00:09:07,948 --> 00:09:10,151
+The subdominant, four, moves away.
+下属和弦，四级，向外走。
+
+131
+00:09:10,151 --> 00:09:14,101
+The dominant, five, builds tension that wants to resolve.
+属和弦，五级，积累起想要解决的张力。
+
+132
+00:09:21,351 --> 00:09:23,361
+Add a seventh to the dominant,
+给属和弦加上七音，
+
+133
+00:09:23,361 --> 00:09:25,959
+and the pull grows stronger.
+拉力变得更强。
+
+134
+00:09:26,559 --> 00:09:29,871
+Inside it, a tritone squeezes inward
+它内部的三全音向内收拢，
+
+135
+00:09:29,871 --> 00:09:31,767
+onto the notes of the tonic chord.
+落到主和弦的音上。
+
+136
+00:09:37,567 --> 00:09:40,930
+A cadence is where a phrase comes to rest,
+终止式是乐句停下来的地方，
+
+137
+00:09:40,930 --> 00:09:42,247
+like punctuation.
+就像标点符号。
+
+138
+00:09:42,847 --> 00:09:46,903
+Five to one is the authentic cadence, a full stop.
+五级到一级是正格终止，一个句号。
+
+139
+00:09:53,203 --> 00:09:56,851
+Four to one is the plagal cadence, the Amen.
+四级到一级是变格终止，也就是“阿们”终止。
+
+140
+00:10:02,501 --> 00:10:06,101
+Stopping on five is a half cadence, a comma.
+停在五级上是半终止，一个逗号。
+
+141
+00:10:12,401 --> 00:10:15,700
+And five to six is the deceptive cadence:
+五级到六级是阻碍终止：
+
+142
+00:10:15,700 --> 00:10:18,233
+a door that opens onto a different room.
+一扇门打开，却通向另一个房间。
+
+143
+00:10:24,683 --> 00:10:27,543
+Some progressions are used so often
+有些和弦进行用得如此频繁，
+
+144
+00:10:27,543 --> 00:10:29,747
+they have become part of the air we breathe.
+已经成了我们呼吸的空气。
+
+145
+00:10:30,347 --> 00:10:34,115
+One, five, six, four drives countless pop songs.
+一、五、六、四推动着无数流行歌曲。
+
+146
+00:10:46,345 --> 00:10:49,417
+Two, five, one is the backbone of jazz.
+二、五、一是爵士乐的骨架。
+
+147
+00:11:01,817 --> 00:11:03,480
+Music happens in time.
+音乐在时间中展开。
+
+148
+00:11:03,480 --> 00:11:06,473
+Under it runs a steady pulse: the beat.
+它的底下流动着稳定的脉搏：拍子。
+
+149
+00:11:07,073 --> 00:11:09,148
+Tempo is the speed of that beat,
+速度就是拍子的快慢，
+
+150
+00:11:09,148 --> 00:11:10,527
+in beats per minute.
+以每分钟多少拍计算。
+
+151
+00:11:10,527 --> 00:11:11,417
+Sixty,
+六十，
+
+152
+00:11:16,067 --> 00:11:17,939
+and a hundred and twenty.
+和一百二十。
+
+153
+00:11:22,839 --> 00:11:24,450
+Beats fall into groups,
+拍子会分组，
+
+154
+00:11:24,450 --> 00:11:26,783
+with a stronger beat at the start of each.
+每组开头的一拍更强。
+
+155
+00:11:26,783 --> 00:11:27,951
+This is meter.
+这就是节拍。
+
+156
+00:11:28,551 --> 00:11:29,982
+Count in fours,
+按四拍来数，
+
+157
+00:11:29,982 --> 00:11:32,895
+and you have the four-four time of most rock and pop.
+就是大多数摇滚和流行音乐的四四拍。
+
+158
+00:11:39,145 --> 00:11:42,361
+Count in threes, and it becomes a waltz.
+按三拍来数，就成了华尔兹。
+
+159
+00:11:48,297 --> 00:11:50,604
+Note values divide the beat.
+音符时值把拍子再细分。
+
+160
+00:11:50,604 --> 00:11:52,975
+A whole note splits into two halves,
+一个全音符分成两个二分音符、
+
+161
+00:11:52,975 --> 00:11:54,186
+four quarters,
+四个四分音符、
+
+162
+00:11:54,186 --> 00:11:55,209
+eight eighths.
+八个八分音符。
+
+163
+00:12:06,159 --> 00:12:08,827
+A time signature tells you how to count.
+拍号告诉你怎么数。
+
+164
+00:12:08,827 --> 00:12:11,610
+The top number is the beats in each bar,
+上面的数字是每小节的拍数，
+
+165
+00:12:11,610 --> 00:12:14,511
+the bottom number is which note gets the beat.
+下面的数字表示以哪种音符为一拍。
+
+166
+00:12:15,111 --> 00:12:18,449
+Rhythm comes alive when it plays against the beat.
+当节奏与拍子相互较劲时，它就活了起来。
+
+167
+00:12:18,449 --> 00:12:20,127
+Here is a plain pattern,
+这是一个平直的节奏型，
+
+168
+00:12:26,477 --> 00:12:28,707
+and here it is syncopated,
+这是切分后的版本，
+
+169
+00:12:28,707 --> 00:12:31,277
+with accents falling between the beats.
+重音落在拍子之间。
+
+170
+00:12:41,577 --> 00:12:45,263
+A melody is pitch and rhythm moving together:
+旋律是音高与节奏的共同运动：
+
+171
+00:12:45,263 --> 00:12:46,761
+a line with a shape.
+一条有形状的线。
+
+172
+00:12:47,361 --> 00:12:50,841
+Good melodies mix small steps with a few leaps,
+好的旋律把小步进行与少量跳进结合起来，
+
+173
+00:12:50,841 --> 00:12:52,545
+and they repeat themselves.
+并且不断重复自己。
+
+174
+00:12:53,145 --> 00:12:56,529
+Four notes open Beethoven's Fifth Symphony.
+四个音开启了贝多芬的第五交响曲。
+
+175
+00:13:01,501 --> 00:13:04,581
+That tiny idea, a motif,
+这个小小的想法，即动机，
+
+176
+00:13:04,581 --> 00:13:06,805
+grows into an entire movement.
+发展成了整个乐章。
+
+177
+00:13:07,405 --> 00:13:10,408
+Melodies often come in pairs of phrases:
+旋律的乐句常常成对出现：
+
+178
+00:13:10,408 --> 00:13:12,733
+a question that ends open,
+一个以开放结尾的问句，
+
+179
+00:13:18,933 --> 00:13:20,805
+and an answer that comes home.
+和一个回到家的答句。
+
+180
+00:13:27,205 --> 00:13:29,602
+Phrases join into sections,
+乐句组成段落，
+
+181
+00:13:29,602 --> 00:13:32,076
+and sections into a form,
+段落组成曲式，
+
+182
+00:13:32,076 --> 00:13:33,541
+labelled with letters.
+用字母来标记。
+
+183
+00:13:34,141 --> 00:13:37,221
+A B A is a journey out and home again.
+ABA 是一次出发又回家的旅程。
+
+184
+00:13:37,221 --> 00:13:41,036
+A A B A is the shape of many jazz standards.
+AABA 是许多爵士标准曲的形状。
+
+185
+00:13:41,036 --> 00:13:43,693
+And most songs alternate verse and chorus.
+而大多数歌曲在主歌与副歌之间交替。
+
+186
+00:13:48,093 --> 00:13:50,722
+Play the white keys from C to C,
+从 C 弹到 C 的白键，
+
+187
+00:13:50,722 --> 00:13:52,720
+and you hear the major scale.
+你听到的是大调音阶。
+
+188
+00:13:52,720 --> 00:13:54,640
+Start on a different white key,
+从另一个白键开始，
+
+189
+00:13:54,640 --> 00:13:56,877
+and the same notes make a new mode.
+同样的音就组成了新的调式。
+
+190
+00:13:57,477 --> 00:13:59,733
+Dorian, starting on D,
+多利亚调式，从 D 开始，
+
+191
+00:13:59,733 --> 00:14:01,773
+is minor with a brighter sixth.
+是带有明亮六级音的小调。
+
+192
+00:14:07,383 --> 00:14:09,600
+Phrygian, on E,
+弗里几亚调式，从 E 开始，
+
+193
+00:14:09,600 --> 00:14:11,559
+opens with a dark half step.
+以一个暗淡的半音开头。
+
+194
+00:14:17,169 --> 00:14:19,038
+Lydian, on F,
+利底亚调式，从 F 开始，
+
+195
+00:14:19,038 --> 00:14:21,753
+raises the fourth and seems to float.
+升高了四级音，仿佛在飘浮。
+
+196
+00:14:27,363 --> 00:14:29,734
+Mixolydian, on G,
+混合利底亚调式，从 G 开始，
+
+197
+00:14:29,734 --> 00:14:31,126
+lowers the seventh:
+降低了七级音：
+
+198
+00:14:31,126 --> 00:14:34,131
+the sound of many rock and folk tunes.
+许多摇滚和民谣曲调的声音。
+
+199
+00:14:39,741 --> 00:14:43,453
+Aeolian, on A, is our natural minor.
+爱奥利亚调式，从 A 开始，就是自然小调。
+
+200
+00:14:43,453 --> 00:14:45,347
+Locrian, on B,
+洛克里亚调式，从 B 开始，
+
+201
+00:14:45,347 --> 00:14:48,117
+is so unstable that it is rarely used.
+极不稳定，很少使用。
+
+202
+00:14:52,517 --> 00:14:55,391
+Underneath all of this is one idea:
+这一切的底下是同一个想法：
+
+203
+00:14:55,391 --> 00:14:57,629
+tension, then release.
+先紧张，再释放。
+
+204
+00:14:58,229 --> 00:15:00,240
+A suspended chord holds a note
+挂留和弦保持着一个
+
+205
+00:15:00,240 --> 00:15:01,517
+that wants to fall.
+想要下落的音。
+
+206
+00:15:06,617 --> 00:15:09,040
+The leading tone wants to rise.
+导音想要上升。
+
+207
+00:15:09,040 --> 00:15:11,295
+The dominant wants to fall to the tonic.
+属和弦想要落到主和弦。
+
+208
+00:15:11,295 --> 00:15:13,757
+Composers delay those wishes,
+作曲家推迟这些愿望，
+
+209
+00:15:13,757 --> 00:15:16,193
+and the waiting is what we feel.
+而这份等待，正是我们感受到的东西。
+
+210
+00:15:16,793 --> 00:15:20,183
+Here is a short piece that uses everything so far.
+下面是一首用上了前面所有内容的小曲。
+
+211
+00:15:20,183 --> 00:15:24,089
+Watch its chords, its phrases and its form as it plays.
+听的时候，留意它的和弦、乐句与曲式。
+
+212
+00:16:01,939 --> 00:16:03,408
+One last secret.
+最后一个秘密。
+
+213
+00:16:03,408 --> 00:16:06,595
+The twelve notes of the modern piano are a compromise.
+现代钢琴的十二个音是一种妥协。
+
+214
+00:16:07,195 --> 00:16:09,502
+Stack twelve pure fifths,
+叠加十二个纯五度，
+
+215
+00:16:09,502 --> 00:16:11,667
+and you overshoot seven octaves
+你会比七个八度高出
+
+216
+00:16:11,667 --> 00:16:14,012
+by almost a quarter of a semitone.
+将近四分之一个半音。
+
+217
+00:16:14,012 --> 00:16:16,315
+The circle never quite closes.
+这个圆永远合不拢。
+
+218
+00:16:16,915 --> 00:16:18,745
+Equal temperament fixes this
+十二平均律的办法是
+
+219
+00:16:18,745 --> 00:16:22,057
+by making every semitone the same size,
+让每个半音都一样大，
+
+220
+00:16:22,057 --> 00:16:24,859
+a ratio of the twelfth root of two.
+比例是二的十二次方根。
+
+221
+00:16:25,459 --> 00:16:27,379
+Now every key works,
+这样每个调都能用了，
+
+222
+00:16:27,379 --> 00:16:29,983
+but every interval except the octave
+但除了八度以外，每个音程
+
+223
+00:16:29,983 --> 00:16:32,659
+is slightly off its pure ratio.
+都略微偏离纯粹的比例。
+
+224
+00:16:33,259 --> 00:16:35,587
+Here is a pure major third,
+这是一个纯律大三度，
+
+225
+00:16:39,637 --> 00:16:41,029
+and the tempered one,
+这是平均律的大三度，
+
+226
+00:16:41,029 --> 00:16:43,069
+which shimmers as it beats.
+它在拍音中微微颤动。
+
+227
+00:16:47,269 --> 00:16:50,965
+Other traditions divide the octave in other ways.
+其他传统用别的方式划分八度。
+
+228
+00:16:51,565 --> 00:16:55,393
+Arabic maqam uses notes between the piano's keys.
+阿拉伯木卡姆使用钢琴琴键之间的音。
+
+229
+00:16:55,393 --> 00:16:57,145
+Maqam Rast has a third
+拉斯特木卡姆的三度音
+
+230
+00:16:57,145 --> 00:16:59,533
+that is neither major nor minor.
+既不是大三度，也不是小三度。
+
+231
+00:17:07,353 --> 00:17:10,137
+Javanese gamelan tunes slendro:
+爪哇甘美兰的斯连德罗音阶：
+
+232
+00:17:10,137 --> 00:17:13,977
+five steps to the octave, of roughly equal size,
+一个八度分成五步，大小大致相等，
+
+233
+00:17:13,977 --> 00:17:16,305
+and each ensemble has its own tuning.
+每套乐团都有自己的调音。
+
+234
+00:17:27,085 --> 00:17:31,918
+Indian classical music sets each raga over a constant drone,
+印度古典音乐让每一首拉格都在一个不变的持续音上展开，
+
+235
+00:17:31,918 --> 00:17:35,053
+and musicians tune their notes by ear against it.
+乐手凭耳朵对着它校准自己的音。
+
+236
+00:17:49,253 --> 00:17:51,779
+Twelve equal notes are one answer,
+十二个等分的音是一种答案，
+
+237
+00:17:51,779 --> 00:17:53,069
+not the only one.
+但不是唯一的答案。
+
+238
+00:17:54,069 --> 00:17:57,446
+Theory gives names to what you already feel:
+乐理为你早已感受到的东西命名：
+
+239
+00:17:57,446 --> 00:17:58,966
+the pull of the dominant,
+属和弦的拉力、
+
+240
+00:17:58,966 --> 00:18:00,757
+the brightness of major,
+大调的明亮、
+
+241
+00:18:00,757 --> 00:18:03,261
+the lift of a syncopated beat.
+切分节奏的轻盈。
+
+242
+00:18:03,861 --> 00:18:05,176
+Learn the names,
+学会这些名字，
+
+243
+00:18:05,176 --> 00:18:06,464
+and you will start to hear
+你就会开始听见
+
+244
+00:18:06,464 --> 00:18:08,589
+how the music you love is made.
+你所爱的音乐是怎样构成的。
+
+245
+00:18:25,668 --> 00:18:29,186
+This video was created by Uio and Claude Code.
+本视频由 Uio 与 Claude Code 制作。
+
+246
+00:18:29,186 --> 00:18:30,348
+Thanks for watching!
+感谢观看！
+

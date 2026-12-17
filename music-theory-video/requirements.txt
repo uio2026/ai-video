@@ -1,0 +1,7 @@
+edge-tts>=7.0
+numpy>=1.24
+scipy>=1.10
+skia-python>=87.5
+pyloudnorm>=0.1.1
+Pillow>=10.1
+fonttools>=4.40

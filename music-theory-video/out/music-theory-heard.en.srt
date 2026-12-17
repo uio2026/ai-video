@@ -1,0 +1,984 @@
+1
+00:00:13,229 --> 00:00:15,419
+Every song you have ever loved
+
+2
+00:00:15,419 --> 00:00:18,245
+is built from a handful of simple ideas.
+
+3
+00:00:18,845 --> 00:00:21,499
+Music theory is the name we give them.
+
+4
+00:00:21,499 --> 00:00:23,149
+It is not a book of rules,
+
+5
+00:00:23,149 --> 00:00:26,213
+but a description of what our ears already know.
+
+6
+00:00:26,813 --> 00:00:28,320
+So in this film,
+
+7
+00:00:28,320 --> 00:00:30,240
+every idea you see,
+
+8
+00:00:30,240 --> 00:00:31,637
+you will also hear.
+
+9
+00:00:41,237 --> 00:00:42,938
+Sound is vibration.
+
+10
+00:00:42,938 --> 00:00:47,912
+A string, a reed or a voice pushes the air back and forth,
+
+11
+00:00:47,912 --> 00:00:50,333
+and those ripples of pressure reach your ear.
+
+12
+00:00:50,933 --> 00:00:54,296
+How fast it vibrates is its frequency,
+
+13
+00:00:54,296 --> 00:00:55,585
+counted in hertz,
+
+14
+00:00:55,585 --> 00:00:57,077
+cycles per second.
+
+15
+00:00:57,677 --> 00:00:59,549
+This is two hundred and twenty.
+
+16
+00:01:02,399 --> 00:01:05,183
+Double the speed, and the pitch rises.
+
+17
+00:01:08,033 --> 00:01:10,468
+A bigger swing makes a louder sound,
+
+18
+00:01:10,468 --> 00:01:11,825
+but the same note.
+
+19
+00:01:15,725 --> 00:01:17,799
+And the same note on different instruments
+
+20
+00:01:17,799 --> 00:01:19,307
+has a different colour,
+
+21
+00:01:19,307 --> 00:01:20,813
+which we call timbre.
+
+22
+00:01:27,763 --> 00:01:29,940
+The difference is in the overtones,
+
+23
+00:01:29,940 --> 00:01:32,105
+fainter, faster vibrations
+
+24
+00:01:32,105 --> 00:01:34,003
+riding on top of the main one.
+
+25
+00:01:38,403 --> 00:01:40,091
+Listen to two notes,
+
+26
+00:01:40,091 --> 00:01:44,595
+one vibrating exactly twice as fast as the other.
+
+27
+00:01:50,545 --> 00:01:53,483
+They sound so alike that we give them the same name.
+
+28
+00:01:53,483 --> 00:01:55,918
+This doubling is the octave,
+
+29
+00:01:55,918 --> 00:01:58,177
+and most musical cultures hear it.
+
+30
+00:01:58,777 --> 00:02:00,465
+Now watch a single string.
+
+31
+00:02:00,465 --> 00:02:02,179
+It vibrates as a whole,
+
+32
+00:02:02,179 --> 00:02:06,577
+and at the same time in halves, thirds, quarters and more.
+
+33
+00:02:07,177 --> 00:02:08,878
+Each part adds a higher note,
+
+34
+00:02:08,878 --> 00:02:13,246
+at two, three, four, five times the frequency.
+
+35
+00:02:13,246 --> 00:02:15,913
+This ladder is the harmonic series.
+
+36
+00:02:24,813 --> 00:02:28,795
+Its rungs give us the intervals music is made of.
+
+37
+00:02:28,795 --> 00:02:31,173
+Three to two is a perfect fifth.
+
+38
+00:02:35,673 --> 00:02:38,265
+Four to three, a perfect fourth.
+
+39
+00:02:42,765 --> 00:02:45,165
+Five to four, a major third.
+
+40
+00:02:49,665 --> 00:02:53,466
+Simple ratios like these sound smooth and stable.
+
+41
+00:02:53,466 --> 00:02:54,801
+We call them consonant.
+
+42
+00:02:59,201 --> 00:03:03,054
+Western music divides the octave into twelve steps.
+
+43
+00:03:03,054 --> 00:03:06,481
+On a keyboard, they are the white and black keys
+
+44
+00:03:06,481 --> 00:03:08,105
+of one repeating pattern.
+
+45
+00:03:13,995 --> 00:03:15,953
+Each step is a semitone.
+
+46
+00:03:15,953 --> 00:03:18,099
+Two semitones make a whole tone.
+
+47
+00:03:18,699 --> 00:03:21,018
+The white keys take seven letters,
+
+48
+00:03:21,018 --> 00:03:22,035
+A to G.
+
+49
+00:03:22,635 --> 00:03:25,147
+A black key borrows a neighbour's name,
+
+50
+00:03:25,147 --> 00:03:26,281
+with a sharp to raise it
+
+51
+00:03:26,281 --> 00:03:27,963
+or a flat to lower it.
+
+52
+00:03:28,563 --> 00:03:32,211
+So the same key is both C sharp and D flat.
+
+53
+00:03:36,611 --> 00:03:37,989
+To write pitch down,
+
+54
+00:03:37,989 --> 00:03:40,154
+we use a staff of five lines.
+
+55
+00:03:40,154 --> 00:03:42,011
+Higher notes sit higher.
+
+56
+00:03:42,611 --> 00:03:44,840
+A clef fixes the names.
+
+57
+00:03:44,840 --> 00:03:47,946
+The treble clef curls around the line for G,
+
+58
+00:03:47,946 --> 00:03:51,107
+and middle C sits on a short line of its own.
+
+59
+00:03:51,707 --> 00:03:53,717
+Here is a melody you may know,
+
+60
+00:03:53,717 --> 00:03:56,036
+from Beethoven's Ninth Symphony:
+
+61
+00:03:56,036 --> 00:03:57,395
+the Ode to Joy.
+
+62
+00:04:14,333 --> 00:04:15,776
+Read it left to right.
+
+63
+00:04:15,776 --> 00:04:18,199
+The height of each note gives its pitch,
+
+64
+00:04:18,199 --> 00:04:20,117
+and its shape gives its length.
+
+65
+00:04:24,517 --> 00:04:27,648
+The distance between two notes is an interval,
+
+66
+00:04:27,648 --> 00:04:29,317
+counted in semitones.
+
+67
+00:04:29,917 --> 00:04:32,649
+Here are the main ones, all from C,
+
+68
+00:04:32,649 --> 00:04:34,195
+played one after the other,
+
+69
+00:04:34,195 --> 00:04:35,413
+then together.
+
+70
+00:04:56,113 --> 00:04:58,020
+Some sound open and calm,
+
+71
+00:04:58,020 --> 00:05:00,198
+like the fifth and the octave.
+
+72
+00:05:00,198 --> 00:05:02,234
+Others clash and want to move,
+
+73
+00:05:02,234 --> 00:05:04,417
+like the minor second and the tritone.
+
+74
+00:05:05,017 --> 00:05:06,318
+That wish to move
+
+75
+00:05:06,318 --> 00:05:08,689
+is where musical motion begins.
+
+76
+00:05:13,089 --> 00:05:15,743
+A scale picks seven of the twelve notes.
+
+77
+00:05:15,743 --> 00:05:18,785
+The major scale follows one pattern of steps:
+
+78
+00:05:18,785 --> 00:05:24,225
+whole, whole, half, whole, whole, whole, half.
+
+79
+00:05:30,155 --> 00:05:31,972
+Start the same pattern on G,
+
+80
+00:05:31,972 --> 00:05:34,059
+and one note must change.
+
+81
+00:05:34,059 --> 00:05:35,939
+F becomes F sharp.
+
+82
+00:05:40,329 --> 00:05:42,545
+A scale defines a key:
+
+83
+00:05:42,545 --> 00:05:44,710
+a family of notes around a home note,
+
+84
+00:05:44,710 --> 00:05:45,705
+the tonic.
+
+85
+00:05:46,305 --> 00:05:49,257
+Climb the scale and stop on the seventh note.
+
+86
+00:05:54,597 --> 00:05:56,439
+It feels unfinished.
+
+87
+00:05:56,439 --> 00:05:57,669
+It wants to go home.
+
+88
+00:06:00,419 --> 00:06:03,267
+The natural minor scale uses a different pattern,
+
+89
+00:06:03,267 --> 00:06:08,421
+whole, half, whole, whole, half, whole, whole,
+
+90
+00:06:08,421 --> 00:06:10,259
+and it often sounds darker.
+
+91
+00:06:16,189 --> 00:06:19,573
+Here is one tune, first in major,
+
+92
+00:06:29,123 --> 00:06:30,995
+then in minor.
+
+93
+00:06:40,545 --> 00:06:42,787
+Same rhythm, same shape.
+
+94
+00:06:42,787 --> 00:06:46,233
+Only the third and sixth notes of the scale changed.
+
+95
+00:06:46,833 --> 00:06:49,178
+Five-note scales are older still.
+
+96
+00:06:49,178 --> 00:06:50,802
+Play only the black keys,
+
+97
+00:06:50,802 --> 00:06:52,593
+and you have a pentatonic scale.
+
+98
+00:06:53,193 --> 00:06:55,822
+It is heard in folk music around the world.
+
+99
+00:06:55,822 --> 00:06:56,981
+In China its notes are called
+
+100
+00:06:56,981 --> 00:07:00,993
+gong, shang, jue, zhi and yu.
+
+101
+00:07:16,593 --> 00:07:19,209
+Climb by perfect fifths from C,
+
+102
+00:07:19,209 --> 00:07:20,742
+and you visit all twelve notes
+
+103
+00:07:20,742 --> 00:07:22,041
+before you come home.
+
+104
+00:07:29,481 --> 00:07:30,988
+Laid out in a circle,
+
+105
+00:07:30,988 --> 00:07:32,896
+they map every key.
+
+106
+00:07:32,896 --> 00:07:35,666
+Each step clockwise adds a sharp,
+
+107
+00:07:35,666 --> 00:07:38,145
+each step the other way adds a flat.
+
+108
+00:07:38,745 --> 00:07:42,108
+Neighbours on the circle share six of their seven notes,
+
+109
+00:07:42,108 --> 00:07:44,840
+so moving between them feels natural.
+
+110
+00:07:44,840 --> 00:07:47,433
+Keys across the circle are distant.
+
+111
+00:07:48,033 --> 00:07:50,906
+Every major key also has a relative minor
+
+112
+00:07:50,906 --> 00:07:52,826
+that uses the same notes:
+
+113
+00:07:52,826 --> 00:07:54,609
+A minor for C major.
+
+114
+00:07:59,009 --> 00:08:01,199
+Stack one third on top of another,
+
+115
+00:08:01,199 --> 00:08:03,094
+play the three notes together,
+
+116
+00:08:03,094 --> 00:08:05,249
+and you have a triad, the basic chord.
+
+117
+00:08:09,449 --> 00:08:12,078
+A major third with a minor third on top
+
+118
+00:08:12,078 --> 00:08:15,209
+makes a major chord, bright and settled.
+
+119
+00:08:18,109 --> 00:08:20,749
+Swap them, and it becomes minor.
+
+120
+00:08:23,649 --> 00:08:27,969
+Two minor thirds make a diminished chord, tense and narrow.
+
+121
+00:08:30,869 --> 00:08:33,768
+Two major thirds make an augmented chord,
+
+122
+00:08:33,768 --> 00:08:35,549
+which seems to hang in the air.
+
+123
+00:08:38,449 --> 00:08:41,567
+Build a triad on every note of the scale,
+
+124
+00:08:41,567 --> 00:08:44,016
+and a key gives you seven chords,
+
+125
+00:08:44,016 --> 00:08:45,889
+numbered in Roman numerals.
+
+126
+00:08:54,149 --> 00:08:56,494
+Capitals mark the major chords,
+
+127
+00:08:56,494 --> 00:08:58,733
+small letters the minor ones.
+
+128
+00:09:03,133 --> 00:09:05,557
+Three chords do most of the work.
+
+129
+00:09:06,157 --> 00:09:07,948
+The tonic, one, is home.
+
+130
+00:09:07,948 --> 00:09:10,151
+The subdominant, four, moves away.
+
+131
+00:09:10,151 --> 00:09:14,101
+The dominant, five, builds tension that wants to resolve.
+
+132
+00:09:21,351 --> 00:09:23,361
+Add a seventh to the dominant,
+
+133
+00:09:23,361 --> 00:09:25,959
+and the pull grows stronger.
+
+134
+00:09:26,559 --> 00:09:29,871
+Inside it, a tritone squeezes inward
+
+135
+00:09:29,871 --> 00:09:31,767
+onto the notes of the tonic chord.
+
+136
+00:09:37,567 --> 00:09:40,930
+A cadence is where a phrase comes to rest,
+
+137
+00:09:40,930 --> 00:09:42,247
+like punctuation.
+
+138
+00:09:42,847 --> 00:09:46,903
+Five to one is the authentic cadence, a full stop.
+
+139
+00:09:53,203 --> 00:09:56,851
+Four to one is the plagal cadence, the Amen.
+
+140
+00:10:02,501 --> 00:10:06,101
+Stopping on five is a half cadence, a comma.
+
+141
+00:10:12,401 --> 00:10:15,700
+And five to six is the deceptive cadence:
+
+142
+00:10:15,700 --> 00:10:18,233
+a door that opens onto a different room.
+
+143
+00:10:24,683 --> 00:10:27,543
+Some progressions are used so often
+
+144
+00:10:27,543 --> 00:10:29,747
+they have become part of the air we breathe.
+
+145
+00:10:30,347 --> 00:10:34,115
+One, five, six, four drives countless pop songs.
+
+146
+00:10:46,345 --> 00:10:49,417
+Two, five, one is the backbone of jazz.
+
+147
+00:11:01,817 --> 00:11:03,480
+Music happens in time.
+
+148
+00:11:03,480 --> 00:11:06,473
+Under it runs a steady pulse: the beat.
+
+149
+00:11:07,073 --> 00:11:09,148
+Tempo is the speed of that beat,
+
+150
+00:11:09,148 --> 00:11:10,527
+in beats per minute.
+
+151
+00:11:10,527 --> 00:11:11,417
+Sixty,
+
+152
+00:11:16,067 --> 00:11:17,939
+and a hundred and twenty.
+
+153
+00:11:22,839 --> 00:11:24,450
+Beats fall into groups,
+
+154
+00:11:24,450 --> 00:11:26,783
+with a stronger beat at the start of each.
+
+155
+00:11:26,783 --> 00:11:27,951
+This is meter.
+
+156
+00:11:28,551 --> 00:11:29,982
+Count in fours,
+
+157
+00:11:29,982 --> 00:11:32,895
+and you have the four-four time of most rock and pop.
+
+158
+00:11:39,145 --> 00:11:42,361
+Count in threes, and it becomes a waltz.
+
+159
+00:11:48,297 --> 00:11:50,604
+Note values divide the beat.
+
+160
+00:11:50,604 --> 00:11:52,975
+A whole note splits into two halves,
+
+161
+00:11:52,975 --> 00:11:54,186
+four quarters,
+
+162
+00:11:54,186 --> 00:11:55,209
+eight eighths.
+
+163
+00:12:06,159 --> 00:12:08,827
+A time signature tells you how to count.
+
+164
+00:12:08,827 --> 00:12:11,610
+The top number is the beats in each bar,
+
+165
+00:12:11,610 --> 00:12:14,511
+the bottom number is which note gets the beat.
+
+166
+00:12:15,111 --> 00:12:18,449
+Rhythm comes alive when it plays against the beat.
+
+167
+00:12:18,449 --> 00:12:20,127
+Here is a plain pattern,
+
+168
+00:12:26,477 --> 00:12:28,707
+and here it is syncopated,
+
+169
+00:12:28,707 --> 00:12:31,277
+with accents falling between the beats.
+
+170
+00:12:41,577 --> 00:12:45,263
+A melody is pitch and rhythm moving together:
+
+171
+00:12:45,263 --> 00:12:46,761
+a line with a shape.
+
+172
+00:12:47,361 --> 00:12:50,841
+Good melodies mix small steps with a few leaps,
+
+173
+00:12:50,841 --> 00:12:52,545
+and they repeat themselves.
+
+174
+00:12:53,145 --> 00:12:56,529
+Four notes open Beethoven's Fifth Symphony.
+
+175
+00:13:01,501 --> 00:13:04,581
+That tiny idea, a motif,
+
+176
+00:13:04,581 --> 00:13:06,805
+grows into an entire movement.
+
+177
+00:13:07,405 --> 00:13:10,408
+Melodies often come in pairs of phrases:
+
+178
+00:13:10,408 --> 00:13:12,733
+a question that ends open,
+
+179
+00:13:18,933 --> 00:13:20,805
+and an answer that comes home.
+
+180
+00:13:27,205 --> 00:13:29,602
+Phrases join into sections,
+
+181
+00:13:29,602 --> 00:13:32,076
+and sections into a form,
+
+182
+00:13:32,076 --> 00:13:33,541
+labelled with letters.
+
+183
+00:13:34,141 --> 00:13:37,221
+A B A is a journey out and home again.
+
+184
+00:13:37,221 --> 00:13:41,036
+A A B A is the shape of many jazz standards.
+
+185
+00:13:41,036 --> 00:13:43,693
+And most songs alternate verse and chorus.
+
+186
+00:13:48,093 --> 00:13:50,722
+Play the white keys from C to C,
+
+187
+00:13:50,722 --> 00:13:52,720
+and you hear the major scale.
+
+188
+00:13:52,720 --> 00:13:54,640
+Start on a different white key,
+
+189
+00:13:54,640 --> 00:13:56,877
+and the same notes make a new mode.
+
+190
+00:13:57,477 --> 00:13:59,733
+Dorian, starting on D,
+
+191
+00:13:59,733 --> 00:14:01,773
+is minor with a brighter sixth.
+
+192
+00:14:07,383 --> 00:14:09,600
+Phrygian, on E,
+
+193
+00:14:09,600 --> 00:14:11,559
+opens with a dark half step.
+
+194
+00:14:17,169 --> 00:14:19,038
+Lydian, on F,
+
+195
+00:14:19,038 --> 00:14:21,753
+raises the fourth and seems to float.
+
+196
+00:14:27,363 --> 00:14:29,734
+Mixolydian, on G,
+
+197
+00:14:29,734 --> 00:14:31,126
+lowers the seventh:
+
+198
+00:14:31,126 --> 00:14:34,131
+the sound of many rock and folk tunes.
+
+199
+00:14:39,741 --> 00:14:43,453
+Aeolian, on A, is our natural minor.
+
+200
+00:14:43,453 --> 00:14:45,347
+Locrian, on B,
+
+201
+00:14:45,347 --> 00:14:48,117
+is so unstable that it is rarely used.
+
+202
+00:14:52,517 --> 00:14:55,391
+Underneath all of this is one idea:
+
+203
+00:14:55,391 --> 00:14:57,629
+tension, then release.
+
+204
+00:14:58,229 --> 00:15:00,240
+A suspended chord holds a note
+
+205
+00:15:00,240 --> 00:15:01,517
+that wants to fall.
+
+206
+00:15:06,617 --> 00:15:09,040
+The leading tone wants to rise.
+
+207
+00:15:09,040 --> 00:15:11,295
+The dominant wants to fall to the tonic.
+
+208
+00:15:11,295 --> 00:15:13,757
+Composers delay those wishes,
+
+209
+00:15:13,757 --> 00:15:16,193
+and the waiting is what we feel.
+
+210
+00:15:16,793 --> 00:15:20,183
+Here is a short piece that uses everything so far.
+
+211
+00:15:20,183 --> 00:15:24,089
+Watch its chords, its phrases and its form as it plays.
+
+212
+00:16:01,939 --> 00:16:03,408
+One last secret.
+
+213
+00:16:03,408 --> 00:16:06,595
+The twelve notes of the modern piano are a compromise.
+
+214
+00:16:07,195 --> 00:16:09,502
+Stack twelve pure fifths,
+
+215
+00:16:09,502 --> 00:16:11,667
+and you overshoot seven octaves
+
+216
+00:16:11,667 --> 00:16:14,012
+by almost a quarter of a semitone.
+
+217
+00:16:14,012 --> 00:16:16,315
+The circle never quite closes.
+
+218
+00:16:16,915 --> 00:16:18,745
+Equal temperament fixes this
+
+219
+00:16:18,745 --> 00:16:22,057
+by making every semitone the same size,
+
+220
+00:16:22,057 --> 00:16:24,859
+a ratio of the twelfth root of two.
+
+221
+00:16:25,459 --> 00:16:27,379
+Now every key works,
+
+222
+00:16:27,379 --> 00:16:29,983
+but every interval except the octave
+
+223
+00:16:29,983 --> 00:16:32,659
+is slightly off its pure ratio.
+
+224
+00:16:33,259 --> 00:16:35,587
+Here is a pure major third,
+
+225
+00:16:39,637 --> 00:16:41,029
+and the tempered one,
+
+226
+00:16:41,029 --> 00:16:43,069
+which shimmers as it beats.
+
+227
+00:16:47,269 --> 00:16:50,965
+Other traditions divide the octave in other ways.
+
+228
+00:16:51,565 --> 00:16:55,393
+Arabic maqam uses notes between the piano's keys.
+
+229
+00:16:55,393 --> 00:16:57,145
+Maqam Rast has a third
+
+230
+00:16:57,145 --> 00:16:59,533
+that is neither major nor minor.
+
+231
+00:17:07,353 --> 00:17:10,137
+Javanese gamelan tunes slendro:
+
+232
+00:17:10,137 --> 00:17:13,977
+five steps to the octave, of roughly equal size,
+
+233
+00:17:13,977 --> 00:17:16,305
+and each ensemble has its own tuning.
+
+234
+00:17:27,085 --> 00:17:31,918
+Indian classical music sets each raga over a constant drone,
+
+235
+00:17:31,918 --> 00:17:35,053
+and musicians tune their notes by ear against it.
+
+236
+00:17:49,253 --> 00:17:51,779
+Twelve equal notes are one answer,
+
+237
+00:17:51,779 --> 00:17:53,069
+not the only one.
+
+238
+00:17:54,069 --> 00:17:57,446
+Theory gives names to what you already feel:
+
+239
+00:17:57,446 --> 00:17:58,966
+the pull of the dominant,
+
+240
+00:17:58,966 --> 00:18:00,757
+the brightness of major,
+
+241
+00:18:00,757 --> 00:18:03,261
+the lift of a syncopated beat.
+
+242
+00:18:03,861 --> 00:18:05,176
+Learn the names,
+
+243
+00:18:05,176 --> 00:18:06,464
+and you will start to hear
+
+244
+00:18:06,464 --> 00:18:08,589
+how the music you love is made.
+
+245
+00:18:25,668 --> 00:18:29,186
+This video was created by Uio and Claude Code.
+
+246
+00:18:29,186 --> 00:18:30,348
+Thanks for watching!
+
