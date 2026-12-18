@@ -1,0 +1,935 @@
+1
+00:00:03,000 --> 00:00:06,232
+Go somewhere dark on a clear night, and wait.
+在晴朗的夜里，找一个黑暗的地方，静静等待。
+
+2
+00:00:06,232 --> 00:00:08,679
+After twenty minutes your eyes adapt,
+二十分钟后，你的眼睛适应了黑暗，
+
+3
+00:00:08,679 --> 00:00:11,494
+and the sky fills with thousands of stars.
+天空中会浮现出成千上万颗星星。
+
+4
+00:00:12,194 --> 00:00:16,613
+For as long as there have been people, we have looked up and asked what they are.
+自从有了人类，我们就一直仰望星空，追问它们是什么。
+
+5
+00:00:16,613 --> 00:00:19,034
+Astronomy is the oldest science,
+天文学是最古老的科学，
+
+6
+00:00:19,034 --> 00:00:23,336
+and the answers it has found are stranger and grander than anyone guessed.
+而它找到的答案，比任何人的猜想都更奇异、更壮丽。
+
+7
+00:00:29,336 --> 00:00:30,505
+Looking up.
+仰望星空。
+
+8
+00:00:30,505 --> 00:00:32,747
+An introduction to astronomy.
+天文学入门。
+
+9
+00:00:33,547 --> 00:00:36,027
+We'll begin with the sky you can see tonight,
+我们从今晚就能看到的天空说起，
+
+10
+00:00:36,027 --> 00:00:37,895
+then follow the light outward:
+然后顺着光一路向外：
+
+11
+00:00:37,895 --> 00:00:40,619
+to the planets, the stars, the galaxies,
+行星、恒星、星系，
+
+12
+00:00:40,619 --> 00:00:42,418
+and the universe itself.
+直到整个宇宙。
+
+13
+00:00:47,718 --> 00:00:51,788
+Watch the sky for an hour, and the stars wheel slowly across it,
+看上一个小时，你会发现星星在缓缓转动，
+
+14
+00:00:51,788 --> 00:00:55,762
+rising in the east and setting in the west, just like the Sun.
+和太阳一样，东升西落。
+
+15
+00:00:56,162 --> 00:00:59,005
+The stars are not moving. We are.
+其实动的不是星星，而是我们。
+
+16
+00:00:59,005 --> 00:01:00,795
+The Earth spins once a day,
+地球每天自转一周，
+
+17
+00:01:00,795 --> 00:01:04,732
+so the whole sky seems to turn around a point above the North Pole.
+于是整片天空仿佛都在绕着北极上方的一点旋转。
+
+18
+00:01:05,132 --> 00:01:08,680
+Close to that point sits Polaris, the North Star.
+离那一点很近的，是北极星。
+
+19
+00:01:08,680 --> 00:01:13,119
+In a long exposure, every other star draws a circle around it.
+在长时间曝光下，其他每颗星都在绕着它画圆。
+
+20
+00:01:13,719 --> 00:01:19,197
+Astronomers still map the sky as if the stars were fixed to a great sphere around us.
+天文学家至今仍把星空当作环绕我们的一个巨大球面来绘制。
+
+21
+00:01:19,197 --> 00:01:21,316
+Every star has an address on it,
+每颗星在这个球面上都有一个“地址”，
+
+22
+00:01:21,316 --> 00:01:24,390
+much like latitude and longitude on the Earth.
+就像地球上的经度和纬度。
+
+23
+00:01:24,790 --> 00:01:27,914
+People joined the brightest stars into pictures.
+人们把最亮的星星连成了图案。
+
+24
+00:01:27,914 --> 00:01:31,861
+Today the sky is divided into eighty-eight constellations.
+如今，全天被划分为八十八个星座。
+
+25
+00:01:31,861 --> 00:01:35,354
+Orion, the hunter, is one of the easiest to find.
+猎户座是最容易找到的星座之一。
+
+26
+00:01:35,754 --> 00:01:39,304
+But the stars of a constellation are rarely neighbours.
+但同一个星座里的星星，很少真是邻居。
+
+27
+00:01:39,304 --> 00:01:44,317
+Betelgeuse, Orion's shoulder, is about five hundred and fifty light-years away;
+猎户座的“肩膀”参宿四，离我们大约550光年；
+
+28
+00:01:44,317 --> 00:01:47,515
+Rigel, his foot, about eight hundred and sixty.
+他的“脚”参宿七，大约860光年。
+
+29
+00:01:47,515 --> 00:01:49,937
+They only line up from where we stand.
+它们只是从我们这里看过去，才排在了一起。
+
+30
+00:01:50,537 --> 00:01:54,958
+As the Earth circles the Sun, our night side faces different stars,
+地球绕太阳公转，夜晚的一面会朝向不同的星星，
+
+31
+00:01:54,958 --> 00:01:57,919
+so the constellations change with the seasons.
+所以星座随季节而变。
+
+32
+00:01:57,919 --> 00:02:02,671
+Against them, the Sun seems to travel a yearly path called the ecliptic.
+而太阳看上去在群星之间走着一条一年一圈的路，叫作“黄道”。
+
+33
+00:02:03,071 --> 00:02:05,896
+A few bright lights don't keep their places.
+有几个亮点并不待在原位。
+
+34
+00:02:05,896 --> 00:02:08,844
+The Greeks called them planētai, wanderers.
+古希腊人称它们为“漫游者”，即“行星”。
+
+35
+00:02:08,844 --> 00:02:14,027
+Mars, for instance, sometimes stops, loops backwards, then carries on.
+比如火星，有时会停下来，往回绕一个圈，然后继续前进。
+
+36
+00:02:14,427 --> 00:02:17,140
+And the Moon changes shape from night to night.
+月亮的样子也每晚都在变化。
+
+37
+00:02:17,140 --> 00:02:19,232
+It makes no light of its own.
+它自己并不发光。
+
+38
+00:02:19,232 --> 00:02:23,758
+We see the half lit by the Sun, from a changing angle as it orbits us,
+我们看到的是被太阳照亮的那一半，随着它绕地球运行，观看的角度不断变化，
+
+39
+00:02:23,758 --> 00:02:27,379
+and the cycle repeats every twenty-nine and a half days.
+这个循环每二十九天半重复一次。
+
+40
+00:02:32,679 --> 00:02:36,332
+For centuries, most thinkers put the Earth at the centre.
+许多个世纪里，大多数学者都把地球放在宇宙的中心。
+
+41
+00:02:36,332 --> 00:02:41,917
+To explain the looping planets, Ptolemy gave each one circles riding on circles.
+为了解释行星的绕圈，托勒密让每颗行星沿着“圆上套圆”运动。
+
+42
+00:02:42,317 --> 00:02:47,721
+In 1543, Nicolaus Copernicus put the Sun at the centre instead.
+1543年，哥白尼改为把太阳放在中心。
+
+43
+00:02:47,721 --> 00:02:49,563
+The loops became simple:
+行星的绕圈一下子变得简单了：
+
+44
+00:02:49,563 --> 00:02:53,024
+the Earth, on a faster inner track, overtakes Mars,
+地球在内圈跑得更快，追上并超过火星时，
+
+45
+00:02:53,024 --> 00:02:55,348
+and Mars appears to slip backwards.
+火星看起来就像在往后退。
+
+46
+00:02:55,748 --> 00:02:59,766
+Johannes Kepler found that the orbits are not circles but ellipses,
+开普勒发现，轨道不是圆，而是椭圆；
+
+47
+00:02:59,766 --> 00:03:03,700
+and that a planet speeds up near the Sun and slows down far from it,
+行星离太阳近时跑得快，离得远时跑得慢，
+
+48
+00:03:03,700 --> 00:03:06,637
+sweeping out equal areas in equal times.
+在相等的时间里扫过相等的面积。
+
+49
+00:03:07,037 --> 00:03:12,355
+In 1609 and 1610, Galileo turned a telescope on the sky.
+1609年到1610年，伽利略把望远镜对准了天空。
+
+50
+00:03:12,355 --> 00:03:16,263
+He saw mountains on the Moon, countless stars in the Milky Way,
+他看到了月球上的山脉、银河里数不清的星星，
+
+51
+00:03:16,263 --> 00:03:18,736
+and four moons circling Jupiter:
+还有绕着木星转动的四颗卫星——
+
+52
+00:03:18,736 --> 00:03:21,419
+proof that not everything goes around the Earth.
+这证明了，并不是万物都绕着地球转。
+
+53
+00:03:21,819 --> 00:03:23,895
+Then Isaac Newton showed why.
+接着，牛顿解释了其中的道理。
+
+54
+00:03:23,895 --> 00:03:28,513
+The force that pulls an apple to the ground also holds the Moon in its orbit:
+让苹果落地的力，也让月球保持在轨道上：
+
+55
+00:03:28,513 --> 00:03:32,011
+one law of gravity, for the Earth and the heavens alike.
+同一条引力定律，既管地上，也管天上。
+
+56
+00:03:32,411 --> 00:03:37,981
+Throw something fast enough, and the ground curves away beneath it as quickly as it falls.
+把一样东西扔得足够快，它往下落，地面也以同样的快慢向下弯去。
+
+57
+00:03:37,981 --> 00:03:40,705
+It keeps falling, and never lands.
+它一直在下落，却永远落不了地。
+
+58
+00:03:40,705 --> 00:03:42,098
+That is an orbit.
+这就是轨道。
+
+59
+00:03:47,398 --> 00:03:49,528
+We cannot visit the stars.
+我们去不了恒星那里。
+
+60
+00:03:49,528 --> 00:03:52,870
+Almost everything we know about them comes from their light,
+我们对它们的几乎所有了解，都来自它们的光，
+
+61
+00:03:52,870 --> 00:03:56,162
+and astronomers have learned to read it very closely.
+而天文学家已经学会了极其细致地解读这些光。
+
+62
+00:03:56,562 --> 00:03:59,103
+A telescope is a bucket for light.
+望远镜就是一个收集光的桶。
+
+63
+00:03:59,103 --> 00:04:04,353
+The bigger its mirror, the fainter the things it can see, and the finer the detail.
+镜面越大，能看到的天体就越暗，细节也越清晰。
+
+64
+00:04:04,353 --> 00:04:09,163
+The mirror of the James Webb Space Telescope is six and a half metres across.
+詹姆斯·韦布空间望远镜的主镜，直径达6.5米。
+
+65
+00:04:09,563 --> 00:04:14,659
+Spread starlight through a prism, and you get a rainbow crossed by dark lines.
+让星光穿过棱镜，你会得到一道布满暗线的彩虹。
+
+66
+00:04:14,659 --> 00:04:18,080
+Each chemical element absorbs its own set of colours,
+每种化学元素都吸收各自特定的一组颜色，
+
+67
+00:04:18,080 --> 00:04:20,184
+so the lines are a fingerprint.
+所以这些暗线就像指纹。
+
+68
+00:04:20,584 --> 00:04:28,322
+In 1925, reading such lines, Cecilia Payne showed that the stars are made mostly of hydrogen and helium,
+1925年，塞西莉亚·佩恩通过解读这些谱线，证明了恒星主要由氢和氦构成，
+
+69
+00:04:28,322 --> 00:04:30,944
+the two lightest elements in the universe.
+它们是宇宙中最轻的两种元素。
+
+70
+00:04:31,344 --> 00:04:33,648
+The lines also reveal motion.
+谱线还能揭示运动。
+
+71
+00:04:33,648 --> 00:04:37,213
+Light from something moving away is stretched towards the red;
+远离我们的天体，它的光会被拉长，偏向红色；
+
+72
+00:04:37,213 --> 00:04:40,839
+from something approaching, it is squeezed towards the blue.
+靠近我们的天体，它的光会被压缩，偏向蓝色。
+
+73
+00:04:41,239 --> 00:04:45,151
+Visible light is only a sliver of what the sky sends us.
+可见光只是天空传来的信息中很窄的一段。
+
+74
+00:04:45,151 --> 00:04:50,125
+Radio, infrared and X-ray telescopes each see a different universe.
+射电、红外和X射线望远镜，各自看到一个不同的宇宙。
+
+75
+00:04:50,125 --> 00:04:54,954
+In infrared, Webb looks straight through the dust of the Pillars of Creation,
+在红外波段，韦布望远镜能直接穿透“创生之柱”的尘埃，
+
+76
+00:04:54,954 --> 00:04:57,025
+to the stars hidden inside.
+看见藏在里面的恒星。
+
+77
+00:04:57,425 --> 00:05:00,011
+Light is fast, but space is vast.
+光很快，但宇宙更加辽阔。
+
+78
+00:05:00,011 --> 00:05:02,774
+Sunlight takes eight minutes to reach us.
+阳光要走8分钟才能到达地球。
+
+79
+00:05:02,774 --> 00:05:06,879
+Light from the nearest star beyond the Sun takes more than four years,
+而离太阳最近的那颗恒星，它的光要走四年多，
+
+80
+00:05:06,879 --> 00:05:09,936
+so astronomers measure distance in light-years.
+所以天文学家用“光年”来衡量距离。
+
+81
+00:05:10,336 --> 00:05:13,473
+So every look outward is a look back in time.
+所以，每一次向远处看，都是在回望过去。
+
+82
+00:05:13,473 --> 00:05:17,987
+You see the Andromeda Galaxy as it was two and a half million years ago.
+你看到的仙女座星系，是它250万年前的样子。
+
+83
+00:05:23,287 --> 00:05:24,627
+Start at home.
+先从家门口说起。
+
+84
+00:05:24,627 --> 00:05:26,891
+The Sun is an ordinary star:
+太阳是一颗普通的恒星：
+
+85
+00:05:26,891 --> 00:05:30,575
+a ball of hot gas a hundred and nine times as wide as the Earth,
+一个直径约为地球109倍的炽热气体球，
+
+86
+00:05:30,575 --> 00:05:34,926
+fusing hydrogen into helium in a core at fifteen million degrees.
+在1500万度的核心里，把氢聚变成氦。
+
+87
+00:05:35,326 --> 00:05:38,503
+Four small, rocky planets circle close in.
+四颗较小的岩质行星在内圈运行。
+
+88
+00:05:38,503 --> 00:05:41,029
+Mercury, scorched and cratered.
+水星，布满陨坑，饱受烈日炙烤。
+
+89
+00:05:41,029 --> 00:05:45,292
+Venus, hotter than an oven under clouds of sulphuric acid.
+金星，笼罩在硫酸云下，比烤箱还要热。
+
+90
+00:05:45,292 --> 00:05:48,371
+The Earth, the only world we know with life.
+地球，我们所知唯一有生命的世界。
+
+91
+00:05:48,371 --> 00:05:52,079
+And Mars, a cold red desert that once had rivers.
+还有火星，一片寒冷的红色荒漠，那里曾经有过河流。
+
+92
+00:05:52,479 --> 00:05:57,821
+Beyond Mars lies the asteroid belt, rubble left over from the birth of the planets.
+火星之外是小行星带，那是行星诞生时剩下的碎石。
+
+93
+00:05:58,221 --> 00:05:59,883
+Then come the giants.
+接下来是巨行星。
+
+94
+00:05:59,883 --> 00:06:05,673
+Jupiter, heavier than all the other planets together, with a storm wider than the Earth.
+木星，比其他所有行星加起来还要重，上面的一场风暴比地球还宽。
+
+95
+00:06:05,673 --> 00:06:10,502
+Saturn, whose rings are two hundred and seventy thousand kilometres across,
+土星，它的光环直径约27万公里，
+
+96
+00:06:10,502 --> 00:06:13,637
+yet in most places only tens of metres thick.
+大部分地方却只有几十米厚。
+
+97
+00:06:14,037 --> 00:06:18,276
+Uranus and Neptune, blue ice giants in the cold and dark.
+天王星和海王星，是寒冷黑暗中的蓝色冰巨星。
+
+98
+00:06:18,276 --> 00:06:21,789
+And past them, Pluto and a belt of frozen worlds,
+再往外，是冥王星和一圈冰冻的小世界，
+
+99
+00:06:21,789 --> 00:06:24,365
+with a vast cloud of comets beyond.
+更远处，还有一片庞大的彗星云。
+
+100
+00:06:24,765 --> 00:06:27,161
+The distances are hard to picture.
+这些距离很难想象。
+
+101
+00:06:27,161 --> 00:06:29,069
+If the Sun were a beach ball,
+如果太阳是一个沙滩球，
+
+102
+00:06:29,069 --> 00:06:32,082
+the Earth would be a peppercorn thirty metres away,
+地球就是30米外的一粒胡椒，
+
+103
+00:06:32,082 --> 00:06:34,306
+Neptune a marble a kilometre off,
+海王星是1公里外的一颗弹珠，
+
+104
+00:06:34,306 --> 00:06:38,205
+and the nearest other stars more than eight thousand kilometres away.
+而离我们最近的其他恒星，远在8000多公里之外。
+
+105
+00:06:38,605 --> 00:06:43,495
+In 1990, from beyond the planets, Voyager 1 looked back.
+1990年，旅行者1号在行星的外围回望。
+
+106
+00:06:43,495 --> 00:06:47,479
+The Earth was a pale blue dot, smaller than a single pixel.
+地球只是一个暗淡的蓝点，比一个像素还小。
+
+107
+00:06:52,979 --> 00:06:56,387
+Stars are born in cold clouds of gas and dust.
+恒星诞生于寒冷的气体和尘埃云中。
+
+108
+00:06:56,387 --> 00:06:58,729
+Gravity pulls the clumps together,
+引力把一团团物质拉到一起，
+
+109
+00:06:58,729 --> 00:07:02,244
+until their centres grow hot enough for fusion to begin.
+直到它们的中心热到足以点燃核聚变。
+
+110
+00:07:02,644 --> 00:07:07,811
+Here, in the Carina Nebula, young stars are blasting the cloud that made them,
+在船底座星云里，年轻的恒星正在冲刷孕育它们的气体云，
+
+111
+00:07:07,811 --> 00:07:10,836
+carving cliffs of gas several light-years high.
+雕刻出高达数光年的气体悬崖。
+
+112
+00:07:11,236 --> 00:07:13,405
+Stars come in many colours.
+恒星有着各种各样的颜色。
+
+113
+00:07:13,405 --> 00:07:17,036
+Blue stars are the hottest, red ones the coolest.
+蓝色的最热，红色的最冷。
+
+114
+00:07:17,036 --> 00:07:23,536
+Plot colour against true brightness, and most stars fall along one band, the main sequence:
+把颜色和真实亮度画在一张图上，大多数恒星会落在一条带上，叫作“主序”：
+
+115
+00:07:23,536 --> 00:07:26,906
+stars like the Sun, steadily burning hydrogen.
+它们和太阳一样，稳定地燃烧着氢。
+
+116
+00:07:27,306 --> 00:07:30,184
+What decides a star's life is its mass.
+决定恒星一生的，是它的质量。
+
+117
+00:07:30,184 --> 00:07:34,065
+A small red dwarf sips its fuel for trillions of years.
+小小的红矮星省着用燃料，能烧上几万亿年。
+
+118
+00:07:34,065 --> 00:07:37,093
+A giant star burns through it in a few million.
+而一颗巨大的恒星，几百万年就把燃料烧光了。
+
+119
+00:07:37,493 --> 00:07:42,020
+In about five billion years, the Sun will swell into a red giant.
+大约50亿年后，太阳会膨胀成一颗红巨星。
+
+120
+00:07:42,020 --> 00:07:45,284
+Then it will shed its outer layers as a glowing shell,
+然后，它会把外层抛出，形成一个发光的气壳，
+
+121
+00:07:45,284 --> 00:07:48,199
+leaving a white dwarf about the size of the Earth.
+只留下一颗和地球差不多大的白矮星。
+
+122
+00:07:48,599 --> 00:07:52,540
+A star of more than about eight Suns ends far more violently.
+质量超过太阳大约8倍的恒星，结局要猛烈得多。
+
+123
+00:07:52,540 --> 00:07:55,211
+Its core collapses in less than a second,
+它的核心在不到一秒内坍缩，
+
+124
+00:07:55,211 --> 00:08:00,283
+and the star explodes as a supernova, for weeks outshining a whole galaxy.
+整颗恒星爆发成超新星，在几个星期里比整个星系还要亮。
+
+125
+00:08:00,683 --> 00:08:04,363
+Chinese astronomers recorded one in 1054:
+1054年，中国的天文学家记录下了这样一次爆发：
+
+126
+00:08:04,363 --> 00:08:08,797
+a guest star, bright enough to see in daylight for twenty-three days.
+一颗“客星”，连续二十三天在白天都能看见。
+
+127
+00:08:08,797 --> 00:08:11,160
+Its wreckage is the Crab Nebula.
+它留下的残骸，就是蟹状星云。
+
+128
+00:08:11,560 --> 00:08:17,723
+The collapsed core becomes a neutron star, the size of a city, spinning many times a second,
+坍缩的核心会变成一颗中子星，只有一座城市那么大，每秒旋转许多圈；
+
+129
+00:08:17,723 --> 00:08:20,447
+or, if it is heavy enough, a black hole,
+如果质量足够大，就会变成黑洞，
+
+130
+00:08:20,447 --> 00:08:23,873
+whose gravity lets nothing escape, not even light.
+它的引力让任何东西都逃不出去，连光也不例外。
+
+131
+00:08:24,273 --> 00:08:30,730
+In 2019, the Event Horizon Telescope showed us the shadow of a black hole for the first time,
+2019年，事件视界望远镜第一次让我们看到了黑洞的阴影，
+
+132
+00:08:30,730 --> 00:08:33,744
+six and a half billion times the mass of the Sun.
+它的质量是太阳的65亿倍。
+
+133
+00:08:34,144 --> 00:08:38,863
+Dying stars scatter the elements they made: carbon, oxygen, iron.
+垂死的恒星把它们制造的元素撒向太空：碳、氧、铁。
+
+134
+00:08:38,863 --> 00:08:43,587
+The calcium in your bones and the iron in your blood were forged in stars.
+你骨骼里的钙，血液里的铁，都是在恒星中锻造出来的。
+
+135
+00:08:43,587 --> 00:08:46,376
+We are, quite literally, made of stardust.
+我们的确是由星尘构成的。
+
+136
+00:08:51,876 --> 00:08:56,624
+On a dark night, the Milky Way crosses the sky like a river of light.
+在黑暗的夜晚，银河像一条光的河流横跨天空。
+
+137
+00:08:56,624 --> 00:08:59,326
+It is our galaxy, seen from inside.
+那是我们所在的星系，我们正从内部看着它。
+
+138
+00:08:59,726 --> 00:09:03,608
+It is a spiral disc about a hundred thousand light-years across,
+它是一个直径约10万光年的旋涡状圆盘，
+
+139
+00:09:03,608 --> 00:09:06,068
+with a few hundred billion stars.
+拥有几千亿颗恒星。
+
+140
+00:09:06,068 --> 00:09:09,989
+The Sun lies some twenty-six thousand light-years from the centre,
+太阳离银河系中心大约2.6万光年，
+
+141
+00:09:09,989 --> 00:09:14,067
+and takes about two hundred and thirty million years to go round once.
+绕中心转一圈，大约需要2.3亿年。
+
+142
+00:09:14,467 --> 00:09:18,346
+At the very centre sits a black hole of four million suns.
+在银河系的正中心，是一个质量相当于400万个太阳的黑洞。
+
+143
+00:09:18,746 --> 00:09:23,463
+A century ago, no one knew whether anything lay beyond the Milky Way.
+一百年前，没有人知道银河系之外是否还有别的东西。
+
+144
+00:09:23,463 --> 00:09:27,384
+Henrietta Leavitt found that certain pulsing stars, the Cepheids,
+亨丽埃塔·勒维特发现，一类会脉动的恒星——造父变星，
+
+145
+00:09:27,384 --> 00:09:30,674
+reveal their true brightness by how slowly they pulse,
+它们脉动得越慢，真实亮度就越高，
+
+146
+00:09:30,674 --> 00:09:33,238
+which makes them yardsticks for distance.
+于是它们成了测量距离的标尺。
+
+147
+00:09:33,638 --> 00:09:40,994
+In 1923, Edwin Hubble found a Cepheid in the Andromeda nebula and worked out its distance.
+1923年，埃德温·哈勃在仙女座星云里找到了一颗造父变星，并算出了它的距离。
+
+148
+00:09:40,994 --> 00:09:43,455
+It lay far outside our galaxy.
+它远在我们的星系之外。
+
+149
+00:09:43,455 --> 00:09:48,912
+Andromeda was a galaxy of its own, and the universe suddenly grew enormous.
+仙女座原来是另一个星系，宇宙一下子变得无比辽阔。
+
+150
+00:09:49,312 --> 00:09:54,705
+This Webb image covers a patch of sky the size of a grain of sand held at arm's length.
+这张韦布望远镜的照片，覆盖的天区只有一粒沙子放在一臂之外那么大。
+
+151
+00:09:54,705 --> 00:09:58,021
+Almost every point of light in it is a galaxy.
+照片里几乎每一个光点，都是一个星系。
+
+152
+00:09:58,021 --> 00:10:03,097
+The observable universe holds hundreds of billions of them, perhaps trillions.
+可观测宇宙中的星系有几千亿个，甚至可能有几万亿个。
+
+153
+00:10:03,497 --> 00:10:05,257
+And they are moving apart.
+而且，它们正在彼此远离。
+
+154
+00:10:05,257 --> 00:10:09,612
+Georges Lemaître and Edwin Hubble found that the farther away a galaxy is,
+勒梅特和哈勃发现，星系离我们越远，
+
+155
+00:10:09,612 --> 00:10:11,573
+the faster it recedes.
+远离的速度就越快。
+
+156
+00:10:11,573 --> 00:10:13,810
+Space itself is expanding.
+是空间本身在膨胀。
+
+157
+00:10:19,310 --> 00:10:23,981
+Run the expansion backwards, and everything was once hotter and denser.
+把膨胀倒放回去，一切都曾经更热、更密。
+
+158
+00:10:23,981 --> 00:10:31,073
+About thirteen point eight billion years ago, the universe began in a hot, dense state we call the Big Bang:
+大约138亿年前，宇宙从一个炽热而致密的状态开始，我们称之为“大爆炸”：
+
+159
+00:10:31,073 --> 00:10:35,492
+not an explosion in space, but the expansion of space itself.
+它不是空间中的一次爆炸，而是空间本身的膨胀。
+
+160
+00:10:35,892 --> 00:10:40,677
+Its afterglow still fills the sky, stretched into faint microwaves.
+它的余晖至今仍充满天空，被拉长成了微弱的微波。
+
+161
+00:10:40,677 --> 00:10:43,743
+The Planck satellite mapped it in fine detail.
+普朗克卫星把它描绘得十分精细。
+
+162
+00:10:43,743 --> 00:10:47,080
+Its tiny ripples are the seeds of every galaxy.
+其中微小的起伏，就是所有星系的种子。
+
+163
+00:10:47,480 --> 00:10:50,884
+But most of the universe is something we cannot see.
+但宇宙的大部分，是我们看不见的东西。
+
+164
+00:10:50,884 --> 00:10:56,411
+In the 1970s, Vera Rubin found that the outer parts of galaxies spin too fast
+20世纪70年代，薇拉·鲁宾发现，星系外围转得太快了，
+
+165
+00:10:56,411 --> 00:10:59,174
+for their visible matter to hold them together.
+仅靠看得见的物质，根本拉不住它们。
+
+166
+00:10:59,174 --> 00:11:02,717
+Some unseen dark matter supplies the extra gravity.
+必须有某种看不见的“暗物质”，提供额外的引力。
+
+167
+00:11:03,117 --> 00:11:10,268
+And since 1998, we have known that the expansion is speeding up, driven by what we call dark energy.
+1998年以来，我们还知道，宇宙的膨胀正在加速，推动它的是所谓的“暗能量”。
+
+168
+00:11:10,268 --> 00:11:13,913
+Ordinary matter, everything in stars, planets and people,
+普通物质——恒星、行星和人类的全部——
+
+169
+00:11:13,913 --> 00:11:16,453
+is only about five percent of the whole.
+只占整个宇宙的大约百分之五。
+
+170
+00:11:16,853 --> 00:11:19,634
+Meanwhile, we have found other worlds.
+与此同时，我们找到了其他的世界。
+
+171
+00:11:19,634 --> 00:11:26,042
+Since the 1990s, astronomers have confirmed more than six thousand planets around other stars,
+从20世纪90年代至今，天文学家已经确认了6000多颗围绕其他恒星运行的行星，
+
+172
+00:11:26,042 --> 00:11:31,150
+most of them by the tiny dip in starlight as a planet passes in front of its star.
+大多数是靠行星从恒星前面经过时，星光那一点微小的变暗发现的。
+
+173
+00:11:31,550 --> 00:11:33,890
+The great questions are still open.
+那些重大的问题仍然没有答案。
+
+174
+00:11:33,890 --> 00:11:36,364
+What are dark matter and dark energy?
+暗物质和暗能量究竟是什么？
+
+175
+00:11:36,364 --> 00:11:39,311
+How did the first stars and galaxies form?
+最早的恒星和星系是如何形成的？
+
+176
+00:11:39,311 --> 00:11:41,185
+Is there life anywhere else?
+别的地方还有生命吗？
+
+177
+00:11:46,685 --> 00:11:48,294
+You can start tonight.
+今晚就可以开始。
+
+178
+00:11:48,294 --> 00:11:52,820
+Find a spot away from streetlights, and give your eyes twenty minutes.
+找一个远离路灯的地方，给你的眼睛二十分钟。
+
+179
+00:11:52,820 --> 00:11:56,938
+A star chart or a free app will help you find the constellations.
+一张星图或一个免费的应用，能帮你找到星座。
+
+180
+00:11:57,338 --> 00:12:01,503
+An ordinary pair of binoculars will show you the craters of the Moon,
+一副普通的双筒望远镜，就能让你看到月球上的环形山、
+
+181
+00:12:01,503 --> 00:12:02,937
+the moons of Jupiter,
+木星的卫星，
+
+182
+00:12:02,937 --> 00:12:06,435
+and clusters of stars that the eye alone can barely see.
+还有肉眼几乎看不清的星团。
+
+183
+00:12:06,835 --> 00:12:11,091
+Every bit of starlight that reaches your eye has crossed space to get there,
+每一缕到达你眼中的星光，都穿越了太空才来到这里，
+
+184
+00:12:11,091 --> 00:12:13,420
+some of it for thousands of years.
+有的已经走了几千年。
+
+185
+00:12:13,420 --> 00:12:15,370
+All you have to do is look up.
+你要做的，只是抬起头来。
+
+186
+00:12:16,770 --> 00:12:19,865
+This video was created by Uio and Claude.
+本视频由 Uio 和 Claude 制作。
+
+187
+00:12:19,865 --> 00:12:21,259
+Thanks for watching!
+感谢观看！
+

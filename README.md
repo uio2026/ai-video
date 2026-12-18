@@ -47,6 +47,11 @@ Each film has its own production approach. Many educational films pair a female 
 | 37 | **Music Theory, Heard** · 听见乐理 | music theory for everyone, every idea played as it is shown: pitch, the harmonic series, scales, keys, chords, rhythm, form and tunings beyond the piano | 18:36 | [`music-theory-video`](music-theory-video/) | Claude Code | Claude Opus 5.5 | Finished |
 | 38 | **The Day We Leave** · 启程那天 | a first interstellar launch seen from a restored river | 1:41 | [`the-day-we-leave-video`](the-day-we-leave-video/) | Codex | `GPT-6` | Finished |
 | 39 | **The Iliad and the Odyssey** · 荷马史诗 | both Homeric epics told in full, in Chinese, through John Flaxman's outline drawings: the wrath of Achilles and the homecoming of Odysseus | 24:04 | [`iliad-odyssey-video`](iliad-odyssey-video/) | Claude Code | Claude Opus 5.5 | Finished |
+| 40 | **Looking Up** · 仰望星空 | an introduction to astronomy, from the turning night sky to the planets, the lives of stars, the galaxies and the universe | 12:24 | [`astronomy-video`](astronomy-video/) | Claude Code | Claude Opus 5.5 | Finished |
+
+### Looking Up · 仰望星空
+
+An introduction to astronomy for everyone, narrated in English with English and Chinese captions. It starts with the sky you can see tonight: why the stars turn, what the constellations are, how Mars loops and the Moon changes. Then it follows the light outward, from Ptolemy to Newton and from prisms to Webb, through the planets, the lives and deaths of stars and the galaxies to the Big Bang, dark matter and dark energy. It ends with how to begin observing. The deep sky is shown in real photographs from Webb, Hubble, ESO and NASA. The night sky is drawn from 41,000 real stars over the ESO Milky Way panorama, and the planets are lit, turning globes. See [the film and production notes](astronomy-video/).
 
 ### The Iliad and the Odyssey · 荷马史诗
 

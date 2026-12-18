@@ -1,0 +1,199 @@
+{
+ "alma_mw": {
+  "eso": "uhd_beletsky_alma_15",
+  "note": "The Milky Way over ALMA on the Chajnantor plateau"
+ },
+ "mw_pano": {
+  "eso": "eso0932a",
+  "note": "The Milky Way panorama, mapped onto the sky in the rendered star scenes"
+ },
+ "mw_deck": {
+  "eso": "potw1549a",
+  "note": "The Milky Way from the VLT observation deck"
+ },
+ "stargazer": {
+  "eso": "potw1921a",
+  "note": "Desert stargazing"
+ },
+ "stargazer2": {
+  "eso": "potw2021a",
+  "note": "Southern stargazing"
+ },
+ "eht_m87": {
+  "eso": "eso1907a",
+  "note": "The first image of a black hole, M87*"
+ },
+ "eht_sgra": {
+  "eso": "eso2208-eht-mwa",
+  "note": "The black hole at the centre of the Milky Way, Sagittarius A*"
+ },
+ "cliffs": {
+  "webb": "weic2205a",
+  "note": "The Cosmic Cliffs in the Carina Nebula"
+ },
+ "pillars": {
+  "webb": "weic2216d",
+  "note": "The Pillars of Creation by Hubble and by Webb, side by side"
+ },
+ "ring": {
+  "webb": "weic2320b",
+  "note": "The Ring Nebula"
+ },
+ "crab": {
+  "webb": "weic2326a",
+  "note": "The Crab Nebula"
+ },
+ "deep": {
+  "webb": "weic2209a",
+  "note": "Webb's First Deep Field, SMACS 0723"
+ },
+ "rho_oph": {
+  "webb": "weic2316a",
+  "note": "The Rho Ophiuchi cloud complex"
+ },
+ "trappist": {
+  "webb": "weic2309a",
+  "note": "TRAPPIST-1 b, illustration"
+ },
+ "stephan": {
+  "webb": "weic2208a",
+  "note": "Stephan's Quintet"
+ },
+ "andromeda": {
+  "hubble": "heic2501a",
+  "note": "Hubble's panorama of the Andromeda Galaxy"
+ },
+ "solar_spectrum": {
+  "noirlab": "noao-sun",
+  "note": "The solar spectrum from the Kitt Peak Fourier Transform Spectrometer"
+ },
+ "planck": {
+  "url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2013/03/planck_cmb/12583930-4-eng-GB/Planck_CMB.jpg",
+  "page": "https://www.esa.int/ESA_Multimedia/Images/2013/03/Planck_CMB",
+  "author": "ESA and the Planck Collaboration",
+  "license": "CC BY-SA 3.0 IGO",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/igo/",
+  "note": "The cosmic microwave background seen by Planck"
+ },
+ "copernicus": {
+  "commons": "Nikolaus Kopernikus.jpg",
+  "note": "Nicolaus Copernicus, Toruń portrait, about 1580"
+ },
+ "kepler": {
+  "commons": "Portrait of Johannes Kepler.jpg",
+  "note": "Johannes Kepler, anonymous portrait"
+ },
+ "galileo": {
+  "commons": "Justus Sustermans - Portrait of Galileo Galilei, 1636.jpg",
+  "note": "Galileo Galilei by Justus Sustermans, 1636"
+ },
+ "newton": {
+  "commons": "GodfreyKneller-IsaacNewton-1689.jpg",
+  "note": "Isaac Newton by Godfrey Kneller, 1689"
+ },
+ "payne": {
+  "commons": "Cecilia Helena Payne-Gaposchkin (1900-1979) - Science Service.jpg",
+  "note": "Cecilia Payne-Gaposchkin"
+ },
+ "leavitt": {
+  "commons": "Henrietta Swan Leavitt.jpg",
+  "note": "Henrietta Swan Leavitt"
+ },
+ "hubble": {
+  "commons": "Studio portrait photograph of Edwin Powell Hubble.JPG",
+  "note": "Edwin Hubble",
+  "by": "Johan Hagemeyer"
+ },
+ "lemaitre": {
+  "commons": "Lemaitre.jpg",
+  "note": "Georges Lemaître"
+ },
+ "galileo_moon": {
+  "commons": "Galileo's sketches of the moon.png",
+  "note": "Galileo's drawings of the Moon, 1609"
+ },
+ "pale_dot": {
+  "commons": "Pale Blue Dot from Voyager 1 - PIA23645.png",
+  "note": "The Pale Blue Dot, Voyager 1, 1990, revisited in 2020"
+ },
+ "sun_aia": {
+  "commons": "The Sun by the Atmospheric Imaging Assembly of NASA's Solar Dynamics Observatory - 20100819.jpg",
+  "note": "The Sun in extreme ultraviolet, SDO"
+ },
+ "saturn": {
+  "commons": "Saturn during Equinox.jpg",
+  "note": "Saturn at equinox, Cassini, 2009"
+ },
+ "uranus": {
+  "commons": "Uranus2.jpg",
+  "note": "Uranus, Voyager 2, 1986"
+ },
+ "neptune": {
+  "commons": "Neptune Full.jpg",
+  "note": "Neptune, Voyager 2, 1989"
+ },
+ "pluto": {
+  "commons": "Pluto in True Color - High-Res.jpg",
+  "note": "Pluto, New Horizons, 2015"
+ },
+ "jwst_mirror": {
+  "commons": "James Webb Space Telescope Mirror37.jpg",
+  "note": "Webb's primary mirror segments at Marshall Space Flight Center"
+ },
+ "bullet": {
+  "commons": "Bullet Cluster (Webb and Chandra Image) (2025-128).png",
+  "note": "The Bullet Cluster, Webb and Chandra"
+ },
+ "tex_earth": {
+  "sss": "8k_earth_daymap.jpg",
+  "note": "Earth surface texture"
+ },
+ "tex_night": {
+  "sss": "8k_earth_nightmap.jpg",
+  "note": "Earth night-lights texture"
+ },
+ "tex_clouds": {
+  "sss": "8k_earth_clouds.jpg",
+  "note": "Earth cloud texture"
+ },
+ "tex_moon": {
+  "sss": "8k_moon.jpg",
+  "note": "Moon texture"
+ },
+ "tex_mercury": {
+  "sss": "8k_mercury.jpg",
+  "note": "Mercury texture"
+ },
+ "tex_venus": {
+  "sss": "4k_venus_atmosphere.jpg",
+  "note": "Venus cloud texture"
+ },
+ "tex_mars": {
+  "sss": "8k_mars.jpg",
+  "note": "Mars texture"
+ },
+ "tex_jupiter": {
+  "sss": "8k_jupiter.jpg",
+  "note": "Jupiter texture"
+ },
+ "tex_saturn": {
+  "sss": "8k_saturn.jpg",
+  "note": "Saturn texture"
+ },
+ "tex_rings": {
+  "sss": "8k_saturn_ring_alpha.png",
+  "note": "Saturn ring texture"
+ },
+ "tex_uranus": {
+  "sss": "2k_uranus.jpg",
+  "note": "Uranus texture"
+ },
+ "tex_neptune": {
+  "sss": "2k_neptune.jpg",
+  "note": "Neptune texture"
+ },
+ "tex_sun": {
+  "sss": "8k_sun.jpg",
+  "note": "Sun texture"
+ }
+}
