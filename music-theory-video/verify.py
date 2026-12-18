@@ -136,11 +136,13 @@ def keys_checks(notes):
     import scenes2 as S2
     kb_for = {}
     for ex in ("octave_pair", "harmonic_series", "ratio_fifth", "ratio_fourth", "ratio_third", "ode_to_joy",
-               "triad_c", "chord_major", "chord_minor", "chord_dim", "chord_aug", "diatonic_chords", "i_iv_v_i",
+               "i_iv_v_i",
                "v7_i", "cad_authentic", "cad_plagal", "cad_half", "cad_deceptive", "pop_progression", "ii_v_i_jazz",
                "beethoven5", "phrase_question", "phrase_answer", "sus4", "piece", "open_motif", "finale"):
         kb_for[ex] = S1.KB
     kb_for["chromatic"] = S1.BIG
+    for ex in ("triad_c", "chord_major", "chord_minor", "chord_dim", "chord_aug", "diatonic_chords"):
+        kb_for[ex] = S2.CHKB
     kb_for["intervals"] = S1.IKB
     for ex in ("c_major_scale", "g_major_scale", "scale_to_seven", "scale_home", "a_minor_scale", "twinkle_major",
                "twinkle_minor", "pentatonic_tune"):

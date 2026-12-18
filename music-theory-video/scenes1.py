@@ -236,11 +236,15 @@ def draw_open(c, t, X, sc):
             cx = 260 + i * 280
             cy = 330
             rgb = PC_RGB[COF[i * 2 % 12]]
-            rrect(c, cx - 115, cy - 125, 230, 250, 18, (255, 255, 255), ai * 0.045)
-            rrect(c, cx - 115, cy - 125, 230, 250, 18, rgb, ai * 0.35, stroke=1.5)
-            topic_icon(c, i, cx, cy - 40, rgb, ai, t)
-            text(c, en, cx, cy + 45, font("sans", 25, 600), INK, ai, "center")
-            text(c, zh, cx, cy + 82, font("zh", 23, 500), GOLD, ai * 0.95, "center")
+            rrect(c, cx - 132, cy - 160, 264, 330, 20, mix(rgb, (40, 22, 14), 0.78), ai * 0.95)
+            rrect(c, cx - 132, cy - 160, 264, 330, 20, rgb, ai * 0.9, stroke=3)
+            c.save()
+            c.translate(cx, cy - 55)
+            c.scale(1.6, 1.6)
+            topic_icon(c, i, 0, 0, rgb, ai, t)
+            c.restore()
+            text(c, en, cx, cy + 70, font("sans", 32, 650), INK, ai, "center")
+            text(c, zh, cx, cy + 114, font("zh", 30, 600), GOLD, ai, "center")
     # line 3: one note, three ways: as sound, as notation, as a key
     a3 = vis(t, l3["t0"], X.t0("title") + 0.2, 0.5, 0.5)
     if a3 > 0:
@@ -313,7 +317,7 @@ def draw_sound(c, t, X, sc):
                 ph = 2 * math.pi * (x0 / 240.0 - 1.1 * t)
                 dx = 13 * math.sin(ph)
                 dens = 0.5 + 0.5 * math.cos(ph)
-                c.drawCircle(x0 + dx, y, 3.2 + 2.6 * dens, paint(mix(rgb, (255, 250, 236), 0.4 * dens),
+                c.drawCircle(x0 + dx, y, 4.5 + 4.0 * dens, paint(mix(rgb, (255, 250, 236), 0.4 * dens),
                                                                 a_air * (0.3 + 0.7 * dens) * ramp(x0, 310, 480)))
         ear(c, 1660, 410, 170, INK, a_air)
         label2(c, "vibration", "振动", sx, 690, a_air, 32)
@@ -336,7 +340,7 @@ def draw_sound(c, t, X, sc):
             amp_k = 0.35 if t < X.exstart["sine_loud"] else 0.12 + 1.0 * e_on
         x0, x1, yc = 170, 1500, 440
         wave(c, x0, x1, yc, amp * min(amp_k, 1.15), cycles, -t * 1.5, PC_RGB[9], a_w, 4.5, glow=0.25 + 0.6 * e_on,
-             fill=0.22 + 0.3 * e_on)
+             fill=0.4 + 0.3 * e_on)
         c.drawLine(x0, yc, x1, yc, paint(FAINT, a_w * 0.6, stroke=1))
         # scale bar
         c.drawLine(x0, 680, x1, 680, paint(DIM, a_w * 0.8, stroke=2))
@@ -734,7 +738,7 @@ def draw_staff(c, t, X, sc):
 
 
 # ------------------------------------------------------------------ intervals
-IKB = Keyboard(360, 470, 1200, 60, 72, h=300)
+IKB = Keyboard(170, 500, 1580, 60, 72, h=390)        # one octave, keys the size of a hand
 CALM = {7, 12, 5}
 TENSE = {1, 6, 10}
 
@@ -754,46 +758,47 @@ def draw_intervals(c, t, X, sc):
     k_feel = ramp(t, feel["t0"] + 0.2, feel["t0"] + 0.8)
     # chips
     for i, (s, en, zh) in enumerate(INTERVALS):
-        x = 175 + i * 160
+        x = 168 + i * 176
         on = cur == i
         played = t >= marks[i][0]
         base = INK
         if k_feel > 0:
             base = mix(INK, BLUE if s in CALM else RED if s in TENSE else INK, k_feel)
         al = a * (1.0 if on else 0.75 if played or k_feel > 0 else 0.4) * ramp(t, intro["t0"], intro["t0"] + 0.8)
-        rrect(c, x - 72, 112, 144, 78, 12, base, al * (0.22 if on else 0.06))
-        rrect(c, x - 72, 112, 144, 78, 12, base, al * (0.9 if on else 0.35), stroke=1.6)
-        text(c, str(s), x, 150, font("sans", 30, 700), base, al, "center")
-        text(c, en, x, 178, font("sans", 15, 500), base, al * 0.9, "center")
+        col = pc_rgb(60 + s)
+        rrect(c, x - 82, 100, 164, 104, 14, mix(col, (40, 22, 14), 0.1 if on else 0.6), al * 0.95)
+        rrect(c, x - 82, 100, 164, 104, 14, base, al * (1.0 if on else 0.5), stroke=2.5)
+        text(c, str(s), x, 150, font("sans", 40, 700), (34, 18, 12) if on else base, al, "center")
+        text(c, en, x, 186, font("sans", 21, 600), (34, 18, 12) if on else base, al, "center")
     # the current interval in large type, with its span over the keys
     if cur is not None:
         s, en, zh = INTERVALS[cur]
         k = vis(t, marks[cur][0], marks[cur][0] + 1.95, 0.12, 0.25)
-        text(c, en, 960, 300, font("serif", 64, 420, soft=100), INK, a * k, "center")
-        text(c, f"{zh} · {s} 个半音" if s > 1 else f"{zh} · 1 个半音", 960, 350, font("zh", 30, 500), GOLD, a * k, "center")
-        text(c, f"{s} semitone" + ("s" if s > 1 else ""), 960, 395, font("sans", 24, 500), DIM, a * k, "center")
+        text(c, en, 960, 300, font("serif", 84, 460, soft=100), pc_rgb(60 + s), a * k, "center")
+        text(c, f"{zh} · {s} 个半音" if s > 1 else f"{zh} · 1 个半音", 960, 356, font("zh", 34, 500), GOLD, a * k, "center")
+        text(c, f"{s} semitone" + ("s" if s > 1 else ""), 960, 400, font("sans", 28, 500), DIM, a * k, "center")
         x0, _ = IKB.center(60)
         x1, _ = IKB.center(60 + s)
-        arrow(c, x0, 452, x1, 452, pc_rgb(60 + s), a * k, 3, 12, curve=-0.12 if s > 2 else -0.4)
+        arrow(c, x0, 480, x1, 480, pc_rgb(60 + s), a * k, 6, 18, curve=-0.08 if s > 2 else -0.3)
     elif t < ip["t0"]:
         k = vis(t, intro["t0"] + 0.6, ip["t0"], 0.5, 0.3)
         # an example: C to G is seven semitones
         for i in range(8):
             x, _ = IKB.center(60 + i)
             kk = ramp(t, intro["t0"] + 1.0 + i * 0.18, intro["t0"] + 1.2 + i * 0.18)
-            c.drawCircle(x, 440, 6, paint(GOLD, a * k * kk))
+            c.drawCircle(x, 484, 9, paint(GOLD, a * k * kk))
             if i:
-                text(c, str(i), x, 420, font("sans", 18, 600), GOLD, a * k * kk, "center")
-        text(c, "C → G: 7 semitones", 960, 320, font("sans", 34, 600), INK, a * k, "center")
-        text(c, "C 到 G：7 个半音", 960, 365, font("zh", 28, 500), GOLD, a * k, "center")
+                text(c, str(i), x, 468, font("sans", 26, 650), GOLD, a * k * kk, "center")
+        text(c, "C → G: 7 semitones", 960, 310, font("serif", 60, 500), INK, a * k, "center")
+        text(c, "C 到 G：7 个半音", 960, 370, font("zh", 34, 500), GOLD, a * k, "center")
     if k_feel > 0:
         kf = a * k_feel * (1 - ramp(t, sc["t1"] - 0.8, sc["t1"] - 0.3))
-        label2(c, "open, calm: 4th, 5th, octave", "开阔平静：四度、五度、八度", 600, 290, kf, 28, rgb=BLUE)
-        label2(c, "clash, want to move: m2, tritone, m7", "冲突、想要移动：小二度、三全音、小七度", 1320, 290, kf, 28, rgb=RED)
+        label2(c, "open, calm: 4th, 5th, octave", "开阔平静：四度、五度、八度", 560, 300, kf, 38, rgb=BLUE)
+        label2(c, "clash, want to move: m2, tritone, m7", "冲突、想要移动：小二度、三全音、小七度", 1360, 300, kf, 38, rgb=RED)
 
 
 # ------------------------------------------------------------------ scales and keys
-SKB = Keyboard(190, 540, 1540, 48, 84, h=200)
+SKB = Keyboard(110, 560, 1700, 48, 77, h=330)
 DEG = ["1", "2", "3", "4", "5", "6", "7", "8"]
 PENTA = {66: "宫 gong", 68: "商 shang", 70: "角 jue", 73: "徵 zhi", 75: "羽 yu"}
 
@@ -807,10 +812,10 @@ def scale_pattern(c, kb, start, steps, a, y, label=True):
         x1, _ = kb.center(ms[i + 1])
         s = steps[i]
         rgb = GOLD if s == 2 else RED
-        arrow(c, x0 + 4, y, x1 - 4, y, rgb, a, 2.4, 9, curve=-0.3)
+        arrow(c, x0 + 6, y, x1 - 6, y, rgb, a, 4.5, 14, curve=-0.3)
         if label:
-            text(c, "W" if s == 2 else "H", (x0 + x1) / 2, y - 22, font("sans", 20, 700), rgb, a, "center")
-            text(c, "全" if s == 2 else "半", (x0 + x1) / 2, y - 46, font("zh", 17, 500), rgb, a * 0.85, "center")
+            text(c, "W" if s == 2 else "H", (x0 + x1) / 2, y - 42, font("sans", 30, 750), rgb, a, "center")
+            text(c, "全" if s == 2 else "半", (x0 + x1) / 2, y - 76, font("zh", 26, 600), rgb, a, "center")
     return ms
 
 
@@ -818,11 +823,13 @@ def degree_marks(c, kb, ms, a, t=None, hl=None):
     for i, m in enumerate(ms):
         r = kb.rect(m)
         x = r.centerX()
-        y = r.bottom() - 34 if not is_black(m) else r.bottom() - 22
+        y = r.bottom() - 44 if not is_black(m) else r.bottom() - 30
         on = hl is not None and i in hl
         rgb = pc_rgb(m)
-        c.drawCircle(x, y, 15, paint(rgb, a * (0.95 if on else 0.75)))
-        text(c, DEG[i], x, y + 7, font("sans", 19, 700), (20, 22, 30), a, "center")
+        rad = min(26.0, kb.kw * 0.3)
+        c.drawCircle(x, y, rad * 1.5, paint(rgb, a * 0.5, blur=10))
+        c.drawCircle(x, y, rad, paint(rgb, a))
+        text(c, DEG[i], x, y + rad * 0.42, font("sans", rad * 1.2, 750), (34, 18, 12), a, "center")
 
 
 def draw_scales(c, t, X, sc):
@@ -844,25 +851,25 @@ def draw_scales(c, t, X, sc):
     # major scale on C
     k1 = vis(t, K["major_intro"]["t0"] + 1.2, K["g_major_intro"]["t0"] + 0.3, 0.6, 0.4)
     if k1 > 0:
-        ms = scale_pattern(c, SKB, 60, [2, 2, 1, 2, 2, 2, 1], a * k1, 515)
+        ms = scale_pattern(c, SKB, 60, [2, 2, 1, 2, 2, 2, 1], a * k1, 534)
         degree_marks(c, SKB, ms, a * k1)
-        label2(c, "C major", "C 大调音阶", 960, 230, a * k1, 40)
+        label2(c, "C major", "C 大调音阶", 960, 250, a * k1, 64)
     k2 = vis(t, K["g_major_intro"]["t0"] + 0.2, K["tonic"]["t0"] + 0.3, 0.5, 0.4)
     if k2 > 0:
-        ms = scale_pattern(c, SKB, 55, [2, 2, 1, 2, 2, 2, 1], a * k2, 515)
+        ms = scale_pattern(c, SKB, 55, [2, 2, 1, 2, 2, 2, 1], a * k2, 534)
         degree_marks(c, SKB, ms, a * k2)
-        label2(c, "G major", "G 大调音阶", 960, 230, a * k2, 40)
+        label2(c, "G major", "G 大调音阶", 960, 250, a * k2, 64)
         kf = ramp(t, K["g_major_intro"]["t0"] + 2.6, K["g_major_intro"]["t0"] + 3.2)
         r = SKB.rect(66)
         c.drawRoundRect(skia.Rect.MakeLTRB(r.left() - 4, r.top() - 4, r.right() + 4, r.bottom() + 4), 6, 6,
                         paint(GOLD, a * k2 * kf, stroke=3))
-        text(c, "F → F♯", r.centerX(), 380, font("sans", 34, 700), GOLD, a * k2 * kf, "center")
+        text(c, "F → F♯", r.centerX(), 400, font("sans", 48, 750), GOLD, a * k2 * kf, "center")
         # key signature
-        st = Staff(1380, 330, 300, gap=14)
+        st = Staff(1440, 300, 320, gap=22)
         st.lines(c, a * k2 * kf * 0.9)
-        st.clef(c, 1386, a * k2 * kf * 0.9)
-        glyph(c, SHARP, 1440, st.y(38), 56, INK, a * k2 * kf)
-        text(c, "key signature · 调号", 1530, 445, font("zh", 18, 500), DIM, a * k2 * kf, "center")
+        st.clef(c, 1452, a * k2 * kf * 0.9)
+        glyph(c, SHARP, 1530, st.y(38), 88, INK, a * k2 * kf)
+        text(c, "key signature · 调号", 1600, 452, font("zh", 26, 600), DIM, a * k2 * kf, "center")
     # tonic, leading tone, home
     k3 = vis(t, K["tonic"]["t0"], K["minor_intro"]["t0"] + 0.3, 0.5, 0.4)
     if k3 > 0:
@@ -872,7 +879,7 @@ def draw_scales(c, t, X, sc):
         r = SKB.rect(60)
         pulse = 0.5 + 0.5 * math.sin(t * 3)
         c.drawCircle(r.centerX(), r.bottom() - 34, 24 + 4 * pulse, paint(GOLD, a * k3 * 0.8, stroke=2.5))
-        label2(c, "tonic: home", "主音：家", r.centerX(), 380, a * k3 * vis(t, K["tonic"]["t0"], K["lead_intro"]["t0"], 0.4, 0.3), 30)
+        label2(c, "tonic: home", "主音：家", r.centerX(), 360, a * k3 * vis(t, K["tonic"]["t0"], K["lead_intro"]["t0"], 0.4, 0.3), 30)
         kq = vis(t, X.exstart["scale_to_seven"] + 6 * 0.34, K["home_play"]["t0"], 0.2, 0.2)
         if kq > 0:
             rb = SKB.rect(71)
@@ -889,9 +896,9 @@ def draw_scales(c, t, X, sc):
     # natural minor on A
     k4 = vis(t, K["minor_intro"]["t0"] + 1.0, K["twinkle_intro"]["t0"] + 0.2, 0.5, 0.4)
     if k4 > 0:
-        ms = scale_pattern(c, SKB, 57, [2, 1, 2, 2, 1, 2, 2], a * k4, 515)
+        ms = scale_pattern(c, SKB, 57, [2, 1, 2, 2, 1, 2, 2], a * k4, 534)
         degree_marks(c, SKB, ms, a * k4)
-        label2(c, "A natural minor", "A 自然小调音阶", 960, 230, a * k4, 40)
+        label2(c, "A natural minor", "A 自然小调音阶", 960, 250, a * k4, 64)
     # one tune in major and in minor
     k5 = vis(t, K["twinkle_intro"]["t0"], K["penta"]["t0"] + 0.2, 0.5, 0.5)
     if k5 > 0:
@@ -910,13 +917,13 @@ def draw_scales(c, t, X, sc):
             for m, lab in ((64, "3"), (69, "6")):
                 r = SKB.rect(m)
                 rb = SKB.rect(m - 1)
-                text(c, lab, (r.centerX() + rb.centerX()) / 2, 525, font("sans", 26, 700), GOLD, a * k5 * kd, "center")
+                text(c, lab, (r.centerX() + rb.centerX()) / 2, 540, font("sans", 34, 750), GOLD, a * k5 * kd, "center")
                 c.drawRoundRect(skia.Rect.MakeLTRB(rb.left() - 3, rb.top() - 3, r.right() + 3, r.bottom() + 3), 6, 6,
                                 paint(GOLD, a * k5 * kd, stroke=2.5))
     # pentatonic on the black keys
     if pen_k > 0:
         kn = ramp(t, K["penta_names"]["t0"] + 2.2, K["penta_names"]["t0"] + 2.8)
-        for m in range(48, 85):
+        for m in range(SKB.lo, SKB.hi + 1):
             if is_black(m):
                 r = SKB.rect(m)
                 c.drawRoundRect(skia.Rect.MakeLTRB(r.left() - 2, r.top() - 2, r.right() + 2, r.bottom() + 2), 5, 5,
@@ -924,6 +931,6 @@ def draw_scales(c, t, X, sc):
         for m, lab in PENTA.items():
             r = SKB.rect(m)
             zh, py = lab.split()
-            text(c, zh, r.centerX(), 470, font("zh-serif", 40, 600), pc_rgb(m), a * pen_k * kn, "center")
-            text(c, py, r.centerX(), 505, font("sans", 18, 500), DIM, a * pen_k * kn, "center")
-        label2(c, "pentatonic: five notes", "五声音阶：五个音", 960, 230, a * pen_k, 40)
+            text(c, zh, r.centerX(), 430, font("zh-serif", 54, 700), pc_rgb(m), a * pen_k * kn, "center")
+            text(c, py, r.centerX(), 474, font("sans", 26, 600), DIM, a * pen_k * kn, "center")
+        label2(c, "pentatonic: five notes", "五声音阶：五个音", 960, 250, a * pen_k, 64)

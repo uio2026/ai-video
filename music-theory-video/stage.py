@@ -429,6 +429,7 @@ class Keyboard:
         self.kw = w / len(self.whites)
         self.h = h if h is not None else self.kw * 3.1
         self.bh = bh
+        self.slip = min(self.kw * 0.9, 64.0)     # height of the key slip above the keys
 
     def rect(self, m):
         m = int(m)
@@ -475,12 +476,12 @@ class Keyboard:
     def _frame(self, c, a):
         """Key slip, felt and cheeks around the keys: drawn once into the cached base."""
         x0, x1, y, h = self.x, self.x + self.w, self.y, self.h
-        cw = max(14.0, self.kw * 0.9)
+        cw = max(14.0, self.slip)
         # soft shadow of the whole instrument on the wood
-        c.drawRoundRect(skia.Rect.MakeLTRB(x0 - cw, y - self.kw * 0.9, x1 + cw, y + h + 22), 8, 8,
+        c.drawRoundRect(skia.Rect.MakeLTRB(x0 - cw, y - self.slip, x1 + cw, y + h + 22), 8, 8,
                         paint((0, 0, 0), a * 0.55, blur=16))
         # key slip / fallboard: lacquered dark wood with a brass edge
-        slip = skia.Rect.MakeLTRB(x0 - cw, y - self.kw * 0.9, x1 + cw, y)
+        slip = skia.Rect.MakeLTRB(x0 - cw, y - self.slip, x1 + cw, y)
         p = skia.Paint(AntiAlias=True)
         p.setShader(skia.GradientShader.MakeLinear([(0, slip.top()), (0, slip.bottom())],
                                                    [skia.Color(58, 30, 20), skia.Color(24, 12, 9)]))
@@ -498,7 +499,7 @@ class Keyboard:
             p2.setShader(skia.GradientShader.MakeLinear([(xa, 0), (xb, 0)],
                                                         [skia.Color(70, 36, 22), skia.Color(36, 18, 12)]))
             p2.setAlphaf(a)
-            c.drawRoundRect(skia.Rect.MakeLTRB(xa, y - self.kw * 0.9, xb, y + h + 12), 4, 4, p2)
+            c.drawRoundRect(skia.Rect.MakeLTRB(xa, y - self.slip, xb, y + h + 12), 4, 4, p2)
 
     def _draw(self, c, lit, a, dim, names, name_set, glow, label_rgb, only=None):
         rr = self.kw * 0.08
@@ -522,7 +523,7 @@ class Keyboard:
                     gp.setShader(skia.GradientShader.MakeRadial(
                         (r.centerX(), self.y), rad, [skia.Color(*rgb, int(220 * k * a)), skia.Color(*rgb, 0)], [0.0, 1.0]))
                     # the light falls on the key slip only; the wood around is lit by note_light
-                    c.drawRect(skia.Rect.MakeLTRB(max(self.x, r.centerX() - rad), self.y - self.kw * 0.9,
+                    c.drawRect(skia.Rect.MakeLTRB(max(self.x, r.centerX() - rad), self.y - self.slip,
                                                   min(self.x + self.w, r.centerX() + rad), self.y), gp)
         # white keys
         for m in self.whites:

@@ -36,7 +36,7 @@ CIRC_CLIMB = ["C", "G", "D", "A", "E", "B", "F♯", "C♯", "G♯", "D♯", "A�
 SIGS = ["0", "1♯", "2♯", "3♯", "4♯", "5♯", "6♯/6♭", "5♭", "4♭", "3♭",
         "2♭", "1♭"]
 MINORS = ["Am", "Em", "Bm", "F♯m", "C♯m", "G♯m", "E♭m", "B♭m", "Fm", "Cm", "Gm", "Dm"]
-CKB = Keyboard(1170, 520, 640, 60, 72, h=250)
+CKB = Keyboard(1170, 520, 680, 60, 72, h=300)
 
 
 def draw_circle(c, t, X, sc):
@@ -166,6 +166,7 @@ def draw_circle(c, t, X, sc):
 
 
 # ------------------------------------------------------------------ chords
+CHKB = Keyboard(120, 590, 1680, 60, 81, h=300)       # the chords chapter plays C4-G5 only: big keys
 QUAL = [("major", "大三和弦", (4, 3), ["C4", "E4", "G4"], [None, None, None], "maj", "chord_major"),
         ("minor", "小三和弦", (3, 4), ["C4", "E4", "G4"], [None, FLAT, None], "min", "chord_minor"),
         ("diminished", "减三和弦", (3, 3), ["C4", "E4", "G4"], [None, FLAT, FLAT], "dim", "chord_dim"),
@@ -178,12 +179,12 @@ def draw_chords(c, t, X, sc):
     if a <= 0:
         return
     allnotes = X.notes("triad_c", "chord_major", "chord_minor", "chord_dim", "chord_aug", "diatonic_chords")
-    KB.draw(c, lit_from(allnotes, t), a)
+    CHKB.draw(c, lit_from(allnotes, t), a)
     a1 = vis(t, K["triad"]["t0"], K["diatonic"]["t0"] + 0.3, 0.4, 0.5)
     if a1 > 0:
-        st = Staff(220, 250, 560, gap=30)
+        st = Staff(130, 250, 600, gap=34)
         st.lines(c, a * a1)
-        st.clef(c, 236, a * a1)
+        st.clef(c, 146, a * a1)
         cur_q = None
         for i, q in enumerate(QUAL):
             if t >= K[q[5]]["t0"] - 0.1:
@@ -198,60 +199,62 @@ def draw_chords(c, t, X, sc):
             from music import midi
             m = midi(nm) + {None: 0, FLAT: -1, SHARP: 1}[accs[j]]
             on = any(e["t"] <= t < e["t"] + e["d"] and int(e["m"]) == m for e in allnotes)
-            st.note(c, 480, dnum(nm), "whole", pc_rgb(m) if on else INK, a * a1 * k, acc=accs[j], glow=0.7 if on else 0)
+            st.note(c, 420, dnum(nm), "whole", pc_rgb(m) if on else INK, a * a1 * k, acc=accs[j], glow=0.7 if on else 0)
         k3 = ramp(t, K["triad"]["t0"] + 2.2, K["triad"]["t0"] + 2.8)
         for j, (lo, hi) in enumerate(((28 + 2, 28 + 4), (28 + 4, 28 + 6))):
             y0, y1 = st.y(lo), st.y(hi)
-            c.drawLine(600, y0 - 4, 600, y1 + 4, paint(GOLD, a * a1 * k3, stroke=2.5))
-            text(c, "3rd", 615, (y0 + y1) / 2 + 8, font("sans", 20, 600), GOLD, a * a1 * k3)
-        text(c, "triad · 三和弦", 500, 200, font("zh", 28, 500), INK, a * a1 * k3, "center")
+            c.drawLine(560, y0 - 4, 560, y1 + 4, paint(GOLD, a * a1 * k3, stroke=4))
+            text(c, "3rd", 578, (y0 + y1) / 2 + 9, font("sans", 28, 650), GOLD, a * a1 * k3)
+        text(c, "triad · 三和弦", 430, 180, font("zh", 34, 600), INK, a * a1 * k3, "center")
         # table of qualities
         for i, (en, zh, parts, _, _, key, exn) in enumerate(QUAL):
             ki = ramp(t, K[key]["t0"] - 0.1, K[key]["t0"] + 0.4)
             if ki <= 0:
                 continue
             on = cur_q == i
-            y = 200 + i * 112
-            rrect(c, 960, y - 50, 760, 96, 14, INK, a * a1 * ki * (0.12 if on else 0.04))
-            text(c, en, 990, y + 2, font("sans", 32, 650), INK, a * a1 * ki)
-            text(c, zh, 990, y + 36, font("zh", 22, 500), GOLD, a * a1 * ki)
+            y = 170 + i * 92
+            rrect(c, 840, y - 42, 960, 84, 16, (92, 56, 30) if on else (44, 24, 16), a * a1 * ki * 0.92)
+            if on:
+                rrect(c, 840, y - 42, 960, 84, 16, GOLD, a * a1 * ki, stroke=3)
+            text(c, en, 870, y + 6, font("sans", 36, 650), INK, a * a1 * ki)
+            text(c, zh, 1110, y + 6, font("zh", 28, 500), GOLD, a * a1 * ki)
             x = 1290
             for p, rgb in zip(parts, (BLUE, GREEN)):
                 rgb = BLUE if p == 4 else GREEN
-                c.drawRoundRect(skia.Rect.MakeXYWH(x, y - 18, p * 52 - 6, 34), 8, 8, paint(rgb, a * a1 * ki * 0.85))
-                text(c, str(p), x + (p * 52 - 6) / 2, y + 8, font("sans", 22, 700), (20, 22, 30), a * a1 * ki, "center")
-                x += p * 52 + 10
+                c.drawRoundRect(skia.Rect.MakeXYWH(x, y - 26, p * 56 - 8, 52), 10, 10, paint(rgb, a * a1 * ki))
+                text(c, str(p), x + (p * 56 - 8) / 2, y + 11, font("sans", 32, 750), (34, 18, 12), a * a1 * ki, "center")
+                x += p * 56 + 10
             text(c, "+", 0, 0, font("sans", 1), INK, 0)
         kleg = ramp(t, K["maj"]["t0"], K["maj"]["t0"] + 0.5)
-        text(c, "4 = major third 大三度   3 = minor third 小三度", 1340, 660, font("zh", 20, 500), DIM,
+        text(c, "4 = major third 大三度   3 = minor third 小三度", 1320, 500, font("zh", 28, 500), DIM,
              a * a1 * kleg, "center")
     # seven chords in a key
     a2 = vis(t, K["diatonic"]["t0"] + 0.2, sc["t1"], 0.5, 0.4)
     if a2 > 0:
-        st = Staff(160, 300, 1600, gap=26)
+        st = Staff(130, 250, 1660, gap=28)
         st.lines(c, a * a2)
-        st.clef(c, 176, a * a2)
+        st.clef(c, 146, a * a2)
         cur = cur_mark(X, "diatonic_chords", t, "chord")
         if t > X.k("diatonic_play")["t1"] + 0.3:
             cur = None
         kc = ramp(t, K["caps"]["t0"], K["caps"]["t0"] + 0.5)
         from music import midi
         for i, (rn, sym, ps) in enumerate(DIATONIC):
-            x = 330 + i * 180
+            x = 330 + i * 190
             ki = ramp(t, K["diatonic"]["t0"] + 0.5 + i * 0.25, K["diatonic"]["t0"] + 0.8 + i * 0.25)
             on = cur == i
             for p in ps:
                 m = midi(p)
                 st.note(c, x, dnum(p), "whole", pc_rgb(m) if on else INK, a * a2 * ki, glow=0.6 if on else 0)
-            text(c, sym, x + 18, 250, font("sans", 26, 600), INK, a * a2 * ki * (1 if on else 0.7), "center")
+            text(c, sym, x + 18, 196, font("sans", 32, 650), INK, a * a2 * ki, "center")
             rgb = INK
             if kc > 0:
                 rgb = mix(INK, GOLD if rn[0].isupper() else RED if "°" in rn else BLUE, kc)
-            text(c, rn, x + 18, 520, font("serif", 52, 450, soft=100), rgb, a * a2 * ki * (1 if on else 0.8), "center")
+            text(c, rn, x + 18, 452, font("serif", 54, 560, soft=100), rgb, a * a2 * ki, "center")
         if kc > 0:
-            label2(c, "UPPER CASE = major", "大写 = 大三和弦", 560, 610, a * a2 * kc, 24, rgb=GOLD)
-            label2(c, "lower case = minor", "小写 = 小三和弦", 1000, 610, a * a2 * kc, 24, rgb=BLUE)
-            label2(c, "° = diminished", "° = 减三和弦", 1400, 610, a * a2 * kc, 24, rgb=RED)
+            label2(c, "UPPER CASE = major", "大写 = 大三和弦", 960, 108, a * a2 * kc, 28, rgb=GOLD)
+            label2(c, "lower case = minor", "小写 = 小三和弦", 1320, 108, a * a2 * kc, 28, rgb=BLUE)
+            label2(c, "° = diminished", "° = 减三和弦", 1640, 108, a * a2 * kc, 28, rgb=RED)
 
 
 # ------------------------------------------------------------------ harmony and cadences
@@ -448,8 +451,8 @@ def draw_rhythm(c, t, X, sc):
         path.close()
         c.drawPath(path, paint((60, 32, 20), a * a1 * 0.85))
         c.drawPath(path, paint(GOLD, a * a1 * 0.8, stroke=3))
-        c.drawLine(px, py, tipx, tipy, paint(GOLD, a * a1, stroke=5))
-        c.drawCircle(px + 220 * math.sin(ang), py - 220 * math.cos(ang), 16, paint(GOLD, a * a1))
+        c.drawLine(px, py, tipx, tipy, paint(GOLD, a * a1, stroke=10))
+        c.drawCircle(px + 220 * math.sin(ang), py - 220 * math.cos(ang), 30, paint(GOLD, a * a1))
         c.drawCircle(px, py, 10, paint(INK, a * a1))
         # beat dots and the tempo figure
         bpm = None
@@ -457,13 +460,13 @@ def draw_rhythm(c, t, X, sc):
             bpm = 60
         if t >= K["t120_say"]["t0"]:
             bpm = 120
-        c.drawCircle(1300, 360, 90 + 26 * flash, paint(PC_RGB[4], a * a1 * 0.8 * flash, blur=30))
-        c.drawCircle(1300, 360, 70 + 16 * flash, paint(PC_RGB[4], a * a1 * (0.45 + 0.55 * flash)))
+        c.drawCircle(1300, 330, 150 + 40 * flash, paint(PC_RGB[4], a * a1 * 0.8 * flash, blur=40))
+        c.drawCircle(1300, 330, 115 + 22 * flash, paint(PC_RGB[4], a * a1 * (0.55 + 0.45 * flash)))
         if bpm:
-            text(c, f"{bpm}", 1300, 560, font("serif", 120, 400, soft=100), INK, a * a1, "center")
-            label2(c, "beats per minute (BPM)", "每分钟拍数", 1300, 610, a * a1, 26)
+            text(c, f"{bpm}", 1300, 610, font("serif", 150, 500, soft=100), INK, a * a1, "center")
+            label2(c, "beats per minute (BPM)", "每分钟拍数", 1300, 670, a * a1, 34)
         else:
-            label2(c, "the beat", "拍子", 1300, 520, a * a1, 34)
+            label2(c, "the beat", "拍子", 1300, 560, a * a1, 48)
     # meter
     a2 = vis(t, K["meter"]["t0"], K["values"]["t0"] + 0.2, 0.4, 0.5)
     if a2 > 0:
@@ -471,11 +474,11 @@ def draw_rhythm(c, t, X, sc):
         if km > 0:
             for g in range(3):
                 for j in range(4):
-                    x = 420 + g * 400 + j * 85
+                    x = 330 + g * 470 + j * 105
                     strong = j == 0
                     pulse = max(0.0, 1 - ((t - K["meter"]["t0"]) * 2 - (g * 4 + j)) % 12 / 1.0) if t > K["meter"]["t0"] else 0
-                    c.drawCircle(x, 380, (34 if strong else 20) + 6 * pulse, paint(PC_RGB[0] if strong else PC_RGB[4], a * a2 * km * (0.7 + 0.3 * pulse)))
-            label2(c, "strong  weak  weak  weak", "强　弱　弱　弱", 960, 520, a * a2 * km, 30)
+                    c.drawCircle(x, 380, (52 if strong else 32) + 10 * pulse, paint(PC_RGB[0] if strong else PC_RGB[4], a * a2 * km * (0.7 + 0.3 * pulse)))
+            label2(c, "strong  weak  weak  weak", "强　弱　弱　弱", 960, 540, a * a2 * km, 44)
         k44 = vis(t, K["m44"]["t0"], K["m34"]["t0"] + 0.2, 0.4, 0.4)
         if k44 > 0:
             ex = EX["beat_44"]
@@ -690,16 +693,16 @@ def draw_melody(c, t, X, sc):
                 continue
             t0 = X.exstart[exn]
             L = EX[exn].length
-            y0 = 140 + row * 270
-            roll(c, X.notes(exn), t, (380, y0, 1540, y0 + 200), t0, t0 + L - 0.2, 47, 76, a * a3 * kr)
-            label2(c, en, zh, 960, y0 + 245, a * a3 * kr, 24)
+            y0 = 128 + row * 256
+            roll(c, X.notes(exn), t, (200, y0, 1620, y0 + 190), t0, t0 + L - 0.2, 47, 76, a * a3 * kr)
+            label2(c, en, zh, 910, y0 + 226, a * a3 * kr, 30)
             if mk == ".":
-                c.drawCircle(1620, y0 + 120, 22, paint(end_rgb, a * a3 * kr))
+                c.drawCircle(1740, y0 + 100, 34, paint(end_rgb, a * a3 * kr))
             else:
-                text(c, mk, 1620, y0 + 140, font("serif", 120, 400, soft=100), end_rgb, a * a3 * kr, "center")
+                text(c, mk, 1740, y0 + 140, font("serif", 160, 500, soft=100), end_rgb, a * a3 * kr, "center")
             for tt, _, v in X.marks(exn, "chord"):
-                x = 380 + (tt - t0) / (L - 0.2) * 1160
-                text(c, v, x + 4, y0 - 6, font("sans", 22, 650), DIM, a * a3 * kr)
+                x = 200 + (tt - t0) / (L - 0.2) * 1420
+                text(c, v, x + 4, y0 - 8, font("sans", 30, 700), GOLD, a * a3 * kr)
     # form
     a4 = vis(t, K["form"]["t0"], sc["t1"], 0.4, 0.4)
     if a4 > 0:
@@ -710,26 +713,26 @@ def draw_melody(c, t, X, sc):
             kr = ramp(t, phrase_t(X, "forms", r), phrase_t(X, "forms", r) + 0.5) if t >= K["forms"]["t0"] else 0
             if r == 0 and t < K["forms"]["t0"]:
                 kr = 0
-            y = 180 + r * 170
-            bw = 1300 / len(blocks)
+            y = 150 + r * 190
+            bw = 1560 / len(blocks)
             for j, b in enumerate(blocks):
                 kj = ramp(t, phrase_t(X, "forms", r) + j * 0.18, phrase_t(X, "forms", r) + j * 0.18 + 0.3) if kr > 0 else 0
-                x = 310 + j * bw
-                rrect(c, x + 6, y, bw - 12, 110, 16, cols[b], a * a4 * kj * 0.85)
-                text(c, b, x + bw / 2, y + 64 if not zh else y + 52, font("serif" if len(b) == 1 else "sans",
-                                                                         56 if len(b) == 1 else 26, 500),
+                x = 180 + j * bw
+                rrect(c, x + 6, y, bw - 12, 140, 18, cols[b], a * a4 * kj)
+                text(c, b, x + bw / 2, y + 88 if not zh else y + 66, font("serif" if len(b) == 1 else "sans",
+                                                                         76 if len(b) == 1 else 34, 600),
                      (20, 22, 30), a * a4 * kj, "center")
                 if zh:
-                    text(c, zh[j], x + bw / 2, y + 86, font("zh", 22, 600), (30, 30, 40), a * a4 * kj, "center")
+                    text(c, zh[j], x + bw / 2, y + 108, font("zh", 30, 600), (34, 18, 12), a * a4 * kj, "center")
         if t < K["forms"]["t0"]:
             kf = ramp(t, K["form"]["t0"] + 0.4, K["form"]["t0"] + 0.9)
             for j, (lab, w) in enumerate((("phrase", 1), ("phrase", 1), ("section", 2), ("form", 4))):
                 pass
-            label2(c, "phrases → sections → form", "乐句 → 段落 → 曲式", 960, 380, a * a4 * kf, 40)
+            label2(c, "phrases → sections → form", "乐句 → 段落 → 曲式", 960, 400, a * a4 * kf, 76)
 
 
 # ------------------------------------------------------------------ modes
-MKB = Keyboard(210, 400, 1500, 60, 84, h=270)
+MKB = Keyboard(110, 480, 1700, 60, 84, h=380)
 MODES = [("Dorian", "多利亚", 62, 71, "♮6  brighter sixth", "明亮的六级", "dorian", "mode_dorian"),
          ("Phrygian", "弗里几亚", 64, 65, "♭2  dark half step", "暗淡的半音", "phrygian", "mode_phrygian"),
          ("Lydian", "利底亚", 65, 71, "♯4  raised fourth", "升高的四级", "lydian", "mode_lydian"),
@@ -773,13 +776,13 @@ def draw_modes(c, t, X, sc):
         text(c, zh, 960, 262, font("zh", 32, 500), GOLD, a * km, "center")
         r = MKB.rect(char)
         kc = ramp(t, phrase_t(X, key, 1), phrase_t(X, key, 1) + 0.4)
-        c.drawCircle(r.centerX(), r.bottom() - 62, 30, paint(RED, a * km * kc, stroke=5))
-        text(c, cen, 960, 330, font("sans", 28, 600), RED, a * km * kc, "center")
-        text(c, czh, 960, 366, font("zh", 24, 500), RED, a * km * kc, "center")
+        c.drawCircle(r.centerX(), r.bottom() - 80, 40, paint(RED, a * km * kc, stroke=6))
+        text(c, cen, 960, 330, font("sans", 36, 650), RED, a * km * kc, "center")
+        text(c, czh, 960, 374, font("zh", 30, 600), RED, a * km * kc, "center")
         drone = [e for e in X.notes(exn) if e["role"] == "drone"]
         kd = env_of(drone, t)
         nm = NAMES_SHARP[start % 12]
-        text(c, f"drone {nm} · 持续音 {nm}", 200, 740, font("zh", 22, 500), DIM, a * km * (0.4 + 0.6 * min(1, kd * 3)))
+        text(c, f"drone {nm} · 持续音 {nm}", 1790, 380, font("zh", 28, 600), DIM, a * km * (0.6 + 0.4 * min(1, kd * 3)), "right")
     ka = vis(t, K["aeol"]["t0"], sc["t1"], 0.35, 0.3)
     if ka > 0:
         k2 = ramp(t, phrase_t(X, "aeol", 1), phrase_t(X, "aeol", 1) + 0.4)
@@ -1037,8 +1040,8 @@ def draw_beyond(c, t, X, sc):
                     half = cents in (350, 1050)
                     rgb = RED if half else GOLD
                     if on:
-                        c.drawCircle(x, 390, 30, paint(rgb, a * a4 * km * 0.5, blur=12))
-                    c.drawCircle(x, 390, 30, paint(rgb, a * a4 * km * kq))
+                        c.drawCircle(x, 390, 62, paint(rgb, a * a4 * km * 0.6, blur=18))
+                    c.drawCircle(x, 390, 42, paint(rgb, a * a4 * km * kq))
                     if half:
                         text(c, nm.replace(" ", " "), x, 326, font("sans", 28, 650), RED, a * a4 * km * kq, "center")
                         text(c, f"{cents} ¢", x, 290, font("sans", 26, 500), RED, a * a4 * km * kq, "center")
