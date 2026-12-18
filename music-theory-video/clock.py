@@ -29,6 +29,29 @@ class Ctx:
         self.by_ex = defaultdict(list)
         for n in json.load(open(os.path.join(B, "notes.json"))):
             self.by_ex[n["ex"]].append(n)
+        # every pitched note, for the light the notes throw onto the wood
+        self.pitched = sorted((n for v in self.by_ex.values() for n in v if n.get("m") is not None), key=lambda n: n["t"])
+        self._pt = [n["t"] for n in self.pitched]
+        self._maxd = max((n["d"] for n in self.pitched), default=1.0)
+
+    def sounding(self, t, release=0.7):
+        """(midi, strength) of the notes sounding at t: bright at the attack, settling, then fading after release."""
+        import bisect
+        hi = bisect.bisect_right(self._pt, t)
+        lo = bisect.bisect_left(self._pt, t - self._maxd - release)
+        best = {}
+        for n in self.pitched[lo:hi]:
+            t0, t1 = n["t"], n["t"] + n["d"]
+            if t > t1 + release:
+                continue
+            k = min(1.0, (t - t0) / 0.03) * (1.0 - 0.35 * min(1.0, (t - t0) / 0.6))
+            if t > t1:
+                k *= 1 - (t - t1) / release
+            k *= 0.55 + 0.45 * n.get("v", 0.8)
+            m = int(round(n["m"]))
+            if k > best.get(m, 0):
+                best[m] = k
+        return sorted(best.items())
 
     def k(self, key):
         return self.steps[key]

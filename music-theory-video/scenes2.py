@@ -36,7 +36,7 @@ CIRC_CLIMB = ["C", "G", "D", "A", "E", "B", "F♯", "C♯", "G♯", "D♯", "A�
 SIGS = ["0", "1♯", "2♯", "3♯", "4♯", "5♯", "6♯/6♭", "5♭", "4♭", "3♭",
         "2♭", "1♭"]
 MINORS = ["Am", "Em", "Bm", "F♯m", "C♯m", "G♯m", "E♭m", "B♭m", "Fm", "Cm", "Gm", "Dm"]
-CKB = Keyboard(1190, 560, 560, 60, 72, h=200)
+CKB = Keyboard(1170, 520, 640, 60, 72, h=250)
 
 
 def draw_circle(c, t, X, sc):
@@ -44,7 +44,7 @@ def draw_circle(c, t, X, sc):
     a = scene_alpha(t, sc)
     if a <= 0:
         return
-    cx, cy, R = 640, 430, 270
+    cx, cy, R = 640, 440, 272
     notes = X.notes("fifths_climb")
     CKB.draw(c, lit_from(notes, t), a * vis(t, climb["t0"], sig["t0"] + 1.0, 0.5, 0.6))
     step_t = [e["t"] for e in notes]
@@ -54,45 +54,65 @@ def draw_circle(c, t, X, sc):
     for i in range(12):
         ang = -math.pi / 2 + i * math.pi / 6
         pos.append((cx + R * math.cos(ang), cy + R * math.sin(ang)))
-    # ring
-    c.drawCircle(cx, cy, R, paint(FAINT, a * 0.6, stroke=1.5))
-    # the climb traced around the circle
-    if reached > 1:
-        path = skia.Path()
-        n = min(reached - 1, 12)
-        path.addArc(skia.Rect.MakeLTRB(cx - R, cy - R, cx + R, cy + R), -90, n * 30)
-        c.drawPath(path, paint(GOLD, a * 0.9, stroke=4))
-    # before the climb: one fifth, C to G
-    k0 = vis(t, climb["t0"] + 0.3, cp["t0"], 0.4, 0.3)
-    if k0 > 0:
-        arrow(c, pos[0][0] + 20, pos[0][1] - 10, pos[1][0] - 8, pos[1][1] - 22, GOLD, a * k0, 3, 12, curve=-0.25)
-        label2(c, "up a perfect fifth: 7 semitones", "上行纯五度：7 个半音", cx, cy + 10, a * k0, 26)
+    # the wheel: twelve coloured segments, glowing as their notes sound
+    RI, RO = R - 52, R + 50
+    box_o = skia.Rect.MakeLTRB(cx - RO, cy - RO, cx + RO, cy + RO)
+    box_i = skia.Rect.MakeLTRB(cx - RI, cy - RI, cx + RI, cy + RI)
+    c.drawCircle(cx, cy + 12, RO + 6, paint((0, 0, 0), a * 0.5, blur=22))
+    c.drawCircle(cx, cy, (RO + RI) / 2, paint((40, 22, 14), a * 0.9, stroke=RO - RI + 8))
+    for i in range(12):
+        pc = COF[i]
+        rgb = PC_RGB[pc]
+        k_on = 1.0 if (full or i < reached or t < climb["t0"]) else 0.35
+        active = env_of([e for e in notes if int(e["m"]) % 12 == pc], t, 0.03, 0.5)
+        seg = skia.Path()
+        a0 = -90 + i * 30 - 14.2
+        seg.arcTo(box_o, a0, 28.4, True)
+        seg.arcTo(box_i, a0 + 28.4, -28.4, False)
+        seg.close()
+        base = mix((70, 44, 30), rgb, 0.45 + 0.4 * k_on)
+        fill = mix(base, (255, 248, 232), 0.35 * active)
+        g = skia.Paint(AntiAlias=True)
+        g.setShader(skia.GradientShader.MakeRadial((cx, cy), RO, [skia.Color(*mix(fill, (0, 0, 0), 0.25)),
+                                                                   skia.Color(*fill)], [RI / RO, 1.0]))
+        g.setAlphaf(a)
+        c.drawPath(seg, g)
+        if active > 0.02:
+            gp = paint(rgb, a * 0.8 * active, blur=26)
+            c.drawPath(seg, gp)
     for i in range(12):
         x, y = pos[i]
         pc = COF[i]
         k_on = 1.0 if (full or i < reached or t < climb["t0"]) else 0.35
-        active = any(e["t"] <= t < e["t"] + e["d"] + 0.2 and int(e["m"]) % 12 == pc for e in notes)
-        rgb = PC_RGB[pc]
-        if active:
-            c.drawCircle(x, y, 44, paint(rgb, a * 0.5, blur=14))
-        c.drawCircle(x, y, 36, paint(BG0, a))
-        c.drawCircle(x, y, 36, paint(rgb, a * (0.25 + 0.5 * k_on) * (1.5 if active else 1), stroke=2.5))
         name = CIRC_CLIMB[i] if t < sig["t0"] else CIRC[i]
-        text(c, name, x, y + 11, font("sans", 30, 650), rgb, a * (0.5 + 0.5 * k_on), "center")
+        text(c, name, x, y + 15, font("serif", 44, 640, soft=100), (34, 18, 12), a * (0.55 + 0.45 * k_on), "center")
+    c.drawCircle(cx, cy, RI - 2, paint((255, 236, 200), a * 0.25, stroke=1.4))
+    # the climb traced inside the wheel
+    if reached > 1:
+        path = skia.Path()
+        n = min(reached - 1, 12)
+        rr_ = RI - 16
+        path.addArc(skia.Rect.MakeLTRB(cx - rr_, cy - rr_, cx + rr_, cy + rr_), -90, n * 30)
+        c.drawPath(path, paint(GOLD, a * 0.6, stroke=10, blur=6))
+        c.drawPath(path, paint(GOLD, a * 0.95, stroke=4))
+    # before the climb: one fifth, C to G
+    k0 = vis(t, climb["t0"] + 0.3, cp["t0"], 0.4, 0.3)
+    if k0 > 0:
+        label2(c, "up a perfect fifth: 7 semitones", "上行纯五度：7 个半音", cx, cy + 10, a * k0, 30)
     # key signatures around the outside
     ks = vis(t, sig["t0"] + 0.8, neigh["t0"] + 0.2, 0.5, 0.5) + 0.35 * ramp(t, neigh["t0"], neigh["t0"] + 0.4)
     ks = min(ks, 1.0)
     if ks > 0:
         for i in range(12):
             ang = -math.pi / 2 + i * math.pi / 6
-            x, y = cx + (R + 68) * math.cos(ang), cy + (R + 68) * math.sin(ang)
-            text(c, SIGS[i], x, y + 8, font("sans", 22, 600), INK, a * ks * 0.9, "center")
+            x, y = cx + (R + 82) * math.cos(ang), cy + (R + 82) * math.sin(ang)
+            text(c, SIGS[i], x, y + 9, font("serif", 27, 560), INK, a * ks * 0.95, "center")
         k_cw = vis(t, phrase_t(X, "sig", 2), neigh["t0"] + 0.2, 0.4, 0.4)
         k_ccw = vis(t, phrase_t(X, "sig", 3), neigh["t0"] + 0.2, 0.4, 0.4)
         for k_, a0, sweep, rgb in ((k_cw, -62, 40, GOLD), (k_ccw, -118, -40, BLUE)):
             if k_ <= 0:
                 continue
-            rr = R + 108
+            rr = R + 122
             p1 = skia.Path()
             p1.addArc(skia.Rect.MakeLTRB(cx - rr, cy - rr, cx + rr, cy + rr), a0, sweep)
             c.drawPath(p1, paint(rgb, a * k_, stroke=3))
@@ -110,7 +130,7 @@ def draw_circle(c, t, X, sc):
     if kn > 0:
         for i in (11, 0, 1):
             x, y = pos[i]
-            c.drawCircle(x, y, 44, paint(GOLD, a * kn, stroke=3))
+            c.drawCircle(x, y, 46, paint((255, 246, 226), a * kn, stroke=4))
         rows = [("C major", ["C", "D", "E", "F", "G", "A", "B"]), ("G major", ["G", "A", "B", "C", "D", "E", "F♯"])]
         for r_, (nm, ns) in enumerate(rows):
             y = 250 + r_ * 110
@@ -130,15 +150,15 @@ def draw_circle(c, t, X, sc):
     # relative minors
     kr = vis(t, rel["t0"] + 0.2, sc["t1"], 0.6, 0.4)
     if kr > 0:
-        r2 = R - 95
+        r2 = R - 110
         for i in range(12):
             ang = -math.pi / 2 + i * math.pi / 6
             x, y = cx + r2 * math.cos(ang), cy + r2 * math.sin(ang)
             hl = i == 0
-            c.drawCircle(x, y, 26, paint(PC_RGB[(COF[i] + 9) % 12], a * kr * (0.5 if hl else 0.18)))
-            text(c, MINORS[i], x, y + 8, font("sans", 21, 600), INK, a * kr * (1 if hl else 0.75), "center")
+            c.drawCircle(x, y, 30, paint(PC_RGB[(COF[i] + 9) % 12], a * kr * (0.95 if hl else 0.55)))
+            text(c, MINORS[i], x, y + 9, font("serif", 25, 640), (34, 18, 12), a * kr, "center")
         x0, y0 = pos[0]
-        c.drawLine(x0, y0 + 36, x0, cy - r2 - 26, paint(GOLD, a * kr, stroke=3))
+        c.drawLine(x0, y0 + 50, x0, cy - r2 - 30, paint(GOLD, a * kr, stroke=3))
         label2(c, "relative minor: same notes", "关系小调：同样的音", 1460, 300, a * kr, 30)
         text(c, "C major  =  A minor", 1460, 420, font("serif", 46, 450, soft=100), INK, a * kr, "center")
         text(c, "C D E F G A B", 1460, 480, font("sans", 26, 500), DIM, a * kr, "center")

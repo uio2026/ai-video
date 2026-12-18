@@ -34,16 +34,22 @@ def _oklch(L, C, hdeg):
 COF = [0, 7, 2, 9, 4, 11, 6, 1, 8, 3, 10, 5]           # pitch classes around the circle of fifths
 PC_RGB = {}
 for _i, _pc in enumerate(COF):
-    PC_RGB[_pc] = _oklch(0.80, 0.135, 75 + _i * 30)    # C is gold; each fifth turns the hue by 30 degrees
+    PC_RGB[_pc] = _oklch(0.78, 0.165, 75 + _i * 30)    # C is gold; each fifth turns the hue by 30 degrees
 NAMES_SHARP = ["C", "C♯", "D", "D♯", "E", "F", "F♯", "G", "G♯", "A", "A♯", "B"]
 NAMES_FLAT = ["C", "D♭", "D", "E♭", "E", "F", "G♭", "G", "A♭", "A", "B♭", "B"]
 
-BG0 = (9, 12, 20)
-BG1 = (20, 27, 44)
-INK = (238, 232, 222)        # warm white
-GOLD = (233, 201, 139)       # soft gold
-DIM = (128, 140, 160)
-FAINT = (70, 80, 100)
+BG0 = (30, 16, 11)           # deep walnut shadow
+BG1 = (78, 42, 26)           # lamplit rosewood
+INK = (246, 236, 216)        # warm ivory
+GOLD = (240, 200, 128)       # brass
+DIM = (196, 174, 146)        # parchment
+FAINT = (124, 98, 76)        # wood shade
+PAPER = (240, 228, 202)      # cream card for notation
+SEPIA = (52, 34, 24)         # engraving ink
+FELT = (150, 28, 44)
+KEY_WHITE = (242, 232, 212)  # ivory key face
+KEY_BLACK = (28, 20, 18)     # ebony key body
+KEY_DIM = (126, 112, 96)     # a white key greyed out on purpose
 RED = (236, 120, 104)
 BLUE = (120, 176, 236)
 GREEN = (134, 206, 160)
@@ -67,6 +73,8 @@ def paint(rgb=INK, a=1.0, stroke=None, blur=None, cap=None, aa=True):
     p.setColor4f(C4f(rgb, a))
     if stroke is not None:
         p.setStyle(skia.Paint.kStroke_Style)
+        if stroke < 4.0:
+            stroke = stroke * 1.3 + 0.35      # no hairlines: fine strokes read at a distance
         p.setStrokeWidth(stroke)
         p.setStrokeCap(cap or skia.Paint.kRound_Cap)
         p.setStrokeJoin(skia.Paint.kRound_Join)
@@ -111,11 +119,17 @@ def _tag(s):
 
 
 _TF, _FONT, _KEY = {}, {}, {}
-FILES = {"serif": "Fraunces.ttf", "serif-i": "Fraunces-Italic.ttf", "sans": "Inter.ttf", "zh": "NotoSansSC.ttf",
+FILES = {"serif": "Fraunces.ttf", "serif-i": "Fraunces-Italic.ttf", "ui": "Inter.ttf", "zh-ui": "NotoSansSC.ttf",
          "zh-serif": "NotoSerifSC.ttf", "music": "Bravura.otf"}
+# On-screen labels are set in the film's serifs (Fraunces, Noto Serif SC); only the captions use the sans faces.
+LABEL_FACE = {"sans": "serif", "zh": "zh-serif"}
 
 
 def font(name="sans", size=32, wght=400, **axes):
+    if name in LABEL_FACE:
+        name = LABEL_FACE[name]
+        size = max(size * 1.06, 21.0)
+        axes.setdefault("soft", 100)
     key = (name, round(size, 2), wght, tuple(sorted(axes.items())))
     if key in _FONT:
         return _FONT[key]
@@ -129,7 +143,7 @@ def font(name="sans", size=32, wght=400, **axes):
             coords.append(VP.Coordinate(_tag("opsz"), float(min(144, max(9, axes.get("opsz", size * 0.75))))))
             coords.append(VP.Coordinate(_tag("SOFT"), float(axes.get("soft", 50))))
             coords.append(VP.Coordinate(_tag("WONK"), float(axes.get("wonk", 0))))
-        elif name == "sans":
+        elif name == "ui":
             coords.append(VP.Coordinate(_tag("opsz"), float(min(32, max(14, size)))))
         fa = skia.FontArguments()
         fa.setVariationDesignPosition(VP(VP.Coordinates(coords)))
@@ -158,16 +172,17 @@ def runs(s, f):
         return _RUNS[key]
     k = _KEY.get(id(f))
     out = [(s, f)]
-    if k and k[0] in ("sans", "serif", "serif-i"):
-        fb = font("zh" if k[0] == "sans" else "zh-serif", k[1] * (0.95 if has_cjk(s) else 1.0), k[2])
+    if k and k[0] in ("ui", "serif", "serif-i"):
+        fb = font("zh-ui" if k[0] == "ui" else "zh-serif", k[1] * (0.95 if has_cjk(s) else 1.0), min(k[2], 900))
         if has_cjk(s):
             out = [(s, fb)]
         else:
             gl = f.textToGlyphs(s)
             if any(g == 0 for g in gl):
                 out = []
+                last = font("ui", k[1], min(k[2], 900))       # Inter covers what the CJK faces lack (e.g. superscripts)
                 for ch, g in zip(s, gl):
-                    ff = fb if g == 0 else f
+                    ff = f if g != 0 else fb if fb.textToGlyphs(ch)[0] != 0 else last
                     if out and out[-1][1] is ff:
                         out[-1] = (out[-1][0] + ch, ff)
                     else:
@@ -184,6 +199,25 @@ def width(s, f):
     return sum(ff.measureText(t) - 2 * k for t, ff, k in runs(s, f))
 
 
+PAPERS = []          # cards on screen this frame: (rect, alpha); film.frame clears it
+
+
+def deep(rgb):
+    """A pitch colour deep enough to read on cream paper."""
+    return mix(rgb, (70, 34, 20), 0.42)
+
+
+def on_paper(rgb, x, y):
+    if not PAPERS:
+        return rgb
+    for r, pa in PAPERS:
+        if pa > 0.5 and r.contains(x, y):
+            lum = 0.3 * rgb[0] + 0.59 * rgb[1] + 0.11 * rgb[2]
+            if lum > 150:
+                return SEPIA if max(rgb) - min(rgb) < 60 else deep(rgb)
+    return rgb
+
+
 def text(c, s, x, y, f, rgb=INK, a=1.0, align="left", shadow=0.0, glow=None):
     if a <= 0.003 or not s:
         return 0
@@ -193,6 +227,10 @@ def text(c, s, x, y, f, rgb=INK, a=1.0, align="left", shadow=0.0, glow=None):
         x -= w / 2
     elif align == "right":
         x -= w
+    if PAPERS:
+        rgb2 = on_paper(rgb, x + w / 2, y - f.getSize() * 0.35)
+        if rgb2 is not rgb:
+            rgb, glow, shadow = rgb2, None, 0.0
     for t, ff, k in rs:
         x -= k
         blob = skia.TextBlob.MakeFromString(t, ff)
@@ -210,55 +248,134 @@ def glyph(c, ch, x, y, size, rgb=INK, a=1.0, align="left"):
     return text(c, ch, x, y, font("music", size), rgb, a, align)
 
 
-# ------------------------------------------------------------------ background
-_BG = None
+# ------------------------------------------------------------------ background: inside the piano, by lamplight
+TEXDIR = os.path.join(B, "dl", "tex")
+_BG = {}
 
 
-def background(c, t=0.0):
-    global _BG
-    if _BG is None:
-        s = skia.Surface(W, H)
-        cc = s.getCanvas()
-        p = skia.Paint()
+def _tex(name):
+    import cv2
+    im = cv2.imread(os.path.join(TEXDIR, name + ".jpg"), cv2.IMREAD_COLOR)
+    if im is None:
+        raise SystemExit(f"missing texture {name}: run python assets.py")
+    return im.astype(np.float32) / 255.0          # BGR
+
+
+def wood_ground(w, h, seed=5, lamp=(0.5, 0.36)):
+    """Rosewood lit by one warm lamp: the film's ground, as a BGR float array (0..1)."""
+    import cv2
+    t = _tex("rosewood_veneer1")
+    t = cv2.rotate(t, cv2.ROTATE_90_CLOCKWISE)        # grain runs across the frame, like a piano's lid
+    s = max(w / t.shape[1], h / t.shape[0]) * 1.08
+    t = cv2.resize(t, (int(t.shape[1] * s) + 1, int(t.shape[0] * s) + 1), interpolation=cv2.INTER_AREA)
+    oy, ox = (t.shape[0] - h) // 2, (t.shape[1] - w) // 2
+    t = t[oy:oy + h, ox:ox + w]
+    t = cv2.GaussianBlur(t, (0, 0), 2.2)              # out of focus, so drawings sit in front of it
+    lin = t ** 2.2
+    lin = lin / lin.reshape(-1, 3).mean(0)
+    lin = 1.0 + 0.5 * (lin - 1.0)                      # quieter figure
+    lin = lin * np.array([0.016, 0.036, 0.105])        # rosewood, warm and deep
+    yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
+    u, v = xx / w, yy / h
+    lx, ly = lamp
+    pool = np.exp(-(((u - lx) / 0.34) ** 2 + ((v - ly) / 0.42) ** 2))
+    light = 0.30 + 2.1 * pool
+    # lacquer sheen: a soft diagonal reflection of the lamp
+    d = (u * 0.8 + v * 0.55) - 0.62
+    sheen = 0.035 * np.exp(-(d / 0.06) ** 2) * (0.4 + 0.6 * pool)
+    out = lin * light[..., None] + sheen[..., None] * np.array([0.20, 0.30, 0.42])
+    # golden strings out of focus across the top: the inside of the instrument
+    strings = np.zeros((h, w), np.float32)
+    rng = np.random.default_rng(seed)
+    x = -0.32 * w
+    while x < 1.05 * w:                                 # trichords, as in the treble of a grand
+        for j in range(3):
+            xx0 = x + j * 6
+            cv2.line(strings, (int(xx0), -10), (int(xx0 + 0.48 * w), int(h * 0.46)), 1.0, 1, cv2.LINE_AA)
+        x += 74 + rng.uniform(-4, 4)
+    fade = np.clip(1.0 - v / 0.46, 0, 1) ** 1.2
+    shadow = cv2.GaussianBlur(np.roll(np.roll(strings, 9, 0), 4, 1), (0, 0), 4.0) * fade
+    out *= (1 - 0.55 * np.clip(shadow * 2.2, 0, 1))[..., None]
+    soft = cv2.GaussianBlur(strings, (0, 0), 1.1)
+    glint = 0.25 + 1.6 * np.exp(-(((u - 0.56) / 0.16) ** 2 + ((v - 0.2) / 0.16) ** 2))   # where the lamp catches them
+    out += (soft * fade * 0.55 * glint)[..., None] * np.array([0.10, 0.36, 0.70])
+    # vignette, into warm shadow rather than black
+    vig = np.clip(1.0 - 0.9 * ((u - 0.5) ** 2 * 1.7 + (v - 0.42) ** 2 * 2.0), 0.25, 1.0)
+    out *= vig[..., None]
+    out = np.clip(out, 0, 1) ** (1 / 2.2)
+    g = rng.standard_normal((h, w)).astype(np.float32) * (1.6 / 255)
+    return np.clip(out + g[..., None], 0, 1)
+
+
+def _as_image(bgr):
+    a = np.empty(bgr.shape[:2] + (4,), np.uint8)
+    a[..., :3] = np.clip(bgr * 255 + 0.5, 0, 255).astype(np.uint8)
+    a[..., 3] = 255
+    return skia.Image.fromarray(a, colorType=skia.kBGRA_8888_ColorType, alphaType=skia.kPremul_AlphaType)
+
+
+def background(c, t=0.0, w=W, h=H):
+    key = (w, h)
+    if key not in _BG:
+        _BG[key] = _as_image(wood_ground(w, h))
+    c.drawImage(_BG[key], 0, 0)
+
+
+def note_light(c, sounding, a=1.0, y=470.0):
+    """Light from the notes: each sounding note casts a soft pool of its colour onto the wood.
+    sounding: list of (midi, strength 0..1)."""
+    if a <= 0.003 or not sounding:
+        return
+    p = skia.Paint()
+    p.setBlendMode(skia.BlendMode.kPlus)
+    tot = sum(k for _, k in sounding)
+    norm = 1.0 / max(1.0, tot / 1.6) ** 0.75          # a big chord colours the room, it does not blind it
+    for m, k in sounding:
+        k *= norm
+        if k <= 0.01:
+            continue
+        x = 160 + (m - 36) / 48 * 1600
+        x = min(max(x, 120), W - 120)
+        rgb = pc_rgb(m)
+        al = int(255 * min(1.0, 0.34 * k * a))
         p.setShader(skia.GradientShader.MakeRadial(
-            (W * 0.5, H * 0.42), W * 0.75, [skia.Color(*BG1), skia.Color(*BG0)], [0.0, 1.0]))
-        cc.drawRect(skia.Rect(0, 0, W, H), p)
-        # faint warm wash at the top
-        p2 = skia.Paint()
-        p2.setShader(skia.GradientShader.MakeLinear(
-            [(0, 0), (0, H * 0.5)], [skia.Color(60, 44, 30, 40), skia.Color(0, 0, 0, 0)]))
-        cc.drawRect(skia.Rect(0, 0, W, H), p2)
-        # very fine static grain, so gradients do not band after encoding
-        rng = np.random.default_rng(3)
-        g = (rng.standard_normal((H, W)) * 2.2).astype(np.float32)
-        base = s.makeImageSnapshot().toarray(colorType=skia.kBGRA_8888_ColorType).astype(np.float32)
-        base[..., :3] += g[..., None]
-        base = np.clip(base, 0, 255).astype(np.uint8)
-        base[..., 3] = 255
-        # native pixel order and premultiplied alpha: drawing it each frame is then a plain copy
-        _BG = skia.Image.fromarray(base, colorType=skia.kBGRA_8888_ColorType, alphaType=skia.kPremul_AlphaType)
-    c.drawImage(_BG, 0, 0)
+            (x, y), 560, [skia.Color(*rgb, al), skia.Color(*rgb, al // 3), skia.Color(*rgb, 0)], [0.0, 0.45, 1.0]))
+        c.drawRect(skia.Rect(0, 0, W, H), p)
+
+
+def paper(c, x, y, w, h, a=1.0, r=10):
+    """A cream card on the wood: where notation is engraved."""
+    if a <= 0.003:
+        return
+    rect = skia.Rect.MakeXYWH(x, y, w, h)
+    c.drawRoundRect(rect.makeOffset(0, 10), r, r, paint((0, 0, 0), a * 0.55, blur=18))
+    p = skia.Paint(AntiAlias=True)
+    p.setShader(skia.GradientShader.MakeLinear([(x, y), (x + w * 0.3, y + h)],
+                                               [skia.Color(*PAPER), skia.Color(226, 210, 180)]))
+    p.setAlphaf(a)
+    c.drawRoundRect(rect, r, r, p)
+    c.drawRoundRect(rect.makeInset(5, 5), r - 3, r - 3, paint((180, 150, 110), a * 0.45, stroke=1.2))
 
 
 def caption_shade(c, a=1.0):
     p = skia.Paint()
     p.setShader(skia.GradientShader.MakeLinear(
-        [(0, H - 210), (0, H)], [skia.Color(0, 0, 0, 0), skia.Color(0, 0, 0, int(120 * a))]))
-    c.drawRect(skia.Rect(0, H - 210, W, H), p)
+        [(0, H - 150), (0, H)], [skia.Color(0, 0, 0, 0), skia.Color(12, 6, 4, int(130 * a))]))
+    c.drawRect(skia.Rect(0, H - 150, W, H), p)
 
 
 # ------------------------------------------------------------------ captions
-CAP_EN = dict(name="sans", size=34, wght=500)
-CAP_ZH = dict(name="zh", size=31, wght=500)
+CAP_EN = dict(name="ui", size=34, wght=500)
+CAP_ZH = dict(name="zh-ui", size=31, wght=500)
 CAP_MAX = 1640
 
 
 def caption_fonts(en, zh):
     se, sz = 34, 31
-    while se > 28 and (width(en, font("sans", se, 500)) > CAP_MAX or width(zh, font("zh", sz, 500)) > CAP_MAX):
+    while se > 28 and (width(en, font("ui", se, 500)) > CAP_MAX or width(zh, font("zh-ui", sz, 500)) > CAP_MAX):
         se -= 1
         sz -= 1
-    return font("sans", se, 500), font("zh", sz, 500)
+    return font("ui", se, 500), font("zh-ui", sz, 500)
 
 
 _CAP = {}
@@ -332,7 +449,7 @@ class Keyboard:
         if not hasattr(self, "_base"):
             self._base = {}
         if key not in self._base:
-            pad = 40
+            pad = int(self.kw * 1.6) + 30
             surf = skia.Surface(int(self.w + 2 * pad), int(self.h + 2 * pad))
             cc = surf.getCanvas()
             cc.clear(skia.ColorTRANSPARENT)
@@ -350,8 +467,36 @@ class Keyboard:
             if a < 0.999:
                 c.restore()
 
+    def _frame(self, c, a):
+        """Key slip, felt and cheeks around the keys: drawn once into the cached base."""
+        x0, x1, y, h = self.x, self.x + self.w, self.y, self.h
+        cw = max(14.0, self.kw * 0.9)
+        # soft shadow of the whole instrument on the wood
+        c.drawRoundRect(skia.Rect.MakeLTRB(x0 - cw, y - self.kw * 0.9, x1 + cw, y + h + 22), 8, 8,
+                        paint((0, 0, 0), a * 0.55, blur=16))
+        # key slip / fallboard: lacquered dark wood with a brass edge
+        slip = skia.Rect.MakeLTRB(x0 - cw, y - self.kw * 0.9, x1 + cw, y)
+        p = skia.Paint(AntiAlias=True)
+        p.setShader(skia.GradientShader.MakeLinear([(0, slip.top()), (0, slip.bottom())],
+                                                   [skia.Color(58, 30, 20), skia.Color(24, 12, 9)]))
+        p.setAlphaf(a)
+        c.drawRect(slip, p)
+        c.drawLine(slip.left(), slip.top() + 1.5, slip.right(), slip.top() + 1.5, paint((226, 186, 120), a * 0.55, stroke=1.4))
+        # red felt where the keys meet the slip
+        c.drawRect(skia.Rect.MakeLTRB(x0, y - 6, x1, y + 1), paint(FELT, a))
+        c.drawRect(skia.Rect.MakeLTRB(x0, y - 6, x1, y - 4.5), paint((210, 80, 90), a * 0.5))
+        # the dark bed the keys sit in (shows between keys) and the key fronts below
+        c.drawRect(skia.Rect.MakeLTRB(x0, y, x1, y + h + 9), paint((16, 10, 8), a))
+        # cheek blocks
+        for xa, xb in ((x0 - cw, x0), (x1, x1 + cw)):
+            p2 = skia.Paint(AntiAlias=True)
+            p2.setShader(skia.GradientShader.MakeLinear([(xa, 0), (xb, 0)],
+                                                        [skia.Color(70, 36, 22), skia.Color(36, 18, 12)]))
+            p2.setAlphaf(a)
+            c.drawRoundRect(skia.Rect.MakeLTRB(xa, y - self.kw * 0.9, xb, y + h + 12), 4, 4, p2)
+
     def _draw(self, c, lit, a, dim, names, name_set, glow, label_rgb, only=None):
-        rr = self.kw * 0.12
+        rr = self.kw * 0.08
         if only is not None:
             # repaint lit white keys and every black key that overlaps them, then lit black keys
             redraw_w = {m for m in only if not is_black(m)}
@@ -360,59 +505,79 @@ class Keyboard:
         else:
             redraw_w = None
             redraw_b = None
+            self._frame(c, a)
+        # light thrown up onto the key slip by struck keys
+        if glow:
+            gp = skia.Paint(AntiAlias=True)
+            gp.setBlendMode(skia.BlendMode.kPlus)
+            for m, (rgb, k) in lit.items():
+                if self.lo <= m <= self.hi and k > 0.02:
+                    r = self.rect(m)
+                    rad = max(70.0, self.kw * 3.0)
+                    gp.setShader(skia.GradientShader.MakeRadial(
+                        (r.centerX(), self.y), rad, [skia.Color(*rgb, int(220 * k * a)), skia.Color(*rgb, 0)], [0.0, 1.0]))
+                    # the light falls on the key slip only; the wood around is lit by note_light
+                    c.drawRect(skia.Rect.MakeLTRB(max(self.x, r.centerX() - rad), self.y - self.kw * 0.9,
+                                                  min(self.x + self.w, r.centerX() + rad), self.y), gp)
         # white keys
         for m in self.whites:
             if redraw_w is not None and m not in redraw_w:
                 continue
             r = self.rect(m)
-            inset = skia.Rect.MakeLTRB(r.left() + 1.2, r.top(), r.right() - 1.2, r.bottom())
-            base = (232, 226, 214)
+            inset = skia.Rect.MakeLTRB(r.left() + 1.0, r.top(), r.right() - 1.0, r.bottom())
+            base = KEY_WHITE
             if dim is not None and m in dim:
-                base = (120, 118, 112)
+                base = KEY_DIM
+            k = 0.0
             if m in lit:
                 rgb, k = lit[m]
-                base = mix(base, rgb, 0.72 * k)
+                base = mix(base, rgb, 0.8 * k)
             path = skia.Path()
             path.addRoundRect(inset, rr, rr)
             c.drawPath(path, paint(base, a))
-            # subtle shading at the top
+            # key front: a darker lip below the face
+            front = skia.Rect.MakeLTRB(inset.left(), r.bottom() - 1, inset.right(), r.bottom() + 8)
+            c.drawRoundRect(front, rr, rr, paint(mix(base, (90, 70, 56), 0.45), a))
+            # shade under the felt, and a soft sheen down the face
             sh = skia.Paint(AntiAlias=True)
             sh.setShader(skia.GradientShader.MakeLinear(
-                [(0, r.top()), (0, r.top() + 26)], [skia.Color(0, 0, 0, int(70 * a)), skia.Color(0, 0, 0, 0)]))
+                [(0, r.top()), (0, r.top() + max(18.0, self.h * 0.16))],
+                [skia.Color(40, 20, 10, int(120 * a)), skia.Color(0, 0, 0, 0)]))
             c.drawRect(inset, sh)
+            c.drawRect(skia.Rect.MakeLTRB(inset.left() + 1, r.top(), inset.left() + 2.5, r.bottom() - 2),
+                       paint((255, 255, 255), a * 0.35))
+            if k > 0.02:
+                c.drawRoundRect(inset.makeInset(2, 2), rr, rr, paint(mix(base, (255, 255, 255), 0.4), a * 0.5 * k, stroke=2))
         # black keys
         for m in range(self.lo, self.hi + 1):
             if not is_black(m) or (redraw_b is not None and m not in redraw_b):
                 continue
             r = self.rect(m)
-            base = (26, 30, 42)
+            base = KEY_BLACK
             if m in lit:
                 rgb, k = lit[m]
-                base = mix(base, rgb, 0.85 * k)
+                base = mix(base, rgb, 0.88 * k)
+            # shadow on the white keys
+            c.drawRoundRect(r.makeOffset(3, 5), rr, rr, paint((0, 0, 0), a * 0.45, blur=4))
+            side = mix(base, (255, 240, 220), 0.16)
             path = skia.Path()
-            path.addRoundRect(r, rr * 0.7, rr * 0.7)
-            c.drawPath(path, paint(base, a))
-            c.drawRect(skia.Rect.MakeLTRB(r.left() + 3, r.top(), r.right() - 3, r.top() + 4),
-                       paint((255, 255, 255), 0.05 * a))
-        # glow above lit keys
-        if glow:
-            for m, (rgb, k) in lit.items():
-                if self.lo <= m <= self.hi and k > 0.02:
-                    r = self.rect(m)
-                    c.drawRect(skia.Rect.MakeLTRB(r.left() + 3, self.y - 7, r.right() - 3, self.y - 2),
-                               paint(rgb, a * k))
-                    c.drawRect(skia.Rect.MakeLTRB(r.left() - 4, self.y - 26, r.right() + 4, self.y),
-                               paint(rgb, a * k * 0.35, blur=10))
+            path.addRoundRect(r, rr * 0.8, rr * 0.8)
+            c.drawPath(path, paint(side, a))
+            top = skia.Rect.MakeLTRB(r.left() + r.width() * 0.14, r.top(), r.right() - r.width() * 0.14,
+                                     r.bottom() - max(6.0, r.height() * 0.09))
+            c.drawRoundRect(top, rr * 0.6, rr * 0.6, paint(base, a))
+            c.drawRect(skia.Rect.MakeLTRB(top.left() + 1, top.bottom() - 2, top.right() - 1, top.bottom()),
+                       paint((255, 255, 255), a * 0.12))
         if names:
-            f = font("sans", max(12, self.kw * 0.36), 600)
+            f = font("serif", max(13, self.kw * 0.4), 560)
             for m in self.whites:
                 if name_set is not None and m not in name_set:
                     continue
                 if redraw_w is not None and m not in redraw_w:
                     continue
                 r = self.rect(m)
-                text(c, NAMES_SHARP[m % 12] + ("" if m % 12 else str(m // 12 - 1)), r.centerX(), r.bottom() - 12, f,
-                     label_rgb or (70, 70, 80), a * 0.9, "center")
+                text(c, NAMES_SHARP[m % 12] + ("" if m % 12 else str(m // 12 - 1)), r.centerX(), r.bottom() - 14, f,
+                     label_rgb or (96, 70, 52), a * 0.95, "center")
 
 
 def lit_from(notes, t, rgb_fn=pc_rgb, hold=0.55, fade=0.3, roles=None):
@@ -455,8 +620,20 @@ def dnum(name):
 class Staff:
     """Treble staff. y0 = y of the top line; gap = staff space."""
 
-    def __init__(self, x, y0, w, gap=22.0):
-        self.x, self.y0, self.w, self.gap = x, y0, w, gap
+    def __init__(self, x, y0, w, gap=22.0, paper=True):
+        self.x, self.y0, self.w, self.gap, self.paper = x, y0, w, gap, paper
+
+    def card(self):
+        g = self.gap
+        return skia.Rect.MakeLTRB(self.x - 1.2 * g, self.y0 - 3.4 * g, self.x + self.w + 1.2 * g, self.y0 + 7.6 * g)
+
+    def ink(self, rgb, x=None, y=None):
+        if not self.paper:
+            return rgb
+        lum = 0.3 * rgb[0] + 0.59 * rgb[1] + 0.11 * rgb[2]
+        if lum < 150:
+            return rgb
+        return SEPIA if max(rgb) - min(rgb) < 60 else deep(rgb)
 
     def y(self, dn):
         bottom = self.y0 + 4 * self.gap        # E4 line
@@ -465,14 +642,21 @@ class Staff:
     def lines(self, c, a=1.0, x0=None, x1=None, rgb=(170, 178, 196)):
         x0 = self.x if x0 is None else x0
         x1 = self.x + self.w if x1 is None else x1
+        if self.paper:
+            r = self.card()
+            paper(c, r.left(), r.top(), r.width(), r.height(), a)
+            PAPERS.append((r, a))
+            rgb = (88, 64, 48)
         for i in range(5):
             yy = self.y0 + i * self.gap
             c.drawLine(x0, yy, x1, yy, paint(rgb, a * 0.75, stroke=max(1.2, self.gap * 0.07)))
 
     def clef(self, c, x, a=1.0, rgb=INK):
+        rgb = self.ink(rgb)
         glyph(c, G_CLEF, x, self.y(32), self.gap * 4, rgb, a)
 
     def barline(self, c, x, a=1.0, rgb=(170, 178, 196), final=False):
+        rgb = self.ink(rgb)
         c.drawLine(x, self.y0, x, self.y0 + 4 * self.gap, paint(rgb, a * 0.8, stroke=max(1.4, self.gap * 0.08)))
         if final:
             c.drawRect(skia.Rect.MakeLTRB(x + self.gap * 0.35, self.y0, x + self.gap * 0.75, self.y0 + 4 * self.gap),
@@ -480,10 +664,12 @@ class Staff:
 
     def timesig(self, c, x, top="4", bot="4", a=1.0, rgb=INK):
         size = self.gap * 4
+        rgb = self.ink(rgb)
         glyph(c, TS[top], x, self.y(36), size, rgb, a)
         glyph(c, TS[bot], x, self.y(32), size, rgb, a)
 
     def ledgers(self, c, x, dn, a=1.0, rgb=(170, 178, 196)):
+        rgb = self.ink(rgb)
         hw = self.gap * 0.85
         for d in range(28, dn - 1, -2) if dn <= 28 else ():
             c.drawLine(x - hw * 0.25, self.y(d), x + hw * 1.45, self.y(d), paint(rgb, a * 0.8, stroke=max(1.2, self.gap * 0.08)))
@@ -494,6 +680,7 @@ class Staff:
         """Draw a note with its head's left edge at x. kind: whole, half, quarter, eighth."""
         g = self.gap
         yy = self.y(dn)
+        rgb = self.ink(rgb)
         self.ledgers(c, x, dn, a)
         head = {"whole": HEAD_WHOLE, "half": HEAD_HALF}.get(kind, HEAD_BLACK)
         size = g * 4

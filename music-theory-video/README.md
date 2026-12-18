@@ -23,7 +23,13 @@ An introduction to music theory for anyone who listens to music, with every idea
 
 ## How it looks and sounds
 
-The picture is drawn in Python with [Skia](https://skia.org/) on a deep blue stage. Each of the twelve pitch classes has one colour, taken from a hue wheel laid out in circle-of-fifths order: C is gold, and each fifth turns the hue by 30°. Neighbouring keys on the circle therefore have neighbouring colours, and a key, a staff note and a node on the circle that show the same pitch always share a colour. Notation uses the Bravura music font (SMuFL). Captions sit at the bottom as soft lower thirds, English over Chinese.
+The film takes place inside a grand piano at night, lit by one warm lamp; the full art direction is in [ART.md](ART.md). The picture is drawn in Python with [Skia](https://skia.org/) over a ground of figured rosewood, a real texture from Poly Haven, with golden strings out of focus at the top of the frame. Each of the twelve pitch classes has one colour, taken from a hue wheel laid out in circle-of-fifths order: C is gold, and each fifth turns the hue by 30°. These colours are the film's palette. A struck key takes on its note's colour, and every sounding note throws a pool of that colour onto the wood, so a chord colours the room.
+
+- The keyboard is drawn as an instrument, with ivory and ebony keys, a red felt strip and a wood key slip. In the keyboard chapter the camera moves in and travels along the keys with the chromatic scale, and every chapter drifts slowly so that no frame is a static slide.
+- The harmonic series is played on wound metal strings between brass bridge pins.
+- The circle of fifths is a large wheel of the twelve colours that glow as their notes sound.
+- Notation is engraved in ink on cream cards, using the Bravura music font (SMuFL).
+- Titles and labels are set in Fraunces and Noto Serif SC. Captions sit at the bottom in Inter and Noto Sans SC, English over Chinese.
 
 Western examples are played on the [Salamander Grand Piano](https://freepats.zenvoid.org/Piano/acoustic-grand-piano.html), a Yamaha C5 sampled in minor thirds. The build measures every sample and corrects its tuning so that each note lands on A440 equal temperament. Notes between the samples are pitch-shifted by at most a semitone and a half, and three velocity layers are blended for loudness. The other voices are synthesized from exact frequencies, so the microtonal examples are as precise as the tempered ones:
 
@@ -45,7 +51,7 @@ After a build, `out/music-theory-heard.mp4` is the film: 1920 × 1080, 30 fps, H
 
 - Python 3.10 or later, with the packages in `requirements.txt`: `edge-tts`, NumPy, SciPy, `skia-python`, `pyloudnorm`, Pillow and fontTools.
 - FFmpeg and FFprobe on `PATH`, with libx264 and AAC.
-- An internet connection for the first run. It downloads the fonts, the speech and the 394 MiB piano archive into `build/`; only three of the archive's sixteen velocity layers (about 210 MB) are kept.
+- An internet connection for the first run. It downloads the fonts, the rosewood texture, the speech and the 394 MiB piano archive into `build/`; only three of the archive's sixteen velocity layers (about 210 MB) are kept.
 - About 4 GB of free memory and 2 GB of disk. No GPU is needed and nothing is paid for.
 
 Windows 11 was used and tested. macOS and Linux run the same Python code through `build.sh`; they were not tested.
@@ -57,7 +63,7 @@ python -m pip install -r requirements.txt
 ./build.ps1
 ```
 
-On macOS or Linux, install the same packages and run `./build.sh`. The picture is drawn in parallel. Set `WORKERS` to the number of processes (default 8), for example `$env:WORKERS = 10` in PowerShell or `WORKERS=10 ./build.sh`. Ten workers drew the 33,472 frames in about 7 minutes on a 12-thread laptop. The narration takes longest, at about 10 s a line from the speech service, so a first build takes about 30 minutes.
+On macOS or Linux, install the same packages and run `./build.sh`. The picture is drawn in parallel. Set `WORKERS` to the number of processes (default 8), for example `$env:WORKERS = 10` in PowerShell or `WORKERS=10 ./build.sh`. Twelve workers drew the 33,472 frames in about 20 minutes on a 12-thread laptop. The narration takes longest, at about 10 s a line from the speech service, so a first build takes about 30 minutes.
 
 ### Step by step
 
@@ -65,7 +71,7 @@ On macOS or Linux, install the same packages and run `./build.sh`. The picture i
 
 | Step | What it does |
 |---|---|
-| `assets` | `assets.py` fetches the fonts and the piano archive, keeps three velocity layers, measures each sample and writes the tuning corrections (`build/piano/tuning.json`, with a log in `build/piano_tuning.log`) |
+| `assets` | `assets.py` fetches the fonts, the rosewood texture and the piano archive, keeps three velocity layers, measures each sample and writes the tuning corrections (`build/piano/tuning.json`, with a log in `build/piano_tuning.log`) |
 | `voice` | `voice.py` speaks each line through edge-tts with word timings; `timeline.py` lays out the film's clock and writes the three SRT files |
 | `sound` | `sound.py` renders every example from its note data, places examples and narration on the clock and masters `out/mix.wav` at −16 LUFS; it also writes `build/notes.json`, every sounding note with its exact time and frequency |
 | `picture` | `film.py` draws every frame into `build/picture.mp4` |
@@ -97,9 +103,11 @@ On macOS or Linux, install the same packages and run `./build.sh`. The picture i
 | `assets.py` | downloads, sample selection and the tuning measurement |
 | `voice.py`, `timeline.py` | speech with word timings; the clock shared by picture, sound and captions |
 | `sound.py` | example rendering, mixing and mastering |
-| `stage.py`, `clock.py` | the drawing toolkit (colours, type, keyboard, staff, captions) and access to the clock and notes |
+| `stage.py`, `clock.py` | the drawing toolkit (the wood ground, the light from the notes, colours, type, keyboard, staff on paper, captions) and access to the clock and notes |
+| `ART.md` | the art direction |
+| `look.py`, `sheet_of.py` | measure a film's brightness, colourfulness and lit area; contact sheets of any video |
 | `scenes1.py`, `scenes2.py` | one drawing function per chapter |
-| `film.py` | the frame loop, parallel rendering, stills, contact sheets and covers |
+| `film.py` | the frame loop, the camera, parallel rendering, stills, contact sheets and covers |
 | `pitchcheck.py`, `verify.py` | pitch measurement and the checks on the finished film |
 
 ## Choices

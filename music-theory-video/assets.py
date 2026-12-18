@@ -1,4 +1,4 @@
-"""Fetch the third-party material into build/: fonts and the Salamander Grand Piano samples.
+"""Fetch the third-party material into build/: fonts, the rosewood texture and the Salamander Grand Piano samples.
 
 The piano archive (394 MiB) is downloaded once; only three of its sixteen velocity layers are kept.
 Each kept sample is then measured and a tuning correction is written to build/piano/tuning.json,
@@ -25,6 +25,9 @@ FILES = {
     "fonts/NotoSansSC.ttf": GF + "notosanssc/NotoSansSC%5Bwght%5D.ttf",
     "fonts/NotoSerifSC.ttf": GF + "notoserifsc/NotoSerifSC%5Bwght%5D.ttf",
     "fonts/Bravura.otf": "https://github.com/steinbergmedia/bravura/raw/master/redist/otf/Bravura.otf",
+    # the film's ground: Rosewood Veneer 1 from Poly Haven (CC0), 2K diffuse map
+    "dl/tex/rosewood_veneer1.jpg":
+        "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rosewood_veneer1/rosewood_veneer1_diff_2k.jpg",
 }
 PIANO_URL = "https://freepats.zenvoid.org/Piano/SalamanderGrandPiano/SalamanderGrandPianoV3+20161209_44khz16bit.tar.xz"
 UA = "music-theory-video-build/1.0"

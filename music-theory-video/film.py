@@ -28,9 +28,57 @@ DRAW = {"open": S1.draw_open, "sound": S1.draw_sound, "harmonic": S1.draw_harmon
         "modes": S2.draw_modes, "tension": S2.draw_tension, "beyond": S2.draw_beyond, "close": S2.draw_close}
 
 
+FX, FY = 960.0, 470.0       # the point of the picture the camera centres on when it is not moving
+
+
+def cam(t, X):
+    """The camera at time t: (scale, focus x, focus y). A picture point (x, y) lands on screen at
+    (FX + (x - fx) * s, FY + (y - fy) * s). Each chapter pushes in slowly and drifts; in the keyboard chapter
+    the camera moves in close and travels along the keys with the chromatic scale."""
+    i = next(k for k, s_ in enumerate(X.scenes) if s_ is X.scene_at(t))
+    sc = X.scenes[i]
+    u = clamp((t - sc["t0"]) / max(1e-6, sc["t1"] - sc["t0"]))
+    e = smooth(u)
+    s = 1.0 + 0.035 * e
+    fx = FX + (1 if i % 2 else -1) * (e - 0.5) * 24
+    fy = FY + (e - 0.5) * 10
+    if sc["id"] == "keys":
+        import scenes1 as S1_
+        ch = X.k("chromatic")
+        z = smooth(clamp((t - (ch["t0"] - 1.2)) / 1.2)) * (1 - smooth(clamp((t - (ch["t1"] + 0.6)) / 1.6)))
+        if z > 0:
+            ns = X.notes("chromatic")[:13]
+            xs = [S1_.BIG.center(n["m"])[0] for n in ns]
+            ts = [n["t"] for n in ns]
+            if t <= ts[0]:
+                nx = xs[0]
+            elif t >= ts[-1]:
+                nx = xs[-1]
+            else:
+                j = max(k for k in range(len(ts)) if ts[k] <= t)
+                nx = lerp(xs[j], xs[j + 1], smooth((t - ts[j]) / (ts[j + 1] - ts[j])))
+            nx = min(max(nx, 620.0), 1300.0)
+            s = lerp(s, 1.45, z)
+            fx = lerp(fx, nx, z)
+            fy = lerp(fy, S1_.BIG.y + S1_.BIG.h * 0.45, z)
+    return s, fx, fy
+
+
+def to_screen(x, y, cm):
+    s, fx, fy = cm
+    return FX + (x - fx) * s, FY + (y - fy) * s
+
+
 def frame(c, t, X):
+    stage.PAPERS.clear()
     background(c)
     sc = X.scene_at(t)
+    note_light(c, X.sounding(t), 1.0)
+    s_, fx_, fy_ = cam(t, X)
+    c.save()
+    c.translate(FX, FY)
+    c.scale(s_, s_)
+    c.translate(-fx_, -fy_)
     A = ramp(t, sc["t0"], sc["t0"] + 0.45) * (1 - ramp(t, sc["t1"] - 0.45, sc["t1"]))
     if sc["id"] == "close":
         A = ramp(t, sc["t0"], sc["t0"] + 0.45)
@@ -44,6 +92,8 @@ def frame(c, t, X):
     DRAW[sc["id"]](c, t, X, sc)
     if layer:
         c.restore()
+    c.restore()
+    caption_shade(c, 0.8)
     cue, ca = X.cue_at(t)
     if cue is not None and ca > 0:
         draw_caption(c, cue, ca)
@@ -149,61 +199,82 @@ def sheet(only=None):
 
 
 # ------------------------------------------------------------------ covers
+def wheel(c, cx, cy, R, lit=(), a=1.0, names=True, size=44):
+    """The circle of fifths as a wheel of the twelve colours; pitch classes in lit glow."""
+    RI, RO = R - 52 * R / 272, R + 50 * R / 272
+    box_o = skia.Rect.MakeLTRB(cx - RO, cy - RO, cx + RO, cy + RO)
+    box_i = skia.Rect.MakeLTRB(cx - RI, cy - RI, cx + RI, cy + RI)
+    c.drawCircle(cx, cy + 14, RO + 6, paint((0, 0, 0), a * 0.5, blur=26))
+    c.drawCircle(cx, cy, (RO + RI) / 2, paint((40, 22, 14), a, stroke=RO - RI + 8))
+    for i in range(12):
+        pc = COF[i]
+        rgb = PC_RGB[pc]
+        on = pc in lit
+        seg = skia.Path()
+        a0 = -90 + i * 30 - 14.2
+        seg.arcTo(box_o, a0, 28.4, True)
+        seg.arcTo(box_i, a0 + 28.4, -28.4, False)
+        seg.close()
+        fill = mix(mix((70, 44, 30), rgb, 0.8), (255, 248, 232), 0.3 if on else 0.0)
+        g = skia.Paint(AntiAlias=True)
+        g.setShader(skia.GradientShader.MakeRadial((cx, cy), RO, [skia.Color(*mix(fill, (0, 0, 0), 0.25)),
+                                                                   skia.Color(*fill)], [RI / RO, 1.0]))
+        g.setAlphaf(a)
+        c.drawPath(seg, g)
+        if on:
+            c.drawPath(seg, paint(rgb, a * 0.8, blur=30))
+        if names:
+            ang = math.radians(-90 + i * 30)
+            x, y = cx + R * math.cos(ang), cy + R * math.sin(ang)
+            text(c, S2.CIRC[i], x, y + size * 0.34, font("serif", size, 640, soft=100), (34, 18, 12), a, "center")
+    c.drawCircle(cx, cy, RI - 2, paint((255, 236, 200), a * 0.3, stroke=1.4))
+
+
 def covers():
     from PIL import Image
+    chord = {48: 0.9, 60: 1.0, 64: 1.0, 67: 1.0}
     for name, (w, h) in (("cover.jpg", (1920, 1080)), ("cover-vertical.jpg", (1080, 1920))):
         surf = skia.Surface(w, h)
         c = surf.getCanvas()
-        p = skia.Paint()
-        p.setShader(skia.GradientShader.MakeRadial((w * 0.5, h * 0.42), max(w, h) * 0.75,
-                                                   [skia.Color(*BG1), skia.Color(*BG0)], [0.0, 1.0]))
-        c.drawRect(skia.Rect(0, 0, w, h), p)
         vertical = h > w
-        s = 1.0
-        # circle of fifths, glowing, as the backdrop
-        cx, cy = (w * 0.5, 470) if vertical else (w * 0.74, h * 0.44)
-        R = 290 if vertical else 300
-        for i in range(12):
-            ang = -math.pi / 2 + i * math.pi / 6
-            x, y = cx + R * math.cos(ang), cy + R * math.sin(ang)
-            pc = COF[i]
-            lit = pc in (0, 4, 7)
-            c.drawCircle(x, y, 60 if lit else 0, paint(PC_RGB[pc], 0.4, blur=24))
-            c.drawCircle(x, y, 40, paint(BG0, 1))
-            c.drawCircle(x, y, 40, paint(PC_RGB[pc], 0.95 if lit else 0.45, stroke=3))
-            text(c, S2.CIRC[i], x, y + 12, font("sans", 34, 650), PC_RGB[pc], 1.0 if lit else 0.6, "center")
-        # harmonic-series strings through the middle of the circle
-        for n in range(1, 7):
-            x0, x1 = cx - R * 0.62, cx + R * 0.62
-            yy = cy + 150 - n * 50
-            pts = [(x0 + (x1 - x0) * u / 200, yy - 16 * math.sin(n * math.pi * u / 200)) for u in range(201)]
-            polyline(c, pts, PC_RGB[COF[[0, 0, 1, 0, 4, 1][n - 1]]], 0.85, 2.4)
-        # keyboard with a C major chord
+        stage._BG.pop((w, h), None)
+        c.drawImage(stage._as_image(stage.wood_ground(w, h, lamp=(0.5, 0.3) if vertical else (0.62, 0.4))), 0, 0)
+        # the chord's colours on the wood
+        p = skia.Paint()
+        p.setBlendMode(skia.BlendMode.kPlus)
+        for m, (x, y) in zip((60, 64, 67), ([(w * 0.3, h * 0.25), (w * 0.7, h * 0.3), (w * 0.5, h * 0.55)] if vertical
+                                            else [(w * 0.55, h * 0.3), (w * 0.85, h * 0.25), (w * 0.72, h * 0.62)])):
+            rgb = pc_rgb(m)
+            p.setShader(skia.GradientShader.MakeRadial((x, y), 620, [skia.Color(*rgb, 90), skia.Color(*rgb, 0)], [0, 1]))
+            c.drawRect(skia.Rect(0, 0, w, h), p)
         if vertical:
-            kb = Keyboard(90, 1310, 900, 48, 72, h=230)
+            wheel(c, w * 0.5, 520, 300, lit=(0, 4, 7), size=46)
+            # a vibrating string across the middle
+            pts = [(80 + 920 * u / 300, 980 - 22 * math.sin(math.pi * u / 300) * math.cos(0.4)) for u in range(301)]
+            S1.string_line(c, pts, GOLD, 1.0, 5)
+            S1.bridge(c, 80, 980, 1.0, 4)
+            S1.bridge(c, 1000, 980, 1.0, 4)
+            text(c, "Music Theory,", w / 2, 1160, font("serif", 124, 420, soft=100, wonk=1), INK, 1, "center",
+                 glow=((255, 225, 180), 0.25, 24))
+            text(c, "Heard", w / 2, 1290, font("serif", 124, 420, soft=100, wonk=1), INK, 1, "center",
+                 glow=((255, 225, 180), 0.25, 24))
+            text(c, "听见乐理", w / 2, 1400, font("zh-serif", 78, 600), GOLD, 1, "center")
+            kb = Keyboard(110, 1560, 860, 48, 72, h=250)
         else:
-            kb = Keyboard(120, 760, 1000, 48, 72, h=220)
-        kb.draw(c, {60: (PC_RGB[0], 1.0), 64: (PC_RGB[4], 1.0), 67: (PC_RGB[7], 1.0), 48: (PC_RGB[0], 0.8)}, 1.0)
-        # title
-        if vertical:
-            text(c, "Music Theory,", w / 2, 975, font("serif", 118, 380, soft=100, wonk=1), INK, 1, "center",
-                 glow=((255, 225, 180), 0.18, 22))
-            text(c, "Heard", w / 2, 1105, font("serif", 118, 380, soft=100, wonk=1), INK, 1, "center",
-                 glow=((255, 225, 180), 0.18, 22))
-            text(c, "听见乐理", w / 2, 1225, font("zh-serif", 76, 600), GOLD, 1, "center")
-            text(c, "pitch · scales · chords · rhythm · form · tuning", w / 2, 1680, font("sans", 30, 500),
-                 (190, 196, 210), 1, "center")
-            text(c, "音高 · 音阶 · 和弦 · 节奏 · 曲式 · 律制", w / 2, 1740, font("zh", 32, 500), (210, 190, 150), 1, "center")
-        else:
-            text(c, "Music Theory,", 120, 330, font("serif", 124, 380, soft=100, wonk=1), INK, 1, "left",
-                 glow=((255, 225, 180), 0.18, 22))
-            text(c, "Heard", 120, 470, font("serif", 124, 380, soft=100, wonk=1), INK, 1, "left",
-                 glow=((255, 225, 180), 0.18, 22))
-            text(c, "听见乐理", 124, 590, font("zh-serif", 72, 600), GOLD, 1, "left")
-            text(c, "every idea played as it is shown  ·  每个概念，边看边听", 124, 670, font("sans", 28, 500),
-                 (190, 196, 210), 1, "left")
+            wheel(c, 1440, 430, 280, lit=(0, 4, 7), size=42)
+            pts = [(110 + 780 * u / 300, 700 - 20 * math.sin(math.pi * u / 300)) for u in range(301)]
+            S1.string_line(c, pts, GOLD, 1.0, 5)
+            S1.bridge(c, 110, 700, 1.0, 4)
+            S1.bridge(c, 890, 700, 1.0, 4)
+            text(c, "Music Theory,", 110, 300, font("serif", 132, 420, soft=100, wonk=1), INK, 1, "left",
+                 glow=((255, 225, 180), 0.25, 24))
+            text(c, "Heard", 110, 445, font("serif", 132, 420, soft=100, wonk=1), INK, 1, "left",
+                 glow=((255, 225, 180), 0.25, 24))
+            text(c, "听见乐理", 116, 575, font("zh-serif", 76, 600), GOLD, 1, "left")
+            kb = Keyboard(110, 840, 1700, 36, 84, h=200)
+        kb.draw(c, {m: (pc_rgb(m), k) for m, k in chord.items()}, 1.0)
         arr = surf.toarray(colorType=skia.kRGBA_8888_ColorType)[..., :3]
-        Image.fromarray(arr).save(os.path.join(HERE, name), quality=92, subsampling=0)
+        Image.fromarray(arr).save(os.path.join(HERE, name), quality=93, subsampling=0)
         print("  wrote", name)
 
 

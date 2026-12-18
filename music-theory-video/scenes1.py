@@ -21,10 +21,9 @@ def header(c, t, sc, card):
     a = ramp(t, card["t1"] - 0.2, card["t1"] + 0.5) * (1 - ramp(t, sc["t1"] - 0.6, sc["t1"] - 0.2))
     if a <= 0:
         return
-    f = font("sans", 21, 500)
-    w = text(c, f"{card['num']:02d}", 80, 74, font("sans", 21, 700), GOLD, a * 0.9)
-    w2 = text(c, card["en"], 80 + w + 16, 74, f, (170, 178, 196), a * 0.9)
-    text(c, card["zh"], 80 + w + 16 + w2 + 14, 74, font("zh", 20, 500), (200, 176, 128), a * 0.8)
+    w = text(c, f"{card['num']:02d}", 80, 82, font("serif-i", 34, 400, soft=100), GOLD, a * 0.95)
+    w2 = text(c, card["en"], 80 + w + 18, 82, font("serif", 34, 460, soft=100), INK, a * 0.95)
+    text(c, card["zh"], 80 + w + 18 + w2 + 16, 81, font("zh-serif", 27, 600), GOLD, a * 0.9)
 
 
 def draw_card(c, t, st):
@@ -119,8 +118,8 @@ def wave(c, x0, x1, yc, amp, cycles, phase, rgb, a=1.0, width=3.0, glow=0.0, n=6
         v = fn(u) if fn else math.sin(2 * math.pi * (cycles * u) + phase)
         pts.append((x0 + (x1 - x0) * u, yc - amp * v))
     if glow:
-        polyline(c, pts, rgb, a * glow, width * 3, blur=8)
-    polyline(c, pts, rgb, a, width)
+        polyline(c, pts, rgb, a * glow * 0.8, width * 4, blur=10)
+    string_line(c, pts, rgb, a, width * 1.25)
 
 
 _EXWAV = {}
@@ -394,17 +393,48 @@ HS_CENTS = {5: "−14¢", 7: "−31¢"}
 
 
 def standing(c, x0, x1, y, n, amp, t, rgb, a, width=2.6, speed=0.9, nodes=True):
-    pts = []
+    """A real string vibrating in its n-th mode: the blur of its swing, the string itself, and still nodes."""
     k = math.cos(2 * math.pi * speed * t + n * 0.7)
-    for i in range(201):
-        u = i / 200
-        pts.append((x0 + (x1 - x0) * u, y - amp * k * math.sin(n * math.pi * u)))
-    polyline(c, pts, rgb, a, width)
-    pts2 = [(x, 2 * y - yy) for x, yy in pts]
-    polyline(c, pts2, rgb, a * 0.35, width * 0.7)
+    up = [(x0 + (x1 - x0) * i / 200, y - amp * math.sin(n * math.pi * i / 200)) for i in range(201)]
+    # the blurred envelope a fast string leaves in the eye
+    env = skia.Path()
+    env.moveTo(*up[0])
+    for p in up[1:]:
+        env.lineTo(*p)
+    for xx, yy in reversed(up):
+        env.lineTo(xx, 2 * y - yy)
+    env.close()
+    c.drawPath(env, paint(rgb, a * 0.16))
+    c.drawPath(env, paint(rgb, a * 0.22, blur=10))
+    pts = [(xx, y - (y - yy) * k) for xx, yy in up]
+    string_line(c, pts, rgb, a, width * 1.5)
+    bridge(c, x0, y, a, width)
+    bridge(c, x1, y, a, width)
     if nodes:
-        for j in range(n + 1):
-            c.drawCircle(x0 + (x1 - x0) * j / n, y, 3.2, paint(INK, a * 0.8))
+        for j in range(1, n):
+            c.drawCircle(x0 + (x1 - x0) * j / n, y, width * 1.9, paint((255, 248, 232), a * 0.9))
+
+
+def string_line(c, pts, rgb, a, width=4.0):
+    """A wound metal string: shadow on the wood, dark core, coloured body, and a highlight from the lamp."""
+    sh = [(x + width * 0.8, y + width * 2.2) for x, y in pts]
+    polyline(c, sh, (0, 0, 0), a * 0.45, width * 1.4, blur=width * 0.9)
+    polyline(c, pts, mix(rgb, (40, 24, 14), 0.55), a, width * 1.35)
+    polyline(c, pts, rgb, a, width)
+    hl = [(x, y - width * 0.28) for x, y in pts]
+    polyline(c, hl, mix(rgb, (255, 255, 255), 0.65), a * 0.85, max(1.0, width * 0.3))
+
+
+def bridge(c, x, y, a, width=3.0):
+    """A brass bridge pin where the string is held."""
+    r = max(5.0, width * 2.6)
+    c.drawCircle(x + 2, y + 3, r, paint((0, 0, 0), a * 0.5, blur=3))
+    p = skia.Paint(AntiAlias=True)
+    p.setShader(skia.GradientShader.MakeRadial((x - r * 0.35, y - r * 0.35), r * 1.4,
+                                               [skia.Color(255, 236, 186), skia.Color(176, 128, 60), skia.Color(90, 60, 30)],
+                                               [0.0, 0.55, 1.0]))
+    p.setAlphaf(a)
+    c.drawCircle(x, y, r, p)
 
 
 def lissajous(c, cx, cy, size, p, q, t, rgb, a, width=2.6):
@@ -454,10 +484,10 @@ def draw_harmonic(c, t, X, sc):
             u = i / 300
             v = sum((70 / n) * math.cos(2 * math.pi * 0.8 * n * t + n) * math.sin(n * math.pi * u) for n in range(1, 7))
             pts.append((x0 + (x1 - x0) * u, y - v))
-        polyline(c, pts, GOLD, a_str * 0.4, 9, blur=7)
-        polyline(c, pts, GOLD, a_str, 3)
+        polyline(c, pts, GOLD, a_str * 0.35, 16, blur=12)
+        string_line(c, pts, GOLD, a_str, 6)
         for xx in (x0, x1):
-            c.drawCircle(xx, y, 7, paint(INK, a_str))
+            bridge(c, xx, y, a_str, 5)
         frac = ["whole", "halves", "thirds", "quarters"]
         ks = ramp(t, string["t0"] + 2.5, string["t0"] + 3.2)
         for n in range(1, 5):
@@ -539,8 +569,8 @@ def draw_keys(c, t, X, sc):
     k_oct = vis(t, tw["t0"] + 0.5, semi["t0"], 0.5, 0.5)
     if k_oct > 0:
         r0, r1 = BIG.rect(60), BIG.rect(71)
-        bracket(c, r0.left() + 4, r1.right() - 4, 300, INK, a * k_oct)
-        label2(c, "12 steps = 1 octave", "十二步 = 一个八度", (r0.left() + r1.right()) / 2, 220, a * k_oct, 30)
+        bracket(c, r0.left() + 4, r1.right() - 4, 222, INK, a * k_oct)
+        label2(c, "12 steps = 1 octave", "十二步 = 一个八度", (r0.left() + r1.right()) / 2, 150, a * k_oct, 30)
     # step numbers during the chromatic run
     for i, e in enumerate(notes[:12]):
         k = vis(t, e["t"], ch["t1"] + 1.0, 0.1, 0.5)
@@ -579,8 +609,8 @@ def draw_keys(c, t, X, sc):
         k2 = ramp(t, sharp["t0"] + 2.6, sharp["t0"] + 3.1)
         arrow(c, xc - 10, 300, x - 6, 288, PC_RGB[1], a * k_sh * k1, 3, 12, curve=-0.4)
         arrow(c, xd + 10, 300, x + 6, 288, PC_RGB[1], a * k_sh * k2, 3, 12, curve=0.4)
-        label2(c, "♯ sharp: raise", "升号：升高", xc - 120, 210, a * k_sh * k1, 26, "center")
-        label2(c, "♭ flat: lower", "降号：降低", xd + 140, 210, a * k_sh * k2, 26, "center")
+        label2(c, "♯ sharp: raise", "升号：升高", xc - 120, 190, a * k_sh * k1, 26, "center")
+        label2(c, "♭ flat: lower", "降号：降低", xd + 140, 190, a * k_sh * k2, 26, "center")
         k3 = ramp(t, enh["t0"], enh["t0"] + 0.5)
         text(c, "C♯ = D♭", x, 140, font("serif", 60, 450, soft=100), INK, a * k_sh * k3, "center")
         text(c, "升 C = 降 D", x, 184, font("zh", 26, 500), GOLD, a * k_sh * k3, "center")

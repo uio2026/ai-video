@@ -176,21 +176,27 @@ def keys_checks(notes):
             need.discard(n)
         n += 1
     cap.release()
-    def sample(fr, kb, m):
+    import film
+    import stage
+    X_ = film.Ctx()
+
+    def sample(fr, kb, m, t):
         r = kb.rect(m)
         if m % 12 in (1, 3, 6, 8, 10):
-            x, y = int(r.centerX()), int(r.top() + r.height() * 0.5)
-            base = np.array([26, 30, 42])
+            x, y = r.centerX(), r.top() + r.height() * 0.42
+            base = np.array(stage.KEY_BLACK)
         else:
             # just below the black keys: always white-key surface, clear of the badges drawn lower on the keys
-            x, y = int(r.centerX()), int(r.top() + kb.h * kb.bh + 7)
-            base = np.array([232, 226, 214])
+            x, y = r.centerX(), r.top() + kb.h * kb.bh + 7
+            base = np.array(stage.KEY_WHITE)
+        x, y = film.to_screen(x, y, film.cam(t, X_))      # where the camera puts that point
+        x, y = int(round(x)), int(round(y))
         px = fr[y - 2:y + 3, x - 2:x + 3].reshape(-1, 3).mean(0)
         d = np.abs(px - base).max()
         if m % 12 in (1, 3, 6, 8, 10):
             d = d * 18 / 35          # black keys: the modes chapter tints its window of keys gold; a lit key changes far more
         else:
-            d = min(d, np.abs(px - np.array([120, 118, 112])).max())   # white keys greyed out on purpose (pentatonic)
+            d = min(d, np.abs(px - np.array(stage.KEY_DIM)).max())   # white keys greyed out on purpose (pentatonic)
         # a lit key takes on its note's colour: require a change of hue too, so a keyboard that is only fading
         # in or out (a change of brightness) never counts as lit
         hue = np.abs(px / px.sum() - base / base.sum()).max()
@@ -208,14 +214,14 @@ def keys_checks(notes):
         if fr is None:
             unlit.append((ex, m, round(t, 2), "no frame"))
             continue
-        d, px = sample(fr, kb, m)
+        d, px = sample(fr, kb, m, t)
         if d < 18:
             unlit.append((ex, m, round(t, 2), px.astype(int).tolist()))
         # control: a nearby key that is silent must not look lit
         for m2 in (m + 2, m - 2, m + 3, m - 3):
             if kb.lo <= m2 <= kb.hi and not sounding(m2, t):
                 controls += 1
-                d2, px2 = sample(fr, kb, m2)
+                d2, px2 = sample(fr, kb, m2, t)
                 if d2 >= 18:
                     false_lit.append((ex, m2, round(t, 2), px2.astype(int).tolist()))
                 break

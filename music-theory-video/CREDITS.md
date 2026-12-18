@@ -8,6 +8,11 @@ A film by Uio and Claude Code. The script, Chinese translation, pictures, render
 - **Other instruments.** The pure tones, steady tones, plucked string, gamelan keys and gong, flute, tanpura, drums, woodblock, frame drum and room reverb are synthesized in `instruments.py` and are original.
 - **Narration.** Microsoft's neural voice `en-US-AndrewMultilingualNeural`, through the edge-tts client for Microsoft Edge's online read-aloud service. See the note on terms below.
 
+## Picture
+
+- **Rosewood.** [Rosewood Veneer 1](https://polyhaven.com/a/rosewood_veneer1) from Poly Haven, 2K diffuse map. Licence [CC0](https://polyhaven.com/license), so no attribution is required; it is credited here anyway. It is downloaded at build time and is not in this repository. The film blurs it, re-lights it with a lamp, a lacquer sheen and strings, and uses it as the ground of every frame and of both covers.
+- Everything else in the picture (keys, felt, strings, bridge pins, paper cards, the colour wheel and the light from the notes) is drawn by the film's own code.
+
 ## Melodies
 
 - *Ode to Joy* (*An die Freude*), from Ludwig van Beethoven's Symphony No. 9 in D minor, Op. 125 (1824). Public domain. Here it is set in C major for one piano line.
@@ -29,14 +34,14 @@ A film by Uio and Claude Code. The script, Chinese translation, pictures, render
 
 ## Type
 
-- [Fraunces](https://github.com/google/fonts/tree/main/ofl/fraunces) (titles), [Inter](https://github.com/google/fonts/tree/main/ofl/inter) (labels and English captions), [Noto Sans SC](https://github.com/google/fonts/tree/main/ofl/notosanssc) and [Noto Serif SC](https://github.com/google/fonts/tree/main/ofl/notoserifsc) (Chinese). All are under the SIL Open Font License 1.1.
+- [Fraunces](https://github.com/google/fonts/tree/main/ofl/fraunces) (titles and labels), [Inter](https://github.com/google/fonts/tree/main/ofl/inter) (English captions), [Noto Serif SC](https://github.com/google/fonts/tree/main/ofl/notoserifsc) (Chinese labels) and [Noto Sans SC](https://github.com/google/fonts/tree/main/ofl/notosanssc) (Chinese captions). All are under the SIL Open Font License 1.1.
 - [Bravura](https://github.com/steinbergmedia/bravura) by Steinberg (music notation, SMuFL), under the SIL Open Font License 1.1.
 
 ## Terms that may limit publishing
 
 - **The narration voice.** The voice comes from Microsoft's online read-aloud service, reached through the unofficial edge-tts client. Microsoft publishes no licence that clearly grants the right to redistribute its output. The film is shared non-commercially under CC BY-NC 4.0, but check Microsoft's terms before any commercial use or broadcast. If in doubt, re-voice the narration: the script is in `script.py`, and changing `VOICE` in that file and rebuilding replaces every line.
 - **The piano** (CC BY 3.0) needs attribution only, given above. It does not restrict the film's licence.
-- The fonts (OFL) and the public-domain melodies place no limits on publishing the film.
+- The fonts (OFL), the rosewood texture (CC0) and the public-domain melodies place no limits on publishing the film.
 
 ## Licences
 

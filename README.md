@@ -53,7 +53,7 @@ A girl and her grandfather have the best seats in town for the first interstella
 
 ### Music Theory, Heard · 听见乐理
 
-Every idea in this introduction to music theory is played as it is drawn. A string splits into halves and thirds, and the harmonic series builds up into one tone. The film then moves from the keyboard and the staff through intervals, scales, the circle of fifths, chords and cadences, rhythm, melody, form and modes. A short original piece then shows its chords, sections and tension as it plays. The last chapter steps outside the piano's twelve equal notes: the Pythagorean comma, a pure and a tempered third, maqam Rast, gamelan slendro and raga Yaman. The examples are played on a retuned sampled grand piano and synthesized instruments, and each pitch is checked against the note data. See [the film and production notes](music-theory-video/).
+Every idea in this introduction to music theory is played as it is drawn, inside a lamplit grand piano where every note casts its own colour onto the wood. A string splits into halves and thirds, and the harmonic series builds up into one tone. The film then moves from the keyboard and the staff through intervals, scales, the circle of fifths, chords and cadences, rhythm, melody, form and modes. A short original piece then shows its chords, sections and tension as it plays. The last chapter steps outside the piano's twelve equal notes: the Pythagorean comma, a pure and a tempered third, maqam Rast, gamelan slendro and raga Yaman. The examples are played on a retuned sampled grand piano and synthesized instruments, and each pitch is checked against the note data. See [the film and production notes](music-theory-video/).
 
 ### The Age of AI · 智能时代
 
