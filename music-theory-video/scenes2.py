@@ -44,7 +44,7 @@ def draw_circle(c, t, X, sc):
     a = scene_alpha(t, sc)
     if a <= 0:
         return
-    cx, cy, R = 640, 440, 272
+    cx, cy, R = 620, 480, 330
     notes = X.notes("fifths_climb")
     CKB.draw(c, lit_from(notes, t), a * vis(t, climb["t0"], sig["t0"] + 1.0, 0.5, 0.6))
     step_t = [e["t"] for e in notes]
@@ -70,7 +70,7 @@ def draw_circle(c, t, X, sc):
         seg.arcTo(box_o, a0, 28.4, True)
         seg.arcTo(box_i, a0 + 28.4, -28.4, False)
         seg.close()
-        base = mix((70, 44, 30), rgb, 0.45 + 0.4 * k_on)
+        base = mix((70, 44, 30), rgb, 0.5 + 0.5 * k_on)
         fill = mix(base, (255, 248, 232), 0.35 * active)
         g = skia.Paint(AntiAlias=True)
         g.setShader(skia.GradientShader.MakeRadial((cx, cy), RO, [skia.Color(*mix(fill, (0, 0, 0), 0.25)),
@@ -85,7 +85,7 @@ def draw_circle(c, t, X, sc):
         pc = COF[i]
         k_on = 1.0 if (full or i < reached or t < climb["t0"]) else 0.35
         name = CIRC_CLIMB[i] if t < sig["t0"] else CIRC[i]
-        text(c, name, x, y + 15, font("serif", 44, 640, soft=100), (34, 18, 12), a * (0.55 + 0.45 * k_on), "center")
+        text(c, name, x, y + 18, font("serif", 54, 640, soft=100), (34, 18, 12), a * (0.55 + 0.45 * k_on), "center")
     c.drawCircle(cx, cy, RI - 2, paint((255, 236, 200), a * 0.25, stroke=1.4))
     # the climb traced inside the wheel
     if reached > 1:
@@ -98,21 +98,22 @@ def draw_circle(c, t, X, sc):
     # before the climb: one fifth, C to G
     k0 = vis(t, climb["t0"] + 0.3, cp["t0"], 0.4, 0.3)
     if k0 > 0:
-        label2(c, "up a perfect fifth: 7 semitones", "上行纯五度：7 个半音", cx, cy + 10, a * k0, 30)
+        label2(c, "up a perfect fifth:", "上行纯五度：7 个半音", cx, cy - 10, a * k0, 34)
+        text(c, "7 semitones", cx, cy + 75, font("sans", 34, 600), GOLD, a * k0, "center")
     # key signatures around the outside
     ks = vis(t, sig["t0"] + 0.8, neigh["t0"] + 0.2, 0.5, 0.5) + 0.35 * ramp(t, neigh["t0"], neigh["t0"] + 0.4)
     ks = min(ks, 1.0)
     if ks > 0:
         for i in range(12):
             ang = -math.pi / 2 + i * math.pi / 6
-            x, y = cx + (R + 82) * math.cos(ang), cy + (R + 82) * math.sin(ang)
+            x, y = cx + (R + 74) * math.cos(ang), cy + (R + 74) * math.sin(ang)
             text(c, SIGS[i], x, y + 9, font("serif", 27, 560), INK, a * ks * 0.95, "center")
         k_cw = vis(t, phrase_t(X, "sig", 2), neigh["t0"] + 0.2, 0.4, 0.4)
         k_ccw = vis(t, phrase_t(X, "sig", 3), neigh["t0"] + 0.2, 0.4, 0.4)
         for k_, a0, sweep, rgb in ((k_cw, -62, 40, GOLD), (k_ccw, -118, -40, BLUE)):
             if k_ <= 0:
                 continue
-            rr = R + 122
+            rr = R + 104
             p1 = skia.Path()
             p1.addArc(skia.Rect.MakeLTRB(cx - rr, cy - rr, cx + rr, cy + rr), a0, sweep)
             c.drawPath(p1, paint(rgb, a * k_, stroke=3))
@@ -282,13 +283,13 @@ def draw_harmony(c, t, X, sc):
     if a1 > 0:
         cur = cur_mark(X, "i_iv_v_i", t, "chord") if K["func_play"]["t0"] <= t <= K["func_play"]["t1"] + 0.3 else None
         for i, (rn, en, zh, w_en, w_zh, rgb) in enumerate(FUNC):
-            ki = max(0.22 * ramp(t, K["func"]["t0"], K["func"]["t0"] + 0.6),
+            ki = max(0.8 * ramp(t, K["func"]["t0"], K["func"]["t0"] + 0.6),
                      ramp(t, phrase_t(X, "func_names", i), phrase_t(X, "func_names", i) + 0.5))
             x = 560 + i * 400
             on = cur == rn
             if on:
                 rrect(c, x - 170, 160, 340, 420, 22, rgb, a * a1 * 0.4, stroke=None)
-            rrect(c, x - 170, 160, 340, 420, 22, rgb, a * a1 * ki * (0.12 if not on else 0.2))
+            rrect(c, x - 170, 160, 340, 420, 22, mix(rgb, (50, 28, 18), 0.55), a * a1 * ki * (0.75 if not on else 0.95))
             rrect(c, x - 170, 160, 340, 420, 22, rgb, a * a1 * ki * 0.7, stroke=2)
             text(c, rn, x, 330, font("serif", 130, 400, soft=100), rgb, a * a1 * ki, "center")
             text(c, en, x, 410, font("sans", 32, 650), INK, a * a1 * ki, "center")
@@ -324,11 +325,11 @@ def draw_harmony(c, t, X, sc):
     a3 = vis(t, K["cad"]["t0"], K["prog"]["t0"] + 0.2, 0.4, 0.5)
     if a3 > 0:
         for i, (en, zh, rns, punct, pdesc, key, exn) in enumerate(CADS):
-            ki = max(0.22 * ramp(t, K["cad"]["t0"], K["cad"]["t0"] + 0.6), ramp(t, K[key]["t0"] - 0.1, K[key]["t0"] + 0.4))
+            ki = max(0.8 * ramp(t, K["cad"]["t0"], K["cad"]["t0"] + 0.6), ramp(t, K[key]["t0"] - 0.1, K[key]["t0"] + 0.4))
             nxt = CADS[i + 1][5] if i < 3 else "prog"
             on = K[key]["t0"] - 0.1 <= t < K[nxt]["t0"] - 0.1
             x = 300 + i * 440
-            rrect(c, x - 200, 150, 400, 430, 22, INK, a * a3 * ki * (0.11 if on else 0.035))
+            rrect(c, x - 200, 150, 400, 430, 22, (52, 28, 18) if not on else (92, 56, 30), a * a3 * ki * 0.85)
             rrect(c, x - 200, 150, 400, 430, 22, GOLD if on else FAINT, a * a3 * ki * 0.8, stroke=2)
             if punct == ".":
                 c.drawCircle(x, 282, 13, paint(GOLD, a * a3 * ki))
@@ -338,7 +339,7 @@ def draw_harmony(c, t, X, sc):
             text(c, en, x, 380, font("sans", 32, 650), INK, a * a3 * ki, "center")
             text(c, zh, x, 420, font("zh", 26, 500), GOLD, a * a3 * ki, "center")
             text(c, rns, x, 480, font("sans", 30, 600), INK, a * a3 * ki * 0.9, "center")
-            text(c, pdesc, x, 530, font("zh", 20, 500), DIM, a * a3 * ki, "center")
+            text(c, pdesc, x, 532, font("zh", 24, 500), DIM, a * a3 * ki, "center")
             if on:
                 # the chords as they sound
                 seq = [v for _, _, v in X.marks(exn, "chord")]
@@ -348,49 +349,63 @@ def draw_harmony(c, t, X, sc):
                     xx = x - (len(seq) - 1) * 40 + j * 80
                     lit = tt <= t
                     text(c, v, xx, 620, font("sans", 26, 650), GOLD if (lit and t < ts[-1] + 3) else DIM, a * a3 * ki * (1 if lit else 0.5), "center")
-    # progressions
+    # progressions: each chord filled with the colour of its root
     a4 = vis(t, K["prog"]["t0"], sc["t1"], 0.4, 0.4)
     if a4 > 0:
-        kp = max(0.22 * ramp(t, K["prog"]["t0"], K["prog"]["t0"] + 0.6), ramp(t, K["pop_intro"]["t0"], K["pop_intro"]["t0"] + 0.5))
+        kp = max(0.88 * ramp(t, K["prog"]["t0"], K["prog"]["t0"] + 0.6), ramp(t, K["pop_intro"]["t0"], K["pop_intro"]["t0"] + 0.5))
         cur = cur_mark(X, "pop_progression", t, "chord") if K["pop_play"]["t0"] <= t <= K["pop_play"]["t1"] else None
-        nums = [("I", "C"), ("V", "G"), ("vi", "Am"), ("IV", "F")]
-        cx, cy, r = 640, 380, 170
-        c.drawCircle(cx, cy, r, paint(FAINT, a * a4 * kp, stroke=1.5))
-        for i, (rn, sym) in enumerate(nums):
+        nums = [("I", "C", 0), ("V", "G", 7), ("vi", "Am", 9), ("IV", "F", 5)]
+        cx, cy, r = 560, 405, 200
+        c.drawCircle(cx, cy, r, paint(GOLD, a * a4 * kp * 0.6, stroke=3))
+        for i, (rn, sym, pc) in enumerate(nums):
             ang = -math.pi / 2 + i * math.pi / 2
             x, y = cx + r * math.cos(ang), cy + r * math.sin(ang)
             on = cur == rn
+            rgb = PC_RGB[pc]
             if on:
-                c.drawCircle(x, y, 62, paint(GOLD, a * a4 * 0.45, blur=16))
-            c.drawCircle(x, y, 54, paint(BG0, a * a4 * kp))
-            c.drawCircle(x, y, 54, paint(GOLD if on else INK, a * a4 * kp * (1 if on else 0.5), stroke=2.5))
-            text(c, rn, x, y + 6, font("serif", 46, 450, soft=100), GOLD if on else INK, a * a4 * kp, "center")
-            text(c, sym, x, y + 34, font("sans", 18, 600), DIM, a * a4 * kp, "center")
-        label2(c, "pop: I – V – vi – IV", "流行：一 – 五 – 六 – 四", cx, 640, a * a4 * kp, 28)
-        kj = max(0.22 * ramp(t, K["prog"]["t0"], K["prog"]["t0"] + 0.6), ramp(t, K["jazz_intro"]["t0"], K["jazz_intro"]["t0"] + 0.5))
+                c.drawCircle(x, y, 96, paint(rgb, a * a4 * 0.7, blur=26))
+            c.drawCircle(x, y + 6, 72, paint((0, 0, 0), a * a4 * kp * 0.5, blur=10))
+            c.drawCircle(x, y, 72, paint(mix(rgb, (60, 34, 22), 0.05 if on else 0.35), a * a4 * kp))
+            c.drawCircle(x, y, 72, paint((255, 246, 226), a * a4 * kp * (0.95 if on else 0.35), stroke=3))
+            text(c, rn, x, y + 10, font("serif", 56, 560, soft=100), (34, 18, 12), a * a4 * kp, "center")
+            text(c, sym, x, y + 44, font("sans", 24, 650), (52, 30, 20), a * a4 * kp, "center")
+        label2(c, "pop", "流行", cx, cy - 34, a * a4 * kp, 36, rgb=INK)
+        text(c, "I – V – vi – IV", cx, cy + 66, font("sans", 30, 600), GOLD, a * a4 * kp, "center")
+        kj = max(0.88 * ramp(t, K["prog"]["t0"], K["prog"]["t0"] + 0.6), ramp(t, K["jazz_intro"]["t0"], K["jazz_intro"]["t0"] + 0.5))
         curj = cur_mark(X, "ii_v_i_jazz", t, "chord") if K["jazz_play"]["t0"] <= t else None
-        for i, (rn, sym) in enumerate((("ii7", "Dm9"), ("V7", "G13"), ("Imaj7", "Cmaj9"))):
-            x = 1180 + i * 230
+        for i, (rn, sym, pc) in enumerate((("ii7", "Dm9", 2), ("V7", "G13", 7), ("Imaj7", "Cmaj9", 0))):
+            x = 1130 + i * 265
             on = curj == rn
-            rrect(c, x - 95, 290, 190, 170, 18, GOLD if on else INK, a * a4 * kj * (0.18 if on else 0.05))
-            text(c, rn, x, 380, font("serif", 50, 450, soft=100), GOLD if on else INK, a * a4 * kj, "center")
-            text(c, sym, x, 425, font("sans", 22, 600), DIM, a * a4 * kj, "center")
-        label2(c, "jazz: ii – V – I", "爵士：二 – 五 – 一", 1410, 640, a * a4 * kj, 28)
+            rgb = PC_RGB[pc]
+            if on:
+                rrect(c, x - 125, 205, 250, 290, 24, rgb, a * a4 * 0.6, stroke=None)
+                c.drawRoundRect(skia.Rect.MakeXYWH(x - 125, 205, 250, 290), 24, 24, paint(rgb, a * a4 * 0.7, blur=24))
+            c.drawRoundRect(skia.Rect.MakeXYWH(x - 115, 225, 230, 260), 20, 20, paint((0, 0, 0), a * a4 * kj * 0.5, blur=12))
+            rrect(c, x - 115, 215, 230, 260, 20, mix(rgb, (60, 34, 22), 0.05 if on else 0.35), a * a4 * kj)
+            rrect(c, x - 115, 215, 230, 260, 20, (255, 246, 226), a * a4 * kj * (0.95 if on else 0.35), stroke=3)
+            text(c, rn, x, 360, font("serif", 62, 560, soft=100), (34, 18, 12), a * a4 * kj, "center")
+            text(c, sym, x, 420, font("sans", 28, 650), (52, 30, 20), a * a4 * kj, "center")
+        label2(c, "jazz: ii – V – I", "爵士：二 – 五 – 一", 1395, 560, a * a4 * kj, 34)
 
 
 # ------------------------------------------------------------------ rhythm
+ROW_RGB = [PC_RGB[0], PC_RGB[2], PC_RGB[4], PC_RGB[8]]     # one colour per instrument row
+
+
 def beat_grid(c, x0, y0, cols, rows, cw, rh, a, lit_fn, labels, beat_every, t_frac=None):
     for r, lab in enumerate(labels):
         y = y0 + r * rh
-        text(c, lab, x0 - 20, y + rh / 2 + 7, font("zh", 20, 500), DIM, a, "right")
+        text(c, lab, x0 - 20, y + rh / 2 + 8, font("zh", 24, 500), ROW_RGB[r % 4], a, "right")
         for j in range(cols):
             x = x0 + j * cw
             k = lit_fn(r, j)
             strong = j % beat_every == 0
             c.drawRoundRect(skia.Rect.MakeXYWH(x + 3, y + 3, cw - 6, rh - 6), 6, 6,
-                            paint(INK, a * (0.05 if not strong else 0.09)))
+                            paint((34, 18, 12), a * (0.55 if not strong else 0.75)))
             if k > 0:
-                c.drawRoundRect(skia.Rect.MakeXYWH(x + 3, y + 3, cw - 6, rh - 6), 6, 6, paint(GOLD, a * (0.35 + 0.65 * k)))
+                c.drawRoundRect(skia.Rect.MakeXYWH(x + 3, y + 3, cw - 6, rh - 6), 6, 6, paint(mix(ROW_RGB[r % 4], (255, 250, 236), 0.35 * k), a * (0.55 + 0.45 * k)))
+                if k > 0.6:
+                    c.drawRoundRect(skia.Rect.MakeXYWH(x + 3, y + 3, cw - 6, rh - 6), 6, 6, paint(ROW_RGB[r % 4], a * (k - 0.6) * 2, blur=12))
     if t_frac is not None and 0 <= t_frac <= 1:
         x = x0 + t_frac * cols * cw
         c.drawLine(x, y0 - 10, x, y0 + len(labels) * rh + 10, paint(INK, a * 0.7, stroke=2))
@@ -431,8 +446,8 @@ def draw_rhythm(c, t, X, sc):
         path.lineTo(px + 60, py - 360)
         path.lineTo(px + 140, py + 30)
         path.close()
-        c.drawPath(path, paint(INK, a * a1 * 0.06))
-        c.drawPath(path, paint(DIM, a * a1 * 0.6, stroke=2))
+        c.drawPath(path, paint((60, 32, 20), a * a1 * 0.85))
+        c.drawPath(path, paint(GOLD, a * a1 * 0.8, stroke=3))
         c.drawLine(px, py, tipx, tipy, paint(GOLD, a * a1, stroke=5))
         c.drawCircle(px + 220 * math.sin(ang), py - 220 * math.cos(ang), 16, paint(GOLD, a * a1))
         c.drawCircle(px, py, 10, paint(INK, a * a1))
@@ -442,7 +457,8 @@ def draw_rhythm(c, t, X, sc):
             bpm = 60
         if t >= K["t120_say"]["t0"]:
             bpm = 120
-        c.drawCircle(1300, 360, 60 + 14 * flash, paint(GOLD, a * a1 * (0.25 + 0.75 * flash)))
+        c.drawCircle(1300, 360, 90 + 26 * flash, paint(PC_RGB[4], a * a1 * 0.8 * flash, blur=30))
+        c.drawCircle(1300, 360, 70 + 16 * flash, paint(PC_RGB[4], a * a1 * (0.45 + 0.55 * flash)))
         if bpm:
             text(c, f"{bpm}", 1300, 560, font("serif", 120, 400, soft=100), INK, a * a1, "center")
             label2(c, "beats per minute (BPM)", "每分钟拍数", 1300, 610, a * a1, 26)
@@ -458,7 +474,7 @@ def draw_rhythm(c, t, X, sc):
                     x = 420 + g * 400 + j * 85
                     strong = j == 0
                     pulse = max(0.0, 1 - ((t - K["meter"]["t0"]) * 2 - (g * 4 + j)) % 12 / 1.0) if t > K["meter"]["t0"] else 0
-                    c.drawCircle(x, 380, (34 if strong else 20) + 6 * pulse, paint(GOLD if strong else INK, a * a2 * km * (0.6 + 0.4 * pulse)))
+                    c.drawCircle(x, 380, (34 if strong else 20) + 6 * pulse, paint(PC_RGB[0] if strong else PC_RGB[4], a * a2 * km * (0.7 + 0.3 * pulse)))
             label2(c, "strong  weak  weak  weak", "强　弱　弱　弱", 960, 520, a * a2 * km, 30)
         k44 = vis(t, K["m44"]["t0"], K["m34"]["t0"] + 0.2, 0.4, 0.4)
         if k44 > 0:
@@ -510,14 +526,14 @@ def draw_rhythm(c, t, X, sc):
             kr = ramp(t, phrase_t(X, "values", min(r, 3)) if r else K["values"]["t0"] + 0.3,
                       (phrase_t(X, "values", min(r, 3)) if r else K["values"]["t0"] + 0.3) + 0.5)
             y = 200 + r * 125
-            text(c, en, 330, y + 8, font("sans", 26, 600), INK, a * a3 * kr, "right")
+            text(c, en, 330, y + 8, font("sans", 28, 600), ROW_RGB[r % 4], a * a3 * kr, "right")
             text(c, zh, 330, y + 40, font("zh", 22, 500), GOLD, a * a3 * kr, "right")
             for j in range(n):
                 x = 420 + (j + 0.5) * (1180 / n)
                 on = any(e["row"] == r and e["t"] <= t < e["t"] + e["d"] and
                          abs((e["t"] - X.exstart["note_values"]) - (r * 4 + j * 4 / n) * EX["note_values"].beat) < 0.01
                          for e in evs if e.get("m") is not None)
-                rgb = GOLD if on else INK
+                rgb = mix(ROW_RGB[r % 4], (255, 250, 236), 0.5 if on else 0.0)
                 if on:
                     c.drawCircle(x, y, 40, paint(GOLD, a * a3 * 0.35, blur=14))
                 glyph(c, g, x, y + 30, 92, rgb, a * a3 * kr, "center")
@@ -564,9 +580,9 @@ def draw_rhythm(c, t, X, sc):
                 k = 0
                 if e:
                     k = 1.0 if e["t"] <= t < e["t"] + 0.25 else 0.35
-                c.drawRoundRect(skia.Rect.MakeXYWH(x + 4, y, cw - 8, 110), 8, 8, paint(INK, a * a5 * kr * (0.09 if on_beat else 0.04)))
+                c.drawRoundRect(skia.Rect.MakeXYWH(x + 4, y, cw - 8, 110), 8, 8, paint((34, 18, 12), a * a5 * kr * (0.75 if on_beat else 0.5)))
                 if e:
-                    rgb = GOLD if (j % 2 == 0) else RED
+                    rgb = PC_RGB[0] if (j % 2 == 0) else PC_RGB[10]
                     c.drawRoundRect(skia.Rect.MakeXYWH(x + 4, y, cw - 8, 110), 8, 8, paint(rgb, a * a5 * kr * (0.35 + 0.65 * k)))
             if t0 <= t <= t0 + ex.beat * 8:
                 x = 360 + (t - t0) / (ex.beat * 8) * 16 * cw
@@ -592,29 +608,35 @@ def draw_melody(c, t, X, sc):
     a1 = vis(t, K["contour"]["t0"], K["motif_intro"]["t0"] + 0.2, 0.4, 0.5)
     if a1 > 0:
         mel = [e for e in EX["piece"].events if e["role"] == "mel"][:15]
-        x0, x1 = 260, 1660
+        x0, x1 = 200, 1720
         T = mel[-1]["t"] + mel[-1]["d"]
         pts = []
         draw_k = ramp(t, K["contour"]["t0"] + 0.3, K["contour"]["t0"] + 2.8)
         ks = ramp(t, K["steps"]["t0"] + 0.3, K["steps"]["t0"] + 0.9)
+        mlo, mhi = min(e["m"] for e in mel), max(e["m"] for e in mel)
         for i, e in enumerate(mel):
             x = x0 + (e["t"] + e["d"] * 0.5) / T * (x1 - x0)
-            y = 620 - (e["m"] - 64) * 24
+            y = 800 - (e["m"] - mlo) / max(1, mhi - mlo) * 560
             pts.append((x, y, e["m"]))
         n = max(1, int(draw_k * len(pts)))
+        # the melody drawn as light: a wide glow, then a bright core, coloured note to note
         for i in range(1, n):
             xa, ya, ma = pts[i - 1]
             xb, yb, mb = pts[i]
             leap = abs(mb - ma) > 2
-            rgb = mix(INK, AMBER if leap else GREEN, ks)
-            c.drawLine(xa, ya, xb, yb, paint(rgb, a * a1, stroke=4 if ks > 0 else 3))
+            rgb = mix(pc_rgb(mb), AMBER if leap else GREEN, ks)
+            c.drawLine(xa, ya, xb, yb, paint(rgb, a * a1 * 0.55, stroke=26, blur=14))
+            c.drawLine(xa, ya, xb, yb, paint(rgb, a * a1, stroke=9))
+            c.drawLine(xa, ya, xb, yb, paint((255, 250, 236), a * a1 * 0.7, stroke=2.5))
         for i in range(n):
             x, y, m = pts[i]
-            c.drawCircle(x, y, 10, paint(pc_rgb(m), a * a1))
-        label2(c, "a line with a shape", "一条有形状的线", 960, 170, a * a1 * (1 - ks), 32)
+            c.drawCircle(x, y, 34, paint(pc_rgb(m), a * a1 * 0.6, blur=16))
+            c.drawCircle(x, y, 19, paint(pc_rgb(m), a * a1))
+            c.drawCircle(x, y, 19, paint((255, 250, 236), a * a1 * 0.8, stroke=3))
+        label2(c, "a line with a shape", "一条有形状的线", 960, 150, a * a1 * (1 - ks), 40)
         if ks > 0:
-            label2(c, "steps", "级进", 700, 170, a * a1 * ks, 32, rgb=GREEN)
-            label2(c, "leaps", "跳进", 1220, 170, a * a1 * ks, 32, rgb=AMBER)
+            label2(c, "steps", "级进", 700, 150, a * a1 * ks, 40, rgb=GREEN)
+            label2(c, "leaps", "跳进", 1220, 150, a * a1 * ks, 40, rgb=AMBER)
     # Beethoven's motif
     a2 = vis(t, K["motif_intro"]["t0"], K["question"]["t0"] + 0.2, 0.4, 0.5)
     if a2 > 0:
@@ -782,12 +804,23 @@ def draw_tension(c, t, X, sc):
         for i in range(401):
             u = i / 400
             v = (0.5 - 0.5 * math.cos(2 * math.pi * u)) ** 1.6
-            pts.append((260 + 1400 * u, 620 - 380 * v))
+            pts.append((200 + 1520 * u, 800 - 560 * v))
         n = max(2, int(dk * len(pts)))
-        polyline(c, pts[:n], RED, a * a1 * 0.4, 12, blur=8)
-        polyline(c, pts[:n], mix(GOLD, RED, 0.5), a * a1, 4)
-        label2(c, "tension", "紧张", 960, 200, a * a1 * ramp(t, K["idea"]["t0"] + 1.2, K["idea"]["t0"] + 1.6), 34, rgb=RED)
-        label2(c, "release", "释放", 1600, 560, a * a1 * ramp(t, K["idea"]["t0"] + 2.3, K["idea"]["t0"] + 2.8), 34, rgb=GREEN)
+        # the arc filled with warm light, hottest at the top
+        area = skia.Path()
+        area.moveTo(pts[0][0], 800)
+        for p in pts[:n]:
+            area.lineTo(*p)
+        area.lineTo(pts[n - 1][0], 800)
+        area.close()
+        pf = skia.Paint(AntiAlias=True)
+        pf.setShader(skia.GradientShader.MakeLinear([(0, 240), (0, 800)], [skia.Color(*RED, 200), skia.Color(*GOLD, 60)]))
+        pf.setAlphaf(a * a1)
+        c.drawPath(area, pf)
+        polyline(c, pts[:n], RED, a * a1 * 0.6, 26, blur=14)
+        polyline(c, pts[:n], mix(GOLD, RED, 0.5), a * a1, 8)
+        label2(c, "tension", "紧张", 960, 170, a * a1 * ramp(t, K["idea"]["t0"] + 1.2, K["idea"]["t0"] + 1.6), 34, rgb=RED)
+        label2(c, "release", "释放", 1640, 700, a * a1 * ramp(t, K["idea"]["t0"] + 2.3, K["idea"]["t0"] + 2.8), 34, rgb=GREEN)
     a2 = vis(t, K["sus"]["t0"], K["piece_intro"]["t0"] + 0.2, 0.4, 0.5)
     if a2 > 0:
         st = Staff(300, 230, 700, gap=28)
@@ -889,7 +922,7 @@ def draw_beyond(c, t, X, sc):
     # the spiral of pure fifths
     a1 = vis(t, K["secret"]["t0"], K["et_cost"]["t0"] + 0.2, 0.4, 0.5)
     if a1 > 0:
-        cx, cy = 660, 420
+        cx, cy = 640, 450
         kd = ramp(t, K["comma"]["t0"] + 0.3, K["comma"]["t0"] + 4.5)
         ke = ramp(t, K["et"]["t0"] + 0.2, K["et"]["t0"] + 1.4)
         names = ["C", "G", "D", "A", "E", "B", "F♯", "C♯", "G♯", "D♯", "A♯", "E♯", "B♯"]
@@ -898,59 +931,61 @@ def draw_beyond(c, t, X, sc):
             cents_pure = (i * 701955 / 1000) % 1200
             cents_et = (i * 700) % 1200
             cents = lerp(cents_pure, cents_et if i < 12 else 0, ke)
-            rad = lerp(150 + i * 11, 250, ke)
+            rad = lerp(225 + i * 15, 360, ke)
             ang = -math.pi / 2 + 2 * math.pi * cents / 1200
             pts.append((cx + rad * math.cos(ang), cy + rad * math.sin(ang), i))
         if t < K["comma"]["t0"]:
             for i in range(12):
                 x, y, _ = pts[i]
-                c.drawCircle(x, y, 8, paint(PC_RGB[COF[i]], a * a1 * 0.8))
+                c.drawCircle(x, y, 16, paint(PC_RGB[COF[i]], a * a1 * 0.9))
         n = int(kd * 12) if t >= K["comma"]["t0"] else 0
         for i in range(1, n + 1):
             xa, ya, _ = pts[i - 1]
             xb, yb, _ = pts[i]
-            c.drawLine(xa, ya, xb, yb, paint(GOLD, a * a1 * 0.5, stroke=2))
+            c.drawLine(xa, ya, xb, yb, paint(PC_RGB[COF[i % 12]], a * a1 * 0.5, stroke=12, blur=8))
+            c.drawLine(xa, ya, xb, yb, paint(PC_RGB[COF[i % 12]], a * a1 * 0.9, stroke=4))
         for i in range(min(n + 1, 13)):
             x, y, _ = pts[i]
             rgb = PC_RGB[COF[i % 12]]
-            c.drawCircle(x, y, 10, paint(rgb, a * a1))
+            c.drawCircle(x, y, 30, paint(rgb, a * a1 * 0.5, blur=12))
+            c.drawCircle(x, y, 18, paint(rgb, a * a1))
             nm = names[i] if ke < 0.5 else (names[i] if i < 12 else "C")
-            text(c, nm, x + (x - cx) * 0.18, y + (y - cy) * 0.18 + 7, font("sans", 20, 600), rgb, a * a1 * (1 - (ke if i == 12 else 0)), "center")
+            text(c, nm, x + (x - cx) * 0.15, y + (y - cy) * 0.15 + 10, font("sans", 30, 650), rgb, a * a1 * (1 - (ke if i == 12 else 0)), "center")
         if n >= 12 and ke < 0.99:
             x0, y0, _ = pts[0]
             x1, y1, _ = pts[12]
             kk = 1 - ke
             c.drawLine(x0, y0, x1, y1, paint(RED, a * a1 * kk, stroke=3))
-            text(c, "23.5 cents", x1 + 30, y1 - 10, font("sans", 28, 700), RED, a * a1 * kk)
-            text(c, "≈ ¼ semitone · 约四分之一个半音", x1 + 30, y1 + 24, font("zh", 22, 500), RED, a * a1 * kk)
-            text(c, "(3/2)¹² ÷ 2⁷ = 1.0136", 1250, 300, font("sans", 32, 500), INK, a * a1 * kk)
-            label2(c, "Pythagorean comma", "毕达哥拉斯音差", 1250, 360, a * a1 * kk, 28, align="left")
+            text(c, "23.5 cents", x1 + 40, y1 - 6, font("sans", 40, 700), RED, a * a1 * kk)
+            text(c, "≈ ¼ semitone · 约四分之一个半音", x1 + 40, y1 + 34, font("zh", 26, 500), RED, a * a1 * kk)
+            text(c, "(3/2)¹² ÷ 2⁷ = 1.0136", 1150, 380, font("sans", 46, 500), INK, a * a1 * kk)
+            label2(c, "Pythagorean comma", "毕达哥拉斯音差", 1150, 460, a * a1 * kk, 38, align="left")
         if ke > 0:
-            c.drawCircle(cx, cy, 250, paint(GOLD, a * a1 * ke * 0.5, stroke=1.5))
-            text(c, "× 1.0595 = ¹²√2", 1250, 300, font("sans", 40, 600), GOLD, a * a1 * ke)
-            label2(c, "equal temperament: 12 equal semitones", "十二平均律：十二个相等的半音", 1250, 370, a * a1 * ke, 28,
+            c.drawCircle(cx, cy, 360, paint(GOLD, a * a1 * ke * 0.7, stroke=3))
+            text(c, "× 1.0595 = ¹²√2", 1150, 380, font("sans", 60, 600), GOLD, a * a1 * ke)
+            label2(c, "12 equal semitones", "十二平均律：十二个相等的半音", 1150, 460, a * a1 * ke, 38,
                    align="left")
     # the cost: cents off pure
     a2 = vis(t, K["et_cost"]["t0"], K["pure_intro"]["t0"] + 0.3, 0.4, 0.5)
     if a2 > 0:
         rows = [("octave", "八度", 1200.0, 1200), ("perfect fifth", "纯五度", 701.955, 700), ("perfect fourth", "纯四度", 498.045, 500),
                 ("major third", "大三度", 386.314, 400), ("minor third", "小三度", 315.641, 300)]
-        text(c, "pure", 1040, 190, font("sans", 22, 600), DIM, a * a2, "center")
-        text(c, "equal", 1200, 190, font("sans", 22, 600), DIM, a * a2, "center")
-        text(c, "difference (cents)", 1500, 190, font("sans", 22, 600), DIM, a * a2, "center")
+        text(c, "pure", 1040, 190, font("sans", 28, 600), DIM, a * a2, "center")
+        text(c, "equal", 1200, 190, font("sans", 28, 600), DIM, a * a2, "center")
+        text(c, "difference (cents)", 1500, 190, font("sans", 28, 600), DIM, a * a2, "center")
         for i, (en, zh, p, e) in enumerate(rows):
             ki = ramp(t, K["et_cost"]["t0"] + 0.4 + i * 0.3, K["et_cost"]["t0"] + 0.8 + i * 0.3)
             y = 260 + i * 92
-            text(c, en, 860, y, font("sans", 28, 600), INK, a * a2 * ki, "right")
-            text(c, zh, 860, y + 30, font("zh", 22, 500), GOLD, a * a2 * ki, "right")
-            text(c, f"{p:.1f}", 1040, y + 10, font("sans", 26, 500), INK, a * a2 * ki, "center")
-            text(c, f"{e}", 1200, y + 10, font("sans", 26, 500), INK, a * a2 * ki, "center")
+            text(c, en, 860, y, font("sans", 34, 600), INK, a * a2 * ki, "right")
+            text(c, zh, 860, y + 36, font("zh", 26, 500), GOLD, a * a2 * ki, "right")
+            text(c, f"{p:.1f}", 1040, y + 12, font("sans", 32, 500), INK, a * a2 * ki, "center")
+            text(c, f"{e}", 1200, y + 12, font("sans", 32, 500), INK, a * a2 * ki, "center")
             d = e - p
             c.drawLine(1500, y - 20, 1500, y + 30, paint(DIM, a * a2 * ki, stroke=1.5))
             rgb = GREEN if abs(d) < 0.5 else AMBER if abs(d) < 5 else RED
-            c.drawRect(skia.Rect.MakeLTRB(min(1500, 1500 + d * 14), y - 8, max(1500, 1500 + d * 14) + (2 if d == 0 else 0), y + 20),
+            c.drawRect(skia.Rect.MakeLTRB(min(1500, 1500 + d * 14), y - 14, max(1500, 1500 + d * 14) + (3 if d == 0 else 0), y + 26),
                        paint(rgb, a * a2 * ki))
-            text(c, f"{d:+.1f}", 1500 + (d * 14 + (14 if d >= 0 else -14)), y + 12, font("sans", 22, 700), rgb, a * a2 * ki,
+            text(c, f"{d:+.1f}", 1500 + (d * 14 + (14 if d >= 0 else -14)), y + 12, font("sans", 28, 700), rgb, a * a2 * ki,
                  "left" if d >= 0 else "right")
     # pure and tempered thirds: the beats measured from the film's own audio
     a3 = vis(t, K["pure_intro"]["t0"], K["others"]["t0"] + 0.2, 0.4, 0.5)
@@ -980,7 +1015,7 @@ def draw_beyond(c, t, X, sc):
                 for p_ in pts2[::-1]:
                     band.lineTo(*p_)
                 band.close()
-                c.drawPath(band, paint(GOLD, a * a3 * kr * 0.22))
+                c.drawPath(band, paint(GOLD, a * a3 * kr * 0.55))
                 polyline(c, pts, GOLD, a * a3 * kr, 2.4)
                 polyline(c, pts2, GOLD, a * a3 * kr * 0.5, 2)
             c.drawLine(260, y, 1660, y, paint(FAINT, a * a3 * kr, stroke=1))
@@ -1003,20 +1038,20 @@ def draw_beyond(c, t, X, sc):
                     rgb = RED if half else GOLD
                     if on:
                         c.drawCircle(x, 390, 30, paint(rgb, a * a4 * km * 0.5, blur=12))
-                    c.drawCircle(x, 390, 18, paint(rgb, a * a4 * km * kq))
+                    c.drawCircle(x, 390, 30, paint(rgb, a * a4 * km * kq))
                     if half:
-                        text(c, nm.replace(" ", " "), x, 330, font("sans", 22, 650), RED, a * a4 * km * kq, "center")
-                        text(c, f"{cents} ¢", x, 300, font("sans", 18, 500), RED, a * a4 * km * kq, "center")
+                        text(c, nm.replace(" ", " "), x, 326, font("sans", 28, 650), RED, a * a4 * km * kq, "center")
+                        text(c, f"{cents} ¢", x, 290, font("sans", 26, 500), RED, a * a4 * km * kq, "center")
                 label2(c, "Maqam Rast", "拉斯特木卡姆", 960, 200, a * a4 * km * kq, 40)
                 label2(c, "neutral third: between E♭ and E", "中立三度：介于降 E 与 E 之间", 960, 620, a * a4 * km * kq, 24, rgb=RED)
         ks = vis(t, K["slendro"]["t0"], K["raga"]["t0"] + 0.1, 0.4, 0.4)
         if ks > 0:
-            cx, cy, R = 960, 400, 220
+            cx, cy, R = 900, 450, 330
             for k in range(12):
                 ang = -math.pi / 2 + k * math.pi / 6
                 c.drawLine(cx + (R - 10) * math.cos(ang), cy + (R - 10) * math.sin(ang), cx + (R + 10) * math.cos(ang),
-                           cy + (R + 10) * math.sin(ang), paint(FAINT, a * a4 * ks, stroke=2))
-            c.drawCircle(cx, cy, R, paint(FAINT, a * a4 * ks * 0.7, stroke=1.2))
+                           cy + (R + 10) * math.sin(ang), paint(DIM, a * a4 * ks, stroke=3))
+            c.drawCircle(cx, cy, R, paint(DIM, a * a4 * ks * 0.6, stroke=2))
             evs = X.notes("slendro")
             labels = ["1", "2", "3", "5", "6"]
             path = skia.Path()
@@ -1025,21 +1060,26 @@ def draw_beyond(c, t, X, sc):
                 x, y = cx + R * math.cos(ang), cy + R * math.sin(ang)
                 (path.moveTo if s == 0 else path.lineTo)(x, y)
             path.close()
-            c.drawPath(path, paint(GOLD, a * a4 * ks * 0.6, stroke=2))
+            pf = skia.Paint(AntiAlias=True)
+            pf.setShader(skia.GradientShader.MakeRadial((cx, cy), R, [skia.Color(240, 200, 128, 30), skia.Color(240, 200, 128, 110)], [0, 1]))
+            pf.setAlphaf(a * a4 * ks)
+            c.drawPath(path, pf)
+            c.drawPath(path, paint(GOLD, a * a4 * ks * 0.9, stroke=4))
             for s in range(5):
                 ang = -math.pi / 2 + 2 * math.pi * SLENDRO[s] / 1200
                 x, y = cx + R * math.cos(ang), cy + R * math.sin(ang)
                 k = env_of([e for e in evs if e.get("step") is not None and e["step"] % 5 == s], t, 0.02, 0.5)
                 if k > 0:
-                    c.drawCircle(x, y, 36, paint(GOLD, a * a4 * ks * 0.6 * k, blur=14))
-                c.drawCircle(x, y, 22, paint(GOLD, a * a4 * ks))
-                text(c, labels[s], x, y + 8, font("sans", 22, 700), (20, 22, 30), a * a4 * ks, "center")
+                    c.drawCircle(x, y, 70, paint(GOLD, a * a4 * ks * 0.8 * k, blur=22))
+                c.drawCircle(x, y, 38, paint(mix(GOLD, (255, 250, 236), 0.5 * k), a * a4 * ks))
+                text(c, labels[s], x, y + 13, font("sans", 36, 700), (34, 18, 12), a * a4 * ks, "center")
             gk = env_of([e for e in evs if e["role"] == "gong"], t, 0.05, 1.5)
             if gk > 0:
-                c.drawCircle(cx, cy, 60 + 120 * (1 - gk), paint(AMBER, a * a4 * ks * gk, stroke=3))
-            label2(c, "Slendro", "斯连德罗", 1520, 330, a * a4 * ks, 40)
-            label2(c, "5 steps ≈ 240 cents each (idealised)", "五步，每步约 240 音分（理想化）", 1520, 450, a * a4 * ks, 22)
-            label2(c, "12 piano steps", "钢琴的十二步", 400, 450, a * a4 * ks, 22, rgb=DIM, zrgb=DIM)
+                c.drawCircle(cx, cy, 80 + 180 * (1 - gk), paint(AMBER, a * a4 * ks * gk, stroke=6))
+            label2(c, "Slendro", "斯连德罗", 1560, 380, a * a4 * ks, 56)
+            label2(c, "5 steps ≈ 240 cents each", "五步，每步约 240 音分", 1560, 500, a * a4 * ks, 30)
+            text(c, "(idealised · 理想化)", 1560, 590, font("sans", 24, 500), DIM, a * a4 * ks, "center")
+            label2(c, "ticks: 12 piano steps", "刻度：钢琴的十二步", 1560, 680, a * a4 * ks, 24, rgb=DIM, zrgb=DIM)
         kr = vis(t, K["raga"]["t0"], K["one_answer"]["t0"] + 0.1, 0.4, 0.4)
         if kr > 0:
             # pitch over time, against the drone
@@ -1057,7 +1097,7 @@ def draw_beyond(c, t, X, sc):
                     lab = {"N.": "Ni", "S": "Sa", "R": "Re", "G": "Ga", "M": "Ma♯", "P": "Pa", "D": "Dha", "N": "Ni"}[sw]
                     frac = {"N.": "15/16", "S": "1", "R": "9/8", "G": "5/4", "M": "45/32", "P": "3/2", "D": "5/3"}.get(sw, "")
                     text(c, lab, x0 - 20, yc(cents) + 7, font("sans", 22, 650), GOLD if is_drone else INK, a * a4 * kr, "right")
-                    text(c, frac, x1 + 16, yc(cents) + 6, font("sans", 18, 500), DIM, a * a4 * kr)
+                    text(c, frac, x1 + 16, yc(cents) + 8, font("sans", 24, 500), DIM, a * a4 * kr)
             t0 = X.exstart["raga"]
             L = EX["raga"].length
             evs = [e for e in X.notes("raga") if e["role"] == "mel"]
@@ -1079,13 +1119,16 @@ def draw_beyond(c, t, X, sc):
                 if f is not None:
                     pts.append((x0 + (tt - t0) / L * (x1 - x0), yc(1200 * math.log2(f / sa))))
                 elif len(pts) > 1:
-                    polyline(c, pts, PC_RGB[6], a * a4 * kr, 4)
+                    polyline(c, pts, PC_RGB[6], a * a4 * kr * 0.5, 26, blur=12)
+                    polyline(c, pts, PC_RGB[6], a * a4 * kr, 9)
+                    polyline(c, pts, (255, 250, 236), a * a4 * kr * 0.7, 2.5)
                     pts = []
                 tt += 1 / 60
             if len(pts) > 1:
-                polyline(c, pts, PC_RGB[6], a * a4 * kr * 0.4, 12, blur=6)
-                polyline(c, pts, PC_RGB[6], a * a4 * kr, 4)
-            label2(c, "Raga Yaman over a drone", "雅曼拉格与持续音", 960, 110, a * a4 * kr, 30)
+                polyline(c, pts, PC_RGB[6], a * a4 * kr * 0.5, 26, blur=12)
+                polyline(c, pts, PC_RGB[6], a * a4 * kr, 9)
+                polyline(c, pts, (255, 250, 236), a * a4 * kr * 0.7, 2.5)
+            label2(c, "Raga Yaman over a drone", "雅曼拉格与持续音", 960, 110, a * a4 * kr, 38)
         ko = vis(t, K["one_answer"]["t0"], sc["t1"], 0.4, 0.4)
         if ko > 0:
             systems = [("12 equal", "十二平均律", [k * 100 for k in range(13)]),
@@ -1095,11 +1138,11 @@ def draw_beyond(c, t, X, sc):
             for r_, (en, zh, cs) in enumerate(systems):
                 y = 220 + r_ * 120
                 kk = ramp(t, K["one_answer"]["t0"] + r_ * 0.3, K["one_answer"]["t0"] + 0.4 + r_ * 0.3)
-                c.drawLine(420, y, 1660, y, paint(FAINT, a * a4 * ko * kk, stroke=1.5))
+                c.drawLine(420, y, 1660, y, paint(DIM, a * a4 * ko * kk * 0.6, stroke=2.5))
                 text(c, en, 390, y + 2, font("sans", 24, 600), INK, a * a4 * ko * kk, "right")
-                text(c, zh, 390, y + 32, font("zh", 20, 500), GOLD, a * a4 * ko * kk, "right")
+                text(c, zh, 390, y + 34, font("zh", 24, 500), GOLD, a * a4 * ko * kk, "right")
                 for cc in cs:
-                    c.drawCircle(420 + 1240 * cc / 1200, y, 9, paint([INK, RED, GOLD, PC_RGB[6]][r_], a * a4 * ko * kk))
+                    c.drawCircle(420 + 1240 * cc / 1200, y, 17, paint([INK, RED, GOLD, PC_RGB[6]][r_], a * a4 * ko * kk))
 
 
 # ------------------------------------------------------------------ closing
@@ -1115,31 +1158,34 @@ def draw_close(c, t, X, sc):
             x = 400 + i * 560
             y = 380
             if i == 0:
-                text(c, "V", x - 90, y, font("serif", 96, 400, soft=100), RED, a * a1 * ki, "center")
-                arrow(c, x - 40, y - 30, x + 40, y - 30, GOLD, a * a1 * ki, 4, 14)
-                text(c, "I", x + 90, y, font("serif", 96, 400, soft=100), GREEN, a * a1 * ki, "center")
+                c.drawCircle(x - 110, y - 40, 110, paint(PC_RGB[7], a * a1 * ki * 0.35, blur=30))
+                c.drawCircle(x + 110, y - 40, 110, paint(PC_RGB[0], a * a1 * ki * 0.35, blur=30))
+                text(c, "V", x - 110, y + 10, font("serif", 150, 500, soft=100), PC_RGB[7], a * a1 * ki, "center")
+                arrow(c, x - 45, y - 40, x + 45, y - 40, GOLD, a * a1 * ki, 6, 18)
+                text(c, "I", x + 110, y + 10, font("serif", 150, 500, soft=100), PC_RGB[0], a * a1 * ki, "center")
             elif i == 1:
                 for j, m in enumerate((60, 64, 67)):
-                    c.drawCircle(x - 70 + j * 70, y - 30 - j * 20, 26, paint(pc_rgb(m), a * a1 * ki))
-                c.drawCircle(x, y - 50, 120, paint(GOLD, a * a1 * ki * 0.15, blur=30))
+                    c.drawCircle(x - 100 + j * 100, y - 20 - j * 45, 80, paint(pc_rgb(m), a * a1 * ki * 0.4, blur=24))
+                    c.drawCircle(x - 100 + j * 100, y - 20 - j * 45, 50, paint(pc_rgb(m), a * a1 * ki))
             else:
                 for j in range(8):
                     hit = j in (0, 3, 6)
-                    c.drawRoundRect(skia.Rect.MakeXYWH(x - 160 + j * 40, y - 70, 32, 70), 6, 6,
-                                    paint(RED if hit and j else GOLD if hit else INK, a * a1 * ki * (0.9 if hit else 0.12)))
-            label2(c, en, zh, x, y + 100, a * a1 * ki, 28)
+                    c.drawRoundRect(skia.Rect.MakeXYWH(x - 232 + j * 58, y - 150, 48, 150), 8, 8,
+                                    paint(PC_RGB[10] if hit and j else PC_RGB[0] if hit else (52, 28, 18), a * a1 * ki * (1.0 if hit else 0.85)))
+            label2(c, en, zh, x, y + 130, a * a1 * ki, 34)
     a2 = vis(t, K["learn"]["t0"], K["finale"]["t0"] + 0.3, 0.5, 0.5)
     if a2 > 0:
         # a small gallery of the film's pictures
-        st = Staff(220, 300, 420, gap=20)
+        st = Staff(140, 330, 470, gap=32)
         st.lines(c, a * a2)
-        st.clef(c, 230, a * a2)
+        st.clef(c, 150, a * a2)
         for j, nm in enumerate(("C4", "E4", "G4")):
             st.note(c, 420, dnum(nm), "whole", pc_rgb([60, 64, 67][j]), a * a2)
         for i in range(12):
             ang = -math.pi / 2 + i * math.pi / 6
-            c.drawCircle(960 + 130 * math.cos(ang), 340 + 130 * math.sin(ang), 14, paint(PC_RGB[COF[i]], a * a2))
-        kb = Keyboard(1300, 260, 400, 60, 72, h=170)
+            c.drawCircle(960 + 190 * math.cos(ang), 420 + 190 * math.sin(ang), 60, paint(PC_RGB[COF[i]], a * a2 * 0.35, blur=20))
+            c.drawCircle(960 + 190 * math.cos(ang), 420 + 190 * math.sin(ang), 38, paint(PC_RGB[COF[i]], a * a2))
+        kb = Keyboard(1260, 290, 560, 60, 72, h=280)
         kb.draw(c, {60: (pc_rgb(60), 1), 64: (pc_rgb(64), 1), 67: (pc_rgb(67), 1)}, a * a2)
     af = vis(t, K["finale"]["t0"] - 0.4, sc["t1"], 0.8, 0.8)
     if af > 0:
@@ -1151,4 +1197,4 @@ def draw_close(c, t, X, sc):
         text(c, "Music Theory, Heard", W / 2, 330, font("serif", 112, 380, soft=100, wonk=1), INK, a * kt, "center",
              glow=((255, 225, 180), 0.16, 22))
         text(c, "听见乐理", W / 2, 430, font("zh-serif", 58, 600), GOLD, a * kt, "center")
-        text(c, "Uio  ·  Claude Code", W / 2, 520, font("sans", 26, 500), (170, 178, 196), a * kt, "center")
+        text(c, "Uio  ·  Claude Code", W / 2, 520, font("sans", 30, 500), DIM, a * kt, "center")

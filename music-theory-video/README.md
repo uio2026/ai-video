@@ -25,7 +25,9 @@ An introduction to music theory for anyone who listens to music, with every idea
 
 The film takes place inside a grand piano at night, lit by one warm lamp; the full art direction is in [ART.md](ART.md). The picture is drawn in Python with [Skia](https://skia.org/) over a ground of figured rosewood, a real texture from Poly Haven, with golden strings out of focus at the top of the frame. Each of the twelve pitch classes has one colour, taken from a hue wheel laid out in circle-of-fifths order: C is gold, and each fifth turns the hue by 30°. These colours are the film's palette. A struck key takes on its note's colour, and every sounding note throws a pool of that colour onto the wood, so a chord colours the room.
 
-- The keyboard is drawn as an instrument, with ivory and ebony keys, a red felt strip and a wood key slip. In the keyboard chapter the camera moves in and travels along the keys with the chromatic scale, and every chapter drifts slowly so that no frame is a static slide.
+- The keyboard is drawn as an instrument, with ivory and ebony keys, a red felt strip and a wood key slip. A struck key turns fully into its note's colour.
+- The camera frames the subject. A pre-pass (`film.py framing`) records where each chapter's drawing sits over time, and the camera fills the screen with it, looking a few seconds ahead so new elements arrive already in frame. It is smoothed so it never jitters, and every chapter also pushes in and drifts slowly. In the keyboard chapter the camera moves in close and glides along the keys with the chromatic scale.
+- The sound wave is a wide ribbon of light, the melody contour is drawn as light, and chords are filled with the colour of their root.
 - The harmonic series is played on wound metal strings between brass bridge pins.
 - The circle of fifths is a large wheel of the twelve colours that glow as their notes sound.
 - Notation is engraved in ink on cream cards, using the Bravura music font (SMuFL).
@@ -63,7 +65,7 @@ python -m pip install -r requirements.txt
 ./build.ps1
 ```
 
-On macOS or Linux, install the same packages and run `./build.sh`. The picture is drawn in parallel. Set `WORKERS` to the number of processes (default 8), for example `$env:WORKERS = 10` in PowerShell or `WORKERS=10 ./build.sh`. Twelve workers drew the 33,472 frames in about 20 minutes on a 12-thread laptop. The narration takes longest, at about 10 s a line from the speech service, so a first build takes about 30 minutes.
+On macOS or Linux, install the same packages and run `./build.sh`. The picture is drawn in parallel. Set `WORKERS` to the number of processes (default 8), for example `$env:WORKERS = 10` in PowerShell or `WORKERS=10 ./build.sh`. Twelve workers drew the 33,472 frames in about 30 minutes on a 12-thread laptop. The narration takes longest, at about 10 s a line from the speech service, so a first build takes about 30 minutes.
 
 ### Step by step
 
@@ -74,7 +76,7 @@ On macOS or Linux, install the same packages and run `./build.sh`. The picture i
 | `assets` | `assets.py` fetches the fonts, the rosewood texture and the piano archive, keeps three velocity layers, measures each sample and writes the tuning corrections (`build/piano/tuning.json`, with a log in `build/piano_tuning.log`) |
 | `voice` | `voice.py` speaks each line through edge-tts with word timings; `timeline.py` lays out the film's clock and writes the three SRT files |
 | `sound` | `sound.py` renders every example from its note data, places examples and narration on the clock and masters `out/mix.wav` at −16 LUFS; it also writes `build/notes.json`, every sounding note with its exact time and frequency |
-| `picture` | `film.py` draws every frame into `build/picture.mp4` |
+| `picture` | `film.py framing` measures where each chapter's drawing sits, for the camera (`build/framing.json`); `film.py` then draws every frame into `build/picture.mp4` |
 | `covers` | `film.py covers` draws both covers |
 | `export` | muxes picture and sound into `out/music-theory-heard.mp4` |
 | `verify` | `verify.py` decodes the film and checks it; it writes `build/verify.log` |

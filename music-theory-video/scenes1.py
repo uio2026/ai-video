@@ -53,12 +53,12 @@ def draw_card(c, t, st):
     text(c, name, cx, cy + 8, font("sans", 20, 600), PC_RGB[COF[n]], a * 0.9, "center")
 
 
-def roll(c, notes, t, box, ta, tb, mlo, mhi, a=1.0, roles=None, playhead=True, mark=None, past_a=0.55,
-         future_a=0.28, radius=4.0, glow=True, rgb_fn=None, role_k=None):
+def roll(c, notes, t, box, ta, tb, mlo, mhi, a=1.0, roles=None, playhead=True, mark=None, past_a=0.72,
+         future_a=0.5, radius=5.0, glow=True, rgb_fn=None, role_k=None):
     """Static piano roll: time ta..tb across box (x0, y0, x1, y1), pitch mlo..mhi upward."""
     x0, y0, x1, y1 = box
     rh = (y1 - y0) / (mhi - mlo + 1)
-    bh = max(4.0, rh * 0.78)
+    bh = max(7.0, rh * 0.9)
     for e in notes:
         if e.get("m") is None or (roles and e.get("role") not in roles):
             continue
@@ -71,7 +71,7 @@ def roll(c, notes, t, box, ta, tb, mlo, mhi, a=1.0, roles=None, playhead=True, m
         rgb = (rgb_fn or pc_rgb)(e["m"])
         on = e["t"] <= t < e["t"] + e["d"]
         k = 1.0 if on else past_a if t >= e["t"] + e["d"] else future_a
-        bh = max(4.0, rh * 0.78)
+        bh = max(7.0, rh * 0.9)
         if role_k:
             ka, kh = role_k.get(e.get("role"), (1.0, 1.0))
             k *= ka
@@ -81,7 +81,7 @@ def roll(c, notes, t, box, ta, tb, mlo, mhi, a=1.0, roles=None, playhead=True, m
                             paint((255, 255, 255), a * 0.85, stroke=2))
         if on and glow:
             c.drawRoundRect(skia.Rect.MakeLTRB(xa, y - bh / 2, xb, y + bh / 2), radius, radius,
-                            paint(rgb, a * 0.5, blur=9))
+                            paint(rgb, a * 0.8, blur=14))
         c.drawRoundRect(skia.Rect.MakeLTRB(xa, y - bh / 2, xb, y + bh / 2), radius, radius, paint(rgb, a * k))
     if playhead and ta <= t <= tb:
         x = x0 + (t - ta) / (tb - ta) * (x1 - x0)
@@ -91,7 +91,7 @@ def roll(c, notes, t, box, ta, tb, mlo, mhi, a=1.0, roles=None, playhead=True, m
 def flow_roll(c, notes, t, now_x, speed, y0, y1, mlo, mhi, a=1.0, x_min=80, x_max=1840):
     """Notes travel right to left and light up as they cross the now-line."""
     rh = (y1 - y0) / (mhi - mlo + 1)
-    bh = max(6.0, rh * 0.86)
+    bh = max(9.0, rh * 0.94)
     for e in notes:
         if e.get("m") is None:
             continue
@@ -104,19 +104,32 @@ def flow_roll(c, notes, t, now_x, speed, y0, y1, mlo, mhi, a=1.0, x_min=80, x_ma
         rgb = pc_rgb(e["m"])
         on = e["t"] <= t < e["t"] + e["d"]
         edge = min(ramp(xa2, x_min, x_min + 160), 1 - ramp(xb2, x_max - 160, x_max))
-        k = (1.0 if on else 0.42 if xa > now_x else 0.3) * (0.25 + 0.75 * edge)
+        k = (1.0 if on else 0.6 if xa > now_x else 0.45) * (0.25 + 0.75 * edge)
         if on:
-            c.drawRoundRect(skia.Rect.MakeLTRB(xa2, y - bh / 2, xb2, y + bh / 2), 5, 5, paint(rgb, a * 0.55, blur=10))
+            c.drawRoundRect(skia.Rect.MakeLTRB(xa2, y - bh / 2, xb2, y + bh / 2), 5, 5, paint(rgb, a * 0.85, blur=16))
         c.drawRoundRect(skia.Rect.MakeLTRB(xa2, y - bh / 2, xb2, y + bh / 2), 5, 5, paint(rgb, a * k))
     c.drawLine(now_x, y0 - 20, now_x, y1 + 20, paint(INK, a * 0.25, stroke=1.4))
 
 
-def wave(c, x0, x1, yc, amp, cycles, phase, rgb, a=1.0, width=3.0, glow=0.0, n=600, fn=None):
+def wave(c, x0, x1, yc, amp, cycles, phase, rgb, a=1.0, width=3.0, glow=0.0, n=600, fn=None, fill=0.32):
     pts = []
     for i in range(n + 1):
         u = i / n
         v = fn(u) if fn else math.sin(2 * math.pi * (cycles * u) + phase)
         pts.append((x0 + (x1 - x0) * u, yc - amp * v))
+    if fill:
+        # the swing filled as a ribbon of the note's colour
+        path = skia.Path()
+        path.moveTo(x0, yc)
+        for p in pts:
+            path.lineTo(*p)
+        path.lineTo(x1, yc)
+        path.close()
+        pf = skia.Paint(AntiAlias=True)
+        pf.setShader(skia.GradientShader.MakeLinear([(0, yc - amp), (0, yc + amp)],
+                                                    [skia.Color(*rgb, int(255 * a * fill)), skia.Color(*rgb, int(255 * a * fill * 0.25)),
+                                                     skia.Color(*rgb, int(255 * a * fill))], [0.0, 0.5, 1.0]))
+        c.drawPath(path, pf)
     if glow:
         polyline(c, pts, rgb, a * glow * 0.8, width * 4, blur=10)
     string_line(c, pts, rgb, a, width * 1.25)
@@ -265,11 +278,11 @@ def ear(c, x, y, s, rgb, a):
     path.cubicTo(x - 0.6 * s, y + 0.2 * s, x - 0.6 * s, y - 0.7 * s, x + 0.05 * s, y - 0.75 * s)
     path.cubicTo(x + 0.6 * s, y - 0.78 * s, x + 0.62 * s, y - 0.05 * s, x + 0.2 * s, y + 0.2 * s)
     path.cubicTo(x, y + 0.35 * s, x + 0.12 * s, y + 0.75 * s, x - 0.25 * s, y + 0.55 * s)
-    c.drawPath(path, paint(rgb, a, stroke=3))
+    c.drawPath(path, paint(rgb, a, stroke=5))
     p2 = skia.Path()
     p2.moveTo(x - 0.12 * s, y + 0.05 * s)
     p2.cubicTo(x - 0.25 * s, y - 0.45 * s, x + 0.35 * s, y - 0.5 * s, x + 0.25 * s, y - 0.1 * s)
-    c.drawPath(p2, paint(rgb, a * 0.8, stroke=2.4))
+    c.drawPath(p2, paint(rgb, a * 0.85, stroke=4))
 
 
 def draw_sound(c, t, X, sc):
@@ -279,26 +292,33 @@ def draw_sound(c, t, X, sc):
     # pressure waves from a string to an ear
     a_air = vis(t, air["t0"] - 0.2, l_freq["t0"] + 0.6, 0.6, 0.6)
     if a_air > 0:
-        sx = 300
-        bow = 26 * math.sin(2 * math.pi * 2.2 * t)
-        path = skia.Path()
-        path.moveTo(sx, 220)
-        path.quadTo(sx + bow, 410, sx, 600)
-        c.drawPath(path, paint(GOLD, a_air, stroke=3))
-        c.drawCircle(sx, 220, 6, paint(INK, a_air))
-        c.drawCircle(sx, 600, 6, paint(INK, a_air))
-        for row in range(11):
-            y = 250 + row * 32
-            for col in range(56):
-                x0 = 400 + col * 20
-                ph = 2 * math.pi * (x0 / 200.0 - 1.1 * t)
-                dx = 9 * math.sin(ph)
+        sx = 220
+        bow = 34 * math.sin(2 * math.pi * 2.2 * t)
+        pts = [(sx + bow * math.sin(math.pi * u / 60), 170 + 460 * u / 60) for u in range(61)]
+        string_line(c, pts, GOLD, a_air, 6)
+        bridge(c, sx, 170, a_air, 4)
+        bridge(c, sx, 630, a_air, 4)
+        rgb = PC_RGB[9]
+        for col in range(40):
+            x0 = 330 + col * 30
+            ph = 2 * math.pi * (x0 / 240.0 - 1.1 * t)
+            dens = 0.5 + 0.5 * math.cos(ph)
+            fade = ramp(x0, 310, 480)
+            # compressions glow: a band of light where the air is squeezed
+            c.drawRect(skia.Rect.MakeLTRB(x0 - 15, 180, x0 + 15, 620), paint(rgb, a_air * fade * 0.16 * dens ** 3))
+        for row in range(15):
+            y = 190 + row * 30
+            for col in range(40):
+                x0 = 330 + col * 30
+                ph = 2 * math.pi * (x0 / 240.0 - 1.1 * t)
+                dx = 13 * math.sin(ph)
                 dens = 0.5 + 0.5 * math.cos(ph)
-                c.drawCircle(x0 + dx, y, 2.3, paint(BLUE, a_air * (0.25 + 0.6 * dens) * ramp(x0, 380, 520)))
-        ear(c, 1620, 410, 120, INK, a_air)
-        label2(c, "vibration", "振动", sx, 670, a_air * 0.9, 24)
-        label2(c, "pressure waves", "压力波", 960, 670, a_air * 0.9, 24)
-        label2(c, "ear", "耳朵", 1620, 670, a_air * 0.9, 24)
+                c.drawCircle(x0 + dx, y, 3.2 + 2.6 * dens, paint(mix(rgb, (255, 250, 236), 0.4 * dens),
+                                                                a_air * (0.3 + 0.7 * dens) * ramp(x0, 310, 480)))
+        ear(c, 1660, 410, 170, INK, a_air)
+        label2(c, "vibration", "振动", sx, 690, a_air, 32)
+        label2(c, "pressure waves", "压力波", 960, 690, a_air, 32)
+        label2(c, "ear", "耳朵", 1660, 690, a_air, 32)
     # the wave itself: frequency, pitch and loudness
     a_w = vis(t, l_freq["t0"] - 0.3, timbre["t0"] + 0.4, 0.6, 0.6)
     if a_w > 0:
@@ -307,27 +327,28 @@ def draw_sound(c, t, X, sc):
         # frequency shown: 220 until the 440 line begins, then a glide to 440
         fr = 220 + 220 * ramp(t, f440["t0"] + 0.2, f440["t0"] + 1.2)
         cycles = fr * 0.02                     # a 20 ms window
-        amp = 120
+        amp = 175
         if t < f220["t0"]:
             amp_k = 0.6
         else:
             amp_k = 0.35 + 0.9 * e_on
         if t >= loud["t0"]:
             amp_k = 0.35 if t < X.exstart["sine_loud"] else 0.12 + 1.0 * e_on
-        x0, x1, yc = 300, 1500, 400
-        wave(c, x0, x1, yc, amp * min(amp_k, 1.15), cycles, -t * 1.5, PC_RGB[9], a_w, 3.2, glow=0.25 + 0.6 * e_on)
+        x0, x1, yc = 170, 1500, 440
+        wave(c, x0, x1, yc, amp * min(amp_k, 1.15), cycles, -t * 1.5, PC_RGB[9], a_w, 4.5, glow=0.25 + 0.6 * e_on,
+             fill=0.22 + 0.3 * e_on)
         c.drawLine(x0, yc, x1, yc, paint(FAINT, a_w * 0.6, stroke=1))
         # scale bar
-        c.drawLine(x0, 620, x1, 620, paint(DIM, a_w * 0.7, stroke=1.5))
+        c.drawLine(x0, 680, x1, 680, paint(DIM, a_w * 0.8, stroke=2))
         for xx in (x0, x1):
-            c.drawLine(xx, 612, xx, 628, paint(DIM, a_w * 0.7, stroke=1.5))
-        text(c, "0.02 s", (x0 + x1) / 2, 652, font("sans", 20, 500), DIM, a_w * 0.8, "center")
+            c.drawLine(xx, 670, xx, 690, paint(DIM, a_w * 0.8, stroke=2))
+        text(c, "0.02 s", (x0 + x1) / 2, 720, font("sans", 26, 500), DIM, a_w * 0.9, "center")
         a_hz = ramp(t, f220["t0"] - 0.3, f220["t0"] + 0.2)
-        text(c, f"{fr:.0f} Hz", 1700, 380, font("sans", 64, 600), INK, a_w * max(a_hz, 0.0), "center")
-        text(c, f"{cycles:.1f} cycles in 0.02 s", 1700, 425, font("sans", 20, 500), DIM, a_w * a_hz, "center")
+        text(c, f"{fr:.0f} Hz", 1690, 440, font("serif", 92, 520), PC_RGB[9], a_w * max(a_hz, 0.0), "center")
+        text(c, f"{cycles:.1f} cycles in 0.02 s", 1690, 492, font("sans", 24, 500), DIM, a_w * a_hz, "center")
         a_def = vis(t, l_freq["t0"] + 0.2, f220["t0"] + 0.2, 0.5, 0.5)
         label2(c, "frequency = vibrations per second", "频率 = 每秒振动的次数", 900, 190, a_w * a_def, 34)
-        label2(c, "hertz (Hz)", "赫兹", 1700, 400, a_w * a_def, 34)
+        label2(c, "hertz (Hz)", "赫兹", 1690, 440, a_w * a_def, 40)
         a_x2 = vis(t, f440["t0"] + 0.4, loud["t0"], 0.5, 0.5)
         label2(c, "twice as fast: higher", "快一倍：更高", 900, 190, a_w * a_x2, 34)
         a_l = vis(t, loud["t0"] + 0.1, timbre["t0"], 0.5, 0.4)
@@ -335,12 +356,12 @@ def draw_sound(c, t, X, sc):
             label2(c, "bigger swing: louder", "振幅更大：更响", 900, 190, a_w * a_l, 34)
             # amplitude bracket
             hgt = amp * min(amp_k, 1.15)
-            c.drawLine(250, yc - hgt, 250, yc + hgt, paint(GOLD, a_w * a_l, stroke=2.5))
+            c.drawLine(130, yc - hgt, 130, yc + hgt, paint(GOLD, a_w * a_l, stroke=3))
             for yy in (yc - hgt, yc + hgt):
-                c.drawLine(240, yy, 260, yy, paint(GOLD, a_w * a_l, stroke=2.5))
+                c.drawLine(118, yy, 142, yy, paint(GOLD, a_w * a_l, stroke=3))
             for e, (en, zh) in zip(X.notes("sine_loud"), (("soft", "弱"), ("loud", "强"))):
                 k = vis(t, e["t"], e["t"] + e["d"] + 0.3, 0.1, 0.3)
-                label2(c, en, zh, 160, yc + 10, a_w * a_l * k, 26, "center")
+                label2(c, en, zh, 80, yc + 10, a_w * a_l * k, 26, "center")
     # timbre: the same A on three instruments, drawn from the film's own audio
     a_t = vis(t, timbre["t0"] - 0.1, sc["t1"] - 0.2, 0.6, 0.5)
     if a_t > 0:
@@ -353,8 +374,8 @@ def draw_sound(c, t, X, sc):
             cx = 400 + i * 560
             on = env_of([e], t, 0.02, 0.4)
             rgb = (PC_RGB[9], (236, 170, 120), (150, 200, 240))[i]
-            rrect(c, cx - 240, 150, 480, 250, 16, (255, 255, 255), a_t * (0.03 + 0.05 * on))
-            rrect(c, cx - 240, 150, 480, 250, 16, rgb, a_t * (0.3 + 0.6 * on), stroke=1.6)
+            rrect(c, cx - 240, 150, 480, 250, 16, mix(rgb, (40, 22, 14), 0.75), a_t * (0.75 + 0.2 * on))
+            rrect(c, cx - 240, 150, 480, 250, 16, rgb, a_t * (0.5 + 0.5 * on), stroke=2.5)
             i0 = int((ee["t"] + 0.35) * 48000)
             per = 48000 / 440.0
             n = int(per * 3)
@@ -364,7 +385,7 @@ def draw_sound(c, t, X, sc):
             j = int(zc[0]) if len(zc) else 0
             seg = audio[i0 + j:i0 + j + int(per * 2.5)]
             seg = seg / (np.abs(seg).max() + 1e-9)
-            wave(c, cx - 210, cx + 210, 270, 85, 0, 0, rgb, a_t * (0.6 + 0.4 * on), 3, glow=0.5 * on,
+            wave(c, cx - 210, cx + 210, 275, 95, 0, 0, rgb, a_t * (0.75 + 0.25 * on), 3.5, glow=0.5 * on,
                  n=len(seg) - 1, fn=lambda u, s=seg: s[min(len(s) - 1, int(u * (len(s) - 1)))])
             label2(c, en, zh, cx, 450, a_t, 26)
             if a_sp > 0:
@@ -383,8 +404,8 @@ def draw_sound(c, t, X, sc):
                     hgt = 150 * db[k]
                     c.drawRoundRect(skia.Rect.MakeLTRB(bx, 680 - hgt, bx + 26, 680), 3, 3,
                                     paint(rgb, a_t * a_sp * (0.85 if k == 0 else 0.6)))
-                    text(c, f"{k + 1}", bx + 13, 706, font("sans", 16, 500), DIM, a_t * a_sp, "center")
-                text(c, "overtones · 泛音", cx, 516, font("sans", 20, 500), DIM, a_t * a_sp * 0.9, "center")
+                    text(c, f"{k + 1}", bx + 13, 712, font("sans", 20, 500), DIM, a_t * a_sp, "center")
+                text(c, "overtones · 泛音", cx, 518, font("sans", 24, 500), DIM, a_t * a_sp, "center")
 
 
 # ------------------------------------------------------------------ octave and harmonic series

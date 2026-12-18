@@ -231,10 +231,15 @@ def text(c, s, x, y, f, rgb=INK, a=1.0, align="left", shadow=0.0, glow=None):
         rgb2 = on_paper(rgb, x + w / 2, y - f.getSize() * 0.35)
         if rgb2 is not rgb:
             rgb, glow, shadow = rgb2, None, 0.0
+    lum = 0.3 * rgb[0] + 0.59 * rgb[1] + 0.11 * rgb[2]
+    halo = lum > 110 and f.getSize() < 80 and _KEY.get(id(f), ("",))[0] != "music"
     for t, ff, k in rs:
         x -= k
         blob = skia.TextBlob.MakeFromString(t, ff)
         if blob is not None:
+            if halo:
+                # a soft dark halo, so light words read on the wood from a sofa
+                c.drawTextBlob(blob, x, y + 1, paint((18, 9, 5), a * 0.8, blur=max(2.5, ff.getSize() * 0.16)))
             if shadow:
                 c.drawTextBlob(blob, x, y + 2, paint((0, 0, 0), a * shadow, blur=4))
             if glow:
@@ -270,10 +275,10 @@ def wood_ground(w, h, seed=5, lamp=(0.5, 0.36)):
     t = cv2.resize(t, (int(t.shape[1] * s) + 1, int(t.shape[0] * s) + 1), interpolation=cv2.INTER_AREA)
     oy, ox = (t.shape[0] - h) // 2, (t.shape[1] - w) // 2
     t = t[oy:oy + h, ox:ox + w]
-    t = cv2.GaussianBlur(t, (0, 0), 2.2)              # out of focus, so drawings sit in front of it
+    t = cv2.GaussianBlur(t, (0, 0), 4.5)              # well out of focus, so drawings and words sit in front of it
     lin = t ** 2.2
     lin = lin / lin.reshape(-1, 3).mean(0)
-    lin = 1.0 + 0.5 * (lin - 1.0)                      # quieter figure
+    lin = 1.0 + 0.26 * (lin - 1.0)                     # a calm figure that never fights the text
     lin = lin * np.array([0.016, 0.036, 0.105])        # rosewood, warm and deep
     yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
     u, v = xx / w, yy / h
@@ -337,7 +342,7 @@ def note_light(c, sounding, a=1.0, y=470.0):
         x = 160 + (m - 36) / 48 * 1600
         x = min(max(x, 120), W - 120)
         rgb = pc_rgb(m)
-        al = int(255 * min(1.0, 0.34 * k * a))
+        al = int(255 * min(1.0, 0.46 * k * a))
         p.setShader(skia.GradientShader.MakeRadial(
             (x, y), 560, [skia.Color(*rgb, al), skia.Color(*rgb, al // 3), skia.Color(*rgb, 0)], [0.0, 0.45, 1.0]))
         c.drawRect(skia.Rect(0, 0, W, H), p)
@@ -531,7 +536,7 @@ class Keyboard:
             k = 0.0
             if m in lit:
                 rgb, k = lit[m]
-                base = mix(base, rgb, 0.8 * k)
+                base = mix(base, rgb, 0.96 * k)
             path = skia.Path()
             path.addRoundRect(inset, rr, rr)
             c.drawPath(path, paint(base, a))
@@ -556,7 +561,7 @@ class Keyboard:
             base = KEY_BLACK
             if m in lit:
                 rgb, k = lit[m]
-                base = mix(base, rgb, 0.88 * k)
+                base = mix(base, rgb, 0.96 * k)
             # shadow on the white keys
             c.drawRoundRect(r.makeOffset(3, 5), rr, rr, paint((0, 0, 0), a * 0.45, blur=4))
             side = mix(base, (255, 240, 220), 0.16)

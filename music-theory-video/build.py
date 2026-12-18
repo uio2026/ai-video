@@ -29,6 +29,7 @@ def step(name):
     elif name == "sound":
         run(PY, "sound.py")
     elif name == "picture":
+        run(PY, "film.py", "framing")
         run(PY, "film.py")
     elif name == "covers":
         run(PY, "film.py", "covers")
