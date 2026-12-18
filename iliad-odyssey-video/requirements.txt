@@ -1,0 +1,7 @@
+numpy==2.2.6
+scipy==1.15.3
+opencv-python==5.1.0.95
+Pillow==12.3.0
+moderngl==5.13.0
+edge-tts==7.4.2
+PyMuPDF==1.28.2

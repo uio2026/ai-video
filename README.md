@@ -46,6 +46,11 @@ Each film has its own production approach. Many educational films pair a female 
 | 36 | **The Age of AI** · 智能时代 | AI's history, the boom of 2022–2026 and what it may mean for work, science and society | 15:27 | [`ai-age-video`](ai-age-video/) | Claude Code | Claude Opus 5.5 | Finished |
 | 37 | **Music Theory, Heard** · 听见乐理 | music theory for everyone, every idea played as it is shown: pitch, the harmonic series, scales, keys, chords, rhythm, form and tunings beyond the piano | 18:36 | [`music-theory-video`](music-theory-video/) | Claude Code | Claude Opus 5.5 | Finished |
 | 38 | **The Day We Leave** · 启程那天 | a first interstellar launch seen from a restored river | 1:41 | [`the-day-we-leave-video`](the-day-we-leave-video/) | Codex | `GPT-6` | Finished |
+| 39 | **The Iliad and the Odyssey** · 荷马史诗 | both Homeric epics told in full, in Chinese, through John Flaxman's outline drawings: the wrath of Achilles and the homecoming of Odysseus | 24:04 | [`iliad-odyssey-video`](iliad-odyssey-video/) | Claude Code | Claude Opus 5.5 | Finished |
+
+### The Iliad and the Odyssey · 荷马史诗
+
+Both Homeric epics told from beginning to end, entirely in Chinese, with Mandarin narration and Chinese subtitles. The golden apple and the judgement of Paris lead to the wrath of Achilles, the deaths of Patroclus and Hector, Priam kissing the hands of his son's killer, and the wooden horse. Then Odysseus spends ten years at sea, from the Cyclops to the Sirens, and comes home as a beggar to the old dog Argos, the scar, the bow and the bed rooted in an olive tree. To keep one consistent look, every picture is one of John Flaxman's 1793 outline drawings for Homer, redrawn as light on black glaze like a red-figure vase, with maps of Helen's voyage, the Greek fleet and Odysseus's route drawn in the same line. See [the film and production notes](iliad-odyssey-video/).
 
 ### The Day We Leave · 启程那天
 
