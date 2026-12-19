@@ -1,62 +1,62 @@
 {
- "volva": {
-  "file": "Odin og Völven by Frølich.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Odin_og_V%C3%B6lven_by_Fr%C3%B8lich.jpg",
-  "author": "Lorenz Frølich",
-  "license": "Public domain",
-  "license_url": "",
-  "credit": "Published in Gjellerup, Karl (1895). Den ældre Eddas Gudesange. Photographed from a 2001 reprint by bloodofox (talk · contribs).",
-  "original_size": [
-   972,
-   707
-  ]
- },
- "volva2": {
-  "file": "Völva, Odin, Sleipnir and Helhound by Frølich.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:V%C3%B6lva,_Odin,_Sleipnir_and_Helhound_by_Fr%C3%B8lich.jpg",
-  "author": "Lorenz Frølich",
-  "license": "Public domain",
-  "license_url": "",
-  "credit": "Published in Gjellerup, Karl (1895). Den ældre Eddas Gudesange. Scanned from a 2001 reprint by bloodofox (talk · contribs).",
-  "original_size": [
-   937,
-   600
-  ]
- },
  "wildhunt": {
-  "file": "Arbo The-Wild-Hunt-of-Odin.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Arbo_The-Wild-Hunt-of-Odin.jpg",
+  "file": "Peter Nicolai Arbo - The wild Hunt of Odin - NG.M.00258 - National Museum of Art, Architecture and Design.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Peter_Nicolai_Arbo_-_The_wild_Hunt_of_Odin_-_NG.M.00258_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
   "author": "Peter Nicolai Arbo",
   "license": "Public domain",
   "license_url": "",
-  "credit": "Own work (Illustratedjc)",
+  "credit": "National Museum of Art, Architecture and Design",
   "original_size": [
-   5985,
-   4000
+   10291,
+   7074
+  ]
+ },
+ "odin_hall": {
+  "file": "Odin in der Halle Wolsungs by Emil Doepler.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Odin_in_der_Halle_Wolsungs_by_Emil_Doepler.jpg",
+  "author": "Emil Doepler",
+  "license": "Public domain",
+  "license_url": "",
+  "credit": "Doepler, Emil. ca. 1905. Walhall, die Götterwelt der Germanen. Martin Oldenbourg, Berlin. Page 22. Photographed by Haukurth (talk · contribs) and (unfortunately heavily) cropped by Bloodofox (talk · contribs).",
+  "original_size": [
+   739,
+   1116
+  ]
+ },
+ "losungen": {
+  "file": "Losungen by Emil Doepler.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Losungen_by_Emil_Doepler.jpg",
+  "author": "Emil Doepler",
+  "license": "Public domain",
+  "license_url": "",
+  "credit": "Doepler, Emil. ca. 1905. Walhall, die Götterwelt der Germanen. Martin Oldenbourg, Berlin. Page 15. Photographed by Haukurth (talk · contribs) and cropped by Bloodofox (talk · contribs).",
+  "original_size": [
+   1626,
+   1046
   ]
  },
  "eismeer": {
-  "file": "Caspar David Friedrich – Das Eismeer.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_%E2%80%93_Das_Eismeer.jpg",
+  "file": "Das Eismeer (Caspar David Friedrich)-WUS03283.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Das_Eismeer_(Caspar_David_Friedrich)-WUS03283.jpg",
   "author": "Caspar David Friedrich",
   "license": "Public domain",
   "license_url": "",
-  "credit": "https://www.buceriuskunstforum.de/en/events/young-members-chez-amis-caspar-david-friedrich-1",
+  "credit": "Wuselig",
   "original_size": [
-   3830,
-   2902
+   5209,
+   3473
   ]
  },
- "surtfire": {
-  "file": "The giant with the flaming sword by Dollman.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:The_giant_with_the_flaming_sword_by_Dollman.jpg",
-  "author": "John Charles Dollman",
+ "muspel": {
+  "file": "Hermann Hendrich - Szene aus Wagners Ring.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hermann_Hendrich_-_Szene_aus_Wagners_Ring.jpg",
+  "author": "Hermann Hendrich",
   "license": "Public domain",
   "license_url": "",
-  "credit": "Guerber, H. A. (Hélène Adeline) (1909). Myths of the Norsemen from the Eddas and Sagas. London : Harrap. This illustration facing page 2. Digitized by the Internet Archive and available from https://archive.org/details/mythsofthenorsem00gueruoft Some simple image processing by User:Haukurth. Previous upload from https://www.nottingham.ac.uk/mss/online/online-exhibitions/exhib_ice/b5.phtml",
+  "credit": "Sotheby's Lot.76",
   "original_size": [
-   1882,
-   2766
+   900,
+   1202
   ]
  },
  "ymir": {
@@ -71,88 +71,88 @@
    3141
   ]
  },
- "ymirkill": {
-  "file": "Ymir gets killed by Froelich.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Ymir_gets_killed_by_Froelich.jpg",
-  "author": "",
+ "stetind": {
+  "file": "Peder Balke - Stetind in Fog - Google Art Project.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Peder_Balke_-_Stetind_in_Fog_-_Google_Art_Project.jpg",
+  "author": "Peder Balke",
   "license": "Public domain",
   "license_url": "",
-  "credit": "Lorenz Frølich",
+  "credit": "8AHGLs_ZpbojHw at Google Cultural Institute, zoom level maximum",
   "original_size": [
-   902,
-   1060
+   5941,
+   7279
   ]
  },
- "askembla": {
-  "file": "Odin, Lodur, Hoenir skabe Ask og Embla by Frølich.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Odin,_Lodur,_Hoenir_skabe_Ask_og_Embla_by_Fr%C3%B8lich.jpg",
-  "author": "Lorenz Frølich",
-  "license": "Public domain",
-  "license_url": "",
-  "credit": "Published in Gjellerup, Karl (1895). Den ældre Eddas Gudesange. Photographed from a 2001 reprint by bloodofox (talk · contribs).",
+ "gudvangen": {
+  "file": "Gudvangen by Thomas Fearnley, 1829, oil on paper.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Gudvangen_by_Thomas_Fearnley,_1829,_oil_on_paper.jpg",
+  "author": "Thomas Fearnley",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "credit": "Own work User: Hiart",
   "original_size": [
-   929,
-   617
+   1798,
+   1116
   ]
  },
- "ygg_heine": {
-  "file": "The Ash Yggdrasil by Friedrich Wilhelm Heine.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:The_Ash_Yggdrasil_by_Friedrich_Wilhelm_Heine.jpg",
-  "author": "Friedrich Wilhelm Heine",
+ "birch": {
+  "file": "Johan Christian Dahl - Birch Tree in a Storm - MET 2009.400.32.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Johan_Christian_Dahl_-_Birch_Tree_in_a_Storm_-_MET_2009.400.32.jpg",
+  "author": "Johan Christian Dahl",
   "license": "Public domain",
   "license_url": "",
-  "credit": "Wägner, Wilhelm (1886). Asgard and the gods. London: Swan Sonnenschein, Le Bas & Lowrey. Page 27.",
+  "credit": "The Metropolitan Museum of Art",
   "original_size": [
-   2046,
-   2622
-  ]
- },
- "ygg_colling": {
-  "file": "The Tree of Yggdrasil.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:The_Tree_of_Yggdrasil.jpg",
-  "author": "W. G. Collingwood (1854-1932)",
-  "license": "Public domain",
-  "license_url": "",
-  "credit": "The Elder or Poetic Edda; commonly known as Sæmund's Edda. Edited and translated with introduction and notes by Olive Bray. Illustrated by W. G. Collingwood (1908) Page 1. Digitized by the Internet Archive and available from https://archive.org/details/elderorpoeticedd01brayuoft This image was made from the JPEG 2000 image of the relevant page via image processing (crop, rotate, color-levels, mode) with the GIMP by User:Haukurth. The image processing is probably not eligible for copyright but in case it is User:Haukurth releases his modified version into the public domain.",
-  "original_size": [
-   2056,
-   2924
-  ]
- },
- "ygg_ms": {
-  "file": "AM 738 4to Yggdrasill.png",
-  "page": "https://commons.wikimedia.org/wiki/File:AM_738_4to_Yggdrasill.png",
-  "author": "",
-  "license": "Public domain",
-  "license_url": "",
-  "credit": "",
-  "original_size": [
-   750,
-   2329
-  ]
- },
- "ratatoskr": {
-  "file": "AM 738 4to Ratatoskr.png",
-  "page": "https://commons.wikimedia.org/wiki/File:AM_738_4to_Ratatoskr.png",
-  "author": "User Haukurth on en.wikipedia",
-  "license": "Public domain",
-  "license_url": "",
-  "credit": "Originally from en.wikipedia; description page is (was) here 20:53, 17 July 2005 Haukurth 320x577 (465,986 bytes) (en:Ratatoskr in en:Yggdrasill. From the en:17th century en:Icelandic manuscript AM 738 4to, now in the care of the Árni Magnússon Institute in Iceland. {{AMI}} {{pd-art}})",
-  "original_size": [
-   320,
-   577
+   3095,
+   3758
   ]
  },
  "norns": {
-  "file": "Three Norns by Frølich.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Three_Norns_by_Fr%C3%B8lich.jpg",
-  "author": "Lorenz Frølich",
+  "file": "Alois Delug - Die Nornen.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Alois_Delug_-_Die_Nornen.jpg",
+  "author": "Alois Delug",
   "license": "Public domain",
   "license_url": "",
-  "credit": "Published in Gjellerup, Karl (1895). Den ældre Eddas Gudesange. Photographed from a 2001 reprint by bloodofox (talk · contribs).",
+  "credit": "Private collectioninstitution QS:P195,somevalue,P3831,Q768717",
   "original_size": [
-   964,
-   672
+   2206,
+   3535
+  ]
+ },
+ "descend": {
+  "file": "The Northern Gods Descending by William Gersham Collingwood, 1890.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Northern_Gods_Descending_by_William_Gersham_Collingwood,_1890.jpg",
+  "author": "W. G. Collingwood",
+  "license": "Public domain",
+  "license_url": "",
+  "credit": "Unknown sourceUnknown source",
+  "original_size": [
+   1023,
+   1787
+  ]
+ },
+ "heimdall": {
+  "file": "Heimdall an der Himmelsbrücke by E. Doepler.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Heimdall_an_der_Himmelsbr%C3%BCcke_by_E._Doepler.jpg",
+  "author": "Emil Doepler",
+  "license": "Public domain",
+  "license_url": "",
+  "credit": "Doepler, Emil. ca. 1905. Walhall, die Götterwelt der Germanen. Martin Oldenbourg, Berlin. Page 54. Photographed by User:Haukurth, cropped by User:Skadinaujo.",
+  "original_size": [
+   1524,
+   2121
+  ]
+ },
+ "window": {
+  "file": "Wodan Frea Himmelsfenster by Emil Doepler.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Wodan_Frea_Himmelsfenster_by_Emil_Doepler.jpg",
+  "author": "Emil Doepler",
+  "license": "Public domain",
+  "license_url": "",
+  "credit": "Doepler, Emil. ca. 1905. Walhall, die Götterwelt der Germanen. Martin Oldenbourg, Berlin. Top portion of page 12. Photographed by Haukurth (talk · contribs) and cropped by Bloodofox (talk · contribs).",
+  "original_size": [
+   1041,
+   629
   ]
  },
  "mimir": {
@@ -167,40 +167,64 @@
    1037
   ]
  },
- "hanged": {
-  "file": "The Sacrifice of Odin by Frølich.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:The_Sacrifice_of_Odin_by_Fr%C3%B8lich.jpg",
-  "author": "Lorenz Frølich",
+ "odin_face": {
+  "file": "Mårten Eskil Winge - Portrait of a Bearded Man - A I 749 - Finnish National Gallery.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:M%C3%A5rten_Eskil_Winge_-_Portrait_of_a_Bearded_Man_-_A_I_749_-_Finnish_National_Gallery.jpg",
+  "author": "Mårten Eskil Winge",
   "license": "Public domain",
   "license_url": "",
-  "credit": "Published in Gjellerup, Karl (1895). Den ældre Eddas Gudesange. Photographed from a 2001 reprint by bloodofox (talk · contribs).",
+  "credit": "http://kokoelmat.fng.fi/app?si=A+I+749",
   "original_size": [
-   538,
-   1088
+   4000,
+   5360
   ]
  },
- "odin_ravens": {
-  "file": "Odin (Manual of Mythology).jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Odin_(Manual_of_Mythology).jpg",
-  "author": "Ludwig Pietsch",
+ "wintertree": {
+  "file": "Peder Balke, Træ i vinterskov, DEP667, Statens Museum for Kunst.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Peder_Balke,_Tr%C3%A6_i_vinterskov,_DEP667,_Statens_Museum_for_Kunst.jpg",
+  "author": "Peder Balke",
   "license": "Public domain",
   "license_url": "",
-  "credit": "Murray, Alexander (1874). Manual of Mythology : Greek and Roman, Norse, and Old German, Hindoo and Egyptian Mythology. London, Asher and Co. This illustration is from plate XXXV. Digitized version of the book by the Internet Archive, https://archive.org/details/manualofmytholog00murruoft Published earlier in Reusch, Rudolf Friedrich. 1865. Die nordischen Göttersagen.",
+  "credit": "image",
   "original_size": [
-   1832,
-   1762
+   4653,
+   5875
   ]
  },
- "odin_gehrts": {
-  "file": "Odhin.png",
-  "page": "https://commons.wikimedia.org/wiki/File:Odhin.png",
-  "author": "Johannes Gehrts (1855–1921)",
+ "grove": {
+  "file": "Semnonen Hain by Emil Doepler.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Semnonen_Hain_by_Emil_Doepler.jpg",
+  "author": "Emil Doepler",
   "license": "Public domain",
   "license_url": "",
-  "credit": "https://archive.org/details/walhallgermanisc1888dahn/",
+  "credit": "Doepler, Emil. ca. 1905. Walhall, die Götterwelt der Germanen. Martin Oldenbourg, Berlin. Photographed by Haukurth (talk · contribs) and cropped by Bloodofox (talk · contribs).",
   "original_size": [
-   2136,
-   3252
+   1876,
+   1164
+  ]
+ },
+ "walhall": {
+  "file": "Walhall by Emil Doepler.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Walhall_by_Emil_Doepler.jpg",
+  "author": "Emil Doepler",
+  "license": "Public domain",
+  "license_url": "",
+  "credit": "Doepler, Emil. c. 1905. Walhall, die Götterwelt der Germanen. Martin Oldenbourg, Berlin. Photographed by Haukurth (talk · contribs) and cropped by Bloodofox (talk · contribs).",
+  "original_size": [
+   1536,
+   1026
+  ]
+ },
+ "loke": {
+  "file": "Loke (Zahrtmann).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Loke_(Zahrtmann).jpg",
+  "author": "Kristian Zahrtmann",
+  "license": "Public domain",
+  "license_url": "",
+  "credit": "online",
+  "original_size": [
+   1049,
+   1326
   ]
  },
  "sif": {
@@ -215,40 +239,28 @@
    2750
   ]
  },
- "sifloki": {
-  "file": "How loki wrought mischief in Asgard by Willy Pogany.png",
-  "page": "https://commons.wikimedia.org/wiki/File:How_loki_wrought_mischief_in_Asgard_by_Willy_Pogany.png",
-  "author": "Willy Pogany",
+ "thor_winge": {
+  "file": "Thor's Battle Against the Jötnar (1872) by Mårten Eskil Winge.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Thor%27s_Battle_Against_the_J%C3%B6tnar_(1872)_by_M%C3%A5rten_Eskil_Winge.jpg",
+  "author": "Mårten Eskil Winge",
   "license": "Public domain",
   "license_url": "",
-  "credit": "Uploaded to the English language Wikipedia in August 2008 by Bloodofox (log)",
+  "credit": "Second upload from Nationalmuseum Third upload is a high-resolution scan from the 2003 illustrated Edda published by Gudrun.",
   "original_size": [
-   800,
-   446
+   3861,
+   5713
   ]
  },
- "gifts": {
-  "file": "The third gift — an enormous hammer by Elmer Boyd Smith.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:The_third_gift_%E2%80%94_an_enormous_hammer_by_Elmer_Boyd_Smith.jpg",
-  "author": "Elmer Boyd Smith (1860 - 1943)",
+ "thor_strikes": {
+  "file": "Thor Lightning Strikes.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Thor_Lightning_Strikes.jpg",
+  "author": "Mårten Eskil Winge",
   "license": "Public domain",
   "license_url": "",
-  "credit": "Page 88 of Brown, Abbie Farwell (1902). \"In the Days of Giants: A Book of Norse Tales\" Illustrations by E. Boyd Smith. Houghton, Mifflin & Co.",
+  "credit": "Second upload from Nationalmuseum Third upload is a high-resolution scan from the 2003 illustrated Edda published by Gudrun.",
   "original_size": [
-   446,
-   732
-  ]
- },
- "loki_children": {
-  "file": "Loki's children by Frølich.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Loki%27s_children_by_Fr%C3%B8lich.jpg",
-  "author": "Lorenz Frølich",
-  "license": "Public domain",
-  "license_url": "",
-  "credit": "Rydberg, Viktor. 1906. Teutonic Mythology Vol. I. Facing page 300. Digital reproduction obtained from the Internet Archive at http://ia331309.us.archive.org/3/items/teutonicmytholog01rydb/",
-  "original_size": [
-   2192,
-   1493
+   1989,
+   2654
   ]
  },
  "lokis_brood": {
@@ -275,30 +287,6 @@
    2000
   ]
  },
- "thor_gehrts": {
-  "file": "Johannes Gehrts - Thor, der Donnergott.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Johannes_Gehrts_-_Thor,_der_Donnergott.jpg",
-  "author": "Johannes Gehrts",
-  "license": "Public domain",
-  "license_url": "",
-  "credit": "Frieda Amerlan / Johannes Gehrts",
-  "original_size": [
-   3981,
-   6000
-  ]
- },
- "thor_winge": {
-  "file": "Thor's Battle Against the Jötnar (1872) by Mårten Eskil Winge.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Thor%27s_Battle_Against_the_J%C3%B6tnar_(1872)_by_M%C3%A5rten_Eskil_Winge.jpg",
-  "author": "Mårten Eskil Winge",
-  "license": "Public domain",
-  "license_url": "",
-  "credit": "Second upload from Nationalmuseum Third upload is a high-resolution scan from the 2003 illustrated Edda published by Gudrun.",
-  "original_size": [
-   3861,
-   5713
-  ]
- },
  "fenrir_hardy": {
   "file": "Fenrir binded.png",
   "page": "https://commons.wikimedia.org/wiki/File:Fenrir_binded.png",
@@ -323,148 +311,100 @@
    2183
   ]
  },
- "tyr_bauer": {
-  "file": "Tyr and Fenrir-John Bauer.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Tyr_and_Fenrir-John_Bauer.jpg",
-  "author": "John Bauer",
+ "freyja": {
+  "file": "Freyja by Emil Doepler.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Freyja_by_Emil_Doepler.JPG",
+  "author": "Emil Doepler",
   "license": "Public domain",
   "license_url": "",
-  "credit": "https://snl.no/Fenrisulven",
+  "credit": "Doepler, Emil. ca. 1905. Walhall, die Götterwelt der Germanen. Martin Oldenbourg, Berlin.",
   "original_size": [
-   733,
-   855
+   1452,
+   1194
   ]
  },
- "tyr_huard": {
-  "file": "Tyr feeding Fenrir.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Tyr_feeding_Fenrir.jpg",
-  "author": "Louis Huard",
+ "brisingamen": {
+  "file": "Nils Jakob Blommér - Heimdall returns Brisingamen to Freyja - Google Art Project.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Nils_Jakob_Blomm%C3%A9r_-_Heimdall_returns_Brisingamen_to_Freyja_-_Google_Art_Project.jpg",
+  "author": "Nils Jakob Blommér (1816 - 1853) – Painter (Swedish) Born in Blommeröd, Sweden. Died in Rom, Italy. Details on Google Art Project",
   "license": "Public domain",
   "license_url": "",
-  "credit": "The Heroes of Asgard : Tales from Scandinavian Mythology / by A. & E. Keary with illustrations by Huard. London, Macmillan and co. and New York. 1891 Republished online by the Baldwin Project at http://www.mainlesson.com/display.php?author=keary&book=asgard&story=_contents - this specific image was obtained from http://www.mainlesson.com/books/keary/asgard/zpage265.gif and processed slightly with the GIMP. Second upload (higher resolution) from the Internet Archive: https://archive.org/details/heroesofasgardta00keariala",
+  "credit": "VwHgmYY3np1SWQ at Google Cultural Institute maximum zoom level",
   "original_size": [
-   1232,
-   1959
+   1303,
+   1773
   ]
  },
- "tyr_ms": {
-  "file": "SÁM 66, 78v, Fenrir and Týr.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:S%C3%81M_66,_78v,_Fenrir_and_T%C3%BDr.jpg",
-  "author": "Jakob Sigurðsson[2]",
+ "sognefjord": {
+  "file": "Johan Christian Dahl - Winter at the Sognefjord - NG.M.03138 - National Museum of Art, Architecture and Design.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Johan_Christian_Dahl_-_Winter_at_the_Sognefjord_-_NG.M.03138_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
+  "author": "Johan Christian Dahl",
   "license": "Public domain",
   "license_url": "",
-  "credit": "SÁM 66, 78v. Digitized version available from http://sagnanet.is/saganet/?MIval=/SinglePage&Manuscript=1109&Page=156&language=english. Image processing (crop, rotate, color-levels) by Skadinaujo (talk · contribs)",
+  "credit": "National Museum of Art, Architecture and Design",
   "original_size": [
-   943,
-   1167
+   4000,
+   3229
   ]
  },
- "thrym_wake": {
-  "file": "Hammar-hämtningen I. Thors uppvaknande - Mårten Eskil Winge.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Hammar-h%C3%A4mtningen_I._Thors_uppvaknande_-_M%C3%A5rten_Eskil_Winge.jpg",
-  "author": "Mårten Eskil Winge",
+ "baldr_horse": {
+  "file": "Wodan heilt Balders Pferd by Emil Doepler.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Wodan_heilt_Balders_Pferd_by_Emil_Doepler.jpg",
+  "author": "Emil Doepler",
   "license": "Public domain",
   "license_url": "",
-  "credit": "Litografiskt allehanda, femte årgången. Sigfrid Flodins förlag, 1865",
+  "credit": "Doepler, Emil. ca. 1905. Walhall, die Götterwelt der Germanen. Martin Oldenbourg, Berlin. Page 14. Photographed and cropped by Haukurth (talk · contribs).",
   "original_size": [
-   2886,
-   2273
+   1767,
+   1119
   ]
  },
- "thrym_dress": {
-  "file": "Hammar-hämtningen II. Thor klädes till brud.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Hammar-h%C3%A4mtningen_II._Thor_kl%C3%A4des_till_brud.jpg",
-  "author": "Mårten Eskil Winge",
+ "moonsea": {
+  "file": "Hermann Hendrich - Mondnacht am Meer.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hermann_Hendrich_-_Mondnacht_am_Meer.jpg",
+  "author": "Hermann Hendrich",
   "license": "Public domain",
   "license_url": "",
-  "credit": "Litografiskt allehanda, femte årgången. Sigfrid Flodins förlag, 1865",
+  "credit": "http://schloss-ahlden.de/objekt.php?oid=17115711",
   "original_size": [
-   2692,
-   2108
-  ]
- },
- "thrym_back": {
-  "file": "Hammar-hämtningen III. Thor återfår hammaren.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Hammar-h%C3%A4mtningen_III._Thor_%C3%A5terf%C3%A5r_hammaren.jpg",
-  "author": "Mårten Eskil Winge",
-  "license": "Public domain",
-  "license_url": "",
-  "credit": "Litografiskt allehanda, femte årgången. Sigfrid Flodins förlag, 1865",
-  "original_size": [
-   2880,
-   2312
-  ]
- },
- "thrym_feast": {
-  "file": "Thrym's Wedding-feast.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Thrym%27s_Wedding-feast.jpg",
-  "author": "W.G. Collingwood (1854 - 1932)",
-  "license": "Public domain",
-  "license_url": "",
-  "credit": "The Elder or Poetic Edda; commonly known as Sæmund's Edda. Edited and translated with introduction and notes by Olive Bray. Illustrated by W.G. Collingwood (1908) Page 127. Digitized by the Internet Archive and available from https://archive.org/details/elderorpoeticedd01brayuoft This image was made from the JPEG 2000 image of the relevant page via image processing (crop, rotate, color-levels, mode) with the GIMP by User:Haukurth. The image processing is probably not eligible for copyright but in case it is User:Haukurth releases his modified version into the public domain.",
-  "original_size": [
-   1792,
-   936
-  ]
- },
- "loki_flight": {
-  "file": "Loki's flight to Jötunheim.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Loki%27s_flight_to_J%C3%B6tunheim.jpg",
-  "author": "W.G. Collingwood (1854 - 1932)",
-  "license": "Public domain",
-  "license_url": "",
-  "credit": "The Elder or Poetic Edda; commonly known as Sæmund's Edda. Edited and translated with introduction and notes by Olive Bray. Illustrated by W.G. Collingwood (1908) Page 126. Digitized by the Internet Archive and available from https://archive.org/details/elderorpoeticedd01brayuoft This image was made from the JPEG 2000 image of the relevant page via image processing (crop, rotate, color-levels, mode) with the GIMP by User:Haukurth. The image processing is probably not eligible for copyright but in case it is User:Haukurth releases his modified version into the public domain.",
-  "original_size": [
-   1790,
-   930
-  ]
- },
- "baldr": {
-  "file": "Baldur (Walhall).png",
-  "page": "https://commons.wikimedia.org/wiki/File:Baldur_(Walhall).png",
-  "author": "Johannes Gehrts (1855–1921)",
-  "license": "Public domain",
-  "license_url": "",
-  "credit": "https://archive.org/details/walhallgermanisc1888dahn/",
-  "original_size": [
-   1881,
-   2859
+   2648,
+   1790
   ]
  },
  "frigg": {
-  "file": "Frigg by Doepler.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Frigg_by_Doepler.jpg",
-  "author": "Carl Emil Doepler (1824-1905)",
+  "file": "FriggSpinning.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:FriggSpinning.jpg",
+  "author": "John Charles Dollman",
   "license": "Public domain",
   "license_url": "",
-  "credit": "Wägner, Wilhelm. 1882. Nordisch-germanische Götter und Helden. Otto Spamer, Leipzig & Berlin. Page 109.",
+  "credit": "Guerber, H. A. (Hélène Adeline) (1909). Myths of the Norsemen from the Eddas and Sagas. London : Harrap. This illustration facing page 42. Digitized by the Internet Archive and available from https://archive.org/details/mythsofthenorsem00gueruoft Some simple image processing by User:Haukurth. Previous upload from http://www.nottingham.ac.uk/mss/online/online-exhibitions/exhib_ice/b5.phtml",
   "original_size": [
-   835,
-   1006
+   2751,
+   1868
   ]
  },
- "baldr_death": {
-  "file": "The Death of Baldr by Collingwood.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:The_Death_of_Baldr_by_Collingwood.jpg",
-  "author": "W.G. Collingwood (1854 - 1932)",
+ "cramer": {
+  "file": "Peter Cramer - Balders Død - 1779.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Peter_Cramer_-_Balders_D%C3%B8d_-_1779.jpg",
+  "author": "Peter Cramer",
   "license": "Public domain",
   "license_url": "",
-  "credit": "The Elder or Poetic Edda; commonly known as Sæmund's Edda. Edited and translated with introduction and notes by Olive Bray. Illustrated by W.G. Collingwood (1908) Page 239. Digitized by the Internet Archive and available from https://archive.org/details/elderorpoeticedd01brayuoft This image was made from the JPEG 2000 image of the relevant page via image processing (crop, rotate, color-levels, mode) with the GIMP by User:Haukurth. The image processing is probably not eligible for copyright but in case it is User:Haukurth releases his modified version into the public domain.",
+  "credit": "Peter Cramer painting. Scanned from book.",
   "original_size": [
-   1746,
-   1134
+   3148,
+   2535
   ]
  },
- "baldr_death2": {
-  "file": "Baldr's Death by Frølich.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Baldr%27s_Death_by_Fr%C3%B8lich.jpg",
-  "author": "Lorenz Frølich",
+ "mistletoe": {
+  "file": "Loke viser Alfader Misteltenen.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Loke_viser_Alfader_Misteltenen.jpg",
+  "author": "Kristian Zahrtmann",
   "license": "Public domain",
   "license_url": "",
-  "credit": "Published in Gjellerup, Karl (1895). Den ældre Eddas Gudesange. Scanned from a 2001 reprint by bloodofox (talk · contribs).",
+  "credit": "online",
   "original_size": [
-   1032,
-   1192
+   1294,
+   1176
   ]
  },
  "baldr_dead": {
@@ -479,19 +419,7 @@
    2993
   ]
  },
- "odin_words": {
-  "file": "Odin's last words to Baldr.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Odin%27s_last_words_to_Baldr.jpg",
-  "author": "W.G. Collingwood (1854 - 1932)",
-  "license": "Public domain",
-  "license_url": "",
-  "credit": "The Elder or Poetic Edda; commonly known as Sæmund's Edda. Edited and translated with introduction and notes by Olive Bray. Illustrated by W.G. Collingwood (1908) Page 39. Digitized by the Internet Archive and available from https://archive.org/details/elderorpoeticedd01brayuoft This image was made from the JPEG 2000 image of the relevant page via image processing (crop, rotate, color-levels, mode) with the GIMP by User:Haukurth. The image processing is probably not eligible for copyright but in case it is User:Haukurth releases his modified version into the public domain.",
-  "original_size": [
-   2008,
-   1482
-  ]
- },
- "funeral": {
+ "pyre": {
   "file": "Balders Bålfærd (17005-1).jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Balders_B%C3%A5lf%C3%A6rd_(17005-1).jpg",
   "author": "Louis Moe",
@@ -515,28 +443,28 @@
    2744
   ]
  },
- "sleipnir_stone": {
-  "file": "Tjängvide bildsten - Historiska museet - 108203 HST - 14081.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Tj%C3%A4ngvide_bildsten_-_Historiska_museet_-_108203_HST_-_14081.jpg",
-  "author": "",
-  "license": "CC BY 4.0",
-  "license_url": "https://creativecommons.org/licenses/by/4.0",
-  "credit": "National Historical Museums of Sweden",
-  "original_size": [
-   3181,
-   2208
-  ]
- },
- "loki_salmon": {
-  "file": "Loki as a salmon.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Loki_as_a_salmon.jpg",
-  "author": "Artist unknown",
+ "sprite": {
+  "file": "Theodor Kittelsen - The Water Sprite - NG.M.00863 - National Museum of Art, Architecture and Design.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Theodor_Kittelsen_-_The_Water_Sprite_-_NG.M.00863_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
+  "author": "Theodor Kittelsen",
   "license": "Public domain",
   "license_url": "",
-  "credit": "Foster, Mary H. 1901. Asgard Stories: Tales from Norse Mythology. Silver, Burdett and Company. Page 97.",
+  "credit": "Nasjonalmuseet for kunst, arkitektur og design",
   "original_size": [
-   526,
-   484
+   10031,
+   6701
+  ]
+ },
+ "waterfall": {
+  "file": "Peder Balke - A Waterfall - Google Art Project.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Peder_Balke_-_A_Waterfall_-_Google_Art_Project.jpg",
+  "author": "Peder Balke",
+  "license": "Public domain",
+  "license_url": "",
+  "credit": "5gFKii3InF8l7Q at Google Cultural Institute, zoom level maximum",
+  "original_size": [
+   6229,
+   4539
   ]
  },
  "sigyn_winge": {
@@ -563,16 +491,16 @@
    3096
   ]
  },
- "battlemen": {
-  "file": "Sigrid af Forselles - The Battle of Men, Motif from Edda, Ragnarök.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Sigrid_af_Forselles_-_The_Battle_of_Men,_Motif_from_Edda,_Ragnar%C3%B6k.jpg",
-  "author": "Sigrid af Forselles",
+ "sverrir": {
+  "file": "Sverrir by Arbo.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sverrir_by_Arbo.jpg",
+  "author": "Peter Nicolai Arbo",
   "license": "Public domain",
   "license_url": "",
-  "credit": "https://www.kansallisgalleria.fi/fi/object/553418",
+  "credit": "http://www.arild-hauge.com/paintings.htm",
   "original_size": [
-   1811,
-   1197
+   3046,
+   2128
   ]
  },
  "wolves": {
@@ -587,54 +515,6 @@
    1840
   ]
  },
- "heimdall": {
-  "file": "Heimdall an der Himmelsbrücke by E. Doepler.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Heimdall_an_der_Himmelsbr%C3%BCcke_by_E._Doepler.jpg",
-  "author": "Emil Doepler",
-  "license": "Public domain",
-  "license_url": "",
-  "credit": "Doepler, Emil. ca. 1905. Walhall, die Götterwelt der Germanen. Martin Oldenbourg, Berlin. Page 54. Photographed by User:Haukurth, cropped by User:Skadinaujo.",
-  "original_size": [
-   1524,
-   2121
-  ]
- },
- "heimdall_ms": {
-  "file": "SÁM 66, 80r, Heimdallr.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:S%C3%81M_66,_80r,_Heimdallr.jpg",
-  "author": "Jakob Sigurðsson[2]",
-  "license": "Public domain",
-  "license_url": "",
-  "credit": "SÁM 66, 80r. Digitized version available from http://sagnanet.is/saganet/?MIval=/SinglePage&Manuscript=1109&Page=159&language=english. Image processing (crop, rotate, color-levels) by Skadinaujo (talk · contribs)",
-  "original_size": [
-   959,
-   1187
-  ]
- },
- "ship_stone": {
-  "file": "Bildsten med skepp 800-1099 Tjängvide, Gotland.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Bildsten_med_skepp_800-1099_Tj%C3%A4ngvide,_Gotland.jpg",
-  "author": "Bengt A. Lundberg/Historiska museet",
-  "license": "CC BY 2.5 se",
-  "license_url": "https://creativecommons.org/licenses/by/2.5/se/deed.en",
-  "credit": "https://samlingar.shm.se/media/14A4A2A9-B827-443E-B9AF-2D03BDE5D7D4",
-  "original_size": [
-   3025,
-   2100
-  ]
- },
- "lastfight": {
-  "file": "Der letzte Kampf.png",
-  "page": "https://commons.wikimedia.org/wiki/File:Der_letzte_Kampf.png",
-  "author": "Johannes Gehrts (1855–1921)",
-  "license": "Public domain",
-  "license_url": "",
-  "credit": "https://archive.org/details/walhallgermanisc1888dahn/",
-  "original_size": [
-   2382,
-   1774
-  ]
- },
  "odin_fenrir": {
   "file": "Odin und Fenriswolf Freyr und Surt.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Odin_und_Fenriswolf_Freyr_und_Surt.jpg",
@@ -647,52 +527,76 @@
    1038
   ]
  },
+ "thor_serpent": {
+  "file": "Thor und die Midgardsschlange.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Thor_und_die_Midgardsschlange.jpg",
+  "author": "Emil Doepler",
+  "license": "Public domain",
+  "license_url": "",
+  "credit": "Doepler, Emil. ca. 1905. Walhall, die Götterwelt der Germanen. Martin Oldenbourg, Berlin. Page 56. Photographed and cropped by User:Haukurth.",
+  "original_size": [
+   1592,
+   844
+  ]
+ },
+ "naglfar": {
+  "file": "Frank Dicksee - Vikings Heading for Land.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Frank_Dicksee_-_Vikings_Heading_for_Land.jpg",
+  "author": "Frank Bernard Dicksee",
+  "license": "Public domain",
+  "license_url": "",
+  "credit": "Christie's, LotFinder: entry 5296330 (sale 5615, lot 130, London, South Kensington, 17 March 2010)",
+  "original_size": [
+   1458,
+   1024
+  ]
+ },
  "ragnarok": {
-  "file": "Ragnarök by Collingwood.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Ragnar%C3%B6k_by_Collingwood.jpg",
-  "author": "W.G. Collingwood (1854 - 1932)",
+  "file": "Ragnarök by Doepler.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ragnar%C3%B6k_by_Doepler.jpg",
+  "author": "Emil Doepler",
   "license": "Public domain",
   "license_url": "",
-  "credit": "The Elder or Poetic Edda; commonly known as Sæmund's Edda. Edited and translated with introduction and notes by Olive Bray. Illustrated by W.G. Collingwood (1908) Page 276. Digitized by the Internet Archive and available from https://archive.org/details/elderorpoeticedd01brayuoft This image was made from the JPEG 2000 image of the relevant page via image processing (crop, rotate, color-levels, mode) with the GIMP by User:Haukurth. The image processing is probably not eligible for copyright but in case it is User:Haukurth releases his modified version into the public domain.",
+  "credit": "Doepler, Emil. ca. 1905. Walhall, die Götterwelt der Germanen. Martin Oldenbourg, Berlin. Page 57. Photographed and cropped by User:Haukurth.",
   "original_size": [
-   2400,
-   934
+   1634,
+   1290
   ]
  },
- "vidar": {
-  "file": "Vidar by Collingwood.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Vidar_by_Collingwood.jpg",
-  "author": "W.G. Collingwood (1854 - 1932)",
+ "valkyrie": {
+  "file": "Peter Nicolai Arbo - The Valkyrie - NG.M.00259 - National Museum of Art, Architecture and Design.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Peter_Nicolai_Arbo_-_The_Valkyrie_-_NG.M.00259_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
+  "author": "Peter Nicolai Arbo",
   "license": "Public domain",
   "license_url": "",
-  "credit": "The Elder or Poetic Edda; commonly known as Sæmund's Edda. Edited and translated with introduction and notes by Olive Bray. Illustrated by W.G. Collingwood (1908) Page 38. Digitized by the Internet Archive and available from https://archive.org/details/elderorpoeticedd01brayuoft This image was made from the JPEG 2000 image of the relevant page via image processing (crop, rotate, color-levels, mode) with the GIMP by User:Haukurth. The image processing is probably not eligible for copyright but in case it is User:Haukurth releases his modified version into the public domain.",
+  "credit": "National Museum of Art, Architecture and Design",
   "original_size": [
-   2022,
-   1500
+   7561,
+   9423
   ]
  },
- "gosforth": {
-  "file": "Gosforth Cross Víðarr.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Gosforth_Cross_V%C3%AD%C3%B0arr.jpg",
-  "author": "The original artist who made the Gosforth Cross is unknown. Reproduction by Julius Magnus Petersen (1827 – 1917).",
+ "odin_hardy": {
+  "file": "Odin and Fenris - Dorothy Hardy.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Odin_and_Fenris_-_Dorothy_Hardy.png",
+  "author": "Mabel Dorothy Hardy",
   "license": "Public domain",
   "license_url": "",
-  "credit": "Photographed from Finnur Jónsson (1913). Goðafræði Norðmanna og Íslendinga eftir heimildum. Híð íslenska bókmentafjelag, Reykjavík. Page 83.",
+  "credit": "Guerber, H. A. (Hélène Adeline) (1909). Myths of the Norsemen from the Eddas and Sagas. London : Harrap. This illustration facing page 334. Digitized by the Internet Archive and available from https://archive.org/details/mythsofthenorsem00gueruoft",
   "original_size": [
-   1615,
-   556
+   2272,
+   3287
   ]
  },
- "surtr": {
-  "file": "Surtur mit dem Flammenschwerte.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Surtur_mit_dem_Flammenschwerte.jpg",
-  "author": "Friedrich Wilhelm Heine (1845-1921) after an original by Friedrich Wilhelm Engelhard (1813-1902).",
+ "moe_ragnarok": {
+  "file": "Ragnarok (17006).tif",
+  "page": "https://commons.wikimedia.org/wiki/File:Ragnarok_(17006).tif",
+  "author": "Louis Moe",
   "license": "Public domain",
   "license_url": "",
-  "credit": "Wägner, Wilhelm. 1882. Nordisch-germanische Götter und Helden. Otto Spamer, Leipzig & Berlin. Page 63.",
+  "credit": "AU Library, Campus Emdrup",
   "original_size": [
-   812,
-   1111
+   6964,
+   5515
   ]
  },
  "after": {
@@ -707,16 +611,40 @@
    1234
   ]
  },
- "lif": {
-  "file": "Líf and Lífthrasir by Lorenz Frølich.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:L%C3%ADf_and_L%C3%ADfthrasir_by_Lorenz_Fr%C3%B8lich.jpg",
-  "author": "Lorenz Frølich",
+ "hammerfest": {
+  "file": "Peder Balke-Fra Hammerfest.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Peder_Balke-Fra_Hammerfest.jpg",
+  "author": "Peder Balke",
   "license": "Public domain",
   "license_url": "",
-  "credit": "Published in Gjellerup, Karl (1895). Den ældre Eddas Gudesange, page 45.",
+  "credit": "https://gwpa.no/nb/lots/5375",
   "original_size": [
-   888,
-   1154
+   2500,
+   1931
+  ]
+ },
+ "soria": {
+  "file": "Theodor Kittelsen - Soria Moria Palace - NG.M.00551 - National Museum of Art, Architecture and Design.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Theodor_Kittelsen_-_Soria_Moria_Palace_-_NG.M.00551_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
+  "author": "Theodor Kittelsen",
+  "license": "Public domain",
+  "license_url": "",
+  "credit": "National Museum of Art, Architecture and Design",
+  "original_size": [
+   10232,
+   6752
+  ]
+ },
+ "faraway": {
+  "file": "Theodor Kittelsen - Far, far away Soria Moria Palace shimmered like Gold - NG.M.00546 - National Museum of Art, Architecture and Design.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Theodor_Kittelsen_-_Far,_far_away_Soria_Moria_Palace_shimmered_like_Gold_-_NG.M.00546_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
+  "author": "Theodor Kittelsen",
+  "license": "Public domain",
+  "license_url": "",
+  "credit": "National Museum of Art, Architecture and Design",
+  "original_size": [
+   4000,
+   2645
   ]
  },
  "codex": {
@@ -741,18 +669,6 @@
   "original_size": [
    1000,
    1353
-  ]
- },
- "ygg_bagge": {
-  "file": "Oluf Olufsen Bagge - Yggdrasil, The Mundane Tree 1847 - full page.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Oluf_Olufsen_Bagge_-_Yggdrasil,_The_Mundane_Tree_1847_-_full_page.jpg",
-  "author": "Oluf Bagge",
-  "license": "Public domain",
-  "license_url": "",
-  "credit": "the-public-domain-review.imgix.net oct_19_new_prints_00008.jpg",
-  "original_size": [
-   857,
-   1200
   ]
  }
 }

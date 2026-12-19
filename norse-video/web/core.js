@@ -130,9 +130,10 @@ function thumbOf(im, maxSide) {   // high-quality step-down for small, frequent 
 async function loadArt() {
   const jobs = [];
   for (const [id, a] of Object.entries(ART)) {
-    const r = { id, w: a.w, h: a.h, label: a.label, credit: a.credit, img: null, thumb: null, det: [], tiles: [] };
+    const r = { id, w: a.w, h: a.h, label: a.label, credit: a.credit, img: null, thumb: null, det: [], tiles: [], bg: null, pad: a.bg ? a.bg.pad : null };
     IMG[id] = r;
     jobs.push(loadImg(a.src).then(im => { r.img = im; r.thumb = thumbOf(im, 640); }));
+    if (a.bg) jobs.push(loadImg(a.bg.src).then(im => { r.bg = im; }));
     (a.details || []).forEach((d, k) => jobs.push(loadImg(d.src).then(im => { r.det[k] = { img: im, rect: d.rect }; })));
     (a.tiles || []).forEach((t, k) => jobs.push(loadImg(t.src).then(im => { r.tiles[k] = { img: im, x: t.x, w: t.w }; })));
   }
@@ -163,13 +164,15 @@ function drawArt(ctx, id, cam, o = {}) {
   ctx.globalAlpha *= a;
   if (cam.r) { const cx = W / 2, cy = H / 2; ctx.translate(cx, cy); ctx.rotate(cam.r); ctx.translate(-cx, -cy); }
   const small = g.w < W * 0.98 || g.h < H * 0.98;
-  if (small && o.frame !== false) {          // a picture hung on the wall: spotlight, shadow and a hairline edge
-    const cx = g.x + g.w / 2, cy = g.y + g.h / 2, R = Math.max(g.w, g.h) * 0.95;
-    const sp = ctx.createRadialGradient(cx, cy - g.h * 0.1, R * 0.15, cx, cy, R);
-    sp.addColorStop(0, 'rgba(255,236,200,0.075)'); sp.addColorStop(1, 'rgba(255,236,200,0)');
-    ctx.fillStyle = sp; ctx.fillRect(cx - R, cy - R, R * 2, R * 2);
+  if (small && o.frame !== false && A.bg) {   // the picture's own colours, blurred, fill the rest of the frame
+    const px = A.pad[0], py = A.pad[1];
+    let bw = g.w / (1 - 2 * px), bh = g.h / (1 - 2 * py), bx = g.x - g.w * px / (1 - 2 * px), by = g.y - g.h * py / (1 - 2 * py);
+    const k = Math.max(1, W / bw, H / bh) * 1.02, cx = g.x + g.w / 2, cy = g.y + g.h / 2;
+    bw *= k; bh *= k; bx = clamp(cx - (cx - bx) * k, W - bw, 0); by = clamp(cy - (cy - by) * k, H - bh, 0);
+    ctx.drawImage(A.bg, bx, by, bw, bh);
+    ctx.fillStyle = 'rgba(10,7,5,0.5)'; ctx.fillRect(0, 0, W, H);
     if (!o.keyed) {
-      ctx.save(); ctx.shadowColor = 'rgba(0,0,0,0.75)'; ctx.shadowBlur = 46; ctx.shadowOffsetY = 18;
+      ctx.save(); ctx.shadowColor = 'rgba(0,0,0,0.7)'; ctx.shadowBlur = 60; ctx.shadowOffsetY = 14;
       ctx.fillStyle = '#000'; ctx.fillRect(g.x, g.y, g.w, g.h); ctx.restore();
     }
   }
@@ -195,9 +198,6 @@ function drawArt(ctx, id, cam, o = {}) {
     ctx.drawImage(d.img, dx, dy, dw, dh);
   }
   ctx.filter = 'none';
-  if (small && o.frame !== false && !o.keyed) {
-    ctx.strokeStyle = 'rgba(236,213,156,0.22)'; ctx.lineWidth = 1; ctx.strokeRect(g.x - 0.5, g.y - 0.5, g.w + 1, g.h + 1);
-  }
   ctx.restore();
   return g;
 }

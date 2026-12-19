@@ -2,8 +2,8 @@
 'use strict';
 
 // the picture glimpsed behind each chapter card
-const CHAPTER_ART = { void: 'eismeer', tree: 'ygg_heine', wisdom: 'odin_gehrts', loki: 'loki_children', fenrir: 'fenrir_hardy',
-  hammer: 'thor_gehrts', baldr: 'baldr', bound: 'sigyn_winge', ragnarok: 'lastfight', rising: 'after', epilogue: 'ygg_colling' };
+const CHAPTER_ART = { void: 'eismeer', tree: 'birch', wisdom: 'window', loki: 'loke', fenrir: 'fenrir_hardy',
+  hammer: 'thor_strikes', baldr: 'baldr_horse', bound: 'sigyn_winge', ragnarok: 'ragnarok', rising: 'after', epilogue: 'birch' };
 const CARD_BG = {};
 
 // an interlaced rule: two strands crossing, drawn left to right with progress p

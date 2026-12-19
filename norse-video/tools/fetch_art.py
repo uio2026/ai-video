@@ -119,6 +119,25 @@ def key_background(im):
     return Image.fromarray(out, "RGBA")
 
 
+TONES = {   # gradient maps for monochrome plates: shadow -> highlight, chosen to sit with the oil paintings
+    "ember": [(0, (12, 7, 4)), (0.35, (88, 38, 18)), (0.7, (196, 122, 62)), (1, (248, 226, 186))],
+    "gold": [(0, (14, 11, 8)), (0.35, (84, 62, 34)), (0.7, (198, 160, 98)), (1, (250, 238, 204))],
+    "frost": [(0, (7, 10, 15)), (0.35, (40, 56, 74)), (0.7, (138, 158, 174)), (1, (234, 236, 234))],
+}
+
+
+def tone(im, name):
+    """Map a monochrome picture's tones onto a colour ramp (after stretching its levels)."""
+    import numpy as np
+    from PIL import ImageOps
+    g = ImageOps.autocontrast(im.convert("L"), cutoff=(0.4, 0.4))
+    x = np.asarray(g, dtype=np.float32) / 255
+    stops = TONES[name]
+    pos = [p for p, _ in stops]
+    out = np.stack([np.interp(x, pos, [c[k] for _, c in stops]) for k in range(3)], axis=2)
+    return Image.fromarray(out.clip(0, 255).astype(np.uint8), "RGB")
+
+
 def uploader(file):
     q = {"action": "query", "format": "json", "titles": "File:" + file, "prop": "imageinfo", "iiprop": "user", "iilimit": 50}
     ii = next(iter(http(API + "?" + urllib.parse.urlencode(q))["query"]["pages"].values()))["imageinfo"]
@@ -148,6 +167,18 @@ for w in works:
     src = next(os.path.join(SRC, f) for f in os.listdir(SRC) if os.path.splitext(f)[0] == w["id"])
     im = Image.open(src)
     im = im.convert("RGB")
+    if w.get("crop"):
+        x0, y0, x1, y1 = w["crop"]
+        im = im.crop((round(x0 * im.width), round(y0 * im.height), round(x1 * im.width), round(y1 * im.height)))
+    if w.get("tone"):
+        im = tone(im, w["tone"])
+    if w.get("levels"):   # a dark or faded photograph of a painting: stretch its levels without shifting its colours
+        import numpy as np
+        a = np.asarray(im, dtype=np.float32)
+        lum = a.mean(axis=2)
+        lo, hi = np.percentile(lum, 0.5), np.percentile(lum, 99.7)
+        a = ((a - lo) / max(1, hi - lo)).clip(0, 1) ** 0.9 * 255
+        im = Image.fromarray(a.astype(np.uint8), "RGB")
     W, H = im.size
     hi = next((os.path.join(SRC, f) for f in os.listdir(SRC) if os.path.splitext(f)[0] == w["id"] + "_hi"), None)
     entry = {"src": f"../build/art/{w['id']}.jpg", "label": {k: w[k] for k in ("title", "artist", "date", "medium", "place")},
@@ -167,7 +198,7 @@ for w in works:
         big.resize((round(sw * s), round(h * s)), Image.LANCZOS).save(os.path.join(DST, w["id"] + ".jpg"), quality=90)
         entry["w"], entry["h"] = sw, h
     else:
-        s = min(1.0, MAIN / max(W, H))
+        s = min(1.0, w.get("main", MAIN) / max(W, H))
         main = im.resize((round(W * s), round(H * s)), Image.LANCZOS) if s < 1 else im
         if w.get("key"):
             main = key_background(main)
@@ -176,6 +207,17 @@ for w in works:
         else:
             main.save(os.path.join(DST, w["id"] + ".jpg"), quality=92)
         entry["w"], entry["h"] = main.size
+        # a blurred, mirrored-out copy that fills the frame behind a picture that does not cover it
+        from PIL import ImageFilter, ImageOps
+        bg = main.convert("RGB")
+        bg.thumbnail((420, 420), Image.LANCZOS)
+        px, py = bg.width // 2, bg.height // 2
+        import numpy as np
+        a = np.pad(np.asarray(bg), ((py, py), (px, px), (0, 0)), mode="reflect")
+        bg = Image.fromarray(a).filter(ImageFilter.GaussianBlur(radius=max(a.shape[:2]) / 28))
+        bg = ImageOps.autocontrast(bg, cutoff=1)
+        bg.save(os.path.join(DST, w["id"] + "__bg.jpg"), quality=88)
+        entry["bg"] = {"src": f"../build/art/{w['id']}__bg.jpg", "pad": [px / bg.width, py / bg.height]}
     dets = []
     dim = Image.open(hi).convert("RGB") if (hi and w.get("details")) else im
     DW, DH = dim.size
@@ -206,7 +248,8 @@ for w in works:
     c = credits[w["id"]]
     lic = f"[{c['license']}]({c['license_url']})" if c["license_url"] else c["license"]
     author = (c.get("photographer") or c["author"] or c.get("credit") or "—").replace("|", "/")[:90]
-    rows.append(f"| {w['title']['en']} ({w['date']['en']}) | {w['artist']['en']} | {author} | {lic} | [Commons]({c['page']}) |")
+    note = f"; shown with a {w['tone']} tone" if w.get("tone") else ""
+    rows.append(f"| {w['title']['en']} ({w['date']['en']}{note}) | {w['artist']['en']} | {author} | {lic} | [Commons]({c['page']}) |")
 with open(os.path.join(ROOT, "CREDITS.md"), "w", encoding="utf-8") as f:
     f.write("\n".join(rows) + "\n")
 print("web/art.js, CREDITS.md written")

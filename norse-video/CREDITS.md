@@ -5,66 +5,59 @@ their authors and licences are listed below. In the film, each picture's credit 
 
 | Work | Artist | Image author | Licence | Source |
 |---|---|---|---|---|
-| Odin and the Seeress (1895) | Lorenz Frølich | Lorenz Frølich | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Odin_og_V%C3%B6lven_by_Fr%C3%B8lich.jpg) |
-| Odin Wakes the Seeress (1895) | Lorenz Frølich | Lorenz Frølich | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:V%C3%B6lva,_Odin,_Sleipnir_and_Helhound_by_Fr%C3%B8lich.jpg) |
-| The Wild Hunt of Odin (1868) | Peter Nicolai Arbo | Peter Nicolai Arbo | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Arbo_The-Wild-Hunt-of-Odin.jpg) |
-| The Sea of Ice (1823–24) | Caspar David Friedrich | Caspar David Friedrich | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_%E2%80%93_Das_Eismeer.jpg) |
-| The Giant with the Flaming Sword (1909) | John Charles Dollman | John Charles Dollman | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:The_giant_with_the_flaming_sword_by_Dollman.jpg) |
-| Ymir Suckles the Cow Auðumbla (c. 1777) | Nicolai Abildgaard | Nicolai Abildgaard | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Nicolai_Abildgaard,_Ymer_dier_koen_%C3%98dhumbla,_KMS3397,_Statens_Museum_for_Kunst.jpg) |
-| The Death of Ymir (1895) | Lorenz Frølich | Lorenz Frølich | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Ymir_gets_killed_by_Froelich.jpg) |
-| Odin and His Brothers Make Ask and Embla (1895) | Lorenz Frølich | Lorenz Frølich | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Odin,_Lodur,_Hoenir_skabe_Ask_og_Embla_by_Fr%C3%B8lich.jpg) |
-| The Ash Yggdrasil (1886) | Friedrich Wilhelm Heine | Friedrich Wilhelm Heine | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:The_Ash_Yggdrasil_by_Friedrich_Wilhelm_Heine.jpg) |
-| Yggdrasil, the Mundane Tree (1847) | Oluf Olufsen Bagge | Oluf Bagge | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Oluf_Olufsen_Bagge_-_Yggdrasil,_The_Mundane_Tree_1847_-_full_page.jpg) |
-| The Elder Edda, title page (1908) | W. G. Collingwood | W. G. Collingwood (1854-1932) | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:The_Tree_of_Yggdrasil.jpg) |
-| Yggdrasil (1680) | Icelandic scribe, AM 738 4to | — | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:AM_738_4to_Yggdrasill.png) |
-| Ratatoskr (1680) | Icelandic scribe, AM 738 4to | User Haukurth on en.wikipedia | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:AM_738_4to_Ratatoskr.png) |
-| The Three Norns (1895) | Lorenz Frølich | Lorenz Frølich | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Three_Norns_by_Fr%C3%B8lich.jpg) |
+| The Wild Hunt of Odin (1872) | Peter Nicolai Arbo | Peter Nicolai Arbo | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Peter_Nicolai_Arbo_-_The_wild_Hunt_of_Odin_-_NG.M.00258_-_National_Museum_of_Art,_Architecture_and_Design.jpg) |
+| Odin in the Hall of the Völsungs (c. 1905) | Emil Doepler | Emil Doepler | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Odin_in_der_Halle_Wolsungs_by_Emil_Doepler.jpg) |
+| Casting the Lots (c. 1905) | Emil Doepler | Emil Doepler | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Losungen_by_Emil_Doepler.jpg) |
+| The Sea of Ice (1823–24) | Caspar David Friedrich | Caspar David Friedrich | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Das_Eismeer_(Caspar_David_Friedrich)-WUS03283.jpg) |
+| Scene from Wagner’s Ring (1928) | Hermann Hendrich | Hermann Hendrich | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Hermann_Hendrich_-_Szene_aus_Wagners_Ring.jpg) |
+| Ymir Suckles the Cow Auðumbla (1777) | Nicolai Abildgaard | Nicolai Abildgaard | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Nicolai_Abildgaard,_Ymer_dier_koen_%C3%98dhumbla,_KMS3397,_Statens_Museum_for_Kunst.jpg) |
+| Stetind in Fog (1864) | Peder Balke | Peder Balke | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Peder_Balke_-_Stetind_in_Fog_-_Google_Art_Project.jpg) |
+| Gudvangen (1829) | Thomas Fearnley | Thomas Fearnley | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [Commons](https://commons.wikimedia.org/wiki/File:Gudvangen_by_Thomas_Fearnley,_1829,_oil_on_paper.jpg) |
+| Birch Tree in a Storm (1849) | Johan Christian Dahl | Johan Christian Dahl | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Johan_Christian_Dahl_-_Birch_Tree_in_a_Storm_-_MET_2009.400.32.jpg) |
+| The Norns (1894) | Alois Delug | Alois Delug | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Alois_Delug_-_Die_Nornen.jpg) |
+| The Northern Gods Descending (1890) | W. G. Collingwood | W. G. Collingwood | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:The_Northern_Gods_Descending_by_William_Gersham_Collingwood,_1890.jpg) |
+| Heimdall at the Rainbow Bridge (c. 1905) | Emil Doepler | Emil Doepler | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Heimdall_an_der_Himmelsbr%C3%BCcke_by_E._Doepler.jpg) |
+| Odin and Frigg at the Window of Heaven (c. 1905) | Emil Doepler | Emil Doepler | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Wodan_Frea_Himmelsfenster_by_Emil_Doepler.jpg) |
 | Odin at the Well of Wisdom (1903) | Robert Engels | Robert Engels (1866-1920). | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Odin_am_Brunnen_der_Weisheit.jpg) |
-| The Sacrifice of Odin (1895) | Lorenz Frølich | Lorenz Frølich | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:The_Sacrifice_of_Odin_by_Fr%C3%B8lich.jpg) |
-| Odin with His Ravens and Wolves (1874) | Ludwig Pietsch | Ludwig Pietsch | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Odin_(Manual_of_Mythology).jpg) |
-| Odin (1888) | Johannes Gehrts | Johannes Gehrts (1855–1921) | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Odhin.png) |
-| Sif (1909) | John Charles Dollman | John Charles Dollman | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Sif_by_Dollman.jpg) |
-| How Loki Wrought Mischief in Asgard (1920) | Willy Pogany | Willy Pogany | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:How_loki_wrought_mischief_in_Asgard_by_Willy_Pogany.png) |
-| The Third Gift: an Enormous Hammer (1902) | Elmer Boyd Smith | Elmer Boyd Smith (1860 - 1943) | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:The_third_gift_%E2%80%94_an_enormous_hammer_by_Elmer_Boyd_Smith.jpg) |
-| Loki's Children (1906) | Lorenz Frølich | Lorenz Frølich | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Loki%27s_children_by_Fr%C3%B8lich.jpg) |
-| Loki's Brood (c. 1905) | Emil Doepler | Emil Doepler | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Lokis_Gez%C3%BCcht.jpg) |
+| Portrait of a Bearded Man (1862) | Mårten Eskil Winge | Mårten Eskil Winge | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:M%C3%A5rten_Eskil_Winge_-_Portrait_of_a_Bearded_Man_-_A_I_749_-_Finnish_National_Gallery.jpg) |
+| Tree in a Winter Forest (1850s) | Peder Balke | Peder Balke | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Peder_Balke,_Tr%C3%A6_i_vinterskov,_DEP667,_Statens_Museum_for_Kunst.jpg) |
+| The Sacred Grove (c. 1905) | Emil Doepler | Emil Doepler | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Semnonen_Hain_by_Emil_Doepler.jpg) |
+| Valhalla (c. 1905) | Emil Doepler | Emil Doepler | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Walhall_by_Emil_Doepler.jpg) |
+| Loki (1912) | Kristian Zahrtmann | Kristian Zahrtmann | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Loke_(Zahrtmann).jpg) |
+| Sif (1909; shown with a gold tone) | John Charles Dollman | John Charles Dollman | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Sif_by_Dollman.jpg) |
+| Thor’s Fight with the Giants (1872) | Mårten Eskil Winge | Mårten Eskil Winge | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Thor%27s_Battle_Against_the_J%C3%B6tnar_(1872)_by_M%C3%A5rten_Eskil_Winge.jpg) |
+| Thor’s Fight with the Giants (detail) (1872) | Mårten Eskil Winge | Mårten Eskil Winge | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Thor_Lightning_Strikes.jpg) |
+| Loki’s Brood (c. 1905) | Emil Doepler | Emil Doepler | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Lokis_Gez%C3%BCcht.jpg) |
 | Thor Battering the Midgard Serpent (1790) | Henry Fuseli | Henry Fuseli | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Johann_Heinrich_Fussli-Tor_and_Jormundgandr.jpg) |
-| Thor, the God of Thunder (1890) | Johannes Gehrts | Johannes Gehrts | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Johannes_Gehrts_-_Thor,_der_Donnergott.jpg) |
-| Thor's Fight with the Giants (1872) | Mårten Eskil Winge | Mårten Eskil Winge | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Thor%27s_Battle_Against_the_J%C3%B6tnar_(1872)_by_M%C3%A5rten_Eskil_Winge.jpg) |
-| Fenrir Bound (1909) | Dorothy Hardy | Mabel Dorothy Hardy | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Fenrir_binded.png) |
+| Fenrir Bound (1909; shown with a frost tone) | Dorothy Hardy | Mabel Dorothy Hardy | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Fenrir_binded.png) |
 | The Binding of Fenrir (1908) | George Wright | George Wright (1872-1951) | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:The_binding_of_Fenrir_by_George_Wright.jpg) |
-| Tyr and Fenrir (1911) | John Bauer | John Bauer | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Tyr_and_Fenrir-John_Bauer.jpg) |
-| Tyr Feeds Fenrir (1891) | Louis Huard | Louis Huard | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Tyr_feeding_Fenrir.jpg) |
-| Fenrir and Týr (1765–66) | Jakob Sigurðsson, SÁM 66 | Jakob Sigurðsson[2] | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:S%C3%81M_66,_78v,_Fenrir_and_T%C3%BDr.jpg) |
-| The Fetching of the Hammer I: Thor Wakes (1865) | Mårten Eskil Winge | Mårten Eskil Winge | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Hammar-h%C3%A4mtningen_I._Thors_uppvaknande_-_M%C3%A5rten_Eskil_Winge.jpg) |
-| The Fetching of the Hammer II: Thor Dressed as a Bride (1865) | Mårten Eskil Winge | Mårten Eskil Winge | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Hammar-h%C3%A4mtningen_II._Thor_kl%C3%A4des_till_brud.jpg) |
-| The Fetching of the Hammer III: Thor Takes Back the Hammer (1865) | Mårten Eskil Winge | Mårten Eskil Winge | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Hammar-h%C3%A4mtningen_III._Thor_%C3%A5terf%C3%A5r_hammaren.jpg) |
-| Thrym's Wedding Feast (1908) | W. G. Collingwood | W.G. Collingwood (1854 - 1932) | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Thrym%27s_Wedding-feast.jpg) |
-| Loki's Flight to Jötunheim (1908) | W. G. Collingwood | W.G. Collingwood (1854 - 1932) | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Loki%27s_flight_to_J%C3%B6tunheim.jpg) |
-| Baldr (1888) | Johannes Gehrts | Johannes Gehrts (1855–1921) | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Baldur_(Walhall).png) |
-| Frigg (1882) | Carl Emil Doepler | Carl Emil Doepler (1824-1905) | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Frigg_by_Doepler.jpg) |
-| The Death of Baldr (1908) | W. G. Collingwood | W.G. Collingwood (1854 - 1932) | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:The_Death_of_Baldr_by_Collingwood.jpg) |
-| Baldr's Death (1895) | Lorenz Frølich | Lorenz Frølich | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Baldr%27s_Death_by_Fr%C3%B8lich.jpg) |
+| Freyja (c. 1905) | Emil Doepler | Emil Doepler | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Freyja_by_Emil_Doepler.JPG) |
+| Heimdall Returns Brísingamen to Freyja (1846) | Nils Blommér | Nils Jakob Blommér (1816 - 1853) – Painter (Swedish) Born in Blommeröd, Sweden. Died in Ro | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Nils_Jakob_Blomm%C3%A9r_-_Heimdall_returns_Brisingamen_to_Freyja_-_Google_Art_Project.jpg) |
+| Winter at the Sognefjord (1827) | Johan Christian Dahl | Johan Christian Dahl | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Johan_Christian_Dahl_-_Winter_at_the_Sognefjord_-_NG.M.03138_-_National_Museum_of_Art,_Architecture_and_Design.jpg) |
+| Odin Heals Baldr’s Horse (c. 1905) | Emil Doepler | Emil Doepler | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Wodan_heilt_Balders_Pferd_by_Emil_Doepler.jpg) |
+| Moonlit Night by the Sea (c. 1900) | Hermann Hendrich | Hermann Hendrich | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Hermann_Hendrich_-_Mondnacht_am_Meer.jpg) |
+| Frigg Spinning the Clouds (1909; shown with a gold tone) | John Charles Dollman | John Charles Dollman | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:FriggSpinning.jpg) |
+| The Death of Baldr (1779) | Peter Cramer | Peter Cramer | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Peter_Cramer_-_Balders_D%C3%B8d_-_1779.jpg) |
+| Loki Shows Odin the Mistletoe (1912) | Kristian Zahrtmann | Kristian Zahrtmann | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Loke_viser_Alfader_Misteltenen.jpg) |
 | The Dead Baldr (1817) | C. W. Eckersberg | Christoffer Wilhelm Eckersberg | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Baldr_dead_by_Eckersberg.jpg) |
-| Odin's Last Words to Baldr (1908) | W. G. Collingwood | W.G. Collingwood (1854 - 1932) | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Odin%27s_last_words_to_Baldr.jpg) |
-| Baldr's Funeral Pyre (c. 1900) | Louis Moe | Louis Moe | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Balders_B%C3%A5lf%C3%A6rd_(17005-1).jpg) |
-| Hermod before Hel (1909) | John Charles Dollman | John Charles Dollman | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Hermod_before_Hela.jpg) |
-| The Tjängvide Picture Stone (8th–9th century) | Unknown Gotland carver | National Historical Museums of Sweden | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [Commons](https://commons.wikimedia.org/wiki/File:Tj%C3%A4ngvide_bildsten_-_Historiska_museet_-_108203_HST_-_14081.jpg) |
-| Loki as a Salmon (1901) | Unknown illustrator | Artist unknown | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Loki_as_a_salmon.jpg) |
+| Baldr’s Funeral (1898; shown with a ember tone) | Louis Moe | Louis Moe | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Balders_B%C3%A5lf%C3%A6rd_(17005-1).jpg) |
+| Hermod before Hel (1909; shown with a frost tone) | John Charles Dollman | John Charles Dollman | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Hermod_before_Hela.jpg) |
+| The Water Sprite (1904) | Theodor Kittelsen | Theodor Kittelsen | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Theodor_Kittelsen_-_The_Water_Sprite_-_NG.M.00863_-_National_Museum_of_Art,_Architecture_and_Design.jpg) |
+| A Waterfall (1860s) | Peder Balke | Peder Balke | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Peder_Balke_-_A_Waterfall_-_Google_Art_Project.jpg) |
 | Loki and Sigyn (1863) | Mårten Eskil Winge | Mårten Eskil Winge | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Loke_and_Sigyn_(M%C3%A5rten_Winge)_-_Nationalmuseum_-_18041.tif) |
 | Loki and Sigyn (1810) | C. W. Eckersberg | Christoffer Wilhelm Eckersberg | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Eckersberg,_CW_-_Loke_og_Sigyn_-_1810.jpg) |
-| The Battle of Men (Ragnarök) (1887–1903) | Sigrid af Forselles | Sigrid af Forselles | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Sigrid_af_Forselles_-_The_Battle_of_Men,_Motif_from_Edda,_Ragnar%C3%B6k.jpg) |
-| The Wolves Pursuing Sol and Máni (1909) | John Charles Dollman | John Charles Dollman | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:The_Wolves_Pursuing_Sol_and_Mani.jpg) |
-| Heimdall at the Rainbow Bridge (c. 1905) | Emil Doepler | Emil Doepler | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Heimdall_an_der_Himmelsbr%C3%BCcke_by_E._Doepler.jpg) |
-| Heimdallr (1765–66) | Jakob Sigurðsson, SÁM 66 | Jakob Sigurðsson[2] | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:S%C3%81M_66,_80r,_Heimdallr.jpg) |
-| Picture Stone with a Ship (800–1099) | Unknown Gotland carver | Bengt A. Lundberg/Historiska museet | [CC BY 2.5 se](https://creativecommons.org/licenses/by/2.5/se/deed.en) | [Commons](https://commons.wikimedia.org/wiki/File:Bildsten_med_skepp_800-1099_Tj%C3%A4ngvide,_Gotland.jpg) |
-| The Last Battle (1888) | Johannes Gehrts | Johannes Gehrts (1855–1921) | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Der_letzte_Kampf.png) |
+| Sverrir’s Men in the Snow (1862) | Peter Nicolai Arbo | Peter Nicolai Arbo | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Sverrir_by_Arbo.jpg) |
+| The Wolves Pursuing Sol and Máni (1909; shown with a gold tone) | John Charles Dollman | John Charles Dollman | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:The_Wolves_Pursuing_Sol_and_Mani.jpg) |
 | Odin and Fenrir, Freyr and Surtr (c. 1905) | Emil Doepler | Emil Doepler | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Odin_und_Fenriswolf_Freyr_und_Surt.jpg) |
-| Ragnarök (1908) | W. G. Collingwood | W.G. Collingwood (1854 - 1932) | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Ragnar%C3%B6k_by_Collingwood.jpg) |
-| Víðarr (1908) | W. G. Collingwood | W.G. Collingwood (1854 - 1932) | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Vidar_by_Collingwood.jpg) |
-| The Gosforth Cross: Víðarr and the Wolf (c. 920–950) | Unknown Anglo-Scandinavian carver | The original artist who made the Gosforth Cross is unknown. Reproduction by Julius Magnus  | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Gosforth_Cross_V%C3%AD%C3%B0arr.jpg) |
-| Surtr with the Flaming Sword (1882) | Friedrich Wilhelm Heine | Friedrich Wilhelm Heine (1845-1921) after an original by Friedrich Wilhelm Engelhard (1813 | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Surtur_mit_dem_Flammenschwerte.jpg) |
+| Thor and the Midgard Serpent (c. 1905) | Emil Doepler | Emil Doepler | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Thor_und_die_Midgardsschlange.jpg) |
+| Vikings Heading for Land (1873) | Frank Dicksee | Frank Bernard Dicksee | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Frank_Dicksee_-_Vikings_Heading_for_Land.jpg) |
+| Ragnarök (c. 1905) | Emil Doepler | Emil Doepler | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Ragnar%C3%B6k_by_Doepler.jpg) |
+| The Valkyrie (1869) | Peter Nicolai Arbo | Peter Nicolai Arbo | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Peter_Nicolai_Arbo_-_The_Valkyrie_-_NG.M.00259_-_National_Museum_of_Art,_Architecture_and_Design.jpg) |
+| Odin and Fenrir (1909; shown with a ember tone) | Dorothy Hardy | Mabel Dorothy Hardy | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Odin_and_Fenris_-_Dorothy_Hardy.png) |
+| Ragnarök (1898; shown with a ember tone) | Louis Moe | Louis Moe | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Ragnarok_(17006).tif) |
 | After Ragnarök (c. 1905) | Emil Doepler | Emil Doepler | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:After_Ragnar%C3%B6k_by_Doepler.jpg) |
-| Líf and Lífþrasir (1895) | Lorenz Frølich | Lorenz Frølich | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:L%C3%ADf_and_L%C3%ADfthrasir_by_Lorenz_Fr%C3%B8lich.jpg) |
+| From Hammerfest (1851) | Peder Balke | Peder Balke | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Peder_Balke-Fra_Hammerfest.jpg) |
+| Soria Moria Palace (1900) | Theodor Kittelsen | Theodor Kittelsen | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Theodor_Kittelsen_-_Soria_Moria_Palace_-_NG.M.00551_-_National_Museum_of_Art,_Architecture_and_Design.jpg) |
+| Far, Far Away Soria Moria Palace Shimmered like Gold (1900) | Theodor Kittelsen | Theodor Kittelsen | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Theodor_Kittelsen_-_Far,_far_away_Soria_Moria_Palace_shimmered_like_Gold_-_NG.M.00546_-_National_Museum_of_Art,_Architecture_and_Design.jpg) |
 | The Codex Regius (c. 1270) | Unknown Icelandic scribe | Unknown authorUnknown author | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Codex_Regius_of_Eddaic_Poems.jpg) |
 | An Illustrated Edda Manuscript (18th century) | Unknown Icelandic scribe | Unknown authorUnknown author | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Edda.jpg) |
