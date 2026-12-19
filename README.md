@@ -48,6 +48,11 @@ Each film has its own production approach. Many educational films pair a female 
 | 38 | **The Day We Leave** · 启程那天 | a first interstellar launch seen from a restored river | 1:41 | [`the-day-we-leave-video`](the-day-we-leave-video/) | Codex | `GPT-6` | Finished |
 | 39 | **The Iliad and the Odyssey** · 荷马史诗 | both Homeric epics told in full, in Chinese, through John Flaxman's outline drawings: the wrath of Achilles and the homecoming of Odysseus | 24:04 | [`iliad-odyssey-video`](iliad-odyssey-video/) | Claude Code | Claude Opus 5.5 | Finished |
 | 40 | **Looking Up** · 仰望星空 | an introduction to astronomy, from the turning night sky to the planets, the lives of stars, the galaxies and the universe | 12:24 | [`astronomy-video`](astronomy-video/) | Claude Code | Claude Opus 5.5 | Finished |
+| 41 | **How the World Works** · 万物之理 | an introduction to physics, from Galileo's ramps and Newton's laws through energy, heat, electromagnetism and light to relativity, the quantum and the inside of the atom | 11:44 | [`physics-video`](physics-video/) | Claude Code | Claude Opus 5.5 | Finished |
+
+### How the World Works · 万物之理
+
+An introduction to physics for everyone, narrated in English with English and Chinese captions. It begins with a drop of water falling into a pool and asks why. Then it follows four centuries of answers: Galileo's ramps and Newton's laws, gravity from the apple to the discovery of Neptune, energy and Noether's symmetries, heat as the motion of atoms and the arrow of time, Faraday's fields and Maxwell's light, waves and Young's slits, relativity from the light clock to GPS and LIGO, the quantum, and the inside of the atom down to quarks and the Higgs boson. It ends with dark matter and the unfinished joining of gravity and the quantum. The experiments are rendered in a raymarched studio and on a simulated water surface, with real portraits, photographs and NASA footage. See [the film and production notes](physics-video/).
 
 ### Looking Up · 仰望星空
 

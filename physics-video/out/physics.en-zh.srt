@@ -1,0 +1,890 @@
+1
+00:00:03,000 --> 00:00:05,737
+Let go of a drop of water, and it falls.
+松开一滴水，它就会落下。
+
+2
+00:00:05,737 --> 00:00:09,148
+It strikes the surface, and rings spread out,
+它撞上水面，一圈圈涟漪向外扩散，
+
+3
+00:00:09,148 --> 00:00:11,802
+crossing and passing through one another.
+彼此交错，又彼此穿过。
+
+4
+00:00:12,502 --> 00:00:15,723
+Why does it fall? Why do the rings move as they do?
+它为什么会落下？涟漪为什么这样运动？
+
+5
+00:00:15,723 --> 00:00:20,020
+Physics is the search for the rules beneath everything that happens,
+物理学，就是去寻找万事万物背后的规则：
+
+6
+00:00:20,020 --> 00:00:23,002
+from a falling drop to a shining star,
+从一滴落下的水，到一颗闪耀的恒星，
+
+7
+00:00:23,002 --> 00:00:25,288
+written in the language of mathematics.
+并用数学的语言把它们写下来。
+
+8
+00:00:25,888 --> 00:00:28,279
+The astonishing thing is that it works.
+令人惊叹的是，这条路走通了。
+
+9
+00:00:28,279 --> 00:00:33,005
+A handful of laws, found by curious people over four centuries,
+好奇的人们用四个世纪找到的寥寥几条定律，
+
+10
+00:00:33,005 --> 00:00:35,810
+describe almost everything we see.
+几乎能描述我们看到的一切。
+
+11
+00:00:41,810 --> 00:00:43,118
+How the world works.
+万物之理。
+
+12
+00:00:43,118 --> 00:00:44,977
+An introduction to physics.
+物理学入门。
+
+13
+00:00:45,777 --> 00:00:49,548
+We'll begin with motion and gravity, energy and heat,
+我们从运动与引力、能量与热说起，
+
+14
+00:00:49,548 --> 00:00:52,400
+then follow the trail through electricity and light,
+再沿着这条路走过电、磁与光，
+
+15
+00:00:52,400 --> 00:00:54,718
+to relativity, the quantum,
+走向相对论和量子世界，
+
+16
+00:00:54,718 --> 00:00:56,828
+and the smallest pieces of matter.
+直到物质最小的组成。
+
+17
+00:01:02,128 --> 00:01:05,622
+For two thousand years, people followed Aristotle.
+两千年来，人们一直遵循亚里士多德的说法：
+
+18
+00:01:05,622 --> 00:01:09,775
+Heavy things, he taught, fall faster than light ones,
+重的东西比轻的东西下落得快，
+
+19
+00:01:09,775 --> 00:01:13,557
+and anything that moves will stop unless something keeps pushing it.
+而运动的物体，如果没有东西一直推着，就会停下来。
+
+20
+00:01:13,957 --> 00:01:19,047
+Around 1600, Galileo Galilei tested these ideas.
+大约在1600年，伽利略开始检验这些说法。
+
+21
+00:01:19,047 --> 00:01:22,315
+He rolled balls down gentle ramps and timed them.
+他让小球沿着平缓的斜面滚下，并测量时间。
+
+22
+00:01:22,315 --> 00:01:28,239
+In equal times, the distances grew as one, four, nine, sixteen:
+在相等的时间里，走过的距离按一、四、九、十六增长——
+
+23
+00:01:28,239 --> 00:01:29,646
+the square of the time.
+与时间的平方成正比。
+
+24
+00:01:30,246 --> 00:01:33,648
+Without air in the way, everything falls at the same rate.
+如果没有空气阻挡，所有物体下落得一样快。
+
+25
+00:01:33,648 --> 00:01:40,471
+In 1971, on the Moon, the astronaut David Scott dropped a hammer and a feather,
+1971年，宇航员大卫·斯科特在月球上同时松开一把锤子和一根羽毛，
+
+26
+00:01:40,471 --> 00:01:41,977
+and they landed together.
+它们一起落了地。
+
+27
+00:01:42,577 --> 00:01:45,045
+Galileo saw something deeper, too.
+伽利略还看到了更深的一层：
+
+28
+00:01:45,045 --> 00:01:46,712
+Motion needs no cause.
+运动本身并不需要原因。
+
+29
+00:01:46,712 --> 00:01:51,360
+A ball rolling on a perfectly smooth floor would roll forever.
+一个在绝对光滑的地面上滚动的球，会永远滚下去。
+
+30
+00:01:51,360 --> 00:01:55,779
+Things slow down only because friction and air push back.
+物体之所以会慢下来，只是因为摩擦和空气在阻碍它。
+
+31
+00:01:56,179 --> 00:01:59,906
+Isaac Newton built these insights into three laws.
+艾萨克·牛顿把这些洞见归纳为三条定律。
+
+32
+00:01:59,906 --> 00:02:04,593
+First, an object keeps its motion unless a force acts on it.
+第一，除非受到力的作用，物体会保持原来的运动状态。
+
+33
+00:02:04,593 --> 00:02:08,552
+Second, force equals mass times acceleration.
+第二，力等于质量乘以加速度。
+
+34
+00:02:08,552 --> 00:02:11,691
+Third, every push comes with an equal push back.
+第三，每一个推力，都伴随着一个大小相等、方向相反的反推力。
+
+35
+00:02:12,091 --> 00:02:14,585
+The third law is how a rocket flies.
+火箭飞行靠的就是第三定律。
+
+36
+00:02:14,585 --> 00:02:16,655
+It throws hot gas down,
+它把炽热的气体向下喷出，
+
+37
+00:02:16,655 --> 00:02:18,726
+and the gas pushes the rocket up.
+气体则把火箭向上推。
+
+38
+00:02:24,026 --> 00:02:26,508
+Newton then asked a bold question.
+接着，牛顿提出了一个大胆的问题：
+
+39
+00:02:26,508 --> 00:02:28,747
+Is the force that pulls an apple to the ground
+把苹果拉向地面的力，
+
+40
+00:02:28,747 --> 00:02:31,943
+the same force that holds the Moon in its orbit?
+和让月球留在轨道上的力，会不会是同一种力？
+
+41
+00:02:32,343 --> 00:02:35,399
+Imagine firing a cannon from a high mountain.
+想象在一座高山上发射一门大炮。
+
+42
+00:02:35,399 --> 00:02:38,289
+The faster the ball, the farther it lands.
+炮弹越快，落得越远。
+
+43
+00:02:38,289 --> 00:02:44,474
+Fire it fast enough, and the Earth curves away beneath it as fast as it falls.
+只要足够快，地面弯曲远去的速度就和炮弹下落的速度一样快。
+
+44
+00:02:44,474 --> 00:02:47,003
+It never lands. It is in orbit.
+它永远不会落地。它进入了轨道。
+
+45
+00:02:47,603 --> 00:02:50,227
+So the Moon is falling too, all the time.
+所以月球其实也在一直下落。
+
+46
+00:02:50,227 --> 00:02:54,654
+Newton found that gravity weakens with the square of the distance.
+牛顿发现，引力随距离的平方而减弱。
+
+47
+00:02:54,654 --> 00:02:59,470
+One law explained the apple, the Moon, the tides and the planets.
+一条定律，就解释了苹果、月球、潮汐和行星。
+
+48
+00:02:59,870 --> 00:03:06,290
+It was so exact that in 1846, astronomers used it to find a planet no one had seen.
+它精确到了这种程度：1846年，天文学家用它找到了一颗从未有人见过的行星。
+
+49
+00:03:06,290 --> 00:03:09,520
+Uranus was straying from its predicted path.
+天王星总是偏离预测的轨道。
+
+50
+00:03:09,520 --> 00:03:13,100
+They worked out where an unseen planet must be pulling it from,
+他们算出一颗看不见的行星应该在哪里拉扯它，
+
+51
+00:03:13,100 --> 00:03:16,118
+pointed a telescope there, and found Neptune.
+把望远镜对准那里，发现了海王星。
+
+52
+00:03:21,418 --> 00:03:22,986
+Watch a pendulum swing.
+看一个摆来回摆动。
+
+53
+00:03:22,986 --> 00:03:26,202
+At the top it pauses; at the bottom it races.
+在最高点，它停顿一下；在最低点，它飞驰而过。
+
+54
+00:03:26,202 --> 00:03:28,538
+Something is being traded back and forth.
+有某种东西在来回交换。
+
+55
+00:03:28,938 --> 00:03:30,154
+We call it energy.
+我们把它叫作能量。
+
+56
+00:03:30,154 --> 00:03:33,592
+Energy of motion, and energy stored by height.
+运动的能量，和由高度储存的能量。
+
+57
+00:03:33,592 --> 00:03:37,812
+One grows as the other shrinks, and the total stays the same.
+一个增加，另一个就减少，而总量始终不变。
+
+58
+00:03:38,212 --> 00:03:44,613
+Energy takes many forms: chemical, electrical, nuclear, the energy of light.
+能量有许多形式：化学能、电能、核能、光能。
+
+59
+00:03:44,613 --> 00:03:47,191
+It can change from one form to another,
+它可以从一种形式转化为另一种，
+
+60
+00:03:47,191 --> 00:03:49,979
+but it is never created and never destroyed.
+但它既不会凭空产生，也不会凭空消失。
+
+61
+00:03:50,379 --> 00:03:54,875
+Momentum, mass times velocity, is conserved as well.
+动量，也就是质量乘以速度，同样守恒。
+
+62
+00:03:54,875 --> 00:03:58,156
+That is why a Newton's cradle passes one ball's swing
+所以牛顿摆能把一个球的摆动，
+
+63
+00:03:58,156 --> 00:03:59,948
+cleanly through the others.
+干净利落地传过其他的球。
+
+64
+00:04:00,348 --> 00:04:04,676
+In 1918, the mathematician Emmy Noether showed why.
+1918年，数学家埃米·诺特揭示了其中的原因：
+
+65
+00:04:04,676 --> 00:04:08,166
+Every conservation law comes from a symmetry.
+每一条守恒定律，都来自一种对称性。
+
+66
+00:04:08,166 --> 00:04:14,195
+Because the laws of physics are the same today as tomorrow, energy is conserved.
+因为物理定律今天和明天都一样，所以能量守恒；
+
+67
+00:04:14,195 --> 00:04:18,151
+Because they are the same here as there, so is momentum.
+因为它们在这里和在那里都一样，所以动量守恒。
+
+68
+00:04:23,451 --> 00:04:27,736
+When a pendulum finally stops, where has its energy gone?
+摆最终停下时，它的能量去了哪里？
+
+69
+00:04:27,736 --> 00:04:30,600
+Into heat. And heat is motion:
+变成了热。而热就是运动：
+
+70
+00:04:30,600 --> 00:04:34,777
+the jiggling of countless atoms, far too small to see.
+是无数小得看不见的原子在不停地抖动。
+
+71
+00:04:35,177 --> 00:04:41,436
+In 1827, Robert Brown watched tiny particles from pollen jittering in water.
+1827年，罗伯特·布朗看到花粉中的微小颗粒在水里不停地乱颤。
+
+72
+00:04:41,436 --> 00:04:44,678
+In 1905, Albert Einstein explained it:
+1905年，阿尔伯特·爱因斯坦解释了原因：
+
+73
+00:04:44,678 --> 00:04:49,040
+they are being kicked, from every side, by molecules of water.
+它们正从四面八方受到水分子的撞击。
+
+74
+00:04:49,040 --> 00:04:52,416
+Experiments soon confirmed it. Atoms are real.
+实验很快证实了这一点：原子是真实存在的。
+
+75
+00:04:53,016 --> 00:04:56,459
+Temperature measures how fast the atoms move.
+温度衡量的是原子运动得有多快。
+
+76
+00:04:56,459 --> 00:05:01,173
+Heat a gas, and its atoms strike the walls harder and more often.
+给气体加热，它的原子就会更猛、更频繁地撞击器壁。
+
+77
+00:05:01,173 --> 00:05:02,562
+That push is pressure.
+这种推力，就是压强。
+
+78
+00:05:02,962 --> 00:05:06,506
+Heat flows from hot to cold, never the other way.
+热量总是从热处流向冷处，从不反过来。
+
+79
+00:05:06,506 --> 00:05:10,074
+Mix two gases, and they never unmix on their own.
+两种气体混合之后，再也不会自己分开。
+
+80
+00:05:10,074 --> 00:05:13,303
+This is the second law of thermodynamics:
+这就是热力学第二定律：
+
+81
+00:05:13,303 --> 00:05:17,220
+entropy, a measure of disorder, tends to grow.
+熵，一种衡量无序程度的量，总是趋于增加。
+
+82
+00:05:17,620 --> 00:05:20,684
+It may be the reason time has a direction at all.
+这也许正是时间有方向的原因。
+
+83
+00:05:25,984 --> 00:05:29,646
+Matter carries electric charge, positive and negative.
+物质带有电荷，有正有负。
+
+84
+00:05:29,646 --> 00:05:33,188
+Like charges repel, opposite charges attract,
+同种电荷相互排斥，异种电荷相互吸引，
+
+85
+00:05:33,188 --> 00:05:37,870
+and these forces hold every atom and every living cell together.
+正是这些力，把每一个原子、每一个活细胞结合在一起。
+
+86
+00:05:38,270 --> 00:05:42,088
+Michael Faraday pictured the space around a charge or a magnet
+迈克尔·法拉第设想，电荷或磁铁周围的空间里，
+
+87
+00:05:42,088 --> 00:05:44,171
+filled with lines of force.
+充满了一条条力线。
+
+88
+00:05:44,171 --> 00:05:45,369
+We call it a field.
+我们把它叫作“场”。
+
+89
+00:05:45,369 --> 00:05:49,637
+Iron filings scattered near a magnet trace its lines.
+撒在磁铁旁的铁屑，会勾勒出它的力线。
+
+90
+00:05:50,037 --> 00:05:55,754
+In 1831 he found that a moving magnet makes a current flow in a coil of wire.
+1831年，他发现移动的磁铁能让线圈里产生电流。
+
+91
+00:05:55,754 --> 00:06:00,363
+Electricity and magnetism are two sides of one thing.
+电和磁，原来是同一事物的两面。
+
+92
+00:06:00,363 --> 00:06:03,908
+Almost every power station on Earth still works this way.
+直到今天，地球上几乎所有的发电站仍然靠这个原理工作。
+
+93
+00:06:04,308 --> 00:06:08,818
+James Clerk Maxwell gathered all of it into four equations.
+詹姆斯·克拉克·麦克斯韦把这一切归结为四个方程。
+
+94
+00:06:08,818 --> 00:06:12,555
+They predicted waves of electric and magnetic fields,
+它们预言了一种由电场和磁场组成的波，
+
+95
+00:06:12,555 --> 00:06:14,443
+each one renewing the other,
+二者相互激发，
+
+96
+00:06:14,443 --> 00:06:17,633
+racing through space at a speed he could calculate.
+以一个可以计算出来的速度在空间中飞驰。
+
+97
+00:06:17,633 --> 00:06:19,083
+It was the speed of light.
+这个速度，正是光速。
+
+98
+00:06:19,683 --> 00:06:21,983
+Light is an electromagnetic wave.
+光是一种电磁波。
+
+99
+00:06:21,983 --> 00:06:29,184
+So are radio, microwaves, infrared, ultraviolet, X-rays and gamma rays.
+无线电波、微波、红外线、紫外线、X射线和伽马射线，也都是。
+
+100
+00:06:29,184 --> 00:06:31,736
+They differ only in wavelength,
+它们的区别只在于波长，
+
+101
+00:06:31,736 --> 00:06:35,054
+and our eyes see just a sliver of the range.
+而我们的眼睛只能看到其中窄窄的一段。
+
+102
+00:06:40,354 --> 00:06:43,450
+All waves share a strange talent: they add.
+所有的波都有一种奇特的本领：它们会叠加。
+
+103
+00:06:43,450 --> 00:06:46,068
+Where crest meets crest, they build.
+波峰遇上波峰，就会加强；
+
+104
+00:06:46,068 --> 00:06:48,862
+Where crest meets trough, they cancel.
+波峰遇上波谷，就会抵消。
+
+105
+00:06:49,262 --> 00:06:54,468
+In 1801, Thomas Young let light pass through two narrow slits.
+1801年，托马斯·杨让光穿过两条窄缝。
+
+106
+00:06:54,468 --> 00:06:58,466
+On the screen beyond, he saw bright and dark bands:
+在后方的屏幕上，他看到了明暗相间的条纹：
+
+107
+00:06:58,466 --> 00:07:01,487
+light from the two slits adding and cancelling.
+那是来自两条缝的光在叠加和抵消。
+
+108
+00:07:01,487 --> 00:07:02,683
+Light is a wave.
+光是一种波。
+
+109
+00:07:03,083 --> 00:07:04,344
+And it is fast.
+而且它快得惊人。
+
+110
+00:07:04,344 --> 00:07:08,823
+Light travels nearly three hundred thousand kilometres every second.
+光每秒传播将近三十万公里。
+
+111
+00:07:08,823 --> 00:07:13,182
+In one second, it could circle the Earth seven and a half times.
+一秒钟，它就能绕地球七圈半。
+
+112
+00:07:18,482 --> 00:07:20,892
+But Maxwell's equations held a puzzle.
+但麦克斯韦方程组里藏着一个谜题：
+
+113
+00:07:20,892 --> 00:07:22,714
+They give light one speed,
+它们只给了光一个速度，
+
+114
+00:07:22,714 --> 00:07:25,452
+however fast you are moving when you measure it.
+无论你在测量时运动得多快。
+
+115
+00:07:25,852 --> 00:07:30,063
+In 1905, Albert Einstein took this at its word.
+1905年，爱因斯坦认真对待了这一点。
+
+116
+00:07:30,063 --> 00:07:33,162
+If the speed of light is the same for everyone,
+如果光速对每个人都一样，
+
+117
+00:07:33,162 --> 00:07:36,555
+then time and space themselves must stretch.
+那么时间和空间本身就必须伸缩。
+
+118
+00:07:36,955 --> 00:07:41,440
+Picture a clock made of light, bouncing between two mirrors.
+想象一只用光做成的钟，光在两面镜子之间来回反射。
+
+119
+00:07:41,440 --> 00:07:46,817
+When the clock moves past you, its light follows a longer, slanted path.
+当这只钟从你面前经过时，它的光走的是一条更长的斜线。
+
+120
+00:07:46,817 --> 00:07:48,458
+Each tick takes longer.
+每一次“滴答”都变得更久。
+
+121
+00:07:48,458 --> 00:07:50,530
+Moving clocks run slow.
+运动的钟会变慢。
+
+122
+00:07:51,130 --> 00:07:56,250
+Mass and energy turned out to be two forms of the same thing.
+质量和能量，原来是同一事物的两种形式。
+
+123
+00:07:56,250 --> 00:07:58,672
+E equals m c squared.
+E等于mc²。
+
+124
+00:07:58,672 --> 00:08:03,594
+Because c is so large, a little mass holds enormous energy.
+因为c非常大，一点点质量就蕴藏着巨大的能量。
+
+125
+00:08:03,594 --> 00:08:09,680
+In the Sun's core, a tiny fraction of the mass of fusing hydrogen becomes sunlight.
+在太阳的核心，聚变的氢有一小部分质量变成了阳光。
+
+126
+00:08:10,080 --> 00:08:13,381
+Ten years later, Einstein went further.
+十年后，爱因斯坦走得更远。
+
+127
+00:08:13,381 --> 00:08:16,597
+Gravity, he said, is not a force at all,
+他说，引力根本不是一种力，
+
+128
+00:08:16,597 --> 00:08:20,165
+but the curving of space and time by mass and energy.
+而是质量和能量让时间与空间发生了弯曲。
+
+129
+00:08:20,165 --> 00:08:24,999
+The planets follow the straightest paths they can through curved spacetime.
+行星只是在弯曲的时空里，沿着尽可能直的路径前进。
+
+130
+00:08:25,399 --> 00:08:27,069
+This is not just theory.
+这不只是理论。
+
+131
+00:08:27,069 --> 00:08:34,439
+Clocks on GPS satellites run faster than clocks on the ground, by about thirty-eight microseconds a day.
+GPS卫星上的钟比地面上的钟走得快，每天快大约38微秒。
+
+132
+00:08:34,439 --> 00:08:39,853
+Without relativity, the map on your phone would drift by around ten kilometres every day.
+如果不考虑相对论，你手机上的地图每天会偏差十公里左右。
+
+133
+00:08:40,253 --> 00:08:45,909
+And in 2015, the LIGO detectors felt spacetime itself ripple,
+2015年，LIGO探测器感受到了时空本身的涟漪，
+
+134
+00:08:45,909 --> 00:08:49,801
+from two black holes that collided more than a billion years ago.
+它来自十多亿年前两个相撞的黑洞。
+
+135
+00:08:55,101 --> 00:08:58,618
+At the same time, a second revolution was under way.
+与此同时，另一场革命也已开始。
+
+136
+00:08:58,618 --> 00:09:02,616
+In 1900, Max Planck could explain the glow of hot objects
+1900年，马克斯·普朗克发现，要解释炽热物体的发光，
+
+137
+00:09:02,616 --> 00:09:07,264
+only if energy came in tiny packets, called quanta.
+只能假设能量是一份一份的，称为“量子”。
+
+138
+00:09:07,264 --> 00:09:12,173
+Einstein showed that light itself comes in such packets: photons.
+爱因斯坦则证明，光本身也是一份一份的：光子。
+
+139
+00:09:12,573 --> 00:09:14,161
+Atoms are quantum too.
+原子也是量子的。
+
+140
+00:09:14,161 --> 00:09:17,429
+Their electrons can have only certain energies,
+原子里的电子只能具有某些特定的能量，
+
+141
+00:09:17,429 --> 00:09:22,137
+so each element gives off its own set of colours, like a fingerprint.
+所以每种元素都会发出自己独有的一组颜色，就像指纹一样。
+
+142
+00:09:22,537 --> 00:09:26,748
+Now send electrons through two slits, one at a time.
+现在，让电子一个一个地穿过两条缝。
+
+143
+00:09:26,748 --> 00:09:29,131
+Each one arrives as a single dot.
+每个电子到达时，都只是一个点。
+
+144
+00:09:29,131 --> 00:09:33,245
+But as thousands build up, the bands of interference appear.
+但当成千上万个点积累起来，干涉条纹就出现了。
+
+145
+00:09:33,245 --> 00:09:37,627
+Each electron travels like a wave, through both slits at once.
+每个电子都像波一样，同时穿过了两条缝。
+
+146
+00:09:38,227 --> 00:09:42,379
+Quantum mechanics can't say where one electron will land,
+量子力学无法预言某一个电子会落在哪里，
+
+147
+00:09:42,379 --> 00:09:44,449
+only the chance of each place.
+只能给出它落在每个位置的概率。
+
+148
+00:09:44,449 --> 00:09:48,642
+And some pairs of quantities, like position and momentum,
+而且有些成对的量，比如位置和动量，
+
+149
+00:09:48,642 --> 00:09:51,049
+can never both be known exactly.
+永远无法同时被精确知道。
+
+150
+00:09:51,449 --> 00:09:56,275
+Strange as it is, it is the most precisely tested theory we have.
+尽管它如此奇特，它却是我们经过最精确检验的理论。
+
+151
+00:09:56,275 --> 00:09:59,087
+It gave us the transistor and the computer chip,
+它带给了我们晶体管和计算机芯片，
+
+152
+00:09:59,087 --> 00:10:02,712
+the laser, the LED and the MRI scanner.
+还有激光、LED和核磁共振成像。
+
+153
+00:10:08,012 --> 00:10:14,395
+In 1911, Ernest Rutherford's team fired alpha particles at a thin gold foil.
+1911年，欧内斯特·卢瑟福的团队用α粒子轰击一片薄薄的金箔。
+
+154
+00:10:14,395 --> 00:10:17,637
+Most went straight through, but a few bounced back.
+大多数粒子径直穿过，但有少数被弹了回来。
+
+155
+00:10:17,637 --> 00:10:23,264
+Every atom has a tiny, dense nucleus, with electrons far around it.
+原来，每个原子都有一个极小而致密的原子核，电子在远处环绕着它。
+
+156
+00:10:23,664 --> 00:10:26,087
+If an atom were the size of a stadium,
+如果一个原子有体育场那么大，
+
+157
+00:10:26,087 --> 00:10:29,251
+its nucleus would be a small bead at the centre.
+它的原子核就只是场地中央的一颗小珠子。
+
+158
+00:10:29,251 --> 00:10:32,408
+Almost all of an atom is empty space.
+原子的绝大部分，都是空的。
+
+159
+00:10:32,808 --> 00:10:36,216
+The nucleus is made of protons and neutrons,
+原子核由质子和中子组成，
+
+160
+00:10:36,216 --> 00:10:39,354
+and each of those is made of three quarks.
+而每个质子和中子又由三个夸克组成。
+
+161
+00:10:39,354 --> 00:10:43,513
+As far as we know, quarks and electrons have no smaller parts.
+就我们目前所知，夸克和电子不再有更小的组成部分。
+
+162
+00:10:43,913 --> 00:10:46,618
+Only four forces act among them:
+它们之间只有四种力：
+
+163
+00:10:46,618 --> 00:10:49,118
+gravity; electromagnetism;
+引力；电磁力；
+
+164
+00:10:49,118 --> 00:10:52,152
+the strong force, which binds the nucleus;
+把原子核束缚在一起的强力；
+
+165
+00:10:52,152 --> 00:10:55,749
+and the weak force, behind some kinds of radioactivity.
+以及造成某些放射性衰变的弱力。
+
+166
+00:10:56,149 --> 00:11:01,718
+The particles, and every force but gravity, fit together in the Standard Model.
+这些粒子，以及除引力之外的所有力，共同组成了“标准模型”。
+
+167
+00:11:01,718 --> 00:11:04,986
+Its last predicted piece, the Higgs boson,
+它所预言的最后一块拼图——希格斯玻色子，
+
+168
+00:11:04,986 --> 00:11:07,534
+was found at CERN in 2012.
+于2012年在欧洲核子研究中心被发现。
+
+169
+00:11:12,834 --> 00:11:14,966
+Physics is far from finished.
+物理学远没有完结。
+
+170
+00:11:14,966 --> 00:11:17,727
+Most of the matter in the universe is dark:
+宇宙中的大部分物质是“暗”的：
+
+171
+00:11:17,727 --> 00:11:21,203
+we see its pull on galaxies, but not what it is.
+我们能看到它对星系的拉扯，却不知道它是什么。
+
+172
+00:11:21,203 --> 00:11:25,423
+And gravity and the quantum have yet to be joined in one theory.
+而引力和量子理论，至今还没有统一成一个理论。
+
+173
+00:11:25,823 --> 00:11:30,074
+Every law in this film began with someone noticing something small
+这部影片里的每一条定律，都始于有人注意到一件小事，
+
+174
+00:11:30,074 --> 00:11:31,715
+and asking why.
+并问了一句：为什么？
+
+175
+00:11:31,715 --> 00:11:34,671
+The world is still full of such questions.
+这个世界依然充满了这样的问题。
+
+176
+00:11:34,671 --> 00:11:36,392
+Look closely, and ask.
+仔细看，然后发问。
+
+177
+00:11:37,792 --> 00:11:40,884
+This video was created by Uio and Claude.
+本视频由 Uio 和 Claude 制作。
+
+178
+00:11:40,884 --> 00:11:42,013
+Thanks for watching!
+感谢观看！
+

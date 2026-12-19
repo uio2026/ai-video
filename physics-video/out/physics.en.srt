@@ -1,0 +1,712 @@
+1
+00:00:03,000 --> 00:00:05,737
+Let go of a drop of water, and it falls.
+
+2
+00:00:05,737 --> 00:00:09,148
+It strikes the surface, and rings spread out,
+
+3
+00:00:09,148 --> 00:00:11,802
+crossing and passing through one another.
+
+4
+00:00:12,502 --> 00:00:15,723
+Why does it fall? Why do the rings move as they do?
+
+5
+00:00:15,723 --> 00:00:20,020
+Physics is the search for the rules beneath everything that happens,
+
+6
+00:00:20,020 --> 00:00:23,002
+from a falling drop to a shining star,
+
+7
+00:00:23,002 --> 00:00:25,288
+written in the language of mathematics.
+
+8
+00:00:25,888 --> 00:00:28,279
+The astonishing thing is that it works.
+
+9
+00:00:28,279 --> 00:00:33,005
+A handful of laws, found by curious people over four centuries,
+
+10
+00:00:33,005 --> 00:00:35,810
+describe almost everything we see.
+
+11
+00:00:41,810 --> 00:00:43,118
+How the world works.
+
+12
+00:00:43,118 --> 00:00:44,977
+An introduction to physics.
+
+13
+00:00:45,777 --> 00:00:49,548
+We'll begin with motion and gravity, energy and heat,
+
+14
+00:00:49,548 --> 00:00:52,400
+then follow the trail through electricity and light,
+
+15
+00:00:52,400 --> 00:00:54,718
+to relativity, the quantum,
+
+16
+00:00:54,718 --> 00:00:56,828
+and the smallest pieces of matter.
+
+17
+00:01:02,128 --> 00:01:05,622
+For two thousand years, people followed Aristotle.
+
+18
+00:01:05,622 --> 00:01:09,775
+Heavy things, he taught, fall faster than light ones,
+
+19
+00:01:09,775 --> 00:01:13,557
+and anything that moves will stop unless something keeps pushing it.
+
+20
+00:01:13,957 --> 00:01:19,047
+Around 1600, Galileo Galilei tested these ideas.
+
+21
+00:01:19,047 --> 00:01:22,315
+He rolled balls down gentle ramps and timed them.
+
+22
+00:01:22,315 --> 00:01:28,239
+In equal times, the distances grew as one, four, nine, sixteen:
+
+23
+00:01:28,239 --> 00:01:29,646
+the square of the time.
+
+24
+00:01:30,246 --> 00:01:33,648
+Without air in the way, everything falls at the same rate.
+
+25
+00:01:33,648 --> 00:01:40,471
+In 1971, on the Moon, the astronaut David Scott dropped a hammer and a feather,
+
+26
+00:01:40,471 --> 00:01:41,977
+and they landed together.
+
+27
+00:01:42,577 --> 00:01:45,045
+Galileo saw something deeper, too.
+
+28
+00:01:45,045 --> 00:01:46,712
+Motion needs no cause.
+
+29
+00:01:46,712 --> 00:01:51,360
+A ball rolling on a perfectly smooth floor would roll forever.
+
+30
+00:01:51,360 --> 00:01:55,779
+Things slow down only because friction and air push back.
+
+31
+00:01:56,179 --> 00:01:59,906
+Isaac Newton built these insights into three laws.
+
+32
+00:01:59,906 --> 00:02:04,593
+First, an object keeps its motion unless a force acts on it.
+
+33
+00:02:04,593 --> 00:02:08,552
+Second, force equals mass times acceleration.
+
+34
+00:02:08,552 --> 00:02:11,691
+Third, every push comes with an equal push back.
+
+35
+00:02:12,091 --> 00:02:14,585
+The third law is how a rocket flies.
+
+36
+00:02:14,585 --> 00:02:16,655
+It throws hot gas down,
+
+37
+00:02:16,655 --> 00:02:18,726
+and the gas pushes the rocket up.
+
+38
+00:02:24,026 --> 00:02:26,508
+Newton then asked a bold question.
+
+39
+00:02:26,508 --> 00:02:28,747
+Is the force that pulls an apple to the ground
+
+40
+00:02:28,747 --> 00:02:31,943
+the same force that holds the Moon in its orbit?
+
+41
+00:02:32,343 --> 00:02:35,399
+Imagine firing a cannon from a high mountain.
+
+42
+00:02:35,399 --> 00:02:38,289
+The faster the ball, the farther it lands.
+
+43
+00:02:38,289 --> 00:02:44,474
+Fire it fast enough, and the Earth curves away beneath it as fast as it falls.
+
+44
+00:02:44,474 --> 00:02:47,003
+It never lands. It is in orbit.
+
+45
+00:02:47,603 --> 00:02:50,227
+So the Moon is falling too, all the time.
+
+46
+00:02:50,227 --> 00:02:54,654
+Newton found that gravity weakens with the square of the distance.
+
+47
+00:02:54,654 --> 00:02:59,470
+One law explained the apple, the Moon, the tides and the planets.
+
+48
+00:02:59,870 --> 00:03:06,290
+It was so exact that in 1846, astronomers used it to find a planet no one had seen.
+
+49
+00:03:06,290 --> 00:03:09,520
+Uranus was straying from its predicted path.
+
+50
+00:03:09,520 --> 00:03:13,100
+They worked out where an unseen planet must be pulling it from,
+
+51
+00:03:13,100 --> 00:03:16,118
+pointed a telescope there, and found Neptune.
+
+52
+00:03:21,418 --> 00:03:22,986
+Watch a pendulum swing.
+
+53
+00:03:22,986 --> 00:03:26,202
+At the top it pauses; at the bottom it races.
+
+54
+00:03:26,202 --> 00:03:28,538
+Something is being traded back and forth.
+
+55
+00:03:28,938 --> 00:03:30,154
+We call it energy.
+
+56
+00:03:30,154 --> 00:03:33,592
+Energy of motion, and energy stored by height.
+
+57
+00:03:33,592 --> 00:03:37,812
+One grows as the other shrinks, and the total stays the same.
+
+58
+00:03:38,212 --> 00:03:44,613
+Energy takes many forms: chemical, electrical, nuclear, the energy of light.
+
+59
+00:03:44,613 --> 00:03:47,191
+It can change from one form to another,
+
+60
+00:03:47,191 --> 00:03:49,979
+but it is never created and never destroyed.
+
+61
+00:03:50,379 --> 00:03:54,875
+Momentum, mass times velocity, is conserved as well.
+
+62
+00:03:54,875 --> 00:03:58,156
+That is why a Newton's cradle passes one ball's swing
+
+63
+00:03:58,156 --> 00:03:59,948
+cleanly through the others.
+
+64
+00:04:00,348 --> 00:04:04,676
+In 1918, the mathematician Emmy Noether showed why.
+
+65
+00:04:04,676 --> 00:04:08,166
+Every conservation law comes from a symmetry.
+
+66
+00:04:08,166 --> 00:04:14,195
+Because the laws of physics are the same today as tomorrow, energy is conserved.
+
+67
+00:04:14,195 --> 00:04:18,151
+Because they are the same here as there, so is momentum.
+
+68
+00:04:23,451 --> 00:04:27,736
+When a pendulum finally stops, where has its energy gone?
+
+69
+00:04:27,736 --> 00:04:30,600
+Into heat. And heat is motion:
+
+70
+00:04:30,600 --> 00:04:34,777
+the jiggling of countless atoms, far too small to see.
+
+71
+00:04:35,177 --> 00:04:41,436
+In 1827, Robert Brown watched tiny particles from pollen jittering in water.
+
+72
+00:04:41,436 --> 00:04:44,678
+In 1905, Albert Einstein explained it:
+
+73
+00:04:44,678 --> 00:04:49,040
+they are being kicked, from every side, by molecules of water.
+
+74
+00:04:49,040 --> 00:04:52,416
+Experiments soon confirmed it. Atoms are real.
+
+75
+00:04:53,016 --> 00:04:56,459
+Temperature measures how fast the atoms move.
+
+76
+00:04:56,459 --> 00:05:01,173
+Heat a gas, and its atoms strike the walls harder and more often.
+
+77
+00:05:01,173 --> 00:05:02,562
+That push is pressure.
+
+78
+00:05:02,962 --> 00:05:06,506
+Heat flows from hot to cold, never the other way.
+
+79
+00:05:06,506 --> 00:05:10,074
+Mix two gases, and they never unmix on their own.
+
+80
+00:05:10,074 --> 00:05:13,303
+This is the second law of thermodynamics:
+
+81
+00:05:13,303 --> 00:05:17,220
+entropy, a measure of disorder, tends to grow.
+
+82
+00:05:17,620 --> 00:05:20,684
+It may be the reason time has a direction at all.
+
+83
+00:05:25,984 --> 00:05:29,646
+Matter carries electric charge, positive and negative.
+
+84
+00:05:29,646 --> 00:05:33,188
+Like charges repel, opposite charges attract,
+
+85
+00:05:33,188 --> 00:05:37,870
+and these forces hold every atom and every living cell together.
+
+86
+00:05:38,270 --> 00:05:42,088
+Michael Faraday pictured the space around a charge or a magnet
+
+87
+00:05:42,088 --> 00:05:44,171
+filled with lines of force.
+
+88
+00:05:44,171 --> 00:05:45,369
+We call it a field.
+
+89
+00:05:45,369 --> 00:05:49,637
+Iron filings scattered near a magnet trace its lines.
+
+90
+00:05:50,037 --> 00:05:55,754
+In 1831 he found that a moving magnet makes a current flow in a coil of wire.
+
+91
+00:05:55,754 --> 00:06:00,363
+Electricity and magnetism are two sides of one thing.
+
+92
+00:06:00,363 --> 00:06:03,908
+Almost every power station on Earth still works this way.
+
+93
+00:06:04,308 --> 00:06:08,818
+James Clerk Maxwell gathered all of it into four equations.
+
+94
+00:06:08,818 --> 00:06:12,555
+They predicted waves of electric and magnetic fields,
+
+95
+00:06:12,555 --> 00:06:14,443
+each one renewing the other,
+
+96
+00:06:14,443 --> 00:06:17,633
+racing through space at a speed he could calculate.
+
+97
+00:06:17,633 --> 00:06:19,083
+It was the speed of light.
+
+98
+00:06:19,683 --> 00:06:21,983
+Light is an electromagnetic wave.
+
+99
+00:06:21,983 --> 00:06:29,184
+So are radio, microwaves, infrared, ultraviolet, X-rays and gamma rays.
+
+100
+00:06:29,184 --> 00:06:31,736
+They differ only in wavelength,
+
+101
+00:06:31,736 --> 00:06:35,054
+and our eyes see just a sliver of the range.
+
+102
+00:06:40,354 --> 00:06:43,450
+All waves share a strange talent: they add.
+
+103
+00:06:43,450 --> 00:06:46,068
+Where crest meets crest, they build.
+
+104
+00:06:46,068 --> 00:06:48,862
+Where crest meets trough, they cancel.
+
+105
+00:06:49,262 --> 00:06:54,468
+In 1801, Thomas Young let light pass through two narrow slits.
+
+106
+00:06:54,468 --> 00:06:58,466
+On the screen beyond, he saw bright and dark bands:
+
+107
+00:06:58,466 --> 00:07:01,487
+light from the two slits adding and cancelling.
+
+108
+00:07:01,487 --> 00:07:02,683
+Light is a wave.
+
+109
+00:07:03,083 --> 00:07:04,344
+And it is fast.
+
+110
+00:07:04,344 --> 00:07:08,823
+Light travels nearly three hundred thousand kilometres every second.
+
+111
+00:07:08,823 --> 00:07:13,182
+In one second, it could circle the Earth seven and a half times.
+
+112
+00:07:18,482 --> 00:07:20,892
+But Maxwell's equations held a puzzle.
+
+113
+00:07:20,892 --> 00:07:22,714
+They give light one speed,
+
+114
+00:07:22,714 --> 00:07:25,452
+however fast you are moving when you measure it.
+
+115
+00:07:25,852 --> 00:07:30,063
+In 1905, Albert Einstein took this at its word.
+
+116
+00:07:30,063 --> 00:07:33,162
+If the speed of light is the same for everyone,
+
+117
+00:07:33,162 --> 00:07:36,555
+then time and space themselves must stretch.
+
+118
+00:07:36,955 --> 00:07:41,440
+Picture a clock made of light, bouncing between two mirrors.
+
+119
+00:07:41,440 --> 00:07:46,817
+When the clock moves past you, its light follows a longer, slanted path.
+
+120
+00:07:46,817 --> 00:07:48,458
+Each tick takes longer.
+
+121
+00:07:48,458 --> 00:07:50,530
+Moving clocks run slow.
+
+122
+00:07:51,130 --> 00:07:56,250
+Mass and energy turned out to be two forms of the same thing.
+
+123
+00:07:56,250 --> 00:07:58,672
+E equals m c squared.
+
+124
+00:07:58,672 --> 00:08:03,594
+Because c is so large, a little mass holds enormous energy.
+
+125
+00:08:03,594 --> 00:08:09,680
+In the Sun's core, a tiny fraction of the mass of fusing hydrogen becomes sunlight.
+
+126
+00:08:10,080 --> 00:08:13,381
+Ten years later, Einstein went further.
+
+127
+00:08:13,381 --> 00:08:16,597
+Gravity, he said, is not a force at all,
+
+128
+00:08:16,597 --> 00:08:20,165
+but the curving of space and time by mass and energy.
+
+129
+00:08:20,165 --> 00:08:24,999
+The planets follow the straightest paths they can through curved spacetime.
+
+130
+00:08:25,399 --> 00:08:27,069
+This is not just theory.
+
+131
+00:08:27,069 --> 00:08:34,439
+Clocks on GPS satellites run faster than clocks on the ground, by about thirty-eight microseconds a day.
+
+132
+00:08:34,439 --> 00:08:39,853
+Without relativity, the map on your phone would drift by around ten kilometres every day.
+
+133
+00:08:40,253 --> 00:08:45,909
+And in 2015, the LIGO detectors felt spacetime itself ripple,
+
+134
+00:08:45,909 --> 00:08:49,801
+from two black holes that collided more than a billion years ago.
+
+135
+00:08:55,101 --> 00:08:58,618
+At the same time, a second revolution was under way.
+
+136
+00:08:58,618 --> 00:09:02,616
+In 1900, Max Planck could explain the glow of hot objects
+
+137
+00:09:02,616 --> 00:09:07,264
+only if energy came in tiny packets, called quanta.
+
+138
+00:09:07,264 --> 00:09:12,173
+Einstein showed that light itself comes in such packets: photons.
+
+139
+00:09:12,573 --> 00:09:14,161
+Atoms are quantum too.
+
+140
+00:09:14,161 --> 00:09:17,429
+Their electrons can have only certain energies,
+
+141
+00:09:17,429 --> 00:09:22,137
+so each element gives off its own set of colours, like a fingerprint.
+
+142
+00:09:22,537 --> 00:09:26,748
+Now send electrons through two slits, one at a time.
+
+143
+00:09:26,748 --> 00:09:29,131
+Each one arrives as a single dot.
+
+144
+00:09:29,131 --> 00:09:33,245
+But as thousands build up, the bands of interference appear.
+
+145
+00:09:33,245 --> 00:09:37,627
+Each electron travels like a wave, through both slits at once.
+
+146
+00:09:38,227 --> 00:09:42,379
+Quantum mechanics can't say where one electron will land,
+
+147
+00:09:42,379 --> 00:09:44,449
+only the chance of each place.
+
+148
+00:09:44,449 --> 00:09:48,642
+And some pairs of quantities, like position and momentum,
+
+149
+00:09:48,642 --> 00:09:51,049
+can never both be known exactly.
+
+150
+00:09:51,449 --> 00:09:56,275
+Strange as it is, it is the most precisely tested theory we have.
+
+151
+00:09:56,275 --> 00:09:59,087
+It gave us the transistor and the computer chip,
+
+152
+00:09:59,087 --> 00:10:02,712
+the laser, the LED and the MRI scanner.
+
+153
+00:10:08,012 --> 00:10:14,395
+In 1911, Ernest Rutherford's team fired alpha particles at a thin gold foil.
+
+154
+00:10:14,395 --> 00:10:17,637
+Most went straight through, but a few bounced back.
+
+155
+00:10:17,637 --> 00:10:23,264
+Every atom has a tiny, dense nucleus, with electrons far around it.
+
+156
+00:10:23,664 --> 00:10:26,087
+If an atom were the size of a stadium,
+
+157
+00:10:26,087 --> 00:10:29,251
+its nucleus would be a small bead at the centre.
+
+158
+00:10:29,251 --> 00:10:32,408
+Almost all of an atom is empty space.
+
+159
+00:10:32,808 --> 00:10:36,216
+The nucleus is made of protons and neutrons,
+
+160
+00:10:36,216 --> 00:10:39,354
+and each of those is made of three quarks.
+
+161
+00:10:39,354 --> 00:10:43,513
+As far as we know, quarks and electrons have no smaller parts.
+
+162
+00:10:43,913 --> 00:10:46,618
+Only four forces act among them:
+
+163
+00:10:46,618 --> 00:10:49,118
+gravity; electromagnetism;
+
+164
+00:10:49,118 --> 00:10:52,152
+the strong force, which binds the nucleus;
+
+165
+00:10:52,152 --> 00:10:55,749
+and the weak force, behind some kinds of radioactivity.
+
+166
+00:10:56,149 --> 00:11:01,718
+The particles, and every force but gravity, fit together in the Standard Model.
+
+167
+00:11:01,718 --> 00:11:04,986
+Its last predicted piece, the Higgs boson,
+
+168
+00:11:04,986 --> 00:11:07,534
+was found at CERN in 2012.
+
+169
+00:11:12,834 --> 00:11:14,966
+Physics is far from finished.
+
+170
+00:11:14,966 --> 00:11:17,727
+Most of the matter in the universe is dark:
+
+171
+00:11:17,727 --> 00:11:21,203
+we see its pull on galaxies, but not what it is.
+
+172
+00:11:21,203 --> 00:11:25,423
+And gravity and the quantum have yet to be joined in one theory.
+
+173
+00:11:25,823 --> 00:11:30,074
+Every law in this film began with someone noticing something small
+
+174
+00:11:30,074 --> 00:11:31,715
+and asking why.
+
+175
+00:11:31,715 --> 00:11:34,671
+The world is still full of such questions.
+
+176
+00:11:34,671 --> 00:11:36,392
+Look closely, and ask.
+
+177
+00:11:37,792 --> 00:11:40,884
+This video was created by Uio and Claude.
+
+178
+00:11:40,884 --> 00:11:42,013
+Thanks for watching!
+
