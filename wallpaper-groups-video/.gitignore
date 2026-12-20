@@ -1,0 +1,5 @@
+build/
+out/
+*.jpg
+__pycache__/
+media/

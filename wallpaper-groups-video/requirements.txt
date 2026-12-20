@@ -1,0 +1,10 @@
+numpy
+scipy
+Pillow
+moderngl
+manim>=0.19
+kokoro>=0.9
+soundfile
+stable-ts
+pytest
+fonttools
