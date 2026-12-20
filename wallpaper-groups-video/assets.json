@@ -34,7 +34,8 @@
   "date": "1856 (plates); 1910 Quaritch reprint scan",
   "licence": "Public domain",
   "licence_url": "",
-  "made": "1856 (plates); 1910 Quaritch reprint scan"
+  "made": "1856 (plates); 1910 Quaritch reprint scan",
+  "display": "plate_zoom"
  },
  {
   "id": "jones_egyptian8",
@@ -55,7 +56,8 @@
   "date": "1856 (plates); 1910 Quaritch reprint scan",
   "licence": "Public domain",
   "licence_url": "",
-  "made": "1856 (plates); 1910 Quaritch reprint scan"
+  "made": "1856 (plates); 1910 Quaritch reprint scan",
+  "display": "plate_zoom"
  },
  {
   "id": "jones_roman",
@@ -117,7 +119,8 @@
   "date": "1856 (plates); 1910 Quaritch reprint scan",
   "licence": "Public domain",
   "licence_url": "",
-  "made": "1856 (plates); 1910 Quaritch reprint scan"
+  "made": "1856 (plates); 1910 Quaritch reprint scan",
+  "display": "plate_zoom"
  },
  {
   "id": "jones_persian",
@@ -138,7 +141,8 @@
   "date": "1856 (plates); 1910 Quaritch reprint scan",
   "licence": "Public domain",
   "licence_url": "",
-  "made": "1856 (plates); 1910 Quaritch reprint scan"
+  "made": "1856 (plates); 1910 Quaritch reprint scan",
+  "display": "plate_zoom"
  },
  {
   "id": "jones_chinese",
@@ -162,7 +166,8 @@
   "date": "1856 (plates); 1910 Quaritch reprint scan",
   "licence": "Public domain",
   "licence_url": "",
-  "made": "1856 (plates); 1910 Quaritch reprint scan"
+  "made": "1856 (plates); 1910 Quaritch reprint scan",
+  "display": "plate_zoom"
  },
  {
   "id": "jones_middleages",
@@ -183,7 +188,8 @@
   "date": "1856 (plates); 1910 Quaritch reprint scan",
   "licence": "Public domain",
   "licence_url": "",
-  "made": "1856 (plates); 1910 Quaritch reprint scan"
+  "made": "1856 (plates); 1910 Quaritch reprint scan",
+  "display": "plate_zoom"
  },
  {
   "id": "jordan",
@@ -259,7 +265,8 @@
   "author": "René Just Haüy",
   "date": "1822",
   "licence": "CC BY-SA 4.0",
-  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "display": "framed"
  },
  {
   "id": "kepler",
@@ -301,7 +308,8 @@
   "author": "Johannes Kepler",
   "date": "1619",
   "licence": "Public domain",
-  "licence_url": ""
+  "licence_url": "",
+  "display": "framed"
  },
  {
   "id": "kepler_pentagons",
@@ -321,7 +329,8 @@
   "author": "Johannes Kepler",
   "date": "1619",
   "licence": "Public domain",
-  "licence_url": ""
+  "licence_url": "",
+  "display": "framed"
  },
  {
   "id": "shechtman",
@@ -524,7 +533,8 @@
   "date": "1912-06-08",
   "licence": "Public domain",
   "licence_url": "",
-  "credit": "Walter Friedrich, Paul Knipping and Max Laue"
+  "credit": "Walter Friedrich, Paul Knipping and Max Laue",
+  "display": "framed"
  },
  {
   "id": "ex_p31m",
@@ -547,7 +557,8 @@
   "author": "Owen Jones",
   "date": "1856",
   "licence": "Public domain",
-  "licence_url": ""
+  "licence_url": "",
+  "display": "framed"
  },
  {
   "id": "ex_p6",
@@ -570,7 +581,8 @@
   "author": "Owen Jones",
   "date": "1856",
   "licence": "Public domain",
-  "licence_url": ""
+  "licence_url": "",
+  "display": "framed"
  },
  {
   "id": "ex_pm",
@@ -593,7 +605,8 @@
   "author": "Owen Jones",
   "date": "1856",
   "licence": "Public domain",
-  "licence_url": ""
+  "licence_url": "",
+  "display": "framed"
  },
  {
   "id": "ex_pmg",
@@ -616,7 +629,8 @@
   "author": "Owen Jones",
   "date": "1856",
   "licence": "Public domain",
-  "licence_url": ""
+  "licence_url": "",
+  "display": "framed"
  },
  {
   "id": "ex_p2",
@@ -639,7 +653,8 @@
   "author": "Owen Jones",
   "date": "1856",
   "licence": "Public domain",
-  "licence_url": ""
+  "licence_url": "",
+  "display": "framed"
  },
  {
   "id": "ex_p6m",
@@ -662,7 +677,8 @@
   "author": "Owen Jones",
   "date": "1856",
   "licence": "Public domain",
-  "licence_url": ""
+  "licence_url": "",
+  "display": "framed"
  },
  {
   "id": "ex_p4m",
@@ -685,7 +701,8 @@
   "author": "Owen Jones",
   "date": "1856",
   "licence": "Public domain",
-  "licence_url": ""
+  "licence_url": "",
+  "display": "framed"
  },
  {
   "id": "ex_cm",
@@ -809,7 +826,8 @@
   "date": "2005",
   "licence": "Public domain",
   "licence_url": "",
-  "made": "2005"
+  "made": "2005",
+  "display": "framed"
  },
  {
   "id": "ex_p3m1",
@@ -832,7 +850,8 @@
   "author": "Owen Jones",
   "date": "1856",
   "licence": "Public domain",
-  "licence_url": ""
+  "licence_url": "",
+  "display": "framed"
  },
  {
   "id": "q_brick",

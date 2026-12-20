@@ -7,6 +7,14 @@ at Commons' standard widths (3840, 1920, 1280, 960 or 500 pixels, below the
 original's width), waits a minute between files and backs off when told to.
 A first run takes about an hour; files already present are kept.
 
+Fields the renderers read from each entry: "uses" lists the script lines a
+picture serves ({"line", "group", "figure"}, figure being the number printed on
+an Owen Jones plate); "display" says how to show it: "plate_zoom" means show
+the whole plate, then zoom into the numbered figure (the figure alone is too
+small for a full frame), "framed" means a scan below 1280 px, shown framed on
+part of the frame rather than full-screen. Entries without "display" may fill
+the frame.
+
     python assets.py            download what is missing, then check sizes
     python assets.py --check    only check that every picture is present
     python assets.py --meta     (maintainers) refresh url, author, date,

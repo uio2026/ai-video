@@ -23,8 +23,8 @@ def say(key, en, zh, gap=0.6, read=None):
 # ================================================================== opening
 chapter("open", "Opening", "开篇")
 say("o_old",
-    "Long before anyone wrote down a theorem,| people were repeating patterns.| On the painted ceilings of Egyptian tombs,| spirals and rosettes march on in rows.| Roman floors carry the same knot, set in small stones,| again and again across a room.",
-    "早在有人写下第一条定理之前，|人们就已经在重复图案。|在古埃及墓室彩绘的天花板上，|螺旋和花饰一排排地延伸开去。|罗马人的地面上，同一个石子拼成的结，|在整个房间里一遍遍出现。")
+    "Long before anyone wrote down a theorem,| people were repeating patterns.| On the painted ceilings of Egyptian tombs,| spirals and rosettes march on in rows.| Roman floors repeat borders of twisted bands,| set in small stones, again and again across a room.",
+    "早在有人写下第一条定理之前，|人们就已经在重复图案。|在古埃及墓室彩绘的天花板上，|螺旋和花饰一排排地延伸开去。|罗马人的地面上，用小石子拼成的绞索纹饰带，|在整个房间里一遍遍重复。")
 say("o_world",
     "In China, carpenters fitted wooden lattice windows| from a handful of repeating joints.| In Islamic lands, tile cutters built walls of interlocking stars| that seem to run on forever.| Weavers in Peru, Persia and Flanders did the same with thread.",
     "在中国，木匠用几种反复出现的榫卯，|拼出整扇的花格窗。|在伊斯兰世界，瓷砖匠用彼此咬合的星形铺满墙面，|仿佛可以无穷无尽地延续下去。|秘鲁、波斯和佛兰德斯的织工，也用丝线做着同样的事。")
@@ -166,17 +166,17 @@ say("s_key",
 
 # ---- no rotation
 say("g_p1",
-    "p1, or o, is the simplest: translations and nothing else.| Turn it, flip it, and it no longer fits;| only sliding works.| One motif, copied across a slanted grid, all facing the same way.| A fabric printed with a single sprig repeated in rows is p1.",
-    "p1，康威记作 o，是最简单的一种：只有平移，别无其他。|转一转、翻一翻，就对不上了；|只有滑动才行。|一个图形沿倾斜的网格复制，朝向全都一样。|印着一枝小花反复排列的布料，就是 p1。", 0.8,
-    read="pee one, or oh, is the simplest: translations and nothing else.| Turn it, flip it, and it no longer fits;| only sliding works.| One motif, copied across a slanted grid, all facing the same way.| A fabric printed with a single sprig repeated in rows is pee one.")
+    "p1, or o, is the simplest: translations and nothing else.| Turn it, flip it, and it no longer fits;| only sliding works.| One motif, copied across a slanted grid, all facing the same way.| A medieval painted pattern of single sprigs, set in rows, is p1.",
+    "p1，康威记作 o，是最简单的一种：只有平移，别无其他。|转一转、翻一翻，就对不上了；|只有滑动才行。|一个图形沿倾斜的网格复制，朝向全都一样。|中世纪彩绘图案里一枝枝小花排成行，就是 p1。", 0.8,
+    read="pee one, or oh, is the simplest: translations and nothing else.| Turn it, flip it, and it no longer fits;| only sliding works.| One motif, copied across a slanted grid, all facing the same way.| A medieval painted pattern of single sprigs, set in rows, is pee one.")
 say("g_pm",
-    "pm, or **, adds mirrors, all parallel to each other.| Fold the pattern along any mirror line,| and the two halves meet exactly.| Every motif is reflected into a matching twin beside it.| Rows of upright tulips on a printed cloth are pm.",
-    "pm，康威记作 **，加入了镜线，而且彼此平行。|沿任意一条镜线对折，|两边恰好完全重合。|每个图形都被反射出一个对称的孪生兄弟。|印花布上一排排直立的郁金香，就是 pm。", 0.8,
-    read="pee em, or star star, adds mirrors, all parallel to each other.| Fold the pattern along any mirror line,| and the two halves meet exactly.| Every motif is reflected into a matching twin beside it.| Rows of upright tulips on a printed cloth are pee em.")
+    "pm, or **, adds mirrors, all parallel to each other.| Fold the pattern along any mirror line,| and the two halves meet exactly.| Every motif is reflected into a matching twin beside it.| Rows of five-pointed stars on an Egyptian ceiling are pm.",
+    "pm，康威记作 **，加入了镜线，而且彼此平行。|沿任意一条镜线对折，|两边恰好完全重合。|每个图形都被反射出一个对称的孪生兄弟。|埃及墓室天花板上一排排的五角星，就是 pm。", 0.8,
+    read="pee em, or star star, adds mirrors, all parallel to each other.| Fold the pattern along any mirror line,| and the two halves meet exactly.| Every motif is reflected into a matching twin beside it.| Rows of five-pointed stars on an Egyptian ceiling are pee em.")
 say("g_pg",
-    "pg, or ××, has glide reflections but no mirrors.| Fold it along a glide axis and nothing matches,| until you also slide it half a step.| It is the footprint pattern, repeated row after row.| Leaves set alternately along parallel stems make pg.",
-    "pg，康威记作 ××，有滑移反射，却没有镜线。|沿滑移反射轴对折，什么也对不上，|除非再滑动半步。|这就是脚印的规律，一行接一行地重复。|沿一根根平行茎秆交替生长的叶子，构成 pg。", 0.8,
-    read="pee gee, or cross cross, has glide reflections but no mirrors.| Fold it along a glide axis and nothing matches,| until you also slide it half a step.| It is the footprint pattern, repeated row after row.| Leaves set alternately along parallel stems make pee gee.")
+    "pg, or ××, has glide reflections but no mirrors.| Fold it along a glide axis and nothing matches,| until you also slide it half a step.| It is the footprint pattern, repeated row after row.",
+    "pg，康威记作 ××，有滑移反射，却没有镜线。|沿滑移反射轴对折，什么也对不上，|除非再滑动半步。|这就是脚印的规律，一行接一行地重复。", 0.8,
+    read="pee gee, or cross cross, has glide reflections but no mirrors.| Fold it along a glide axis and nothing matches,| until you also slide it half a step.| It is the footprint pattern, repeated row after row.")
 say("g_cm",
     "cm, or *×, has parallel mirrors and, between them, glides.| Each row is a mirror image of itself,| and each row sits half a step along from the next.| That stagger is the centred rectangular lattice.| The fleurs-de-lis scattered in offset rows| on old French fabrics are cm.",
     "cm，康威记作 *×，有平行的镜线，镜线之间还有滑移反射轴。|每一行都关于自身镜像对称，|而相邻两行彼此错开半步。|这种错开，正来自有心矩形晶格。|法国古织物上错行排列的鸢尾花纹，|就是 cm。", 0.8,
@@ -184,17 +184,17 @@ say("g_cm",
 
 # ---- two-fold
 say("g_p2",
-    "p2, or 2222, adds half-turns.| Spin the pattern half a turn about the right point,| and it lands on itself.| There are four different kinds of two-fold centre,| which is what the four twos record.| A floor of plain parallelogram tiles is p2.",
-    "p2，康威记作 2222，加入了半圈旋转。|绕合适的点把图案转半圈，|它就与自身重合。|它有四类不同的二重旋转中心，|四个 2 记录的就是它们。|一片普通的平行四边形瓷砖地面，就是 p2。", 0.8,
-    read="pee two, or two two two two, adds half-turns.| Spin the pattern half a turn about the right point,| and it lands on itself.| There are four different kinds of two-fold centre,| which is what the four twos record.| A floor of plain parallelogram tiles is pee two.")
+    "p2, or 2222, adds half-turns.| Spin the pattern half a turn about the right point,| and it lands on itself.| There are four different kinds of two-fold centre,| which is what the four twos record.| On another ceiling from the same tombs,| rows of rosettes and running spirals make p2.",
+    "p2，康威记作 2222，加入了半圈旋转。|绕合适的点把图案转半圈，|它就与自身重合。|它有四类不同的二重旋转中心，|四个 2 记录的就是它们。|同一批墓室的另一片天花板上，|一排排花饰和连绵的螺旋，构成 p2。", 0.8,
+    read="pee two, or two two two two, adds half-turns.| Spin the pattern half a turn about the right point,| and it lands on itself.| There are four different kinds of two-fold centre,| which is what the four twos record.| On another ceiling from the same tombs,| rows of rosettes and running spirals make pee two.")
 say("g_pmm",
     "pmm, or *2222, has mirrors in two perpendicular directions.| It is the symmetry of a plain rectangle,| repeated across the plane.| Wherever two mirrors cross there is a half-turn.| A grid of rectangular tiles, like bricks in stack bond, is pmm.",
     "pmm，康威记作 *2222，有两个互相垂直方向的镜线。|这正是一个普通矩形的对称，|在整个平面上重复。|两条镜线相交之处，就有一个二重旋转中心。|矩形瓷砖排成的整齐网格，比如对缝砌的砖，就是 pmm。", 0.8,
     read="pee em em, or star two two two two, has mirrors in two perpendicular directions.| It is the symmetry of a plain rectangle,| repeated across the plane.| Wherever two mirrors cross there is a half-turn.| A grid of rectangular tiles, like bricks in stack bond, is pee em em.")
 say("g_pmg",
-    "pmg, or 22*, has mirrors in one direction| and glides in the other.| Each motif has a mirror twin beside it,| and an upside-down twin half a step along.| Its half-turn centres sit between the mirrors, never on them.| Rows of hearts pointing alternately up and down are pmg.",
-    "pmg，康威记作 22*，一个方向上有镜线，|另一个方向上有滑移反射。|每个图形旁边有一个镜像孪生，|半步之外还有一个倒过来的孪生。|它的二重旋转中心位于镜线之间，从不落在镜线上。|一排排上下交替的心形，就是 pmg。", 0.8,
-    read="pee em gee, or two two star, has mirrors in one direction| and glides in the other.| Each motif has a mirror twin beside it,| and an upside-down twin half a step along.| Its half-turn centres sit between the mirrors, never on them.| Rows of hearts pointing alternately up and down are pee em gee.")
+    "pmg, or 22*, has mirrors in one direction| and glides in the other.| Each motif has a mirror twin beside it,| and an upside-down twin half a step along.| Its half-turn centres sit between the mirrors, never on them.| Egyptian painters made it from lotus flowers| pointing alternately up and down.",
+    "pmg，康威记作 22*，一个方向上有镜线，|另一个方向上有滑移反射。|每个图形旁边有一个镜像孪生，|半步之外还有一个倒过来的孪生。|它的二重旋转中心位于镜线之间，从不落在镜线上。|埃及画师用莲花画出了它，|一朵朝上，一朵朝下，交替排列。", 0.8,
+    read="pee em gee, or two two star, has mirrors in one direction| and glides in the other.| Each motif has a mirror twin beside it,| and an upside-down twin half a step along.| Its half-turn centres sit between the mirrors, never on them.| Egyptian painters made it from lotus flowers| pointing alternately up and down.")
 say("g_pgg",
     "pgg, or 22×, has glides in two directions and half-turns,| but no mirrors at all.| Every brick is flipped and shifted into its neighbour,| yet no line divides the pattern into mirror halves.| It is the herringbone:| the parquet floors and brick paths| where blocks zigzag at right angles.",
     "pgg，康威记作 22×，两个方向都有滑移反射，还有二重旋转，|却没有一条镜线。|每块砖都经过翻转和错位，变成它的邻居，|却没有任何一条线能把图案分成镜像的两半。|它就是人字纹：|镶木地板和砖铺小路上，|砖块以直角来回交错。", 0.8,
@@ -206,9 +206,9 @@ say("g_cmm",
 
 # ---- four-fold
 say("g_p4",
-    "p4, or 442, brings quarter-turns, on a square lattice.| No mirrors, so everything swirls one way.| Its quarter-turn centres come in two kinds,| with half-turn centres between them.| That is exactly what 442 says.| The pinwheel blocks of a patchwork quilt are p4.",
-    "p4，康威记作 442，在正方晶格上加入了四分之一圈的旋转。|没有镜线，所以一切都朝一个方向旋转。|它的四重旋转中心分为两类，|两者之间还有二重旋转中心。|这正是 442 的含义。|拼布被子上的风车图案，就是 p4。", 0.8,
-    read="pee four, or four four two, brings quarter-turns, on a square lattice.| No mirrors, so everything swirls one way.| Its quarter-turn centres come in two kinds,| with half-turn centres between them.| That is exactly what four four two says.| The pinwheel blocks of a patchwork quilt are pee four.")
+    "p4, or 442, brings quarter-turns, on a square lattice.| No mirrors, so everything swirls one way.| Its quarter-turn centres come in two kinds,| with half-turn centres between them.| That is exactly what 442 says.| Spirals all turning one way round rosettes,| painted on yet another Egyptian ceiling, are p4.",
+    "p4，康威记作 442，在正方晶格上加入了四分之一圈的旋转。|没有镜线，所以一切都朝一个方向旋转。|它的四重旋转中心分为两类，|两者之间还有二重旋转中心。|这正是 442 的含义。|又一片埃及天花板上，螺旋绕着花饰，|全都朝一个方向旋转，这就是 p4。", 0.8,
+    read="pee four, or four four two, brings quarter-turns, on a square lattice.| No mirrors, so everything swirls one way.| Its quarter-turn centres come in two kinds,| with half-turn centres between them.| That is exactly what four four two says.| Spirals all turning one way round rosettes,| painted on yet another Egyptian ceiling, are pee four.")
 say("g_p4m",
     "p4m, or *442, is the square with all its mirrors:| across the sides and along the diagonals,| with every rotation centre on a mirror.| A plain grid of square tiles already has all of it.| Many Islamic tile panels of eight-pointed stars are p4m.",
     "p4m，康威记作 *442，是带着全部镜线的正方形：|有平行于边的，也有沿对角线的，|每个旋转中心都在镜线上。|一片普通的正方形瓷砖网格，就已经具备了这一切。|许多由八角星组成的伊斯兰瓷砖壁板，就是 p4m。", 0.8,
@@ -220,13 +220,13 @@ say("g_p4g",
 
 # ---- three-fold
 say("g_p3",
-    "p3, or 333, has three different kinds of three-fold centre| on the hexagonal lattice, and no mirrors.| Turn a third of a turn about any of them,| and the pattern returns.| Hexagonal tiles, each painted with a three-armed swirl| all turning the same way, are p3.",
-    "p3，康威记作 333，在六角晶格上有三类不同的三重旋转中心，|没有镜线。|绕其中任何一个转三分之一圈，|图案都能复原。|六边形瓷砖，每块画着一个三臂旋涡，|全都朝同一方向旋转，就是 p3。", 0.8,
-    read="pee three, or three three three, has three different kinds of three-fold centre| on the hexagonal lattice, and no mirrors.| Turn a third of a turn about any of them,| and the pattern returns.| Hexagonal tiles, each painted with a three-armed swirl| all turning the same way, are pee three.")
+    "p3, or 333, has three different kinds of three-fold centre| on the hexagonal lattice, and no mirrors.| Turn a third of a turn about any of them,| and the pattern returns.| Paving stones with curved edges,| all turning the same way, are p3.",
+    "p3，康威记作 333，在六角晶格上有三类不同的三重旋转中心，|没有镜线。|绕其中任何一个转三分之一圈，|图案都能复原。|边缘弯曲的铺路石，|全都朝同一方向旋转，就是 p3。", 0.8,
+    read="pee three, or three three three, has three different kinds of three-fold centre| on the hexagonal lattice, and no mirrors.| Turn a third of a turn about any of them,| and the pattern returns.| Paving stones with curved edges,| all turning the same way, are pee three.")
 say("g_p3m1",
-    "p3m1, or *333, adds mirrors in three directions,| cutting the plane into equilateral triangles,| and every three-fold centre lies on a mirror.| Wherever mirrors meet, they meet at sixty degrees.| A floor of triangles in two alternating colours is p3m1.",
-    "p3m1，康威记作 *333，加入了三个方向的镜线，|把平面分割成一个个等边三角形，|而且每个三重旋转中心都在镜线上。|镜线相交之处，夹角都是六十度。|用两种颜色交替铺成的三角形地面，就是 p3m1。", 0.8,
-    read="pee three em one, or star three three three, adds mirrors in three directions,| cutting the plane into equilateral triangles,| and every three-fold centre lies on a mirror.| Wherever mirrors meet, they meet at sixty degrees.| A floor of triangles in two alternating colours is pee three em one.")
+    "p3m1, or *333, adds mirrors in three directions,| cutting the plane into equilateral triangles,| and every three-fold centre lies on a mirror.| Wherever mirrors meet, they meet at sixty degrees.| Persian tiles of hexagons and triangles,| the triangles in two alternating colours, are p3m1.",
+    "p3m1，康威记作 *333，加入了三个方向的镜线，|把平面分割成一个个等边三角形，|而且每个三重旋转中心都在镜线上。|镜线相交之处，夹角都是六十度。|由六边形和三角形组成的波斯瓷砖，|三角形两种颜色交替，就是 p3m1。", 0.8,
+    read="pee three em one, or star three three three, adds mirrors in three directions,| cutting the plane into equilateral triangles,| and every three-fold centre lies on a mirror.| Wherever mirrors meet, they meet at sixty degrees.| Persian tiles of hexagons and triangles,| the triangles in two alternating colours, are pee three em one.")
 say("g_p31m",
     "p31m, or 3*3, also has mirrors in three directions,| but one kind of three-fold centre lies off them.| The other kind sits where three mirrors cross.| This is the easiest pair to confuse.| In a Persian glazed tile that Owen Jones printed in 1856,| three-petalled flowers sit on the mirrors,| and pinwheels of green diamonds turn between them.",
     "p31m，康威记作 3*3，同样有三个方向的镜线，|但有一类三重旋转中心不在镜线上。|另一类则位于三条镜线的交点上。|这是最容易弄混的一对。|欧文·琼斯1856年收录的一块波斯釉面砖上，|三瓣花坐落在镜线上，|绿色菱形组成的风车在它们之间旋转。", 0.8,
@@ -234,13 +234,13 @@ say("g_p31m",
 
 # ---- six-fold
 say("g_p6",
-    "p6, or 632, has six-fold, three-fold and two-fold centres,| like p3 and p2 combined,| and no mirrors.| Six, three, two: the Conway name simply lists its centres.| Rosettes with six curved blades, all spinning the same way, are p6.",
-    "p6，康威记作 632，有六重、三重和二重旋转中心，|好比 p3 和 p2 合在一起，|没有镜线。|六、三、二：康威的名字列出的正是这些中心。|六片弯叶、全部同向旋转的花饰，就是 p6。", 0.8,
-    read="pee six, or six three two, has six-fold, three-fold and two-fold centres,| like pee three and pee two combined,| and no mirrors.| Six, three, two: the Conway name simply lists its centres.| Rosettes with six curved blades, all spinning the same way, are pee six.")
+    "p6, or 632, has six-fold, three-fold and two-fold centres,| like p3 and p2 combined,| and no mirrors.| Six, three, two: the Conway name simply lists its centres.| Moorish bands whirling round six-petalled rosettes,| all one way, are p6.",
+    "p6，康威记作 632，有六重、三重和二重旋转中心，|好比 p3 和 p2 合在一起，|没有镜线。|六、三、二：康威的名字列出的正是这些中心。|摩尔式饰带绕着六瓣花饰回旋，|全都朝同一方向，就是 p6。", 0.8,
+    read="pee six, or six three two, has six-fold, three-fold and two-fold centres,| like pee three and pee two combined,| and no mirrors.| Six, three, two: the Conway name simply lists its centres.| Moorish bands whirling round six-petalled rosettes,| all one way, are pee six.")
 say("g_p6m",
-    "And p6m, or *632, has the most symmetry of all:| every rotation and every mirror the hexagon allows.| Its mirrors cut the plane into triangles| with angles of thirty, sixty and ninety degrees.| The hexagonal turtle-shell lattice of Chinese windows is p6m,| and so is the bees' honeycomb.",
-    "最后是 p6m，康威记作 *632，它的对称最多：|六边形所容许的每一种旋转、每一条镜线，它都有。|它的镜线把平面切成一个个三角形，|角度分别是三十度、六十度和九十度。|中国花窗里的龟背锦是 p6m，|蜜蜂的蜂巢也是。", 1.0,
-    read="And pee six em, or star six three two, has the most symmetry of all:| every rotation and every mirror the hexagon allows.| Its mirrors cut the plane into triangles| with angles of thirty, sixty and ninety degrees.| The hexagonal turtle-shell lattice of Chinese windows is pee six em,| and so is the bees' honeycomb.")
+    "And p6m, or *632, has the most symmetry of all:| every rotation and every mirror the hexagon allows.| Its mirrors cut the plane into triangles| with angles of thirty, sixty and ninety degrees.| A Chinese star lattice that Owen Jones printed is p6m,| and so is the bees' honeycomb.",
+    "最后是 p6m，康威记作 *632，它的对称最多：|六边形所容许的每一种旋转、每一条镜线，它都有。|它的镜线把平面切成一个个三角形，|角度分别是三十度、六十度和九十度。|欧文·琼斯收录的一种中国星形格纹是 p6m，|蜜蜂的蜂巢也是。", 1.0,
+    read="And pee six em, or star six three two, has the most symmetry of all:| every rotation and every mirror the hexagon allows.| Its mirrors cut the plane into triangles| with angles of thirty, sixty and ninety degrees.| A Chinese star lattice that Owen Jones printed is pee six em,| and so is the bees' honeycomb.")
 
 say("s_fedorov",
     "That is the whole list.| The first complete proof that it is complete| came in 1891, from the Russian crystallographer Evgraf Fedorov.",
@@ -332,6 +332,13 @@ say("q4_ans",
     "Quarter-turns, but no mirrors at all: p4.",
     "有四重旋转，却完全没有镜线：p4。", 0.8,
     read="Quarter-turns, but no mirrors at all: pee four.")
+say("q5_ask",
+    "And a parquet floor, laid in herringbone.",
+    "最后，一片人字纹拼花地板。", 3.0)
+say("q5_ans",
+    "Half-turns and glides in two directions, but no mirrors: pgg.",
+    "有二重旋转，两个方向都有滑移反射，却没有镜线：pgg。", 0.8,
+    read="Half-turns and glides in two directions, but no mirrors: pee gee gee.")
 say("p_alhambra",
     "Now a famous question.| Does the Alhambra, the Moorish palace in Granada,| contain all seventeen groups?| It is often said that it does.",
     "现在来看一个著名的问题。|格拉纳达的摩尔式宫殿阿尔罕布拉宫，|是否包含全部十七种对称群？|常有人说，是的。")
