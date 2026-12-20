@@ -8,3 +8,5 @@ soundfile
 stable-ts
 pytest
 fonttools
+# CPU PyTorch for Kokoro: python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+# Kokoro model (~330 MB) downloads from Hugging Face on first use; phonemes need espeak-ng (bundled by espeakng-loader)

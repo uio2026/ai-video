@@ -95,7 +95,7 @@ say("l_points",
 say("l_hauy",
     "The idea first came from crystals.| In the 1780s, the French priest René Just Haüy| noticed that a broken crystal of calcite| splits into smaller and smaller rhombs,| all of the same shape.",
     "这个想法最早来自晶体。|十八世纪八十年代，法国神父勒内·茹斯特·阿羽依|注意到，方解石晶体碎裂后|会裂成越来越小的菱面体，|形状全都一样。",
-    read="The idea first came from crystals.| In the seventeen-eighties, the French priest René Just Ah-oo-ee| noticed that a broken crystal of calcite| splits into smaller and smaller rhombs,| all of the same shape.")
+    read="The idea first came from crystals.| In the seventeen-eighties, the French priest René Just Ah-wee| noticed that a broken crystal of calcite| splits into smaller and smaller rhombs,| all of the same shape.")
 say("l_bricks",
     "He proposed that a crystal is built from tiny identical blocks,| his integrant molecules,| stacked in rows like bricks.| By 1801, his treatise on mineralogy had made it a theory.",
     "他提出，晶体由微小而完全相同的单元堆成，|他称之为“整合分子”，|像砖块一样一排排码放。|到1801年，他的矿物学专著已把这个想法发展成一套理论。")
@@ -300,7 +300,7 @@ chapter("spot", "VI · Spot the group", "六 · 认出它的群")
 say("p_doris",
     "How do you name the group of a pattern you meet in the street?| In 1978, the mathematician Doris Schattschneider| published a guide that is still in use,| a short chain of questions.",
     "在街上遇到一个图案，怎样说出它属于哪个群？|1978年，数学家多丽丝·沙特施奈德|发表了一份至今仍在使用的指南，|一串简短的问题。",
-    read="How do you name the group of a pattern you meet in the street?| In 1978, the mathematician Doris Shot-shnyder| published a guide that is still in use,| a short chain of questions.")
+    read="How do you name the group of a pattern you meet in the street?| In 1978, the mathematician Doris Shat-shny-der| published a guide that is still in use,| a short chain of questions.")
 say("p_steps",
     "First: what is the smallest turn that brings the pattern back?| Second: are there mirrors?| Third: are there glides that are not on mirrors?| And last: do the rotation centres lie on the mirrors, or between them?| A few answers lead to exactly one of the seventeen.",
     "第一：最少转多少，图案就能复原？|第二：有没有镜线？|第三：有没有不在镜线上的滑移反射轴？|最后：旋转中心是在镜线上，还是在镜线之间？|几个回答，就能锁定十七种中的唯一一种。", 0.8)
@@ -338,7 +338,7 @@ say("p_alhambra",
 say("p_dispute",
     "Some researchers have claimed to find every one.| Others, including the geometer Branko Grünbaum in 2006,| looked again and could not.| Much depends on what you count:| whether colours matter, and how strictly you read each design.| It is a real disagreement, and it is still open.",
     "有些研究者声称找到了全部十七种。|另一些人，包括几何学家布兰科·格伦鲍姆在2006年，|重新查看之后却没能找全。|这在很大程度上取决于怎么数：|颜色算不算，对每个图案又该读得多严格。|这是一个真实存在的分歧，至今没有定论。", 1.2,
-    read="Some researchers have claimed to find every one.| Others, including the geometer Branko Groon-baum in 2006,| looked again and could not.| Much depends on what you count:| whether colours matter, and how strictly you read each design.| It is a real disagreement, and it is still open.")
+    read="Some researchers have claimed to find every one.| Others, including the geometer Branko Groon-bowm in 2006,| looked again and could not.| Much depends on what you count:| whether colours matter, and how strictly you read each design.| It is a real disagreement, and it is still open.")
 
 # ================================================================== closing
 chapter("close", "Closing", "尾声")
@@ -349,7 +349,7 @@ say("c_laue",
 say("c_inside",
     "For the first time,| people could see the repeating order inside matter.| The lattices Haüy had imagined were real.",
     "人们第一次|看见了物质内部重复的秩序。|阿羽依当年想象的晶格，是真实存在的。",
-    read="For the first time,| people could see the repeating order inside matter.| The lattices Ah-oo-ee had imagined were real.")
+    read="For the first time,| people could see the repeating order inside matter.| The lattices Ah-wee had imagined were real.")
 say("c_space",
     "Today, every crystal structure that chemists solve| is filed under one of the 230 space groups,| the three-dimensional cousins of our seventeen.",
     "今天，化学家解出的每一种晶体结构，|都归入二百三十个空间群中的某一个，|它们是这十七种的三维亲戚。",
