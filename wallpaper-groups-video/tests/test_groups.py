@@ -59,7 +59,11 @@ def _on_a_line(p, lines, B):
     for q, d in lines:
         n = B @ d
         n = np.array([-n[1], n[0]]) / np.linalg.norm(n)
-        if abs(n @ (B @ (np.asarray(p) - q))) < 1e-8:
+        P = min(abs(n @ (B @ np.array(m, float)))
+                for m in itertools.product(range(-3, 4), repeat=2)
+                if abs(n @ (B @ np.array(m, float))) > 1e-6)
+        r = (n @ (B @ (np.asarray(p) - q))) % P
+        if min(r, P - r) < 1e-8:
             return True
     return False
 
@@ -90,3 +94,49 @@ def test_elements_kinds():
     assert elements("pgg")["mirrors"] == []
     assert {n for _, n in elements("p6m")["rotations"]} == {2, 3, 6}
     assert apply(GROUPS["p2"].ops[1], np.array([0.25, 0.5])).tolist() == [-0.25, -0.5]
+
+
+# Expected symmetry elements per conventional cell (lattice-classes of lines), from
+# ITA Vol. A / the standard diagrams: (rotation centres by order, mirror classes,
+# glide-only classes).  Centred cells (cm, cmm) are counted in the conventional cell.
+EXPECTED = {
+    "p1": ({}, 0, 0), "p2": ({2: 4}, 0, 0), "pm": ({}, 2, 0), "pg": ({}, 0, 2),
+    "cm": ({}, 2, 2), "pmm": ({2: 4}, 4, 0), "pmg": ({2: 4}, 2, 2),
+    "pgg": ({2: 4}, 0, 4), "cmm": ({2: 8}, 4, 4),
+    "p4": ({4: 2, 2: 2}, 0, 0), "p4m": ({4: 2, 2: 2}, 6, 2),
+    "p4g": ({4: 2, 2: 2}, 2, 6),
+    "p3": ({3: 3}, 0, 0), "p3m1": ({3: 3}, 3, 3), "p31m": ({3: 3}, 3, 3),
+    "p6": ({6: 1, 3: 2, 2: 3}, 0, 0), "p6m": ({6: 1, 3: 2, 2: 3}, 6, 6),
+}
+
+
+def test_element_counts():
+    for name, (rots, mirrors, glides) in EXPECTED.items():
+        e = elements(name)
+        got = {}
+        for _, n in e["rotations"]:
+            got[n] = got.get(n, 0) + 1
+        assert got == rots, name
+        assert len(e["mirrors"]) == mirrors, name
+        assert len(e["glides"]) == glides, name
+
+
+def _xs(lines, axis_dir):
+    return sorted(round(float(p[0]) % 1, 6) for p, d in lines
+                  if abs(d[0]) < 1e-9 and axis_dir == "y")
+
+
+def test_specific_lines():
+    # p4g: mirror on x+y=1/2, glide on x=y
+    e = elements("p4g")
+    assert any(abs(d[0] + d[1]) < 1e-9 and abs((p[0] + p[1]) % 1 - 0.5) < 1e-9
+               for p, d in e["mirrors"])
+    assert any(abs(d[0] - d[1]) < 1e-9 and abs((p[0] - p[1]) % 1) < 1e-9
+               for p, d in e["glides"])
+    # cm and cmm: glides lie half-way between the mirrors
+    for name in ("cm", "cmm"):
+        e = elements(name)
+        assert _xs(e["mirrors"], "y") == [0.0, 0.5]
+        assert _xs(e["glides"], "y") == [0.25, 0.75]
+    # p3m1 and p31m both have glides
+    assert elements("p3m1")["glides"] and elements("p31m")["glides"]

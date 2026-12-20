@@ -98,7 +98,12 @@ def elements(name):
 
     rotations: [(centre, n)] with the centres in [0,1)^2 (highest order at each).
     mirrors / glides: [(p, dir)], p a point on the axis and dir its direction
-    (both fractional); every axis line that meets the closed unit cell, once.
+    (both fractional).  Axes are reduced modulo the lattice translations of the
+    conventional cell, so each lattice-class of line appears once: its offset c
+    along the unit normal is taken in [0, P), P being the spacing of that
+    class's translates, and p is the point of the line nearest the origin.  An
+    axis line is a mirror if the group has a pure reflection in it, otherwise a
+    glide (glide-only).  The renderer tiles the lines itself.
     """
     g = GROUPS[name]
     B = BASIS[g.lattice]
@@ -108,7 +113,6 @@ def elements(name):
 
     centres = {}
     lines = {}
-    corners = np.array([[0, 0], [1, 0], [0, 1], [1, 1]], dtype=float) @ B.T
     for A, t in g.ops:
         det = round(np.linalg.det(A))
         for k in shifts:
@@ -128,9 +132,12 @@ def elements(name):
                 sc = B @ s
                 par = float(sc @ u)
                 c = float(sc @ n) / 2                   # offset of the axis along n
-                lo, hi = (corners @ n).min(), (corners @ n).max()
-                if not (lo - _EPS <= c <= hi + _EPS):
-                    continue
+                proj = [abs(float(n @ (B @ np.array(m, dtype=float))))
+                        for m in itertools.product(range(-3, 4), repeat=2)]
+                P = min(v for v in proj if v > 1e-6)     # spacing of the line's translates
+                c = round(c, 9) % P
+                if abs(c - P) < 1e-7:
+                    c = 0.0
                 key = (round(u[0], 6), round(u[1], 6), round(c, 6))
                 kind = "mirror" if abs(par) < 1e-7 else "glide"
                 prev = lines.get(key)
