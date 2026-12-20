@@ -32,3 +32,12 @@ Checked in December 2026. Each dated claim in the narration, with a source.
 ## Third-party material
 
 To be completed. Pólya's 1924 plate is public domain in the United States but may be protected in the European Union until about 2055 (Pólya died in 1985); this will be flagged before delivery, and the plate redrawn in code if needed. No artworks by M. C. Escher are shown.
+
+## Fonts and software
+
+| Item | Source | Licence |
+|---|---|---|
+| Source Serif 4 (on-screen English text) | [adobe-fonts/source-serif](https://github.com/adobe-fonts/source-serif), release 4.005R | SIL Open Font License 1.1 |
+| Source Han Serif SC (Chinese text) | [adobe-fonts/source-han-serif](https://github.com/adobe-fonts/source-han-serif), release 2.003R | SIL Open Font License 1.1 |
+| Manim Community 0.19 (reasoning shots) | [manim.community](https://www.manim.community/) | MIT |
+| LaTeX formulas typeset with MiKTeX, Computer Modern and AMS fonts | [miktex.org](https://miktex.org/) | Free software licences (LPPL, OFL for the AMS fonts) |

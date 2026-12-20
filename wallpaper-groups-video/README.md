@@ -20,5 +20,7 @@ An introduction to the seventeen wallpaper groups, the only ways a pattern can r
 - `groups.py`: the seventeen groups as symmetry operations (International Tables for Crystallography), with tests.
 - `script.py`: the narration, English and Chinese captions and the spoken form of each line.
 - `build.ps1` / `build.sh`, `clean.ps1` / `clean.sh`: wrappers for `build.py` and `clean.py`, which are still to come.
+- `fonts.py`: downloads the two fonts (Source Serif 4 and Source Han Serif SC, both SIL Open Font License) from Adobe's GitHub releases into `build/fonts/`.
+- `manim_scenes/` and `render_manim.py`: the reasoning shots of chapters I, II, III, V and VI drawn with [Manim Community](https://www.manim.community/) (the four isometries, lattices, the crystallographic restriction, Conway's costs and the seventeen solutions, the recognition chart). `python render_manim.py` renders every shot in `render_manim.SHOTS` to `build/shots/<shot>.mov` (lossless PNG-in-MOV, 1920×1080, 30 fps), each exactly as long as its stretch of narration; `--preview` renders at 960×540 into `build/shots_preview/`. It needs the real narration timings (`python timeline.py`) and LaTeX for the formulas: [MiKTeX](https://miktex.org/) on Windows (`winget install --id MiKTeX.MiKTeX -e`, then `initexmf --set-config-value=[MPM]AutoInstall=1` so missing packages install themselves), or TeX Live / MacTeX on Linux and macOS. On a CPU the twelve shots take a few minutes.
 
 Run the tests with `python -m pytest tests` in this folder (Python 3.10, see `requirements.txt`).
