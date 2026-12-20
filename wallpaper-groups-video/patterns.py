@@ -4,11 +4,14 @@ Every wallpaper pattern is computed per pixel from its group's operations
 (groups.py): the pixel is taken to lattice coordinates, and for each operation
 the motif's signed distance is evaluated at the operation's image of the
 pixel, so the picture is the orbit of one motif under the group and nothing
-else.  Copies are coloured by the operation that made them (rotations in
-turn through a jewel palette, mirror images in the paler shade of the same
-stone), with a soft inner glow and a thin gold rim; the plane is divided
-into one softly lit tile per copy (nearest copy wins), which gives the look
-of interlocking tiles.
+else.  Every copy is drawn alike, so the colours have the group's symmetry
+too: one jewel per group (turned by `hue`) with a second tone on the motif's
+tail end, a soft inner glow and a thin gold rim; the plane is divided into
+one softly lit tile per copy (nearest copy wins), which gives the look of
+interlocking tiles.  `copies_coloured=True` instead colours each copy by the
+move that made it, for explaining "the copies made by each move"; such a
+picture has only the translations as colour symmetries, so pattern-as-subject
+shots must not use it.
 
 Overlay (standard crystallographic notation): a lens, triangle, square or
 hexagon marks each 2-, 3-, 4- or 6-fold rotation centre; mirrors are solid
@@ -16,7 +19,7 @@ gold lines and glide axes dashed teal lines.  Nothing of the overlay is drawn
 in the caption band (style.SAFE_BOTTOM).
 
 Also here: a Penrose rhomb tiling (de Bruijn pentagrid) and a girih tiling
-(the five girih tiles grown with ten-fold symmetry around a decagon, strapwork
+(the five girih tiles grown with five-fold symmetry around a decagon, strapwork
 by Hankin's method at 54 degrees) for chapter III.
 
     python patterns.py --sheet build/sheet.png
@@ -101,7 +104,15 @@ def group_data(name):
     mirrors = [_line(B, p, d) for p, d in el["mirrors"]]
     glides = [_line(B, p, d) for p, d in el["glides"]]
     rots = []
+    reps = {}                                            # orbit representative -> (centre, phi)
     for c, n in el["rotations"]:
+        rep = _orbit_rep(name, c, reps)
+        if rep is not None:                              # carry the representative's glyph here
+            rc, rphi, A = rep
+            C = B @ A @ Binv
+            u = C @ np.array([math.cos(rphi), math.sin(rphi)])
+            rots.append((c, n, math.atan2(u[1], u[0])))
+            continue
         C = B @ c
         phi = None
         for P, U, S in mirrors:                      # a mirror through the centre
@@ -116,6 +127,7 @@ def group_data(name):
             phi = math.pi / 2 if n == 3 else 0.0
         if n == 4:
             phi = math.pi / 4                        # squares sit square to the lattice
+        reps[tuple(np.round(c, 6))] = (c, phi)
         rots.append((c, n, phi))
     return dict(B=B, Binv=Binv, ops=ops, cols=cols, mf=mf, best=best,
                 rots=rots, mirrors=mirrors, glides=glides,
@@ -133,10 +145,51 @@ def _outline(motif, size=128):
     return np.stack([(x + 0.5) / size * 2.2 - 1.1, 1.1 - (y + 0.5) / size * 2.2], 1)
 
 
+LAYOUT_CACHE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "build", "layout.json")
+
+
+@functools.lru_cache(maxsize=None)
+def _layout_key(group, motif):
+    import hashlib
+    import inspect
+
+    g = GROUPS[group]
+    src = "".join([LIB, MOTIFS[motif], inspect.getsource(_layout), inspect.getsource(_outline),
+                   inspect.getsource(_motif_place), repr(BASIS[g.lattice].tolist()),
+                   repr([(A.tolist(), t.tolist()) for A, t in g.ops])])
+    return f"{group}/{motif}/" + hashlib.sha256(src.encode()).hexdigest()[:16]
+
+
 @functools.lru_cache(maxsize=None)
 def layout(group, motif):
-    """(size, turn) of the motif in `group`: of 24 turns, the one that lets the
-    motif be largest while every copy keeps a clear gap from its neighbours."""
+    """(size, turn) of the motif in `group`, cached on disk in build/layout.json
+    under a key that changes with the motif, the group and the layout code."""
+    import json
+
+    key = _layout_key(group, motif)
+    try:
+        with open(LAYOUT_CACHE, encoding="utf-8") as f:
+            cache = json.load(f)
+    except (OSError, ValueError):
+        cache = {}
+    if key not in cache:
+        cache[key] = list(_layout(group, motif))
+        os.makedirs(os.path.dirname(LAYOUT_CACHE), exist_ok=True)
+        try:
+            with open(LAYOUT_CACHE, encoding="utf-8") as f:
+                cache = {**json.load(f), **cache}
+        except (OSError, ValueError):
+            pass
+        tmp = f"{LAYOUT_CACHE}.{os.getpid()}.tmp"
+        with open(tmp, "w", encoding="utf-8") as f:
+            json.dump(cache, f, indent=0, sort_keys=True)
+        os.replace(tmp, LAYOUT_CACHE)
+    return tuple(cache[key])
+
+
+def _layout(group, motif):
+    """Of 24 turns, the one that lets the motif be largest while every copy
+    keeps a clear gap from its neighbours: (size, turn)."""
     from scipy.spatial import cKDTree
 
     gd = group_data(group)
@@ -178,6 +231,24 @@ def layout(group, motif):
             winner = (lo, a)
     assert winner[0] > 0, (group, motif)
     return winner
+
+
+def _orbit_rep(name, c, reps):
+    """If centre c is the image of a known representative under some op,
+    return (rep centre, rep phi, the op's matrix A)."""
+    for rc, rphi in reps.values():
+        for A, t in GROUPS[name].ops:
+            d = (A @ rc + t - c) % 1.0
+            if np.all(np.minimum(d, 1 - d) < 1e-6):
+                return rc, rphi, A
+    return None
+
+
+def group_jewels(group, hue=0.0):
+    """The group's jewel and its companion stone (for the motif's second tone)."""
+    i = list(GROUPS).index(group)
+    return (_hue_shift(_rgb(JEWELS[i % len(JEWELS)]), hue),
+            _hue_shift(0.75 * _rgb(JEWELS[(i + 2) % len(JEWELS)]) + 0.25 * _rgb(PALETTE["ivory"]), hue))
 
 
 def _line(B, p, d):
@@ -228,8 +299,9 @@ float hash(vec2 p){ return fract(sin(dot(p, vec2(12.9898, 78.233))) * 43758.5453
 PATTERN_FS = """
 uniform vec4 Bm; uniform vec4 Bi;
 uniform int nops; uniform vec4 opA[12]; uniform vec2 opT[12]; uniform vec4 opAi[12]; uniform vec3 opRGB[12];
+uniform vec3 jewelA; uniform vec3 jewelB; uniform int perCopy; uniform float pattern;
 uniform vec2 mf; uniform float msize; uniform float mang; uniform int nb;
-uniform float growR; uniform float growW; uniform float colourful; uniform float time;
+uniform float growR; uniform float growW; uniform float time;
 uniform float overlay; uniform float safeY; uniform float band; uniform int ss; uniform int parts;
 uniform int nrot; uniform vec3 rotC[16]; uniform float rotPhi[16]; uniform float glyphR;
 uniform int nmir; uniform vec4 mirL[12]; uniform float mirS[12];
@@ -248,7 +320,7 @@ float mot(vec2 rel){ return motif(rot2(rel, -mang) / msize) * msize; }
 vec3 shade(vec2 px){
     vec2 q = toPattern(px);
     vec2 f = mul(Bi, q);
-    float d1 = 1e9, d2 = 1e9; int k1 = 0; vec2 m1 = vec2(0.0);
+    float d1 = 1e9, d2 = 1e9; int k1 = 0; vec2 m1 = vec2(0.0); vec2 l1 = vec2(0.0);
     for (int k = 0; k < 12; k++) {
         if (k >= nops) break;
         vec2 g = mul(opA[k], f) + opT[k];
@@ -256,8 +328,9 @@ vec3 shade(vec2 px){
         for (int i = -2; i <= 2; i++) for (int j = -2; j <= 2; j++) {
             if (abs(i) > nb || abs(j) > nb) continue;
             vec2 m = base + vec2(float(i), float(j));
-            float d = mot(mul(Bm, g - m - mf));
-            if (d < d1) { d2 = d1; d1 = d; k1 = k; m1 = m; } else if (d < d2) { d2 = d; }
+            vec2 lp = rot2(mul(Bm, g - m - mf), -mang) / msize;   // the copy's own coordinates
+            float d = motif(lp) * msize;
+            if (d < d1) { d2 = d1; d1 = d; k1 = k; m1 = m; l1 = lp; } else if (d < d2) { d2 = d; }
         }
     }
     // growth: a copy appears when the growth front passes its centre
@@ -265,7 +338,11 @@ vec3 shade(vec2 px){
     float dist = length(mul(Bm, fc - mf));
     float rev = clamp((growR - dist) / growW, 0.0, 1.0);
     float e = rev * rev * (3.0 - 2.0 * rev);
-    vec3 jewel = mix(vec3(0.93, 0.86, 0.72), opRGB[k1], colourful);
+    // colour: alike for every copy (group-invariant), or per copy if asked;
+    // the second tone sits on the motif's tail end, so it moves with the motif
+    vec3 jewel = perCopy == 1 ? opRGB[k1] : jewelA;
+    vec3 accent = perCopy == 1 ? mix(opRGB[k1], IVORY, 0.45) : jewelB;
+    float tail = smoothstep(-0.10, -0.42, l1.x);
     float px1 = 1.0 / scale;
     float breathe = 1.0 + 0.10 * sin(6.2831853 * time / 6.0);
 
@@ -276,7 +353,8 @@ vec3 shade(vec2 px){
     col += jewel * 0.32 * breathe * e * exp(-max(d, 0.0) / (0.20 * msize));
     float inside = smoothstep(0.75 * px1, -0.75 * px1, d);
     float depth = clamp(-d / (0.30 * msize), 0.0, 1.0);
-    vec3 body = jewel * (1.12 - 0.28 * depth) + IVORY * 0.16 * (1.0 - depth) * (1.0 - depth);
+    vec3 tone = mix(jewel, accent, 0.85 * tail) * (0.92 + 0.16 * smoothstep(-0.6, 0.6, l1.y));
+    vec3 body = tone * (1.12 - 0.28 * depth) + IVORY * 0.16 * (1.0 - depth) * (1.0 - depth);
     col = mix(col, body, inside * e);
     float hw = max(0.6 * px1, 0.014 * msize);
     float rim = 1.0 - smoothstep(hw - 0.6 * px1, hw + 0.6 * px1, abs(d + hw));
@@ -335,7 +413,7 @@ vec3 addOverlay(vec3 col, vec2 px){
         d -= floor(d + 0.5);
         vec2 v = mul(Bm, d);
         float ys = toScreen(q - v).y;
-        float a = overlay * (1.0 - smoothstep(safeY - 2.6 * glyphR, safeY - 1.6 * glyphR, ys));
+        float a = overlay * step(ys, safeY - 1.6 * glyphR);   // a glyph is drawn whole or not at all
         if (a <= 0.0) continue;
         float sd = glyph(rot2(v, -rot) * scale, rotC[k].z, rotPhi[k] - rot);
         col = mix(col, INK, a * 0.55 * (1.0 - smoothstep(0.0, 3.0, sd)));
@@ -348,11 +426,14 @@ vec3 addOverlay(vec3 col, vec2 px){
 void main(){
     vec2 fc = vec2(gl_FragCoord.x, res.y - gl_FragCoord.y);
     vec3 c = vec3(0.0);
-    for (int a = 0; a < 4; a++) for (int b = 0; b < 4; b++) {
-        if (a >= ss || b >= ss) continue;
-        c += shade(fc + (vec2(float(a), float(b)) + 0.5) / float(ss) - 0.5);
+    if (pattern > 0.0) {
+        for (int a = 0; a < 4; a++) for (int b = 0; b < 4; b++) {
+            if (a >= ss || b >= ss) continue;
+            c += shade(fc + (vec2(float(a), float(b)) + 0.5) / float(ss) - 0.5);
+        }
+        c /= float(ss * ss);
     }
-    c /= float(ss * ss);
+    c = mix(BG, c, pattern);
     if (overlay > 0.0) c = addOverlay(c, fc);
     c *= 1.0 - band * smoothstep(safeY - 0.07 * res.y, safeY + 0.02 * res.y, fc.y);
     c += (hash(fc) - 0.5) / 255.0;
@@ -374,13 +455,13 @@ TILE_VS = """
 #version 330
 uniform vec2 res; uniform vec2 anchor; uniform float scale; uniform float rot; uniform vec2 offset;
 in vec2 in_pos; in vec3 in_col; in float in_e; in float in_h; in vec2 in_c; in float in_k;
-out vec3 v_col; out float v_e; out float v_h; out vec2 v_c; out float v_k; out vec2 v_px;
+out vec3 v_col; out float v_e; out float v_h; out vec2 v_c; out float v_k; out vec2 v_px; out vec2 v_w;
 vec2 rot2(vec2 p, float a){ float c = cos(a), s = sin(a); return vec2(c*p.x - s*p.y, s*p.x + c*p.y); }
 void main(){
     vec2 v = rot2(in_pos - offset, -rot) * scale;
     vec2 px = vec2(anchor.x + v.x, anchor.y - v.y);
     gl_Position = vec4(px.x / res.x * 2.0 - 1.0, 1.0 - px.y / res.y * 2.0, 0.0, 1.0);
-    v_col = in_col; v_e = in_e; v_h = in_h; v_c = in_c; v_k = in_k; v_px = px;
+    v_col = in_col; v_e = in_e; v_h = in_h; v_c = in_c; v_k = in_k; v_px = px; v_w = in_pos;
 }
 """
 
@@ -388,13 +469,13 @@ TILE_FS = """
 #version 330
 uniform float scale; uniform float time; uniform float revealR; uniform float glowAmt; uniform float rimAmt;
 uniform float waveK; uniform float edgeR;
-in vec3 v_col; in float v_e; in float v_h; in vec2 v_c; in float v_k; in vec2 v_px;
+in vec3 v_col; in float v_e; in float v_h; in vec2 v_c; in float v_k; in vec2 v_px; in vec2 v_w;
 out vec4 o;
 const vec3 GOLD = vec3(0.910, 0.710, 0.290);
 void main(){
     float dpx = v_e * v_h * scale;                     // distance to the tile's edge, in pixels
     float r = length(v_c);
-    float rev = clamp((revealR - r) / 1.5, 0.0, 1.0) * (1.0 - smoothstep(edgeR - 3.5, edgeR, r));
+    float rev = clamp((revealR - r) / 1.5, 0.0, 1.0) * (1.0 - smoothstep(edgeR - 2.5, edgeR, length(v_w)));
     float wave = 1.0 + 0.16 * sin(r * waveK - time * 0.9) + 0.05 * sin(6.2831853 * v_k + time * 0.5);
     vec3 col = v_col * (0.55 + 0.45 * exp(-dpx / (0.22 * v_h * scale + 1.0))) * wave;
     col += v_col * glowAmt * exp(-dpx / 5.0);
@@ -408,13 +489,13 @@ STRAP_VS = """
 #version 330
 uniform vec2 res; uniform vec2 anchor; uniform float scale; uniform float rot; uniform vec2 offset;
 in vec2 in_pos; in float in_a; in vec2 in_c;
-out float v_a; out vec2 v_c;
+out float v_a; out vec2 v_c; out vec2 v_w;
 vec2 rot2(vec2 p, float a){ float c = cos(a), s = sin(a); return vec2(c*p.x - s*p.y, s*p.x + c*p.y); }
 void main(){
     vec2 v = rot2(in_pos - offset, -rot) * scale;
     vec2 px = vec2(anchor.x + v.x, anchor.y - v.y);
     gl_Position = vec4(px.x / res.x * 2.0 - 1.0, 1.0 - px.y / res.y * 2.0, 0.0, 1.0);
-    v_a = in_a; v_c = in_c;
+    v_a = in_a; v_c = in_c; v_w = in_pos;
 }
 """
 
@@ -422,13 +503,13 @@ STRAP_FS = """
 #version 330
 uniform float scale; uniform float time; uniform float revealR; uniform float halfW; uniform float edgeR;
 uniform int outline;
-in float v_a; in vec2 v_c;
+in float v_a; in vec2 v_c; in vec2 v_w;
 out vec4 o;
 const vec3 GOLD = vec3(0.910, 0.710, 0.290);
 const vec3 IVORY = vec3(0.953, 0.918, 0.847);
 void main(){
     float r = length(v_c);
-    float rev = clamp((revealR - r) / 1.5, 0.0, 1.0) * (1.0 - smoothstep(edgeR - 3.5, edgeR, r));
+    float rev = clamp((revealR - r) / 1.5, 0.0, 1.0) * (1.0 - smoothstep(edgeR - 2.5, edgeR, length(v_w)));
     float x = abs(v_a) * halfW * scale;                  // pixels from the strap's centre line
     float w = halfW * scale;
     float shimmer = 0.5 + 0.5 * sin(r * 1.3 - time * 1.1);
@@ -496,7 +577,7 @@ class Renderer:
 
     def default_scale(self, group, motif=None):
         msize = layout(group, motif or DEFAULT_MOTIF[group])[0]
-        return float(np.clip(0.085 * self.h / msize, self.h / 4.5, self.h / 1.7))
+        return float(np.clip(0.11 * self.h / msize, self.h / 3.4, self.h / 1.5))
 
     def pattern_xy(self, px, py, scale, offset, rot=0.0, anchor=None):
         """Screen pixel centres -> pattern (Cartesian) coordinates."""
@@ -508,7 +589,8 @@ class Renderer:
 
     # ---------------------------------------------------------- wallpaper
     def frame(self, group, motif=None, t=0.0, *, grow=1.0, scale=None, offset=None, overlay=0.0,
-              hue=0.0, rot=0.0, anchor=None, colourful=1.0, band=0.45, parts=7, ss=2):
+              hue=0.0, rot=0.0, anchor=None, copies_coloured=False, band=0.45, parts=7, ss=2,
+              safe=True, pattern=1.0):
         """One frame of `group`'s pattern built from `motif`.
 
         grow 0..1 reveals copies outward from the central motif (at 0 only it
@@ -517,8 +599,12 @@ class Renderer:
         the lattice (default frames the motif at a readable size); offset is
         the pattern point placed at the anchor (default: the central motif);
         the anchor defaults to the middle of the picture above the caption
-        band; hue turns the jewel colours; colourful 0 draws every copy in one
-        colour; band darkens the caption band.
+        band; hue turns the group's jewel colours; band darkens the caption
+        band.  copies_coloured=True colours each copy by the move that made it
+        (for explaining the moves only: that colouring is not invariant, so
+        never use it where the pattern itself is the subject).  safe=False
+        lets the overlay into the caption band; pattern=0 draws the overlay
+        alone on the background.
         """
         gd = group_data(group)
         motif = motif or DEFAULT_MOTIF[group]
@@ -559,10 +645,14 @@ class Renderer:
         S(prog, "nb", int(math.floor(0.5 + reach * np.abs(Binv).sum(1).max() + 1e-9)))
         S(prog, "growR", growR)
         S(prog, "growW", growW)
-        S(prog, "colourful", float(colourful))
+        ja, jb = group_jewels(group, hue)
+        S(prog, "jewelA", tuple(ja))
+        S(prog, "jewelB", tuple(jb))
+        S(prog, "perCopy", int(bool(copies_coloured)))
+        S(prog, "pattern", float(np.clip(pattern, 0, 1)))
         S(prog, "time", float(t))
         S(prog, "overlay", float(np.clip(overlay, 0, 1)))
-        S(prog, "safeY", self.h * (1 - SAFE_BOTTOM))
+        S(prog, "safeY", self.h * (1 - SAFE_BOTTOM) if safe else 1e9)
         S(prog, "band", float(band))
         S(prog, "ss", int(ss))
         S(prog, "parts", int(parts))
@@ -570,7 +660,7 @@ class Renderer:
         S(prog, "nrot", len(rots))
         self._write(prog, "rotC", _pad([(c[0], c[1], n) for c, n, _ in rots], MAXROT, 3))
         self._write(prog, "rotPhi", _pad([phi for _, _, phi in rots], MAXROT, 1))
-        S(prog, "glyphR", float(np.clip(0.06 * scale, 7.0, 15.0)))
+        S(prog, "glyphR", float(np.clip(0.07 * scale, 10.0, 22.0)))
         for key, lines in (("mir", gd["mirrors"]), ("gl", gd["glides"])):
             S(prog, "n" + key, len(lines))
             self._write(prog, key + "L", _pad([(P[0], P[1], U[0], U[1]) for P, U, _ in lines], MAXLINES, 4))
@@ -652,7 +742,7 @@ class Renderer:
     def girih(self, t=0.0, *, scale=None, offset=(0.0, 0.0), rot=None, reveal=1.0, hue=0.0, spin=0.010,
               growth=None):
         """Girih tiles (decagon, pentagon, hexagon, bowtie, rhombus) grown with
-        ten-fold symmetry around a central decagon, with their strapwork."""
+        five-fold symmetry around a central decagon, with their strapwork."""
         scale = float(scale or self.h / 12.0)
         rot = (math.radians(90) if rot is None else rot) + spin * t
         tiles, straps = girih_patch(**(growth or {}))
@@ -661,7 +751,7 @@ class Renderer:
         sdata = np.concatenate([_strap(a, b, GIRIH_STRAP) for a, b in straps])
         return self._draw_tiles(tdata, sdata, t, scale, offset, rot, reveal, rim=0.35, glow=0.12,
                                 wave_k=0.45, strap_w=GIRIH_STRAP, bg=_rgb(PALETTE["indigo"]) * 0.8,
-                                edge=GIRIH_RADIUS - 1.2)
+                                edge=GIRIH_RADIUS - 1.8)
 
 
 # ------------------------------------------------------------------ tile geometry
@@ -1057,7 +1147,7 @@ def sheet(path, overlay=1.0):
     font = _label_font(30)
     for i, name in enumerate(GROUPS):
         g = GROUPS[name]
-        f = r.frame(name, t=0.0, grow=1.0, overlay=overlay, band=0.0,
+        f = r.frame(name, t=0.0, grow=1.0, overlay=overlay, band=0.0, safe=False,
                     scale=r.default_scale(name) * 1.5, anchor=(tw / 2, th / 2))
         tile = Image.fromarray(f)
         d = ImageDraw.Draw(tile)

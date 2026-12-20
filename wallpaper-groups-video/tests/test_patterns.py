@@ -1,7 +1,7 @@
 """The ModernGL pattern renderer draws each group's pattern exactly.
 
-Patterns are checked in a single colour (``colourful=0``): colour by orbit copy
-is a decoration that the moves permute, while the shapes must be invariant.
+Patterns are checked with their default colouring, which is the same for
+every copy and so must be invariant too.
 """
 import itertools
 import os
@@ -42,7 +42,7 @@ def view(name):
 
 
 def plain(r, name, **kw):
-    v = dict(view(name), t=0.0, grow=1.0, overlay=0.0, colourful=0.0, band=0.0)
+    v = dict(view(name), t=0.0, grow=1.0, overlay=0.0, band=0.0)
     v.update(kw)
     return r.frame(name, **v)
 
@@ -64,30 +64,33 @@ def pattern_xy(px, py, v):
     return np.stack([c * x - s * y + v["offset"][0], s * x + c * y + v["offset"][1]], -1)
 
 
-def moved(img, name, A, t):
+def moved(img, name, A, t, ymax=None):
     """Resample img through the isometry x -> A x + t (fractional coordinates):
     out(p) = img(g(p)).  A lattice translation keeps the centre near itself.
     Returns the resampled image and the mask of pixels whose source is inside.
     A 2x image (see fine()) is resampled at 2x and returned at N x N."""
     k = img.shape[0] // N
     if k > 1:
-        out, ok = _moved(img, name, A, t, k)
+        out, ok = _moved(img, name, A, t, k, ymax)
         return shrink(out, k), shrink(ok.astype(float), k) > 0.999
-    return _moved(img, name, A, t, 1)
+    return _moved(img, name, A, t, 1, ymax)
 
 
 def shrink(a, k):
     return a.reshape(N, k, N, k, *a.shape[2:]).mean((1, 3))
 
 
-def fine(r2, name):
-    """The test view rendered at 2x (1024 x 1024)."""
+def fine(r2, name, **kw):
+    """The test view rendered at 2x (1024 x 1024); kw replace the defaults
+    (no overlay, no band)."""
     v = view(name)
     v.update(scale=v["scale"] * 2, anchor=(N, N))
-    return r2.frame(name, t=0.0, grow=1.0, overlay=0.0, colourful=0.0, band=0.0, **v)
+    args = dict(t=0.0, grow=1.0, overlay=0.0, band=0.0)
+    args.update(kw)
+    return r2.frame(name, **v, **args)
 
 
-def _moved(img, name, A, t, k):
+def _moved(img, name, A, t, k, ymax=None):
     n = N * k
     v = view(name)
     v.update(scale=v["scale"] * k, anchor=(n / 2, n / 2))
@@ -104,7 +107,9 @@ def _moved(img, name, A, t, k):
     sx, sy = screen_xy(g, v)[..., 0] - 0.5, screen_xy(g, v)[..., 1] - 0.5
     out = np.stack([ndimage.map_coordinates(img[..., c].astype(float), [sy, sx], order=1)
                     for c in range(3)], -1)
-    ok = (sx >= 1) & (sx <= n - 2) & (sy >= 1) & (sy <= n - 2)
+    ok = (sx >= 1) & (sx <= n - 2) & (sy >= 1) & (sy <= (n - 2 if ymax is None else ymax * k))
+    if ymax is not None:
+        ok &= (py < ymax * k)
     return out, ok
 
 
@@ -261,7 +266,7 @@ def expected_centres(name, v, w, h, margin, bottom=None):
 @pytest.mark.parametrize("name", [n for n in GROUPS if n not in ("p1", "pm", "pg", "cm")])
 def test_overlay_positions(r512, name):
     v = view(name)
-    v.update(band=0.0, colourful=0.0)
+    v.update(band=0.0)
     cents = glyph_centres(overlay_mask(r512, name, 1, **v))
     exp = expected_centres(name, v, N, N, 40, bottom=SAFE_Y)
     assert len(exp) >= 3, name
@@ -278,7 +283,7 @@ def test_overlay_positions(r512, name):
 def test_line_positions(r512, name):
     """Mirror (solid) and glide (dashed) lines lie on the axes from elements()."""
     v = view(name)
-    v.update(band=0.0, colourful=0.0)
+    v.update(band=0.0)
     B = BASIS[GROUPS[name].lattice]
     el = elements(name)
     for part, key in ((2, "mirrors"), (4, "glides")):
@@ -324,3 +329,142 @@ def test_penrose_and_girih(r512):
         assert a.mean() > 10 and a.std() > 10
         step = np.abs(a.astype(int) - b.astype(int)).mean()
         assert 0.05 < step < 6, f"{f.__name__}: frame-to-frame change {step:.2f} is not gentle motion"
+
+
+# ------------------------------------------------------------------ review additions
+BAND_TOP = N * (1 - SAFE_BOTTOM) - 0.07 * N - 2     # where the default band begins to darken
+
+
+@pytest.mark.parametrize("name", list(GROUPS))
+def test_invariance_default_arguments(r512, r1024, name):
+    """frame() with nothing but the test camera: colours, glow and the band as
+    shipped.  Compared above the caption band, which is darkened on purpose."""
+    big = fine(r1024, name, t=0.0)
+    for k in ("grow", "overlay", "band"):
+        assert k in patterns.Renderer.frame.__kwdefaults__
+    v = view(name)
+    v.update(scale=v["scale"] * 2, anchor=(N, N))
+    big = r1024.frame(name, **v)
+    img = shrink(big.astype(float), 2)
+    for A, t in GROUPS[name].ops:
+        out, ok = moved(big, name, A, t, ymax=BAND_TOP)
+        m = central(ok)
+        assert m.sum() > 0.15 * N * N
+        assert mad(out, img, m) < 2 / 255, f"{name}: default colouring not invariant under {A.tolist()}, {t}"
+
+
+def test_copies_coloured_is_opt_in():
+    import inspect
+    sig = inspect.signature(patterns.Renderer.frame)
+    assert sig.parameters["copies_coloured"].default is False
+
+
+def overlay_only(r2, name, parts):
+    return fine(r2, name, overlay=1.0, pattern=0.0, parts=parts, safe=False)
+
+
+def near_marks(img, k=1):
+    bg = np.array([13, 16, 36])
+    return ndimage.binary_dilation(np.abs(img.astype(int) - bg).sum(-1) > 30, iterations=2 * k)
+
+
+@pytest.mark.parametrize("name", [n for n in GROUPS if elements(n)["rotations"] or elements(n)["mirrors"]])
+def test_overlay_invariance(r1024, name):
+    """Glyphs and mirrors drawn alone are invariant under every op of the
+    group: each glyph turned to match its site, every axis in place."""
+    big = overlay_only(r1024, name, 3)
+    img = shrink(big.astype(float), 2)
+    marks = shrink(near_marks(big, 2).astype(float), 2) > 0
+    for A, t in GROUPS[name].ops:
+        out, ok = moved(big, name, A, t)
+        m = central(ok) & marks
+        assert m.sum() > 200, name
+        d = mad(out, img, m)
+        assert d < 6 / 255, f"{name}: overlay not invariant under {A.tolist()}, {t} ({d * 255:.1f}/255)"
+
+
+def _line_dist(q, B, p, d):
+    """Distance (pattern units) from points q to the nearest line of a class."""
+    P, U = B @ p, B @ d
+    U = U / np.linalg.norm(U)
+    nrm = np.array([-U[1], U[0]])
+    S = min(v for v in (abs(nrm @ (B @ np.array(m, float))) for m in itertools.product(range(-3, 4), repeat=2)) if v > 1e-6)
+    s = (q - P) @ nrm
+    return np.abs(s - S * np.round(s / S))
+
+
+@pytest.mark.parametrize("name", list(GROUPS))
+def test_no_stray_overlay(r512, name):
+    """Every overlay pixel lies on an expected axis or at an expected site."""
+    v = view(name)
+    B = BASIS[GROUPS[name].lattice]
+    el = elements(name)
+    py, px = np.mgrid[0:N, 0:N].astype(float)
+    q = pattern_xy(px, py, v)
+    glyph_r = float(np.clip(0.07 * v["scale"], 10, 22))
+    for part, key in ((1, "rotations"), (2, "mirrors"), (4, "glides")):
+        if not el[key]:
+            continue
+        mask = r512.frame(name, overlay=1.0, pattern=0.0, parts=part, safe=False, **v)
+        mask = np.abs(mask.astype(int) - np.array([13, 16, 36])).sum(-1) > 30
+        if key == "rotations":
+            dmin = np.full((N, N), np.inf)
+            for c, n in el[key]:
+                for k in itertools.product(range(-4, 5), repeat=2):
+                    x, y = screen_xy(B @ (c + np.array(k)), v)
+                    dmin = np.minimum(dmin, np.hypot(px - x, py - y))
+            allowed = dmin < 1.6 * glyph_r + 4
+        else:
+            dl = np.min([_line_dist(q, B, p, d) for p, d in el[key]], axis=0) * v["scale"]
+            allowed = dl < 2.2 + 3.0 + 2
+        stray = mask & ~allowed
+        assert mask.sum() > 50 and stray.sum() == 0, f"{name} {key}: {stray.sum()} stray overlay pixels"
+
+
+@pytest.mark.parametrize("name", [n for n in GROUPS if elements(n)["mirrors"] or elements(n)["glides"]])
+def test_dash_coverage(r512, name):
+    """Mirrors are solid (over 97% of axis points drawn); glides dashed (30-80%)."""
+    v = view(name)
+    B = BASIS[GROUPS[name].lattice]
+    el = elements(name)
+    for part, key, lo, hi in ((2, "mirrors", 0.97, 1.01), (4, "glides", 0.30, 0.80)):
+        if not el[key]:
+            continue
+        img = r512.frame(name, overlay=1.0, pattern=0.0, parts=part, safe=False, **v)
+        core = ndimage.binary_dilation(np.abs(img.astype(int) - np.array([13, 16, 36])).sum(-1) > 120, iterations=1)
+        hits = tries = 0
+        for p, d in el[key]:
+            P, U = B @ p, B @ d
+            U = U / np.linalg.norm(U)
+            for k in itertools.product(range(-5, 6), repeat=2):
+                for s_ in np.linspace(-4, 4, 641):
+                    x, y = screen_xy(P + B @ np.array(k) + s_ * U, v)
+                    if 20 < x < N - 20 and 20 < y < N - 20:
+                        tries += 1
+                        hits += core[int(y), int(x)]
+        frac = hits / tries
+        assert lo < frac < hi, f"{name} {key}: {frac:.2f} of axis points drawn"
+
+
+@pytest.mark.parametrize("name", [n for n in GROUPS if elements(n)["rotations"]])
+def test_glyph_sites_are_rotation_centres(r1024, name):
+    """Turning the rendered pattern by 360/n about each glyph's site leaves it
+    unchanged: the glyphs sit on the picture's real rotation centres."""
+    big = fine(r1024, name)
+    img = shrink(big.astype(float), 2)
+    B = BASIS[GROUPS[name].lattice]
+    Binv = np.linalg.inv(B)
+    for c, n in elements(name)["rotations"]:
+        a = 2 * np.pi / n
+        Rm = np.array([[np.cos(a), -np.sin(a)], [np.sin(a), np.cos(a)]])
+        A = Binv @ Rm @ B
+        assert np.allclose(A, np.round(A)), (name, n)
+        A = np.round(A).astype(int)
+        t = c - A @ c
+        out, ok = moved(big, name, A, t)
+        m = central(ok)
+        d = mad(out, img, m)
+        assert d < 2 / 255, f"{name}: not {n}-fold about {c} ({d * 255:.1f}/255)"
+        # and a wrong centre is caught
+        out, ok = moved(big, name, A, A @ np.array([0.137, 0.291]) - np.array([0.137, 0.291]) + t + 0.11)
+        assert mad(out, img, central(ok)) > 10 / 255

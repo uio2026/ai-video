@@ -188,13 +188,13 @@ float motif(vec2 p){
     # a hummingbird hovering, long bill, wing up and back
     "hummingbird": """
 float motif(vec2 p){
-    float d = sdE(p, vec2(-0.05, -0.05), vec2(0.40, 0.17), -0.50);
-    d = smin(d, sdC(p, vec2(0.24, 0.24), 0.15), 0.06);
-    d = smin(d, sdS(p, vec2(0.34, 0.28), vec2(0.95, 0.38), 0.035, 0.008), 0.02);
-    d = smin(d, sdQ(p, vec2(0.0, 0.05), vec2(-0.25, 0.50), vec2(-0.70, 0.62), 0.12, 0.04), 0.05);
-    d = smin(d, sdS(p, vec2(-0.25, -0.30), vec2(-0.55, -0.78), 0.08, 0.03), 0.04);
-    d = smin(d, sdS(p, vec2(-0.25, -0.30), vec2(-0.40, -0.85), 0.07, 0.02), 0.04);
-    d = max(d, -sdC(p, vec2(0.27, 0.28), 0.045));
+    float d = sdE(p, vec2(-0.05, -0.05), vec2(0.42, 0.21), -0.50);
+    d = smin(d, sdC(p, vec2(0.24, 0.24), 0.18), 0.08);
+    d = smin(d, sdS(p, vec2(0.34, 0.28), vec2(0.92, 0.38), 0.07, 0.025), 0.04);
+    d = smin(d, sdQ(p, vec2(0.0, 0.05), vec2(-0.25, 0.50), vec2(-0.68, 0.60), 0.17, 0.07), 0.07);
+    d = smin(d, sdQ(p, vec2(-0.22, -0.28), vec2(-0.40, -0.52), vec2(-0.52, -0.82), 0.13, 0.06), 0.06);
+    d = smin(d, sdS(p, vec2(-0.22, -0.30), vec2(-0.30, -0.86), 0.10, 0.05), 0.06);
+    d = max(d, -sdC(p, vec2(0.28, 0.29), 0.055));
     return d;
 }""",
     # a leaping dolphin
