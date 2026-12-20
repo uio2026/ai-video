@@ -12,7 +12,7 @@ Checked in December 2026. Each dated claim in the narration, with a source.
 | Camille Jordan's memoir on groups of motions, 1868 | C. Jordan, "Mémoire sur les groupes de mouvements", *Annali di Matematica Pura ed Applicata* 2 (1868–69); [Camille Jordan](https://en.wikipedia.org/wiki/Camille_Jordan) |
 | Felix Klein's Erlangen Program, 1872, on taking up his chair at Erlangen | [Erlangen program](https://en.wikipedia.org/wiki/Erlangen_program) |
 | René Just Haüy (an abbé), cleaved calcite in the 1780s, *molécules intégrantes*, *Traité de minéralogie* 1801 | [René Just Haüy](https://en.wikipedia.org/wiki/Ren%C3%A9_Just_Ha%C3%BCy) |
-| Auguste Bravais, 1848: 14 lattices in space, 5 in the plane | [Bravais lattice](https://en.wikipedia.org/wiki/Bravais_lattice) |
+| Auguste Bravais, 1848: 14 lattices in space, 5 in the plane (memoir read to the Académie in 1848, published in 1850) | [Bravais lattice](https://en.wikipedia.org/wiki/Bravais_lattice) |
 | Kepler, *Harmonices Mundi* (1619), Book II, tilings and the pentagon attempts | [Harmonices Mundi](https://en.wikipedia.org/wiki/Harmonices_Mundi) |
 | Crystallographic restriction (orders 1, 2, 3, 4, 6; trace 2cos(360°/n) an integer) | [Crystallographic restriction theorem](https://en.wikipedia.org/wiki/Crystallographic_restriction_theorem) |
 | Roger Penrose's aperiodic tiles, 1974 | [Penrose tiling](https://en.wikipedia.org/wiki/Penrose_tiling) |
@@ -26,6 +26,7 @@ Checked in December 2026. Each dated claim in the narration, with a source.
 | Conway's orbifold notation and the magic theorem (costs sum to 2) | J. H. Conway, H. Burgiel, C. Goodman-Strauss, *The Symmetries of Things* (2008); [Orbifold notation](https://en.wikipedia.org/wiki/Orbifold_notation) |
 | Doris Schattschneider's recognition chart, 1978 | D. Schattschneider, "The Plane Symmetry Groups: Their Recognition and Notation", *American Mathematical Monthly* 85 (1978) 439–450 |
 | The Alhambra: claims that all 17 groups occur, against Grünbaum (2006), who could not find all of them | B. Grünbaum, "What Symmetry Groups Are Present in the Alhambra?", *Notices of the AMS* 53 (2006) 670–673 |
+| p31m example: Persian glazed tile, Owen Jones, *The Grammar of Ornament* (1856), Persian No. 2, plate 45, figure 19. Three-petalled flowers at the corners of three mirrors; pinwheels of three green rhombs at 3-fold centres off the mirrors (checked by eye from the image) | [File:Wallpaper_group-p31m-1.jpg](https://commons.wikimedia.org/wiki/File:Wallpaper_group-p31m-1.jpg) (public domain; used as the p31m example in [Wallpaper group](https://en.wikipedia.org/wiki/Wallpaper_group)); alternative: Chinese No. 1, plate 59, figure 34, [File:Wallpaper_group-p31m-2.jpg](https://commons.wikimedia.org/wiki/File:Wallpaper_group-p31m-2.jpg) |
 | Max von Laue, 1912; experiment by Walter Friedrich and Paul Knipping | [Max von Laue](https://en.wikipedia.org/wiki/Max_von_Laue); [X-ray crystallography](https://en.wikipedia.org/wiki/X-ray_crystallography) |
 
 ## Third-party material

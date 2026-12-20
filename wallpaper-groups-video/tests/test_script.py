@@ -69,7 +69,7 @@ def test_read_is_speakable():
         r = line["read"]
         for sym in IUC:
             assert not re.search(rf"\b{sym}\b", r), (line["key"], sym)
-        for ch in "*×π²":
+        for ch in "*×π²°−/":
             assert ch not in r, (line["key"], ch)
 
 
