@@ -65,7 +65,7 @@ def main():
     if not pattern.search(text):
         sys.exit(f"{HEAD} not found in CREDITS.md")
     text = pattern.sub(lambda _: section, text, count=1)
-    CREDITS.write_text(text, encoding="utf8")
+    CREDITS.write_text(text, encoding="utf8", newline="\n")
     print(f"wrote {len(items)} pictures to {CREDITS.name}")
 
 

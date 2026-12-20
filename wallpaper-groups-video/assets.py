@@ -121,7 +121,7 @@ def meta():
             i["licence"] = i.get("licence_override") or lic
             i["licence_url"] = m.get("LicenseUrl", "")
         time.sleep(3)
-    LIST.write_text(json.dumps(items, ensure_ascii=False, indent=1) + "\n", encoding="utf8")
+    LIST.write_text(json.dumps(items, ensure_ascii=False, indent=1) + "\n", encoding="utf8", newline="\n")
     print(f"updated {len(commons)} items in {LIST.name}")
 
 
