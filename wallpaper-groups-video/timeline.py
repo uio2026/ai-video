@@ -15,10 +15,13 @@ HUSH = {"open": 6.0, "close": 2.0}
 HUSH_DEFAULT = 4.5
 
 
+TRIM = 1  # bump when the trim thresholds in voice.load() change, so cached durations are re-measured
+
+
 def key_of(x):
     from voice import SPEED, VOICE
 
-    return VOICE + str(SPEED) + (x.get("read") or x["en"])
+    return f"{TRIM}|" + VOICE + str(SPEED) + (x.get("read") or x["en"])
 
 
 def measure(synthesize=False):
@@ -61,7 +64,14 @@ def build(sizes, breaks):
     starts = {key: cues[line] - heads[line] for line, key, *_ in CHAPTERS}
     starts["open"] = 0.0
     total = round((cues[-1] + sizes[-1] + TAIL) * FPS) / FPS
-    return cues, list(sizes), [list(b) for b in breaks], starts, total
+    fixed = []
+    for b, d in zip(breaks, sizes):  # never before the start, never going back, never past the end
+        last, row = 0.0, []
+        for v in b:
+            last = min(max(float(v), last), d)
+            row.append(last)
+        fixed.append(row)
+    return cues, list(sizes), fixed, starts, total
 
 
 _known, ESTIMATED = measure()
@@ -105,7 +115,14 @@ def shots():
     return [[x["key"], CUES[i], CUES[i] + LENGTH[i]] for i, x in enumerate(LINES)]
 
 
+def require_real():
+    """Refuse to go on with estimated durations: run `python timeline.py` to speak and measure every line."""
+    if ESTIMATED:
+        raise RuntimeError("timeline uses ESTIMATED durations (build/durations.json lacks a line); run `python timeline.py` first")
+
+
 def write():
+    require_real()
     Path("build").mkdir(exist_ok=True)
     data = {"cues": CUES, "length": LENGTH, "breaks": BREAKS, "starts": STARTS, "total": TOTAL, "shots": shots()}
     Path("build/timeline.json").write_text(json.dumps(data, indent=1), encoding="utf8")
@@ -116,5 +133,6 @@ if __name__ == "__main__":
         _known, ESTIMATED = measure(synthesize=True)
         CUES, LENGTH, BREAKS, STARTS, TOTAL = build([d for d, _ in _known], [b for _, b in _known])
         CAPTIONS = [(a, b, en, zh) for (a, b, en), (_, _, zh) in zip(captions("en"), captions("zh"))]
+    require_real()
     write()
     print(len(LINES), "lines,", f"{TOTAL:.2f} s total", "(estimated)" if ESTIMATED else "")

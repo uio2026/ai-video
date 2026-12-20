@@ -128,9 +128,9 @@ say("f_contradiction",
     "But those two new centres are closer together than A and B,| and we chose A and B to be the closest.| That is a contradiction, so five-fold symmetry is impossible.| A similar trick rules out every order above six.",
     "可是，这两个新中心之间的距离比 A 和 B 还要近，|而 A 和 B 本该是最近的。|这就矛盾了，所以五重对称是不可能的。|用类似的办法，可以排除所有高于六重的旋转。")
 say("f_trace",
-    "Here is the same fact in one equation.| Written in the lattice's own coordinates,| a rotation that maps the lattice to itself| has only whole numbers in its matrix.| So its trace, 2 cos(360°/n), must be a whole number too.",
-    "同一个事实，也可以用一个等式说明。|在晶格自己的坐标里，|把晶格映射到自身的旋转，|其矩阵里只有整数。|所以它的迹，2cos(360°/n)，也必须是整数。",
-    read="Here is the same fact in one equation.| Written in the lattice's own coordinates,| a rotation that maps the lattice to itself| has only whole numbers in its matrix.| So its trace, two times the cosine of three hundred and sixty degrees over n, must be a whole number too.")
+    "Here is the same fact in one equation.| Written in the lattice's own coordinates,| a rotation that maps the lattice to itself| has only whole numbers in its matrix.| So its trace,| 2 cos(360°/n), must be a whole number too.",
+    "同一个事实，也可以用一个等式说明。|在晶格自己的坐标里，|把晶格映射到自身的旋转，|其矩阵里只有整数。|所以它的迹，|2cos(360°/n)，也必须是整数。",
+    read="Here is the same fact in one equation.| Written in the lattice's own coordinates,| a rotation that maps the lattice to itself| has only whole numbers in its matrix.| So its trace,| two times the cosine of three hundred and sixty degrees over n, must be a whole number too.")
 say("f_values",
     "That number can only be minus two, minus one, zero, one or two.| Those give n equal to two, three, four, six,| and one, doing nothing at all.| Five would give about 0.618. Not allowed.",
     "这个数只能是负二、负一、零、一或二。|对应的 n 是二、三、四、六，|还有一：什么也不转。|五会给出约 0.618，不被允许。",

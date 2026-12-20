@@ -61,3 +61,34 @@ def test_when_grammar():
     assert timeline.when(key + ">") == cues[0] + length[0]
     assert timeline.when(key + "|1") == cues[0] + br[0][0]
     assert timeline.when("#close", 1.0) == starts["close"] + 1.0
+
+
+def test_real_cache_captions():
+    import pytest
+
+    if not os.path.exists("build/durations.json") or timeline.ESTIMATED:
+        pytest.skip("no real durations")
+    for lang in ("en", "zh"):
+        rows = timeline.captions(lang)
+        for a, b, text in rows:
+            assert 1.0 - 1e-9 <= b - a <= 7.0, (a, b, text)
+        for (_, e, _), (s, _, _) in zip(rows, rows[1:]):
+            assert e <= s + 1e-9
+
+
+def test_require_real_and_clamped_breaks():
+    import pytest
+
+    old = timeline.ESTIMATED
+    timeline.ESTIMATED = True
+    try:
+        with pytest.raises(RuntimeError):
+            timeline.require_real()
+        with pytest.raises(RuntimeError):
+            timeline.write()
+    finally:
+        timeline.ESTIMATED = old
+    sizes, breaks = fake()
+    breaks[0] = [-1.0, 0.5, 0.2][: len(breaks[0])] if len(breaks[0]) >= 3 else breaks[0]
+    out = timeline.build(sizes, breaks)[2]
+    assert all(x >= 0 and x <= y for row in out for x, y in zip(row, row[1:]))
