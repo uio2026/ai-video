@@ -15,7 +15,7 @@ TREE = ("turn", [
     ("2", ("mir", [("no", ("gli", [("no", "p2"), ("yes", "pgg")])),
                    ("yes", ("gli", [("no", "pmm"), ("yes", ("cen", [("none", "pmg"), ("some", "cmm")]))]))])),
     ("3", ("mir", [("no", "p3"), ("yes", ("cen", [("all", "p3m1"), ("some", "p31m")]))])),
-    ("4", ("mir", [("no", "p4"), ("yes", ("cen", [("all", "p4m"), ("none", "p4g")]))])),
+    ("4", ("mir", [("no", "p4"), ("yes", ("cen", [("all", "p4m"), ("some", "p4g")]))])),
     ("6", ("mir", [("no", "p6"), ("yes", "p6m")])),
 ])
 ROWS = {"turn": 3.3, "ord": 2.35, "mir": 1.3, "gli": 0.25, "cen": -0.8}

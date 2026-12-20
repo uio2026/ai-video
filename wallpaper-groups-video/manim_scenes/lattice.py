@@ -144,14 +144,18 @@ class LatticeFive(Shot):
         self.go(FadeIn(dots), dur=0.8)
         self.add(cell)
         self.go(FadeIn(cell), FadeIn(icons[0]), FadeIn(names[0]), dur=1.0)
-        spots = ["l_five", "l_five|1", "l_five|2", "l_five|4", "l_five|5"]
+        # (beat, lead before it, morph seconds): each lattice is reached by its words and held at rest
+        timing = [None, ("l_five|1", 0.3, 1.5), ("l_five|2", 0.3, 1.5), ("l_five|4", 0.9, 0.8), ("l_five|5", 0.0, 1.0)]
         for k in range(1, 5):
             lat = STAGES[k][1]
             v = second_vector(lat)
-            self.hold(spots[k], -0.3)
+            spot, lead, dur = timing[k]
+            self.hold(spot, -lead)
             prev = VGroup(icons[k - 1], names[k - 1])
+            print(f"[{self.shot}] {STAGES[k - 1][0]} at rest until {self.frame / FPS:.2f} s", file=sys.stderr)
             self.go(bx.animate.set_value(v[0]), by.animate.set_value(v[1]), prev.animate.set_opacity(0.45),
-                    FadeIn(icons[k]), FadeIn(names[k]), dur=1.5, rate_func=EASE)
+                    FadeIn(icons[k]), FadeIn(names[k]), dur=dur, rate_func=EASE)
+            print(f"[{self.shot}] {STAGES[k][0]} reached at {self.frame / FPS:.2f} s", file=sys.stderr)
             if lat == "crect":
                 # the conventional cell: a rectangle with an extra point in the middle
                 W, H = s * 1.0, s * groups.BASIS["crect"][1, 1]
@@ -160,8 +164,8 @@ class LatticeFive(Shot):
                                stroke_width=3, fill_opacity=0)
                 mid = Dot(to3(o + [W / 2, H / 2]), 0.11, color=ROSE)
                 self.go(Create(rect), FadeIn(mid, scale=2.5), at="l_five|3", dur=1.0)
-                self.hold("l_five|4", -0.9)
-                self.go(FadeOut(rect), FadeOut(mid), dur=0.5)
+                self.hold("l_five|4", -1.4)
+                self.go(FadeOut(rect), FadeOut(mid), dur=0.4)
             if lat == "hex":
                 tri = VGroup()
                 for i in range(-9, 10):
