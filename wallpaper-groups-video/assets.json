@@ -20,11 +20,6 @@
     "line": "g_p2",
     "group": "p2",
     "figure": "20"
-   },
-   {
-    "line": "g_p4",
-    "group": "p4",
-    "figure": "22"
    }
   ],
   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/The_grammar_of_ornament_1910_%28139551097%29.jpg/3840px-The_grammar_of_ornament_1910_%28139551097%29.jpg",
@@ -914,12 +909,12 @@
  },
  {
   "id": "q_hopscotch",
-  "kind": "quiz",
+  "kind": "example",
   "title": "Tiled entrance floor in Nijmegen, two sizes of square tile",
   "commons": "Interieur, detail van vloer bij tegelvloer bij entreepartij - Nijmegen - 20388250 - RCE.jpg",
   "uses": [
    {
-    "line": "q4_ask",
+    "line": "g_p4",
     "group": "p4"
    }
   ],
@@ -938,7 +933,7 @@
   "commons": "Herringbone parquet diff 16k (Anonymous Bob and Jandre van Heerden via Poly Haven).png",
   "uses": [
    {
-    "line": "q5_ask",
+    "line": "q4_ask",
     "group": "pgg"
    }
   ],

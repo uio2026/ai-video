@@ -99,6 +99,10 @@ def _pat(start, mode, **kw):
 
 JONES = "Owen Jones, The Grammar of Ornament"
 
+# Symmetry elements on a picture fade in this long after it appears, over OVERLAY_FADE
+# seconds, so that each stays fully visible for at least 3 s (tests/test_film.py).
+OVERLAY_DELAY, OVERLAY_FADE = 0.4, 0.5
+
 # Real-world examples of chapter IV.  pts: pixels (in the asset) of the
 # fractional points (0,0), (1,0), (0,1), (1,1) of the group's conventional
 # cell, placed by eye on the picture and refined by maximising its symmetry
@@ -127,9 +131,8 @@ EXAMPLES = {
     "cmm": dict(asset="ex_cmm", crop=(1470, 1090, 2075, 2150), feature="edge", R=12.0,
                 pts=[[1668.8, 1310.3], [1877.8, 1310.3], [1668.8, 1586.2], [1877.8, 1586.2]],
                 source="leaded window, West Runton, Norfolk"),
-    "p4": dict(asset="jones_egyptian", kind="plate", fig=(905, 4280, 1615, 4990),
-               pts=[[1260.5, 4637.5], [1488.9, 4872.6], [1029.3, 4868.6], [1257.7, 5103.7]],
-               source=f"{JONES}, 1856: Egyptian No. 7, fig. 22"),
+    "p4": dict(kind="split", asset="q_hopscotch", crop=(80, 0, 1840, 1273), drawing="pythagorean",
+               source="tiled entrance floor, Nijmegen (hopscotch), and the pattern drawn exactly"),
     "p4m": dict(asset="ex_p4m", crop=(0, 0, 960, 964),
                 pts=[[684.2, 690.0], [1102.1, 690.0], [684.2, 1112.5], [1102.1, 1112.5]],
                 source=f"{JONES}, 1856: Persian No. 2, fig. 23"),
@@ -166,8 +169,7 @@ QUIZ = {
     1: dict(asset="q_brick", crop=(900, 1100, 2700, 2700), drawing="brick", group="cmm"),
     2: dict(asset="q_honeycomb", crop=(250, 0, 1650, 1215), drawing="honeycomb", group="p6m"),
     3: dict(asset="q_octagons", crop=(260, 180, 3600, 3100), drawing="octagons", group="p4m"),
-    4: dict(asset="q_hopscotch", crop=(80, 0, 1840, 1273), drawing="pythagorean", group="p4"),
-    5: dict(asset="q_herringbone", crop=(600, 600, 3000, 2800), drawing="herringbone", group="pgg"),
+    4: dict(asset="q_herringbone", crop=(600, 600, 3000, 2800), drawing="herringbone", group="pgg"),
 }
 
 # Pixels per unit of each exact drawing beside a photograph.
@@ -274,7 +276,7 @@ def _build():
                                                   line="1978 · a chain of questions to name any pattern",
                                                   group="p31m", hue=0.83)))
     S.append(_manim("p_steps", "spot_chart"))
-    for q in range(1, 6):
+    for q in sorted(QUIZ):
         S.append(Shot(f"q{q}_ask", None, "archive", dict(mode="quiz", q=q, **QUIZ[q])))
     S.append(_pic("p_alhambra", "alhambra_lindaraja", "14th century", "The Alhambra, Granada",
                   "tilework of the Mirador de Lindaraja; photograph 2015", focus=(0.5, 0.5)))
@@ -1263,7 +1265,7 @@ class Painter:
             img, (x, y), ovl, fr = layers
             paste(out, fr[0], fr[1], fr[2])
             out[y:y + img.shape[0], x:x + img.shape[1]] = img
-            paste(out, ovl, x, y, ramp(t, t0 + 0.9, 1.0))
+            paste(out, ovl, x, y, ramp(t, t0 + OVERLAY_DELAY, OVERLAY_FADE))
         elif kind == "plate":
             self._plate(out, e, g, t, t0, b)
         elif kind == "drawing":
@@ -1273,9 +1275,9 @@ class Painter:
             fr = frame_layer(x, y, img.shape[1], img.shape[0])
             paste(out, *fr)
             out[y:y + img.shape[0], x:x + img.shape[1]] = img
-            paste(out, ovl, x, y, ramp(t, t0 + 0.9, 1.0))
+            paste(out, ovl, x, y, ramp(t, t0 + OVERLAY_DELAY, OVERLAY_FADE))
         elif kind == "split":
-            self._split(out, e["asset"], e["crop"], e["drawing"], t, t0 + 0.9, unit=110)
+            self._split(out, e["asset"], e["crop"], e["drawing"], t, t0 + OVERLAY_DELAY)
         out *= corner_shade()
         return out
 
@@ -1292,7 +1294,7 @@ class Painter:
         return img, (x, y), ovl, frame_layer(x, y, w, h)
 
     def _drawing_layers(self, name, size, unit):
-        im, Hm, group = drawing(name, size, unit)
+        im, Hm, group = drawing(name, size, unit, vary=False)   # exact colours: the group's own symmetry
         return np.asarray(im, np.float32), rgba_array(overlay_layer(group, Hm, size, R=15.0))
 
     def _plate(self, out, e, g, t, t0, b):
@@ -1328,7 +1330,7 @@ class Painter:
                     return rgba_array(overlay_layer(g, Hd, (w, h), R=e.get("R", 16.0)))
                 paste(out, self._cached(("plateov", g), make), x, y, o)
 
-    def _split(self, out, asset, crop, drawing_name, t, t_ov, unit=110, photo_o=1.0, draw_o=1.0):
+    def _split(self, out, asset, crop, drawing_name, t, t_ov, photo_o=1.0, draw_o=1.0):
         """Photo on the left, the exact drawing with its elements on the right."""
         bw, bh = 600, 640
         P = pic(asset)
@@ -1348,7 +1350,7 @@ class Painter:
             paste(out, *frame_layer(xr, y, bw, bh), draw_o)
             reg = out[y:y + bh, xr:xr + bw]
             reg[:] = reg * (1 - draw_o) + img * draw_o
-            paste(out, ovl, xr, y, ramp(t, t_ov, 1.0) * draw_o)
+            paste(out, ovl, xr, y, ramp(t, t_ov, OVERLAY_FADE) * draw_o)
 
     # ------------------------------------------------------------ quiz
     def _quiz(self, shot, t, a, b):
@@ -1371,10 +1373,10 @@ class Painter:
             reg = out[y:y + big_h, x:x + big_w]
             reg[:] = reg * (1 - o) + photo * o
         if move > 0:
-            self._split(out, p["asset"], p["crop"], p["drawing"], t, t_ans + 0.9, unit=95,
+            self._split(out, p["asset"], p["crop"], p["drawing"], t, t_ans + OVERLAY_DELAY,
                         photo_o=move, draw_o=ramp(t, t_ans + 0.2, 0.8))
         out *= corner_shade()
-        put_text(out, f"{q} / 5", 88, 60, 30, TEAL, opacity=ramp(t, a + 0.2, 0.6) * (1 - move), spacing=2)
+        put_text(out, f"{q} / {len(QUIZ)}", 88, 60, 30, TEAL, opacity=ramp(t, a + 0.2, 0.6) * (1 - move), spacing=2)
         put_text(out, "Which group?", 86, 100, 56, IVORY, opacity=ramp(t, a + 0.2, 0.6) * (1 - move))
         # the pause: a thin gold ring runs out while you think
         if t_ask_end - 0.2 < t < t_ans:

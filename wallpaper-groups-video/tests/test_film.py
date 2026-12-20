@@ -9,7 +9,7 @@ import pytest
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 
 import timeline  # noqa: E402
-from groups import GROUPS  # noqa: E402
+from groups import BASIS, GROUPS, elements  # noqa: E402
 from script import KEYS, LINES  # noqa: E402
 from style import FONT_EN, FONT_ZH, SAFE_BOTTOM  # noqa: E402
 
@@ -147,8 +147,7 @@ def _features(asset, crop, kind, work=700):
     im = Image.open(next(shots.ASSETS.glob(asset + ".*"))).convert("RGB").crop(crop)
     s = work / max(im.size)
     im = im.resize((round(im.width * s), round(im.height * s)), Image.LANCZOS)
-    a = ndimage.gaussian_filter(np.asarray(im, np.float32) / 255, (1.2, 1.2, 0))
-    a = (a - a.mean((0, 1))) / (a.std((0, 1)) + 1e-6)
+    a = ndimage.gaussian_filter(np.asarray(im, np.float32) / 255, (1.2, 1.2, 0))   # plain RGB: colour counts
     if kind == "edge":
         g = ndimage.gaussian_filter(a.mean(2), 2.0)
         e = ndimage.gaussian_filter(np.hypot(ndimage.sobel(g, 1), ndimage.sobel(g, 0)), 1.5)
@@ -174,6 +173,123 @@ def test_hand_placed_overlay_matches_the_picture(group):
     trans = min(sc[-2:])
     for v in sc[:-2]:
         assert v > 0.4 and v > 0.65 * trans, (group, np.round(sc, 2))
+
+
+def _turn_scores(img, Hm, group, r=0.25, n=600):
+    """For every rotation centre of order 4 or 6: the median, over its copies
+    in the picture, of the correlation of a disc about the centre with itself
+    turned by 360/n degrees, and with itself turned by 180 degrees.  A centre
+    whose quarter-turn swaps colours (a p2 pattern drawn with p4 geometry)
+    scores far lower on the first than on the second."""
+    from scipy import ndimage
+    B = BASIS[GROUPS[group].lattice]
+    Bi = np.linalg.inv(B)
+    rng = np.random.default_rng(3)
+    ang, rad = rng.uniform(0, 2 * np.pi, n), r * np.sqrt(rng.uniform(0, 1, n))
+    disc = np.c_[rad * np.cos(ang), rad * np.sin(ang)]                 # Cartesian, lattice units
+    h, w = img.shape[:2]
+    corners = shots.apply_h(np.linalg.inv(Hm), [(0, 0), (w, 0), (0, h), (w, h)])
+    lo, hi = np.floor(corners.min(0)) - 1, np.ceil(corners.max(0)) + 1
+
+    def turn(a):
+        return np.array([[math.cos(a), -math.sin(a)], [math.sin(a), math.cos(a)]])
+
+    def sample(Q):
+        return np.stack([ndimage.map_coordinates(img[..., c], [Q[:, 1] - 0.5, Q[:, 0] - 0.5], order=1)
+                         for c in range(img.shape[2])], -1)
+
+    def corr(a, b):
+        a, b = a - a.mean(0), b - b.mean(0)
+        return float((a * b).sum() / math.sqrt((a * a).sum() * (b * b).sum()))
+
+    out = {}
+    for c, order in elements(group)["rotations"]:
+        if order not in (4, 6):
+            continue
+        q, half = [], []
+        for i in range(int(lo[0]), int(hi[0]) + 1):
+            for j in range(int(lo[1]), int(hi[1]) + 1):
+                f = c + np.array([i, j])
+                P = shots.apply_h(Hm, f + disc @ Bi.T)
+                Q = shots.apply_h(Hm, f + disc @ turn(2 * math.pi / order).T @ Bi.T)
+                S = shots.apply_h(Hm, f + disc @ turn(math.pi).T @ Bi.T)
+                ok = np.ones(n, bool)
+                for X in (P, Q, S):
+                    ok &= (X[:, 0] > 1) & (X[:, 0] < w - 2) & (X[:, 1] > 1) & (X[:, 1] < h - 2)
+                if ok.mean() < 0.5:                       # at least half the disc in the picture
+                    continue
+                v = sample(P[ok])
+                q.append(corr(v, sample(Q[ok])))
+                half.append(corr(v, sample(S[ok])))
+        if q:
+            out[(tuple(np.round(c, 3)), order)] = (float(np.median(q)), float(np.median(half)))
+    return out
+
+
+def _placed(e, group):
+    crop = e.get("fig") or e["crop"]
+    x0, y0 = max(0, crop[0]), max(0, crop[1])
+    img, s = _features(e["asset"], (x0, y0, crop[2], crop[3]), "rgb")
+    return img, shots.homography((np.asarray(e["pts"], float) - [x0, y0]) * s)
+
+
+TURNING = [g for g in PLACED if GROUPS[g].rot_order in (4, 6)]
+
+
+@pytest.mark.parametrize("group", TURNING)
+def test_quarter_and_sixth_turns_hold_as_well_as_half_turns(group):
+    """In colour, each 4- and 6-fold centre of a placed example maps the
+    picture onto itself under its smallest turn about as well as under a
+    half-turn: the example really has the group's rotations."""
+    e = shots.EXAMPLES[group]
+    if not any(shots.ASSETS.glob(e["asset"] + ".*")):
+        pytest.skip("archive pictures not downloaded")
+    sc = _turn_scores(*_placed(e, group), group)
+    assert sc, group
+    for key, (q, half) in sc.items():
+        assert q >= 0.85 * half, (group, key, round(q, 2), round(half, 2))
+
+
+# The first chapter-IV example of p4, Owen Jones's Egyptian No. 7, fig. 22, as it was
+# placed: its horizontal bands are pale green and its vertical bands orange, so a
+# quarter-turn swaps the colours and the pattern is p2.  Kept as a regression case.
+FIG22_AS_P4 = dict(asset="jones_egyptian", fig=(905, 4280, 1615, 4990),
+                   pts=[[1260.5, 4637.5], [1488.9, 4872.6], [1029.3, 4868.6], [1257.7, 5103.7]])
+
+
+def test_fig22_is_not_p4():
+    e = FIG22_AS_P4
+    if not any(shots.ASSETS.glob(e["asset"] + ".*")):
+        pytest.skip("archive pictures not downloaded")
+    sc = _turn_scores(*_placed(e, "p4"), "p4")
+    assert any(q < 0.85 * half for q, half in sc.values()), sc
+    assert all(e["asset"] != x.get("asset") or "fig" not in x for g, x in shots.EXAMPLES.items() if g == "p4")
+
+
+def test_p4_example_is_the_hopscotch_floor():
+    e = shots.EXAMPLES["p4"]
+    assert e["asset"] == "q_hopscotch" and e["drawing"] == "pythagorean"
+    assert all(q["asset"] != "q_hopscotch" for q in shots.QUIZ.values())
+
+
+def test_overlays_stay_fully_visible_for_three_seconds():
+    """From the moment an overlay is fully in to the start of the crossfade out."""
+    sp = shots.spans()
+    seen = 0
+    for (a, b), s in zip(sp, shots.SHOTS):
+        p = s.params
+        if s.kind == "pattern" and p.get("mode") == "group":
+            if p["group"] == "p1":
+                continue                       # translations only: nothing to overlay
+            t = shots.when(p["example"])
+        elif p.get("mode") == "quiz":
+            t = shots.when(f"q{p['q']}_ans")
+        else:
+            continue
+        seen += 1
+        full = t + shots.OVERLAY_DELAY + shots.OVERLAY_FADE
+        assert b - shots.FADE / 2 - full >= 3.0, (s.start, round(b - shots.FADE / 2 - full, 2))
+    assert seen == 16 + len(shots.QUIZ)
 
 
 def test_misplaced_overlay_would_fail():

@@ -55,12 +55,16 @@ def test_total_rounds_to_frame():
 
 def test_when_grammar():
     cues, length, br, starts, total = timeline.build(*fake())
+    real = timeline.CUES, timeline.LENGTH, timeline.BREAKS, timeline.STARTS
     timeline.CUES, timeline.LENGTH, timeline.BREAKS, timeline.STARTS = cues, length, br, starts
-    key = LINES[0]["key"]
-    assert timeline.when(key) == cues[0]
-    assert timeline.when(key + ">") == cues[0] + length[0]
-    assert timeline.when(key + "|1") == cues[0] + br[0][0]
-    assert timeline.when("#close", 1.0) == starts["close"] + 1.0
+    try:
+        key = LINES[0]["key"]
+        assert timeline.when(key) == cues[0]
+        assert timeline.when(key + ">") == cues[0] + length[0]
+        assert timeline.when(key + "|1") == cues[0] + br[0][0]
+        assert timeline.when("#close", 1.0) == starts["close"] + 1.0
+    finally:                    # later tests (the Manim clip lengths) need the real timeline
+        timeline.CUES, timeline.LENGTH, timeline.BREAKS, timeline.STARTS = real
 
 
 def test_real_cache_captions():

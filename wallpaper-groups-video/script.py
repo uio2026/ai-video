@@ -206,9 +206,9 @@ say("g_cmm",
 
 # ---- four-fold
 say("g_p4",
-    "p4, or 442, brings quarter-turns, on a square lattice.| No mirrors, so everything swirls one way.| Its quarter-turn centres come in two kinds,| with half-turn centres between them.| That is exactly what 442 says.| Spirals all turning one way round rosettes,| painted on yet another Egyptian ceiling, are p4.",
-    "p4，康威记作 442，在正方晶格上加入了四分之一圈的旋转。|没有镜线，所以一切都朝一个方向旋转。|它的四重旋转中心分为两类，|两者之间还有二重旋转中心。|这正是 442 的含义。|又一片埃及天花板上，螺旋绕着花饰，|全都朝一个方向旋转，这就是 p4。", 0.8,
-    read="pee four, or four four two, brings quarter-turns, on a square lattice.| No mirrors, so everything swirls one way.| Its quarter-turn centres come in two kinds,| with half-turn centres between them.| That is exactly what four four two says.| Spirals all turning one way round rosettes,| painted on yet another Egyptian ceiling, are pee four.")
+    "p4, or 442, brings quarter-turns, on a square lattice.| No mirrors, so everything swirls one way.| Its quarter-turn centres come in two kinds,| with half-turn centres between them.| That is exactly what 442 says.| Two sizes of square tile, in the pattern called hopscotch,| have quarter-turns but no mirrors: p4.",
+    "p4，康威记作 442，在正方晶格上加入了四分之一圈的旋转。|没有镜线，所以一切都朝一个方向旋转。|它的四重旋转中心分为两类，|两者之间还有二重旋转中心。|这正是 442 的含义。|两种大小的正方形瓷砖，铺成“跳房子”图案，|有四重旋转，却没有镜线：这就是 p4。", 0.8,
+    read="pee four, or four four two, brings quarter-turns, on a square lattice.| No mirrors, so everything swirls one way.| Its quarter-turn centres come in two kinds,| with half-turn centres between them.| That is exactly what four four two says.| Two sizes of square tile, in the pattern called hopscotch,| have quarter-turns but no mirrors: pee four.")
 say("g_p4m",
     "p4m, or *442, is the square with all its mirrors:| across the sides and along the diagonals,| with every rotation centre on a mirror.| A plain grid of square tiles already has all of it.| Many Islamic tile panels of eight-pointed stars are p4m.",
     "p4m，康威记作 *442，是带着全部镜线的正方形：|有平行于边的，也有沿对角线的，|每个旋转中心都在镜线上。|一片普通的正方形瓷砖网格，就已经具备了这一切。|许多由八角星组成的伊斯兰瓷砖壁板，就是 p4m。", 0.8,
@@ -326,16 +326,9 @@ say("q3_ans",
     "四重旋转，每个中心都在镜线上：p4m。", 0.8,
     read="Quarter-turns, and every centre on a mirror: pee four em.")
 say("q4_ask",
-    "Two sizes of square tile, in the pattern sometimes called hopscotch.",
-    "两种大小的正方形瓷砖，铺成有时被称为“跳房子”的图案。", 3.0)
+    "And a parquet floor, its blocks zigzagging at right angles.",
+    "最后，一片拼花地板，木块以直角来回曲折。", 3.0)
 say("q4_ans",
-    "Quarter-turns, but no mirrors at all: p4.",
-    "有四重旋转，却完全没有镜线：p4。", 0.8,
-    read="Quarter-turns, but no mirrors at all: pee four.")
-say("q5_ask",
-    "And a parquet floor, laid in herringbone.",
-    "最后，一片人字纹拼花地板。", 3.0)
-say("q5_ans",
     "Half-turns and glides in two directions, but no mirrors: pgg.",
     "有二重旋转，两个方向都有滑移反射，却没有镜线：pgg。", 0.8,
     read="Half-turns and glides in two directions, but no mirrors: pee gee gee.")
