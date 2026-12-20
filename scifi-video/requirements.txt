@@ -1,0 +1,7 @@
+edge-tts==7.4.2
+numpy>=1.24
+scipy>=1.10
+numba>=0.58
+Pillow>=10.1
+moderngl>=5.8
+fonttools

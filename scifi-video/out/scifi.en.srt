@@ -1,0 +1,804 @@
+1
+00:00:03,500 --> 00:00:06,723
+For as long as there have been people, there has been the Moon:
+
+2
+00:00:06,723 --> 00:00:09,328
+close enough to see every night,
+
+3
+00:00:09,328 --> 00:00:11,583
+and far beyond our reach.
+
+4
+00:00:11,983 --> 00:00:15,309
+In the second century, a Syrian writer named Lucian
+
+5
+00:00:15,309 --> 00:00:19,322
+told of a ship caught up by a whirlwind and carried to the Moon,
+
+6
+00:00:19,322 --> 00:00:23,409
+where its sailors found the King of the Moon at war with the King of the Sun.
+
+7
+00:00:23,609 --> 00:00:26,779
+He warned his readers that every word was a lie.
+
+8
+00:00:26,779 --> 00:00:29,200
+But he had found a new kind of story,
+
+9
+00:00:29,200 --> 00:00:32,336
+one that begins with a question: what if?
+
+10
+00:00:32,736 --> 00:00:36,067
+Science fiction is the literature of that question.
+
+11
+00:00:36,067 --> 00:00:40,185
+What if we could reach the Moon? Build a mind? Travel through time?
+
+12
+00:00:40,185 --> 00:00:43,106
+Every age asks it in its own way,
+
+13
+00:00:43,106 --> 00:00:47,630
+and its answers show what that age hoped for, and what it feared.
+
+14
+00:00:54,230 --> 00:00:55,613
+Tomorrow, imagined.
+
+15
+00:00:55,613 --> 00:00:57,877
+A history of science fiction.
+
+16
+00:01:03,677 --> 00:01:06,676
+Then astronomy gave the question an edge.
+
+17
+00:01:06,676 --> 00:01:11,913
+In 1608, Johannes Kepler wrote a dream of a journey to the Moon.
+
+18
+00:01:11,913 --> 00:01:18,953
+Its people, he imagined, would swear that their world stood still while the heavens turned around them,
+
+19
+00:01:18,953 --> 00:01:21,703
+just as we cannot feel the Earth move.
+
+20
+00:01:21,703 --> 00:01:24,977
+It was a story written to defend Copernicus.
+
+21
+00:01:25,077 --> 00:01:27,725
+Others found more colourful ways up.
+
+22
+00:01:27,725 --> 00:01:34,317
+In 1638, Francis Godwin's hero was towed to the Moon by a flock of wild swans.
+
+23
+00:01:34,317 --> 00:01:39,015
+Cyrano de Bergerac imagined a machine lifted by fireworks,
+
+24
+00:01:39,015 --> 00:01:41,633
+one of the first rockets in fiction.
+
+25
+00:01:41,733 --> 00:01:48,482
+In 1666, Margaret Cavendish, a duchess who argued with the new experimental science,
+
+26
+00:01:48,482 --> 00:01:50,561
+wrote The Blazing World.
+
+27
+00:01:50,561 --> 00:01:54,574
+A young woman crosses the North Pole into another world,
+
+28
+00:01:54,574 --> 00:01:56,494
+and becomes its empress.
+
+29
+00:01:56,594 --> 00:02:01,803
+Until then, other worlds lay somewhere far away in space.
+
+30
+00:02:01,803 --> 00:02:06,777
+In 1771, Louis-Sébastien Mercier placed one in time.
+
+31
+00:02:06,777 --> 00:02:11,514
+His hero falls asleep, and wakes in the Paris of the year 2440.
+
+32
+00:02:11,514 --> 00:02:14,132
+The future had become a place to visit.
+
+33
+00:02:19,532 --> 00:02:26,575
+In 1816, a volcano on the far side of the world had dimmed the Sun, and summer never came.
+
+34
+00:02:26,575 --> 00:02:30,983
+Storms kept a group of young writers indoors at a villa by Lake Geneva,
+
+35
+00:02:30,983 --> 00:02:34,695
+and Lord Byron challenged each of them to write a ghost story.
+
+36
+00:02:34,796 --> 00:02:39,009
+Mary Godwin, eighteen years old and soon to be Mary Shelley,
+
+37
+00:02:39,009 --> 00:02:42,969
+imagined a student who builds a creature from the parts of the dead,
+
+38
+00:02:42,969 --> 00:02:47,118
+and gives it life, not by magic, but by science.
+
+39
+00:02:47,218 --> 00:02:51,921
+Frankenstein, published in 1818, has no ghosts.
+
+40
+00:02:51,921 --> 00:02:56,052
+Its horror is a creature brought to life and then abandoned,
+
+41
+00:02:56,052 --> 00:02:59,360
+and a maker who will not answer for what he has made.
+
+42
+00:02:59,460 --> 00:03:03,260
+Many historians call it the first true science fiction novel.
+
+43
+00:03:03,260 --> 00:03:06,457
+It asks the genre's oldest question about technology:
+
+44
+00:03:06,457 --> 00:03:07,549
+not, can we build it,
+
+45
+00:03:07,549 --> 00:03:10,144
+but, what do we owe to what we build?
+
+46
+00:03:10,344 --> 00:03:14,341
+Eight years later, Mary Shelley wrote The Last Man,
+
+47
+00:03:14,341 --> 00:03:18,433
+in which a plague empties the Earth late in the twenty-first century.
+
+48
+00:03:18,433 --> 00:03:22,361
+Science fiction had learned to imagine the end of the world.
+
+49
+00:03:27,761 --> 00:03:31,975
+In Paris, a law graduate turned playwright named Jules Verne
+
+50
+00:03:31,975 --> 00:03:37,304
+filled notebooks with the latest geography, physics and engineering.
+
+51
+00:03:37,304 --> 00:03:41,475
+In 1863, with the publisher Pierre-Jules Hetzel,
+
+52
+00:03:41,475 --> 00:03:45,421
+he began the novels that became the Extraordinary Voyages.
+
+53
+00:03:45,521 --> 00:03:48,324
+His travellers cross Africa in a balloon,
+
+54
+00:03:48,324 --> 00:03:50,745
+climb down to the centre of the Earth,
+
+55
+00:03:50,745 --> 00:03:57,485
+and sail twenty thousand leagues under the sea in Captain Nemo's submarine, the Nautilus.
+
+56
+00:03:57,585 --> 00:04:01,610
+In 1865, he sent three men to the Moon,
+
+57
+00:04:01,610 --> 00:04:04,347
+fired from a giant cannon in Florida.
+
+58
+00:04:04,347 --> 00:04:09,082
+In the sequel, they come home and splash down in the Pacific.
+
+59
+00:04:09,182 --> 00:04:12,061
+A century later, real machines caught up.
+
+60
+00:04:12,061 --> 00:04:15,351
+The first nuclear submarine was named Nautilus,
+
+61
+00:04:15,351 --> 00:04:19,864
+and Apollo 8 carried three astronauts from Florida around the Moon
+
+62
+00:04:19,864 --> 00:04:22,111
+and down into the Pacific.
+
+63
+00:04:22,311 --> 00:04:26,014
+Verne made the wonders of his day feel within reach.
+
+64
+00:04:26,014 --> 00:04:30,054
+The French artist Albert Robida drew the century to come:
+
+65
+00:04:30,054 --> 00:04:31,804
+airships over Paris,
+
+66
+00:04:31,804 --> 00:04:37,214
+and a téléphonoscope, a screen that brings the theatre and the news into the home.
+
+67
+00:04:37,314 --> 00:04:44,455
+Across the Channel, H. G. Wells, a draper's apprentice who had studied biology,
+
+68
+00:04:44,455 --> 00:04:47,700
+used science to ask darker questions.
+
+69
+00:04:47,800 --> 00:04:55,206
+In The Time Machine, in 1895, a traveller rides to the year 802,701
+
+70
+00:04:55,206 --> 00:04:58,324
+and finds that humanity has split in two:
+
+71
+00:04:58,324 --> 00:05:02,179
+the idle Eloi above, and the Morlocks who toil below.
+
+72
+00:05:02,179 --> 00:05:04,733
+Class had become evolution.
+
+73
+00:05:04,833 --> 00:05:10,306
+In The War of the Worlds, Martians invade England with heat-rays and poison smoke,
+
+74
+00:05:10,306 --> 00:05:13,003
+and the British learn what it is to be colonised.
+
+75
+00:05:13,003 --> 00:05:17,928
+Wells reminded his readers what Europeans had done to the people of Tasmania.
+
+76
+00:05:18,028 --> 00:05:21,999
+Verne grumbled that Wells simply invented his science.
+
+77
+00:05:21,999 --> 00:05:26,920
+Between them, they opened the two roads the genre still travels:
+
+78
+00:05:26,920 --> 00:05:28,960
+the adventure of the possible,
+
+79
+00:05:28,960 --> 00:05:31,948
+and the warning of what we might become.
+
+80
+00:05:37,348 --> 00:05:42,253
+In 1902, the stage magician Georges Méliès borrowed from Verne and Wells
+
+81
+00:05:42,253 --> 00:05:44,832
+for a short film, A Trip to the Moon.
+
+82
+00:05:44,832 --> 00:05:47,569
+His capsule lands in the Man in the Moon's eye,
+
+83
+00:05:47,569 --> 00:05:50,639
+and science fiction became a picture that moved.
+
+84
+00:05:50,739 --> 00:05:58,745
+In 1905, in Madras, the Bengali writer Rokeya Sakhawat Hossain published Sultana's Dream.
+
+85
+00:05:58,745 --> 00:06:03,798
+In her Ladyland, women run the country with solar power and flying cars,
+
+86
+00:06:03,798 --> 00:06:05,630
+and the men stay at home.
+
+87
+00:06:05,730 --> 00:06:11,665
+In 1909, E. M. Forster imagined people living alone in underground rooms,
+
+88
+00:06:11,665 --> 00:06:13,954
+talking through glowing screens,
+
+89
+00:06:13,954 --> 00:06:17,962
+and serving a vast Machine that no one understood any more.
+
+90
+00:06:18,062 --> 00:06:26,799
+In 1920, the Czech writer Karel Čapek wrote a play about artificial workers who rise against their makers.
+
+91
+00:06:26,799 --> 00:06:31,825
+His brother Josef suggested a name for them, from the Czech word for forced labour:
+
+92
+00:06:31,825 --> 00:06:33,185
+robots.
+
+93
+00:06:33,285 --> 00:06:38,115
+At the same time, in Petrograd, Yevgeny Zamyatin wrote We:
+
+94
+00:06:38,115 --> 00:06:43,720
+a city of glass where every citizen is a number and privacy is a crime.
+
+95
+00:06:43,720 --> 00:06:49,389
+It was banned in the Soviet Union, and it helped shape Orwell's Nineteen Eighty-Four.
+
+96
+00:06:49,589 --> 00:06:52,503
+Some readers set out to build what they had read.
+
+97
+00:06:52,503 --> 00:06:58,740
+Konstantin Tsiolkovsky, inspired by Verne, worked out the mathematics of the rocket.
+
+98
+00:06:58,740 --> 00:07:02,398
+Robert Goddard read The War of the Worlds at sixteen,
+
+99
+00:07:02,398 --> 00:07:06,902
+and in 1926 he launched the first liquid-fuelled rocket.
+
+100
+00:07:07,002 --> 00:07:13,488
+In China, in 1903, the young Lu Xun translated Verne's From the Earth to the Moon.
+
+101
+00:07:13,488 --> 00:07:16,278
+To lead the Chinese people forward, he wrote,
+
+102
+00:07:16,278 --> 00:07:18,837
+one must begin with science fiction.
+
+103
+00:07:24,237 --> 00:07:31,092
+In April 1926, Hugo Gernsback, an immigrant from Luxembourg who sold radio parts in New York,
+
+104
+00:07:31,092 --> 00:07:36,461
+launched Amazing Stories, the first magazine of what he called scientifiction.
+
+105
+00:07:36,461 --> 00:07:40,008
+Soon he settled on a better name: science fiction.
+
+106
+00:07:40,108 --> 00:07:43,170
+Printed on cheap pulp paper behind gaudy covers,
+
+107
+00:07:43,170 --> 00:07:46,433
+magazines like Amazing, Wonder and Astounding
+
+108
+00:07:46,433 --> 00:07:50,723
+filled the newsstands with rockets, robots and ray guns.
+
+109
+00:07:50,723 --> 00:07:54,065
+Their letter pages let readers find each other,
+
+110
+00:07:54,065 --> 00:07:59,799
+and in 1939 the first World Science Fiction Convention met in New York.
+
+111
+00:07:59,899 --> 00:08:07,283
+At Astounding, the editor John W. Campbell demanded real science and real consequences.
+
+112
+00:08:07,283 --> 00:08:14,073
+His writers, among them Isaac Asimov, Robert Heinlein and Arthur C. Clarke,
+
+113
+00:08:14,073 --> 00:08:17,811
+made the years around 1940 a golden age.
+
+114
+00:08:17,911 --> 00:08:24,213
+Asimov, a young chemist, gave his robots three laws to keep people safe,
+
+115
+00:08:24,213 --> 00:08:27,937
+then wrote story after story about how the laws could go wrong.
+
+116
+00:08:27,937 --> 00:08:31,216
+Along the way, he coined the word robotics.
+
+117
+00:08:31,316 --> 00:08:38,960
+In 1945, Clarke proposed relay satellites in an orbit where they would seem to hang still above the Earth.
+
+118
+00:08:38,960 --> 00:08:41,908
+Today that orbit is crowded with them,
+
+119
+00:08:41,908 --> 00:08:44,475
+and it is sometimes called the Clarke orbit.
+
+120
+00:08:44,575 --> 00:08:50,814
+Then, in August 1945, atomic bombs destroyed Hiroshima and Nagasaki.
+
+121
+00:08:50,814 --> 00:08:54,472
+Wells had written of atomic bombs thirty years before.
+
+122
+00:08:54,472 --> 00:08:58,303
+Science fiction no longer seemed like fantasy.
+
+123
+00:08:58,703 --> 00:09:01,516
+The fears of the age found their stories.
+
+124
+00:09:01,516 --> 00:09:06,806
+Aldous Huxley's Brave New World kept people content with pleasure and drugs;
+
+125
+00:09:06,806 --> 00:09:11,937
+George Orwell's Nineteen Eighty-Four ruled them with fear and endless surveillance.
+
+126
+00:09:11,937 --> 00:09:16,391
+In Japan, the atomic age gave birth to Godzilla.
+
+127
+00:09:16,491 --> 00:09:23,356
+And on the fourth of October, 1957, the Soviet Union put Sputnik into orbit.
+
+128
+00:09:23,356 --> 00:09:26,382
+Its beeping could be heard on radios around the world.
+
+129
+00:09:26,382 --> 00:09:31,077
+The space age had begun, and science fiction had become the news.
+
+130
+00:09:36,477 --> 00:09:40,892
+As real rockets reached orbit, many writers turned inward.
+
+131
+00:09:40,892 --> 00:09:48,142
+In Britain, J. G. Ballard argued that the frontier worth exploring was inner space, the human mind,
+
+132
+00:09:48,142 --> 00:09:53,575
+and a New Wave of writers brought experiment, sex and politics into the genre.
+
+133
+00:09:53,675 --> 00:10:01,792
+In 1965, Frank Herbert's Dune made a desert planet into a story of ecology, religion and power.
+
+134
+00:10:01,792 --> 00:10:07,042
+In 1969, Ursula K. Le Guin's The Left Hand of Darkness
+
+135
+00:10:07,042 --> 00:10:11,144
+imagined a world whose people have no fixed sex.
+
+136
+00:10:11,244 --> 00:10:17,479
+In Poland, Stanisław Lem's Solaris described a planet-wide ocean that may be a mind,
+
+137
+00:10:17,479 --> 00:10:20,177
+one that humans can never understand.
+
+138
+00:10:20,177 --> 00:10:24,019
+In the Soviet Union, the brothers Arkady and Boris Strugatsky
+
+139
+00:10:24,019 --> 00:10:29,572
+imagined aliens who visit the Earth and leave without even noticing us.
+
+140
+00:10:29,672 --> 00:10:34,970
+On American television, Star Trek, first broadcast in 1966,
+
+141
+00:10:34,970 --> 00:10:39,194
+sent a crew of many nations out to explore in peace.
+
+142
+00:10:39,194 --> 00:10:42,457
+Ten years later, a campaign of fans' letters
+
+143
+00:10:42,457 --> 00:10:46,745
+helped name NASA's first space shuttle Enterprise.
+
+144
+00:10:46,845 --> 00:10:54,502
+In 1968, Stanley Kubrick and Arthur C. Clarke made 2001: A Space Odyssey,
+
+145
+00:10:54,502 --> 00:10:58,489
+in which a calm computer named HAL decides that the crew must die.
+
+146
+00:10:58,489 --> 00:11:05,010
+That December, Apollo 8 sent home this photograph of the Earth rising over the Moon.
+
+147
+00:11:05,110 --> 00:11:11,591
+On the twentieth of July, 1969, Neil Armstrong and Buzz Aldrin walked on the Moon.
+
+148
+00:11:11,591 --> 00:11:15,078
+The oldest dream of science fiction had come true.
+
+149
+00:11:15,078 --> 00:11:20,728
+And the most surprising sight of all was the Earth itself, small and fragile.
+
+150
+00:11:21,128 --> 00:11:26,417
+Philip K. Dick kept asking what is real, and what makes us human.
+
+151
+00:11:26,417 --> 00:11:29,799
+Joanna Russ, Samuel Delany and Octavia Butler
+
+152
+00:11:29,799 --> 00:11:33,816
+asked who had been left out of the future, and wrote them back in.
+
+153
+00:11:33,916 --> 00:11:40,949
+And in 1977, Star Wars, a fairy tale set long ago and far away,
+
+154
+00:11:40,949 --> 00:11:44,307
+made science fiction the biggest business in cinema.
+
+155
+00:11:49,707 --> 00:11:54,104
+By the 1980s, the future was arriving through screens.
+
+156
+00:11:54,104 --> 00:11:57,473
+Home computers, video games and global networks
+
+157
+00:11:57,473 --> 00:12:01,496
+changed what writers dreamed of, and what they feared.
+
+158
+00:12:01,596 --> 00:12:06,279
+In 1984, William Gibson's Neuromancer opened under a sky
+
+159
+00:12:06,279 --> 00:12:09,660
+the colour of television, tuned to a dead channel.
+
+160
+00:12:09,660 --> 00:12:12,989
+Two years earlier he had coined the word cyberspace,
+
+161
+00:12:12,989 --> 00:12:18,330
+for a shared hallucination of data, before most people had ever been online.
+
+162
+00:12:18,430 --> 00:12:23,995
+Cyberpunk, as it came to be called, imagined high technology and low life:
+
+163
+00:12:23,995 --> 00:12:28,666
+hackers, giant corporations, and bodies rebuilt with machines.
+
+164
+00:12:28,666 --> 00:12:33,889
+In Ridley Scott's Blade Runner, adapted from a novel by Philip K. Dick,
+
+165
+00:12:33,889 --> 00:12:37,715
+the androids seem more human than the people who hunt them.
+
+166
+00:12:37,815 --> 00:12:40,512
+In Japan, Akira and Ghost in the Shell
+
+167
+00:12:40,512 --> 00:12:46,170
+drew neon cities, psychic children, and minds that live inside networks,
+
+168
+00:12:46,170 --> 00:12:49,724
+and their animation inspired filmmakers around the world.
+
+169
+00:12:49,824 --> 00:12:59,070
+In 1993, Octavia Butler's Parable of the Sower foresaw an America of climate disaster and walled towns.
+
+170
+00:12:59,070 --> 00:13:04,570
+That same year, the critic Mark Dery coined a word for Black visions of the future:
+
+171
+00:13:04,570 --> 00:13:06,172
+Afrofuturism.
+
+172
+00:13:06,272 --> 00:13:08,434
+Then the World Wide Web arrived.
+
+173
+00:13:08,434 --> 00:13:12,684
+Neal Stephenson's Snow Crash named the metaverse,
+
+174
+00:13:12,684 --> 00:13:18,173
+and the vocabulary of science fiction became the vocabulary of everyday life.
+
+175
+00:13:23,573 --> 00:13:28,917
+In this century, science fiction has become a conversation of the whole world.
+
+176
+00:13:29,017 --> 00:13:34,266
+In China, Liu Cixin, an engineer at a power station in Shanxi,
+
+177
+00:13:34,266 --> 00:13:38,964
+began to serialise The Three-Body Problem in 2006.
+
+178
+00:13:38,964 --> 00:13:45,148
+An alien civilisation circles three suns whose motion can never be predicted,
+
+179
+00:13:45,148 --> 00:13:47,526
+and it sets out for the Earth.
+
+180
+00:13:47,626 --> 00:13:52,287
+In Ken Liu's translation it won the Hugo Award in 2015,
+
+181
+00:13:52,287 --> 00:13:55,182
+the first translated novel to do so.
+
+182
+00:13:55,182 --> 00:14:00,261
+In 2023, Chengdu hosted the World Science Fiction Convention.
+
+183
+00:14:00,361 --> 00:14:07,982
+N. K. Jemisin became the first writer to win the Hugo for best novel three years running,
+
+184
+00:14:07,982 --> 00:14:12,416
+for a trilogy about a world of earthquakes and the people it enslaves.
+
+185
+00:14:12,416 --> 00:14:17,232
+Nnedi Okorafor, Ted Chiang, Hao Jingfang and many others
+
+186
+00:14:17,232 --> 00:14:19,522
+have widened the future further.
+
+187
+00:14:19,622 --> 00:14:24,990
+As the planet warms, novels like Kim Stanley Robinson's The Ministry for the Future
+
+188
+00:14:24,990 --> 00:14:29,293
+imagine how we might still choose a liveable world.
+
+189
+00:14:29,293 --> 00:14:31,727
+And now that machines have learned to talk,
+
+190
+00:14:31,727 --> 00:14:37,734
+the old questions of Čapek and Asimov have become questions for engineers.
+
+191
+00:14:40,134 --> 00:14:44,556
+Science fiction has rarely predicted the future exactly.
+
+192
+00:14:44,556 --> 00:14:46,030
+That was never its job.
+
+193
+00:14:46,030 --> 00:14:48,030
+It lets us rehearse tomorrow,
+
+194
+00:14:48,030 --> 00:14:52,981
+to try out its wonders and its dangers while there is still time to choose.
+
+195
+00:14:53,381 --> 00:14:56,849
+Lucian called his voyage to the Moon a pack of lies.
+
+196
+00:14:56,849 --> 00:14:59,534
+Eighteen centuries later, people stood there
+
+197
+00:14:59,534 --> 00:15:01,270
+and looked back at the Earth.
+
+198
+00:15:01,270 --> 00:15:05,205
+The question is still open, and it belongs to all of us:
+
+199
+00:15:05,205 --> 00:15:06,451
+what if?
+
+200
+00:15:07,851 --> 00:15:10,864
+This video was created by Uio and Claude.
+
+201
+00:15:10,864 --> 00:15:12,377
+Thanks for watching!
+

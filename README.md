@@ -49,6 +49,11 @@ Each film has its own production approach. Many educational films pair a female 
 | 39 | **The Iliad and the Odyssey** · 荷马史诗 | both Homeric epics told in full, in Chinese, through John Flaxman's outline drawings: the wrath of Achilles and the homecoming of Odysseus | 24:04 | [`iliad-odyssey-video`](iliad-odyssey-video/) | Claude Code | Claude Opus 5.5 | Finished |
 | 40 | **Looking Up** · 仰望星空 | an introduction to astronomy, from the turning night sky to the planets, the lives of stars, the galaxies and the universe | 12:24 | [`astronomy-video`](astronomy-video/) | Claude Code | Claude Opus 5.5 | Finished |
 | 41 | **How the World Works** · 万物之理 | an introduction to physics, from Galileo's ramps and Newton's laws through energy, heat, electromagnetism and light to relativity, the quantum and the inside of the atom | 11:44 | [`physics-video`](physics-video/) | Claude Code | Claude Opus 5.5 | Finished |
+| 42 | **Tomorrow, Imagined** · 想象明天 | a history of science fiction, from Lucian's voyage to the Moon through Shelley, Verne and Wells, the pulps, the space age and cyberpunk to Liu Cixin and the century of many voices | 15:15 | [`scifi-video`](scifi-video/) | Claude Code | Claude Opus 5.5 | Finished |
+
+### Tomorrow, Imagined · 想象明天
+
+A history of science fiction for everyone, narrated in English with English and Chinese captions. It begins under the Moon with Lucian of Samosata, whose ship rode a whirlwind there in the second century, and follows the question at the genre's heart, *what if?*, through eight ages: Kepler, Godwin, Cyrano, Cavendish and Mercier; Mary Shelley and *Frankenstein*; Verne and Wells; Méliès, Rokeya Sakhawat Hossain, Forster, Čapek, Zamyatin, the rocket builders and Lu Xun; the pulps and the golden age, from Gernsback to Sputnik; the New Wave, *Star Trek* and Apollo; cyberpunk and the Web; and Liu Cixin, Jemisin and the other voices of this century. Each chapter takes on the look of its age, from engraved paper and a silent-film projector to pulp halftone, Kodachrome and a cathode-ray screen, and the score plays one motif in the voice of each age, from harpsichord and theremin to eighties synthesizers. See [the film and production notes](scifi-video/).
 
 ### How the World Works · 万物之理
 
