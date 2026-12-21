@@ -1,0 +1,10 @@
+numpy>=1.26
+scipy
+Pillow>=10
+fonttools
+soundfile
+moderngl>=5.10
+opencv-python
+requests
+kokoro==0.9.4
+torch

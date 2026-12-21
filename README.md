@@ -51,6 +51,11 @@ Each film has its own production approach. Many educational films pair a female 
 | 41 | **How the World Works** · 万物之理 | an introduction to physics, from Galileo's ramps and Newton's laws through energy, heat, electromagnetism and light to relativity, the quantum and the inside of the atom | 11:44 | [`physics-video`](physics-video/) | Claude Code | Claude Opus 5.5 | Finished |
 | 42 | **Tomorrow, Imagined** · 想象明天 | a history of science fiction, from Lucian's voyage to the Moon through Shelley, Verne and Wells, the pulps, the space age and cyberpunk to Liu Cixin and the century of many voices | 15:15 | [`scifi-video`](scifi-video/) | Claude Code | Claude Opus 5.5 | Finished |
 | 43 | **The Seventeen** · 十七种对称 | the 17 wallpaper groups: the four moves of the plane, lattices, why there is no five-fold symmetry, all seventeen groups with real examples, Conway's magic theorem and how to recognize a pattern's group | 22:28 | [`wallpaper-groups-video`](wallpaper-groups-video/) | Claude Code | Claude Opus 5.5 | Finished |
+| 44 | **The Flower Calendar** · 花历 | how growers time a bloom and how flowers carry meaning in art, gatherings and remembrance | 5:10 | [`floriculture-video`](floriculture-video/) | Codex | `GPT-6` | Finished |
+
+### The Flower Calendar · 花历
+
+How can a vase hold several seasons? A detail in a Dutch painting leads to a winter greenhouse, where growers use cold and darkness to time a crop. A wish stitched into Chinese silk, a meeting under cherry trees in Japan and a path of Mexican marigold petals show how people give those flowers meaning. See [the film and production notes](floriculture-video/).
 
 ### The Seventeen · 十七种对称
 

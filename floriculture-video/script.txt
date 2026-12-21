@@ -1,0 +1,196 @@
+# Shot key / pause after voice in seconds. Paired phrases share one reading.
+tulip 0.45
+Look at the stripes on this tulip.
+看这朵郁金香上的条纹。
+
+iris 0.65
+Now look at the yellow iris beside it. | Can you spot the little damselfly?
+再看看旁边那朵黄鸢尾。| 找得到那只小小的豆娘吗？
+
+cyclamen 0.7
+Down on the ledge, by the butterfly, | there's a fallen cyclamen.
+再往下看，台沿上的蝴蝶旁，| 落着一朵仙客来。
+
+season 0.8
+Here's the puzzle. | In a garden, that cyclamen might flower in winter, | and the iris in May.
+奇怪的是，| 在花园里，那朵仙客来可能冬天就开了，| 鸢尾却要等到五月。
+
+whole 1.1
+In sixteen twenty-one, the Dutch painter Ambrosius Bosschaert | fit several seasons into one glass vase.
+1621 年，荷兰画家安布罗修斯·博斯哈特 | 把几个季节装进了同一只玻璃花瓶。
+
+winter 6.4
+How would you do that with living flowers?
+要是换成鲜花，怎么办得到呢？
+
+market 0.55
+The work of growing flowers and ornamental plants | for sale is called floriculture.
+以销售为目的，种植花卉和观赏植物，| 这就是花卉生产。
+
+stalls 0.65
+It supplies the cut stems in these buckets, | the flowering plants in pots, | even the little plants that fill a city flower bed.
+桶里的切花、盆里的花，| 甚至街心花坛里的一株株花苗，| 都来自花卉种植者。
+
+festival 0.7
+Imagine you're a grower. | Someone wants a thousand tulips, all the same shade of pink.
+假设你是一位花农。| 有人订了一千枝郁金香，要一模一样的粉色。
+
+order 1.0
+And they want them in February.
+而且，二月就要。
+
+bulbs 0.4
+Your first delivery comes in autumn, | in a brown paper skin.
+秋天，第一批货就到了，| 外面包着纸一样薄的褐色外皮。
+
+inner 0.6
+Slice open a mature tulip bulb | and you can already find a tiny flower inside.
+切开一颗成熟的郁金香种球，| 就能在里面找到一朵微小的花。
+
+scales 0.7
+Those thick, fleshy layers are modified leaves. | They store food for the growing shoot.
+那些肥厚的鳞片是变态叶，| 为新芽的生长储存养分。
+
+calendar 0.65
+So you work backwards from February. | First, check how much cold your variety needs.
+于是，你从二月往前倒推。| 先查清这个品种需要多长的低温期。
+
+cold 0.5
+For some tulips, that might be fourteen weeks. | A grower can plant the bulbs in crates, | then put them in a cold room to root.
+有些郁金香可能需要十四周。| 花农可以把种球种在周转箱里，| 再搬进冷库生根。
+
+warm 0.65
+After enough cold, bring the crates into a bright greenhouse. | The stems stretch, and the buds rise above the leaves.
+低温期一过，就把箱子搬进明亮的温室。| 花茎渐渐伸长，花苞探出叶丛。
+
+force 0.85
+Growers call this forcing. | Bring out a few crates each week, | and one planting can give you several harvests.
+这叫促成栽培。| 每周搬出几箱，| 同一批种下的花就能分几次采收。
+
+pick 0.65
+Now comes a judgement call. | When would you cut?
+现在得拿个主意了。| 你会在什么时候剪下这些花？
+
+open 0.5
+Wait for this, | and your customer misses the best part.
+等到开成这样，| 顾客就错过了最精彩的一刻。
+
+bundle 0.7
+For many tulips, the moment to harvest | is when the bud shows color, but is still closed.
+对许多品种来说，采收的好时机 | 是花苞已经显色，却还没张开的时候。
+
+growth 1.4
+Try this at home. | Photograph your tulips when you put them in water. | Take the same picture tomorrow.
+回家不妨试试。| 郁金香一插进水里，就拍一张照。| 明天在同一位置再拍一张。
+
+taller 1.3
+Even after cutting, tulip stems keep growing.
+即使剪了下来，郁金香的花茎还会继续生长。
+
+mum 0.6
+A chrysanthemum keeps time in a different way.
+菊花有另一套计时方法。
+
+pinch 0.45
+A grower can start with a rooted cutting. | Pinch off the growing tip, | and side shoots can fill out the pot.
+花农可以从一株生了根的扦插苗开始。| 摘去顶芽，| 侧枝就能长开，铺满花盆。
+
+dark 0.7
+But how do you get those shoots to flower? | For many chrysanthemums, the key is a long, unbroken night.
+可怎么让这些枝条开花呢？| 对许多菊花来说，关键在于漫长而连续的黑夜。
+
+interrupt 0.7
+Switch on lamps in the middle of the night, | and the interruption can delay flowering.
+半夜开灯，| 黑暗被打断，花期就可能推迟。
+
+cloth 0.75
+Or pull a blackout curtain while it's still light outside. | Give the plants enough of these long nights, | and they start forming flower buds.
+也可以趁天还亮着就拉上遮光幕。| 这样的长夜过得够多，| 菊花就开始分化花芽。
+
+flowers 1.2
+Think of that the next time you pass a flower stall. | Someone may have grown the darkness, too.
+下次经过花摊时，想想看。| 也许，连黑夜都是花农精心培育的。
+
+fan 0.65
+And then someone takes a flower, | and puts it on a fan.
+接着，有人选了一朵花，| 把它画在扇面上。
+
+meaning 0.8
+Why this flower? | What will the person holding it understand? | That's where floral culture begins.
+为什么偏偏选它？| 拿到扇子的人，能读懂什么？| 这就说到了花文化。
+
+silk 0.65
+Look closely at this silk embroidery from China. | There's a wish sewn into it.
+仔细看这幅中国丝绣。| 里面绣着一句祝福。
+
+magnolia 0.55
+Start at the top. | The Chinese name for magnolia begins with the word for jade.
+先看上面。| 玉兰的名字里，有一个“玉”字。
+
+crab 0.6
+Then take the last syllable of the word for crabapple. | It sounds like the word for hall.
+再取海棠的“棠”，| 它和厅堂的“堂”同音。
+
+peony 0.8
+Jade hall. | Now add the peony, | a familiar emblem of wealth and honor.
+合起来，就是“玉堂”。| 再添上牡丹，| 那是人们熟悉的富贵之花。
+
+wish 1.45
+Read the three flowers together, | and you get a blessing for a household. | May riches and honor fill your hall.
+三种花连起来读，| 便成了送给一家人的祝福。| 玉堂富贵。
+
+bridge 0.8
+Sometimes the message is as simple as, | meet me here.
+有时候，花传递的消息很简单。| 我们在这儿见吧。
+
+print 0.7
+In this Japanese print from eighteen eighty-seven, | the cherry trees are in bloom at Ueno. | Someone's brought a violin.
+在这幅 1887 年的日本版画里，| 上野的樱花开了，| 还有人带来了一把小提琴。
+
+park 0.5
+Today, friends still spread picnic blankets | under flowering cherry trees.
+今天，朋友们依然会在盛开的樱花树下 | 铺开野餐垫。
+
+hanami 0.7
+It's called hanami, or flower viewing.
+这叫“花见”，也就是赏花。
+
+carp 0.9
+For once, the flowers set the date. | We rearrange our lives.
+这一次，由花来定日子，| 人们为它调整行程。
+
+field 0.7
+In Mexico, as the Day of the Dead approaches, | whole fields turn the color of a candle flame.
+在墨西哥，亡灵节临近时，| 成片的花田染上了烛火的颜色。
+
+marigold 0.65
+This is a Mexican marigold. | Its scent is strong enough to linger on your hands.
+这是万寿菊。| 花香浓得能在手上留很久。
+
+path 0.45
+In some communities, families take the flowers apart | and lay a trail of petals toward home.
+在一些地方，家人们把花瓣一片片摘下，| 铺出一条通往家的小路。
+
+door 0.95
+The color and the scent are meant to guide | the spirits of loved ones back for a visit.
+人们相信，花的颜色和香气能引路，| 带故去的亲人回家看看。
+
+altar 0.65
+At the end of the path, a family might set out a photograph, | a piece of bread, a favorite drink.
+小路尽头，家人也许会摆上一张照片、| 一块面包，还有亲人生前爱喝的饮品。
+
+cup 1.6
+Imagine remembering, after all these years, | exactly which cup she'd reach for.
+想想看，过了这么多年，你还记得，| 她伸手去拿的，会是哪一只杯子。
+
+return 0.8
+Look again at the painter's vase. | He could keep these flowers together for centuries.
+再看一眼画家的花瓶。| 他能让这些花相守几百年。
+
+table 0.9
+The ones on your table will last a few days.
+你桌上的花，只能开几天。
+
+close 2.6
+Perhaps that's why we bring flowers. | They say, of all the days I could have come, | I wanted to be here today.
+也许这就是我们带花赴约的原因。| 花在说，有那么多日子可以来，| 我偏想在今天，来到你身边。
