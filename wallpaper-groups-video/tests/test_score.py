@@ -39,7 +39,12 @@ def test_ducking_depth_under_speech_against_silence():
     # smooth: the cut starts before the voice, takes ~attack to fall and ~release to recover
     assert at(5.0 - score.ATTACK - 0.01) > -0.05
     assert abs(at(5.0) - score.DUCK_DB) < 0.01
-    assert abs(at(9.0 + score.RELEASE + 0.01)) < 0.05
+    # into a long hush the music swells back slowly, not in a jump
+    assert at(9.0 + score.RELEASE) < -8.0
+    assert abs(at(9.0 + score.SWELL_RELEASE + 0.01)) < 0.05
+    after = g[round(9.0 * rate): round((9.0 + score.SWELL_RELEASE) * rate)]
+    assert np.all(np.diff(after) >= -1e-9)                      # only ever rising
+    assert np.abs(np.diff(after)).max() < 12.0 / rate * 1.0 / 0.1  # under 12 dB per 100 ms
     step = np.abs(np.diff(g)).max()
     assert step < abs(score.DUCK_DB) / (score.ATTACK * rate) * 1.7  # no jumps: never faster than a cosine attack
 
@@ -62,11 +67,11 @@ def test_deep_duck_for_the_closing_line():
 
 def test_gain_curve_upsamples_to_the_samples():
     rate = 1000
-    g = score.duck_db([(0.5, 1.0)], 2.0, rate=rate)
-    x = np.ones((score.samples(2.0), 2), "f4")
+    g = score.duck_db([(0.5, 1.0)], 5.0, rate=rate)
+    x = np.ones((score.samples(5.0), 2), "f4")
     score.apply_db(x, g, rate)
     assert abs(20 * np.log10(x[round(0.75 * SR), 0]) - score.DUCK_DB) < 0.01
-    assert abs(x[round(1.9 * SR), 1] - 1.0) < 1e-4
+    assert abs(x[round(4.5 * SR), 1] - 1.0) < 1e-4
 
 
 def test_no_sample_reaches_full_scale_before_normalisation():
@@ -124,3 +129,39 @@ def test_reverb_impulse_is_decaying_and_decorrelated():
     assert e[:q].sum() > 10 * e[-q:].sum()
     c = np.corrcoef(ir[:, 0], ir[:, 1])[0, 1]
     assert abs(c) < 0.2
+
+
+def test_quiet_parts_sit_at_the_card_ceiling():
+    g = score.duck_db([(5.0, 9.0)], 20.0, rate=1000, ceiling=score.CARD_DB)
+    assert abs(g[1000] - score.CARD_DB) < 0.01 and abs(g[18000] - score.CARD_DB) < 0.01
+    assert abs(g[7000] - score.DUCK_DB) < 0.01
+    assert -6.0 <= score.CARD_DB < 0
+
+
+def test_voice_compressor_tames_peaks_only():
+    n = score.samples(2.0)
+    t = np.arange(n) / SR
+    x = (0.05 * np.sin(2 * np.pi * 150 * t)).astype("f4")
+    burst = slice(score.samples(1.0), score.samples(1.05))
+    x[burst] *= 12                                               # a +21.6 dB vowel peak
+    rms_db = 20 * np.log10(0.05 / np.sqrt(2))
+    gr, y = score.compress(x, rms_db + 12, 2.5, 0.007, 0.08)
+    assert y.shape == x.shape and y.dtype == np.float32
+    assert gr[: score.samples(0.9)].max() < 1e-6                 # the steady voice is untouched
+    peak_in = 20 * np.log10(np.abs(x[burst]).max())
+    peak_out = 20 * np.log10(np.abs(y[burst]).max())
+    expect = (peak_in - (rms_db + 12)) * (1 - 1 / 2.5)           # 2.5:1 above the threshold
+    assert abs((peak_in - peak_out) - expect) < 1.0
+    assert gr[score.samples(1.5):].max() < 0.05                  # and released again
+    assert np.abs(np.diff(gr)).max() < 1.0                       # never a step in gain: no clicks
+
+
+def test_closing_figure_after_the_credit_line():
+    total = 6.0
+    n = score.samples(total)
+    _, lead = score.compose(n, [("close", 0.0, total)], final_at=0.5, swells=False, figure_at=3.0)
+    _, lead2 = score.compose(n, [("close", 0.0, total)], final_at=0.5, swells=False, figure_at=None)
+    diff = np.abs(lead - lead2).max(1)
+    first = np.argmax(diff > 1e-6) / SR
+    assert 0.7 < first <= 3.0 + 1e-3   # the only difference is where the figure sits
+    assert np.abs(lead[score.samples(3.0): score.samples(3.4)]).max() > np.abs(lead2[score.samples(3.0): score.samples(3.4)]).max() * 0.5

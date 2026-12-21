@@ -15,8 +15,11 @@ the group's highest rotation order, echoed across the stereo field if the group 
 soft shimmer when its real example appears. In the quiz pauses a short rising question figure plays.
 
 The music ducks -18 dB under speech (150 ms attack, 600 ms release, short gaps bridged so it never pumps),
-rises to -9 dB in the quiz pauses and comes up fully in the chapter hushes; under the closing credit it
-steps back to -24 dB. Two-pass FFmpeg loudnorm to -16 LUFS / -1.5 dBTP. Writes out/mix.wav (48 kHz stereo).
+rises to -9 dB in the quiz pauses, and into the chapter cards swells up slowly (3.5 s) to CARD_DB (-3 dB),
+which keeps the cards near the narration's loudness; under the closing credit it steps back to -24 dB, and the
+closing three-note figure plays after the line. The voice is gently compressed (2.5:1 on peaks 12 dB above
+its RMS) so the final limiter hardly works. Two-pass FFmpeg loudnorm (linear) to -16 LUFS / -1.5 dBTP.
+Writes out/mix.wav (48 kHz stereo).
 `python score.py` builds it; `python score.py --check` re-measures an existing out/mix.wav."""
 
 import json
@@ -49,9 +52,13 @@ PAUSE_DB = -9.0     # in a pause of a few seconds (the quiz) the music comes up 
 CREDIT_DB = -24.0   # under the closing credit
 BRIDGE = 1.8        # gaps between sentences shorter than this stay ducked: no pumping
 PAUSE = 4.0         # gaps shorter than this rise only to PAUSE_DB
+SWELL_RELEASE = 3.5  # before a long hush (a chapter card) the music swells up slowly instead
+CARD_DB = -3.0      # the music's level where nobody speaks: the chapter cards sit near the narration's loudness
 LEAD_SCALE = 4 / 3  # the melody steps further back than the bed (-24 dB under speech)
 MUSIC_UNDER_VOICE_DB = -18.0  # music RMS under narration, relative to the voice
 CUE_DB = -17.0      # each cue, while sounding, relative to the voice
+VOICE_COMP = dict(above_rms_db=12.0, ratio=2.5, attack=0.007, release=0.08)  # tames Kokoro's vowel peaks
+TP_MARGIN = 0.25    # dB kept between the limiter's sample ceiling and the true-peak target
 HEADROOM_DB = -3.0  # the raw mix peaks no higher than this before loudnorm
 TARGET_I, TARGET_TP, TARGET_LRA = -16.0, -1.5, 11.0
 
@@ -269,11 +276,11 @@ def riser(length, seed=0):
     for ch in range(2):
         noise = rng.normal(size=n)
         x = filt(noise, [300, 1500], "bandpass") * (1 - u) + filt(noise, [1500, 6000], "bandpass") * u
-        out[:, ch] = x * u ** 2.2
+        out[:, ch] = x * u ** 3.0
     out /= np.abs(out).max() + 1e-12
     rev = chime(LEAD_BASE + 12, 3.0)[::-1][-n:]
     out[-len(rev):] += 0.6 * rev[:, None]
-    out *= smooth_env(n, 0.3, 0.12)[:, None]
+    out *= smooth_env(n, 1.2, 0.25)[:, None]
     return out.astype("f4")
 
 
@@ -309,9 +316,13 @@ def play_chord(bed, lead, at, name, dur, arp):
                 0.35 if s % 2 else -0.35)
 
 
-def compose(n, chapters, final_at=None, swells=True):
+RISER = 3.5  # seconds of swell into each chapter
+
+
+def compose(n, chapters, final_at=None, swells=True, figure_at=None):
     """Bed (pad, bass, swells) and lead (theme, arpeggio) for chapters [(key, start, end)]; n samples long.
-    From final_at the closing D chord is held to the end."""
+    From final_at the closing D chord is held to the end; the closing three-note figure plays at figure_at
+    (after the credit line), or with the chord if figure_at is None."""
     bed, lead = np.zeros((n, 2), "f4"), np.zeros((n, 2), "f4")
     end = n / SR
     for ci, (key, a, b) in enumerate(chapters):
@@ -326,17 +337,18 @@ def compose(n, chapters, final_at=None, swells=True):
                 play_theme(lead, t, form)
         if swells:
             if a > 0:
-                put(bed, a - 2.6, riser(2.6, seed=ci), 0.25)
+                put(bed, a - RISER, riser(RISER, seed=ci), 0.18)
             root = CHORDS[prog[0]][0]
-            put(bed, a, bass_note(root, 2.5), 0.3)
-            put(lead, a, chime(midi(0, LEAD_BASE)), 0.35, -0.15)
-            put(lead, a + 0.02, chime(midi(4, LEAD_BASE)), 0.2, 0.25)
+            put(bed, a, bass_note(root, 2.5), 0.21)
+            put(lead, a, chime(midi(0, LEAD_BASE)), 0.25, -0.15)
+            put(lead, a + 0.02, chime(midi(4, LEAD_BASE)), 0.14, 0.25)
     if final_at is not None and final_at < end:
         dur = max(1.0, end - final_at - 2.4)
         play_chord(bed, lead, final_at, "D", dur, False)
-        put(lead, final_at + 0.3, epiano(midi(0, LEAD_BASE)), 0.9, -0.1)
-        put(lead, final_at + 0.3 + BEAT, epiano(midi(2, LEAD_BASE)), 0.7, 0.1)
-        put(lead, final_at + 0.3 + 2 * BEAT, epiano(midi(4, LEAD_BASE), 4.0, 1.2, 1.6), 0.8, 0.0)
+        f = final_at + 0.3 if figure_at is None else figure_at
+        put(lead, f, epiano(midi(0, LEAD_BASE)), 0.9, -0.1)
+        put(lead, f + BEAT / 2, epiano(midi(2, LEAD_BASE)), 0.7, 0.1)
+        put(lead, f + BEAT, epiano(midi(4, LEAD_BASE), 3.0, 1.2, 1.4), 0.8, 0.0)
     return bed, lead
 
 
@@ -467,12 +479,16 @@ def _mask(spans, total, rate, attack, release):
     return m
 
 
-def duck_db(spans, total, rate=1000, deep=()):
+def duck_db(spans, total, rate=1000, deep=(), ceiling=0.0):
     """Music gain in dB at `rate` steps a second: DUCK_DB under speech (gaps under BRIDGE bridged), PAUSE_DB in
-    pauses under PAUSE seconds, CREDIT_DB under the `deep` spans, 0 elsewhere."""
+    pauses under PAUSE seconds, CREDIT_DB under the `deep` spans, `ceiling` elsewhere. Into a long hush the
+    music swells up over SWELL_RELEASE instead of RELEASE."""
+    near_spans = _merge(spans, PAUSE)
     speech = _mask(_merge(spans, BRIDGE), total, rate, ATTACK, RELEASE)
-    near = _mask(_merge(spans, PAUSE), total, rate, ATTACK, RELEASE)
-    g = np.minimum(DUCK_DB * speech, PAUSE_DB * near)
+    near = _mask(near_spans, total, rate, ATTACK, RELEASE)
+    swell = _mask([(e, e) for _, e in near_spans], total, rate, 1e-3, SWELL_RELEASE)
+    g = np.minimum(np.minimum(DUCK_DB * speech, PAUSE_DB * near), DUCK_DB * swell)
+    g = np.minimum(g, ceiling)
     if deep:
         g = np.minimum(g, CREDIT_DB * _mask(list(deep), total, rate, ATTACK, RELEASE))
     return g
@@ -492,16 +508,37 @@ def speech_spans():
     return [(timeline.CUES[i], timeline.CUES[i] + timeline.LENGTH[i]) for i in range(len(LINES))]
 
 
-def voice_track(n):
+def compress(x, threshold_db, ratio=2.5, attack=0.007, release=0.08):
+    """A gentle peak compressor: (gain reduction in dB, compressed x). The level is the peak over a window
+    looking `attack` ahead; reduction above threshold at `ratio`, falling back at ~8.7 dB per `release`,
+    smoothed over `attack` so it never clicks."""
+    from scipy.ndimage import maximum_filter1d, uniform_filter1d
+
+    na = max(1, samples(attack))
+    peak = maximum_filter1d(np.abs(x).astype("f8"), size=2 * na + 1)
+    need = np.maximum(0.0, 20 * np.log10(peak + 1e-12) - threshold_db) * (1 - 1 / ratio)
+    fall = 20 / math.log(10) / (release * SR)  # dB per sample
+    idx = np.arange(len(x)) * fall
+    held = np.maximum.accumulate(need + idx) - idx  # peak hold with a linear-in-dB release
+    gr = uniform_filter1d(held, na)
+    return gr, (x * 10 ** (-gr / 20)).astype("f4")
+
+
+def voice_track(n, comp=VOICE_COMP):
+    """Every line at its cue, high-passed and gently compressed. Returns (voice, max gain reduction dB)."""
     from voice import load
 
-    v = np.zeros(n, "f4")
-    for t, x in zip(timeline.CUES, LINES):
-        a = filt(load(x)[0], 70, "highpass").astype("f4")
+    parts = [filt(load(x)[0], 70, "highpass").astype("f4") for x in LINES]
+    rms = math.sqrt(sum(float((a.astype("f8") ** 2).sum()) for a in parts) / sum(len(a) for a in parts))
+    v, most = np.zeros(n, "f4"), 0.0
+    for t, a in zip(timeline.CUES, parts):
+        if comp:
+            gr, a = compress(a, db(rms) + comp["above_rms_db"], comp["ratio"], comp["attack"], comp["release"])
+            most = max(most, float(gr.max()))
         i = samples(t)
         a = a[: n - i]
         v[i: i + len(a)] += a
-    return v
+    return v, most
 
 
 def span_rms(x, spans):
@@ -548,7 +585,7 @@ def normalise(raw_path, out_path, n):
     base = f"loudnorm=I={TARGET_I}:TP={TARGET_TP}:LRA={TARGET_LRA}"
     m0 = _loudnorm_json(raw_path, base)
     gain = TARGET_I - float(m0["input_i"])
-    ceiling = min(1.0, 10 ** ((TARGET_TP - 1.5 - gain) / 20))
+    ceiling = min(1.0, 10 ** ((TARGET_TP - TP_MARGIN - gain) / 20))
     lim = f"alimiter=limit={max(ceiling, 0.0625):.4f}:attack=5:release=80:level=false:latency=true,"
     m1 = _loudnorm_json(raw_path, lim + base)
     second = (lim + base + f":measured_I={m1['input_i']}:measured_TP={m1['input_tp']}:measured_LRA={m1['input_lra']}"
@@ -620,12 +657,13 @@ def main():
     n = samples(total)
     spans = speech_spans()
     print("voice", flush=True)
-    voice = voice_track(n)
+    voice, comp_most = voice_track(n)
     Path("build").mkdir(exist_ok=True)
     wavfile.write("build/voice_raw.wav", SR, voice)
     v_rms = span_rms(voice, spans)
     print("composing", flush=True)
-    bed, lead = compose(n, chapter_edges(), final_at=timeline.when("c_credit") - 0.4)
+    bed, lead = compose(n, chapter_edges(), final_at=timeline.when("c_credit") - 0.4,
+                        figure_at=timeline.when("c_credit>") + 0.1)
     print("cues", flush=True)
     fx = render_cues(n, cue_list())
     print("reverb", flush=True)
@@ -637,7 +675,7 @@ def main():
             x[:, ch] = filt(filt(x[:, ch], 30, "highpass"), 11000, "lowpass").astype("f4")
     print("ducking", flush=True)
     credit = [(timeline.when("c_credit"), timeline.when("c_credit>"))]
-    g = duck_db(spans, total, deep=credit)
+    g = duck_db(spans, total, deep=credit, ceiling=CARD_DB)
     apply_db(bed, g, 1000)
     apply_db(lead, g, 1000, LEAD_SCALE)
     music = bed
@@ -657,6 +695,7 @@ def main():
                                                                    timeline.when(f"q{q}_ans") - 0.2)
                                                                   for q in range(1, 5)])) - db(v_rms), 2),
         cue_active_minus_voice_db=round(db(active_rms(fx)) - db(v_rms), 2),
+        voice_compressor_max_gr_db=round(comp_most, 2),
     )
     print(stems, flush=True)
     raw = mixdown(voice, music, fx)
