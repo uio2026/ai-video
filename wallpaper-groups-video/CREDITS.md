@@ -1,6 +1,6 @@
 # The Seventeen · 十七种对称
 
-A film by Uio and Claude, in production. This file is a draft: the image, font, voice and software credits are added as the film is built.
+A film by Uio and Claude. This file lists the facts the narration relies on, what is drawn for the film, every third-party picture with its licence, the type, voice and software, and the terms that may limit publishing.
 
 ## Facts and dates
 
@@ -28,6 +28,14 @@ Checked in December 2026. Each dated claim in the narration, with a source.
 | The Alhambra: claims that all 17 groups occur, against Grünbaum (2006), who could not find all of them | B. Grünbaum, "What Symmetry Groups Are Present in the Alhambra?", *Notices of the AMS* 53 (2006) 670–673 |
 | p31m example: Persian glazed tile, Owen Jones, *The Grammar of Ornament* (1856), Persian No. 2, plate 45, figure 19. Three-petalled flowers at the corners of three mirrors; pinwheels of three green rhombs at 3-fold centres off the mirrors (checked by eye from the image) | [File:Wallpaper_group-p31m-1.jpg](https://commons.wikimedia.org/wiki/File:Wallpaper_group-p31m-1.jpg) (public domain; used as the p31m example in [Wallpaper group](https://en.wikipedia.org/wiki/Wallpaper_group)); alternative: Chinese No. 1, plate 59, figure 34, [File:Wallpaper_group-p31m-2.jpg](https://commons.wikimedia.org/wiki/File:Wallpaper_group-p31m-2.jpg) |
 | Max von Laue, 1912; experiment by Walter Friedrich and Paul Knipping | [Max von Laue](https://en.wikipedia.org/wiki/Max_von_Laue); [X-ray crystallography](https://en.wikipedia.org/wiki/X-ray_crystallography) |
+
+## What is drawn
+
+- Every wallpaper pattern is computed in code from its group's symmetry operations (coset representatives as in the *International Tables for Crystallography*, Vol. A), applied to one original asymmetric motif, so each pattern has exactly its group's symmetry. The motifs, the overlaid rotation centres, mirrors and glide axes, the five lattices, the Penrose tiling (de Bruijn's pentagrid) and the girih tiling (the five girih tiles, strapwork by Hankin's method) are drawn for the film.
+- George Pólya's 1924 plate of seventeen patterns is not shown; the film redraws seventeen patterns of its own in its place.
+- No artworks by M. C. Escher are shown. His story is told in words, over a photograph of the Alhambra and cards drawn for the film.
+- The reasoning shots (the four moves, lattices, the crystallographic restriction, Conway's costs and the recognition chart) are animated with Manim; the recognition questions follow Schattschneider (1978) and the costs follow Conway, Burgiel and Goodman-Strauss (2008).
+- Doris Schattschneider, Auguste Bravais and William Thurston appear on cards with their names and dates, not in photographs.
 
 ## Third-party material
 
@@ -98,3 +106,20 @@ later, mark it "PD-US; may be protected in the EU until ~2055 (Pólya d. 1985)".
 | Source Han Serif SC (Chinese text) | [adobe-fonts/source-han-serif](https://github.com/adobe-fonts/source-han-serif), release 2.003R | SIL Open Font License 1.1 |
 | Manim Community 0.19 (reasoning shots) | [manim.community](https://www.manim.community/) | MIT |
 | LaTeX formulas typeset with MiKTeX, Computer Modern and AMS fonts | [miktex.org](https://miktex.org/) | Free software licences (LPPL, OFL for the AMS fonts) |
+| Narration: Kokoro-82M 0.9, voice `am_michael` (American English, male), run on the CPU | [hexgrad/Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) | Apache 2.0 (weights and code) |
+| Phonemes: misaki with espeak-ng | [hexgrad/misaki](https://github.com/hexgrad/misaki); [espeak-ng](https://github.com/espeak-ng/espeak-ng) | Apache 2.0; GPL 3.0 (run as a tool, not distributed) |
+| Speech check and fallback word times: stable-ts with OpenAI Whisper (`base`) | [jianfch/stable-ts](https://github.com/jianfch/stable-ts); [openai/whisper](https://github.com/openai/whisper) | MIT |
+| Pattern renderer: ModernGL 5 with NumPy and Pillow | [moderngl](https://github.com/moderngl/moderngl) | MIT; BSD; MIT-CMU |
+| Music and sound cues: original, synthesized in NumPy and SciPy by `score.py`; no samples or recordings | this repository | CC BY-NC 4.0 (the film's licence) |
+| Encoding, loudness and checks: FFmpeg (libx264, AAC, ebur128, loudnorm) | [ffmpeg.org](https://ffmpeg.org/) | LGPL / GPL |
+
+## Terms that may limit publishing
+
+- **George Pólya's 1924 plate.** Public domain in the United States (published 1924), but Pólya died in 1985, so in the European Union it may stay protected until about 2055. The film does not show it: it redraws seventeen patterns in code. Nothing from the plate needs clearing unless a scan is added later.
+- **Share-alike pictures** (CC BY-SA 2.0, 3.0, 3.0 de and 4.0): Haüy's integrant molecules, the Shechtman portrait, both Darb-i Imam photographs, both Alhambra photographs, the leaded window (cmm), the hopscotch floor in Nijmegen (p4), the honeycomb and the Aquincum floor (quiz). They are cropped and slowly panned, and some carry the film's symmetry marks or labels; where the film counts as an adaptation of them, those shots carry their share-alike terms alongside the film's own non-commercial licence, and their authors must be credited as listed above.
+- **Attribution-only:** John H. Conway's portrait (CC BY 2.0, Thane Plambeck) needs the credit given here.
+- **Public-domain and CC0 items** need no permission; the Owen Jones plates and the Pólya and Fedorov photographs are public domain by age, and the Poly Haven textures are CC0.
+- **M. C. Escher:** his works are protected and are not shown; his name and story are told from published sources only.
+- **The Alhambra** claim is presented as contested, following Grünbaum (2006).
+
+Original film, script and music follow [CC BY-NC 4.0](../LICENSE-CONTENT.md). Code follows the [MIT licence](../LICENSE). Third-party materials keep their own terms.
