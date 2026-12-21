@@ -98,6 +98,11 @@ def render(en, zh):
     both = Image.fromarray((a * 255).astype(np.uint8))
     sh = np.asarray(both.filter(ImageFilter.GaussianBlur(3.2)), np.float32) / 255
     sh = np.clip(sh * 1.7, 0, 1) * 0.85
+    # a second, tight shadow hugging the strokes, so gold Chinese and warm-white English stay clear
+    # over the brightest gold motifs of chapter IV; it is soft, not a hard outline
+    tight = both.filter(ImageFilter.MaxFilter(5)).filter(ImageFilter.GaussianBlur(2.0))
+    tight = np.clip(np.asarray(tight, np.float32) / 255 * 1.8, 0, 1) * 0.95
+    sh = np.maximum(sh, tight)
     col = (np.array(EN_COL, np.float32) * a_en[..., None] + np.array(ZH_COL, np.float32) * a_zh[..., None]) \
         / np.maximum(a[..., None], 1e-6)
     alpha = a + sh * (1 - a)

@@ -7,7 +7,6 @@ import numpy as np
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 
-import groups  # noqa: E402
 from groups import (BASIS, GROUPS, apply, crystallographic, elements,  # noqa: E402
                     enumerate_signatures, orbifold_cost)
 

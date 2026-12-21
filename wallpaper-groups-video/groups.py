@@ -45,6 +45,11 @@ def _build():
         return [(A, t + np.array([tx, ty])) for A, t in ops]
 
     m4 = [_op(-1, 0, 0, 1), _op(1, 0, 0, -1), _op(0, 1, 1, 0), _op(0, -1, -1, 0)]
+    # The two ways to add mirrors to p3 (hexagonal cell, a and b at 120 degrees; ITA Nos. 14 and 15):
+    # m3a (-y,-x; -x+y,y; x,x-y) mirrors run along the long diagonal a-b and its turns, perpendicular to
+    # a, b and a+b, so they pass through all three classes of 3-fold centre (0,0), (1/3,2/3), (2/3,1/3): p3m1.
+    # m3b (y,x; x-y,-y; -x,-x+y) mirrors run parallel to a, b and a+b through the origin; y,x swaps
+    # (1/3,2/3) and (2/3,1/3), so that class of centres lies between mirrors: p31m.
     m3a = [_op(0, -1, -1, 0), _op(-1, 1, 0, 1), _op(1, 0, 1, -1)]   # p3m1
     m3b = [_op(0, 1, 1, 0), _op(1, -1, 0, -1), _op(-1, 0, -1, 1)]   # p31m
     return [

@@ -67,7 +67,7 @@ On macOS or Linux run `./build.sh`. Both call `python build.py`, which runs thes
 
 A step whose inputs have not changed since it last ran is skipped (`build/stamps.json`); add `--force` to run it anyway. The speech is reused line by line, so changing a line of `script.py` speaks only that line again. The render steps refuse to run on estimated timings: if a line has not been spoken yet, run the `voice` step first.
 
-The first build takes about an hour and a half: Wikimedia Commons limits scripted downloads, so `assets.py` asks only for its standard thumbnail widths (3840, 1920, 1280, 960 or 500 pixels), fetches about one file a minute and waits when told to, which takes about an hour for the 44 pictures; drawing the picture takes about 20 minutes on a 12-thread CPU. Later builds reuse the downloads.
+The first build takes about an hour and a half: Wikimedia Commons limits scripted downloads, so `assets.py` asks only for its standard thumbnail widths (3840, 1920, 1280, 960 or 500 pixels), fetches about one file a minute and waits when told to, which takes about an hour for the 43 pictures; drawing the picture takes about 20 minutes on a 12-thread CPU. Later builds reuse the downloads.
 
 `./clean.ps1` and `./clean.sh` (`python clean.py`, `--dry-run` to list without removing) delete the rendered output (`out/`, the covers, Manim's `media/` and everything in `build/` but the downloads) and keep `build/assets`, `build/voice` and `build/fonts`, with the speech timings measured from them. They touch nothing outside this folder.
 

@@ -7,19 +7,6 @@
   "uses": [
    {
     "line": "o_old"
-   },
-   {
-    "line": "o_jones"
-   },
-   {
-    "line": "g_pmg",
-    "group": "pmg",
-    "figure": "13"
-   },
-   {
-    "line": "g_p2",
-    "group": "p2",
-    "figure": "20"
    }
   ],
   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/The_grammar_of_ornament_1910_%28139551097%29.jpg/3840px-The_grammar_of_ornament_1910_%28139551097%29.jpg",
@@ -39,9 +26,7 @@
   "commons": "The grammar of ornament 1910 (139551101).jpg",
   "uses": [
    {
-    "line": "g_pm",
-    "group": "pm",
-    "figure": "2"
+    "line": "o_jones"
    }
   ],
   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/The_grammar_of_ornament_1910_%28139551101%29.jpg/3840px-The_grammar_of_ornament_1910_%28139551101%29.jpg",
@@ -81,9 +66,6 @@
   "uses": [
    {
     "line": "o_world"
-   },
-   {
-    "line": "o_jones"
    }
   ],
   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/The_grammar_of_ornament_1910_%28139551263%29.jpg/1920px-The_grammar_of_ornament_1910_%28139551263%29.jpg",
@@ -102,9 +84,7 @@
   "commons": "The grammar of ornament 1910 (139551287).jpg",
   "uses": [
    {
-    "line": "g_p6",
-    "group": "p6",
-    "figure": "5"
+    "line": "m_artisans"
    }
   ],
   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/The_grammar_of_ornament_1910_%28139551287%29.jpg/1920px-The_grammar_of_ornament_1910_%28139551287%29.jpg",
@@ -124,9 +104,7 @@
   "commons": "The grammar of ornament 1910 (139551301).jpg",
   "uses": [
    {
-    "line": "g_p31m",
-    "group": "p31m",
-    "figure": "19"
+    "line": "o_world"
    }
   ],
   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/The_grammar_of_ornament_1910_%28139551301%29.jpg/1920px-The_grammar_of_ornament_1910_%28139551301%29.jpg",
@@ -149,9 +127,7 @@
     "line": "o_world"
    },
    {
-    "line": "g_p6m",
-    "group": "p6m",
-    "figure": "13"
+    "line": "c_walls"
    }
   ],
   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/The_grammar_of_ornament_1910_%28139551437%29.jpg/3840px-The_grammar_of_ornament_1910_%28139551437%29.jpg",
@@ -170,6 +146,9 @@
   "title": "Owen Jones, The Grammar of Ornament, plate 68 (Middle Ages No. 3)",
   "commons": "The grammar of ornament 1910 (139551714).jpg",
   "uses": [
+   {
+    "line": "o_jones"
+   },
    {
     "line": "g_p1",
     "group": "p1",
@@ -375,6 +354,9 @@
   "uses": [
    {
     "line": "f_isfahan"
+   },
+   {
+    "line": "c_walls"
    }
   ],
   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Darb-e_emam.jpg/1920px-Darb-e_emam.jpg",
@@ -394,9 +376,6 @@
   "uses": [
    {
     "line": "s_fedorov"
-   },
-   {
-    "line": "s_230"
    }
   ],
   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Jewgraf_Stepanowitsch_Fjodorow.jpg/960px-Jewgraf_Stepanowitsch_Fjodorow.jpg",
@@ -429,35 +408,16 @@
   "credit": "Unknown photographer (ETH Library Zurich)"
  },
  {
-  "id": "conway",
-  "kind": "portrait",
-  "title": "John H. Conway, 2005, photograph by Thane Plambeck",
-  "commons": "John H Conway 2005 (cropped).jpg",
-  "uses": [
-   {
-    "line": "w_conway"
-   }
-  ],
-  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/John_H_Conway_2005_%28cropped%29.jpg/960px-John_H_Conway_2005_%28cropped%29.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:John_H_Conway_2005_(cropped).jpg",
-  "width": 960,
-  "author": "Thane Plambeck",
-  "date": "June 19, 2005",
-  "licence": "CC BY 2.0",
-  "licence_url": "https://creativecommons.org/licenses/by/2.0",
-  "credit": "Thane Plambeck"
- },
- {
   "id": "alhambra_wall",
   "kind": "history",
   "title": "Tile dado in the Alhambra, Granada",
   "commons": "La Alhambra (14).jpg",
   "uses": [
    {
-    "line": "p_alhambra"
+    "line": "w_escher"
    },
    {
-    "line": "w_escher"
+    "line": "p_dispute"
    }
   ],
   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/La_Alhambra_%2814%29.jpg/1280px-La_Alhambra_%2814%29.jpg",
@@ -708,6 +668,9 @@
    {
     "line": "g_cm",
     "group": "cm"
+   },
+   {
+    "line": "c_walls"
    }
   ],
   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Fragment_%28France%29%2C_17th_century_%28CH_18130615%29.jpg/3840px-Fragment_%28France%29%2C_17th_century_%28CH_18130615%29.jpg",
@@ -857,6 +820,10 @@
    {
     "line": "q1_ask",
     "group": "cmm"
+   },
+   {
+    "line": "q1_ans",
+    "group": "cmm"
    }
   ],
   "max_width": 3840,
@@ -878,6 +845,10 @@
    {
     "line": "q2_ask",
     "group": "p6m"
+   },
+   {
+    "line": "q2_ans",
+    "group": "p6m"
    }
   ],
   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/2018-07-11_-_Melezitose_-_3252.jpg/1920px-2018-07-11_-_Melezitose_-_3252.jpg",
@@ -896,6 +867,10 @@
   "uses": [
    {
     "line": "q3_ask",
+    "group": "p4m"
+   },
+   {
+    "line": "q3_ans",
     "group": "p4m"
    }
   ],
@@ -934,6 +909,10 @@
   "uses": [
    {
     "line": "q4_ask",
+    "group": "pgg"
+   },
+   {
+    "line": "q4_ans",
     "group": "pgg"
    }
   ],

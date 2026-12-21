@@ -17,7 +17,7 @@ HEAD = "## Third-party material"
 INTRO = """\
 Every archive picture is listed in `assets.json` and fetched by `python assets.py`
 into `build/assets/` (not committed). All are in the public domain or under free
-licences (CC0, CC BY, CC BY-SA); attribution is given below as each licence asks.
+licences (CC0, CC BY-SA); attribution is given below as each licence asks.
 No artworks by M. C. Escher are shown.
 
 **Flag before publishing:** George Pólya's 1924 plate of seventeen patterns is

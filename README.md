@@ -54,7 +54,7 @@ Each film has its own production approach. Many educational films pair a female 
 
 ### The Seventeen · 十七种对称
 
-An introduction to the seventeen wallpaper groups, the only ways a pattern can repeat across a plane, narrated in English with English and Chinese captions. It starts from Owen Jones's *Grammar of Ornament* and the four rigid moves of the plane, follows Haüy and Bravais to the lattice, and shows with Kepler, Penrose, Shechtman and the girih of Isfahan why repeating patterns never have five-fold symmetry. Then it builds all seventeen groups from a single motif, each with both its crystallographic and orbifold name and a real example, before Pólya, Escher's notebooks, Thurston and Conway's magic theorem show why there are exactly seventeen. Viewers learn to name the group of a pattern themselves, in a closing quiz of four real photographs. See [the film and production notes](wallpaper-groups-video/).
+An introduction to the seventeen wallpaper groups, the only ways a pattern can repeat across a plane, narrated in English with English and Chinese captions. It starts from Owen Jones's *Grammar of Ornament* and the four rigid moves of the plane, follows Haüy and Bravais to the lattice, and shows with Kepler, Penrose, Shechtman and the girih of Isfahan why repeating patterns never have five-fold symmetry. Then it builds all seventeen groups from a single motif, each with both its crystallographic and orbifold name and a real example, before Pólya, Escher's notebooks, Thurston and Conway's magic theorem show why there are exactly seventeen. Viewers learn to name the group of a pattern themselves, in a quiz of four real photographs. See [the film and production notes](wallpaper-groups-video/).
 
 ### Tomorrow, Imagined · 想象明天
 

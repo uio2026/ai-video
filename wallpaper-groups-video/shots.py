@@ -2,7 +2,7 @@
 
 SHOTS runs from 0 to timeline.TOTAL without gaps: each shot starts at a
 spot on the narration timeline (timeline.when: "key", "key|n", "key>",
-"#chapter") and ends where the next one starts.  kind is one of
+"#chapter"; or "key@word", when that word of the line is spoken) and ends where the next one starts.  kind is one of
 
     manim    a clip from render_manim.py, frame-exact to its span
     pattern  the ModernGL pattern renderer (the seventeen, Penrose, girih ...)
@@ -294,7 +294,7 @@ def _build():
                   focus=(0.5, 0.25)))
     S.append(_pic("c_walls|1", "jones_chinese", "China", "Carpenters and painters", f"{JONES}, Chinese No. 1",
                   focus=(0.6, 0.6)))
-    S.append(_pic("c_walls|2", "ex_cm", "France", "Weavers", "silk, 17th century (Cooper Hewitt)",
+    S.append(_pic("c_walls@weavers", "ex_cm", "France", "Weavers", "silk, 17th century (Cooper Hewitt)",
                   focus=(0.35, 0.35)))
     S.append(_pat("c_walls|3", "grid", appear=None))
     S.append(_pat("c_look", "field", group="p4m", grow=None, overlay_at="c_look|2", zoom=0.9,
@@ -311,7 +311,44 @@ SHOTS = _build()
 
 
 def when(spot):
-    return timeline.TOTAL if spot == "END" else timeline.when(spot)
+    """A spot as timeline.when reads it, or "END", or "key@word": the moment that word of the line is spoken."""
+    if spot == "END":
+        return timeline.TOTAL
+    if "@" in spot:
+        return word_time(*spot.split("@"))
+    return timeline.when(spot)
+
+
+@functools.lru_cache(maxsize=None)
+def word_time(key, word):
+    """When the first `word` of line `key` begins: from Kokoro's word times in build/voice when they are there,
+    else interpolated by its place in the text between the caption breaks around it."""
+    import json
+
+    import voice
+    from script import KEYS, LINES
+    i = KEYS[key]
+    line = LINES[i]
+    text = voice.spoken(line)
+    meta = voice.source(line).with_suffix(".json")
+    if meta.exists() and voice.source(line).exists() and not timeline.ESTIMATED:
+        cut = voice.load(line)[1]
+        for start, _, w, _ in json.loads(meta.read_text(encoding="utf8")):
+            if w.strip().lower() == word.lower():
+                return float(timeline.CUES[i] + start - cut)
+        raise KeyError(f"{word!r} not spoken in {key}")
+    at = text.lower().find(word.lower())
+    if at < 0:
+        raise KeyError(f"{word!r} not in {key}")
+    parts = (line.get("read") or line["en"]).split("|")
+    edges = [0.0, *timeline.BREAKS[i], timeline.LENGTH[i]]
+    seen = 0
+    for n, part in enumerate(parts):
+        if at < seen + len(part):
+            u = (at - seen) / max(1, len(part))
+            return timeline.CUES[i] + edges[n] + u * (edges[n + 1] - edges[n])
+        seen += len(part)
+    return timeline.CUES[i] + timeline.LENGTH[i]
 
 
 def spans():
@@ -684,7 +721,6 @@ def _foot():
     sole = []
     # outline of the sole: heel, a narrow arch on the inner (right) side, ball
     for t in np.linspace(0, 2 * math.pi, 80, endpoint=False):
-        y = -0.22 + 0.22 * math.sin(t - math.pi / 2) * -1
         y = 0.24 * math.sin(t)                       # -0.24 .. 0.24 along the foot
         wdt = 0.085 + 0.03 * (y + 0.24) / 0.48
         if -0.08 < y < 0.08 and math.cos(t) > 0:     # the arch bites into the inner side

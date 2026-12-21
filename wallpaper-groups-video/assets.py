@@ -20,6 +20,8 @@ the frame.
     python assets.py --meta     (maintainers) refresh url, author, date,
                                 licence and width in assets.json from Commons
 """
+import datetime
+import email.utils
 import html
 import json
 import re
@@ -49,6 +51,23 @@ def load():
     return json.loads(LIST.read_text(encoding="utf8"))
 
 
+def retry_after(value, fallback):
+    """Seconds to wait from a Retry-After header: a number of seconds or an HTTP date; else the fallback."""
+    if not value:
+        return fallback
+    try:
+        return max(0, int(value))
+    except ValueError:
+        pass
+    try:
+        when = email.utils.parsedate_to_datetime(value)
+        if when.tzinfo is None:
+            when = when.replace(tzinfo=datetime.timezone.utc)
+        return max(0, round((when - datetime.datetime.now(datetime.timezone.utc)).total_seconds()))
+    except (TypeError, ValueError, IndexError, OverflowError):
+        return fallback
+
+
 def get(url, tries=8):
     """Bytes at url, waiting as long as the server asks after HTTP 429 or 503."""
     for trial in range(tries):
@@ -62,7 +81,7 @@ def get(url, tries=8):
         except urllib.error.HTTPError as ex:
             if ex.code not in (429, 500, 502, 503, 504):
                 raise
-            wait = int(ex.headers.get("Retry-After") or 60 * (trial + 1))
+            wait = retry_after(ex.headers.get("Retry-After"), 60 * (trial + 1))
             print(f"  HTTP {ex.code}, waiting {wait} s", flush=True)
             time.sleep(min(wait, 900) + 2)
         except OSError as ex:

@@ -71,6 +71,20 @@ def test_every_spot_resolves():
         shots.when(s.end)
 
 
+def test_word_spot_falls_inside_its_caption(monkeypatch):
+    """"key@word" spots: the weavers' cut lands while their caption is up, with or without the voice's word times."""
+    a, b = timeline.when("c_walls|1"), timeline.when("c_walls|2")
+    t = shots.word_time("c_walls", "weavers")
+    assert a < t < b
+    import voice
+    shots.word_time.cache_clear()
+    monkeypatch.setattr(voice, "source", lambda line: shots.HERE / "build" / "no-such-voice.wav")
+    try:
+        assert a < shots.word_time("c_walls", "weavers") < b   # interpolated from the text
+    finally:
+        shots.word_time.cache_clear()
+
+
 # ------------------------------------------------------------------ captions
 def _chars(lang):
     return {c for row in timeline.captions(lang) for c in row[2]}
@@ -263,7 +277,7 @@ def test_fig22_is_not_p4():
         pytest.skip("archive pictures not downloaded")
     sc = _turn_scores(*_placed(e, "p4"), "p4")
     assert any(q < 0.85 * half for q, half in sc.values()), sc
-    assert all(e["asset"] != x.get("asset") or "fig" not in x for g, x in shots.EXAMPLES.items() if g == "p4")
+    assert shots.EXAMPLES["p4"]["asset"] != e["asset"]  # the p4 example is no longer this figure
 
 
 def test_p4_example_is_the_hopscotch_floor():
