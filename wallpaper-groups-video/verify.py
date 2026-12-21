@@ -2,11 +2,11 @@
 
 Streams (1920x1080, 30 fps, H.264 + AAC 48 kHz stereo), lengths (every stream
 within a frame of the timeline), loudness (-16 LUFS, true peak <= -1.5 dBTP),
-black frames (blackdetect, none longer than 0.5 s after the opening fade),
+black frames (blackdetect, no stretch longer than 0.5 s, even one carrying a caption),
 frozen picture (freezedetect, none longer than 8 s except the planned holds),
 the caption files, the covers (size and 4:4:4) and the compressed copy
 (frames, duration and audio equal to the master, sampled SSIM >= 0.98).
-Prints what it measured and exits non-zero on the first failure.
+Prints what it measured, runs every check, and exits non-zero at the end if any failed.
 """
 
 import json
@@ -62,6 +62,8 @@ def streams(path):
           f"{int(info['format']['bit_rate']) / 1e6:.2f} Mb/s, title {info['format'].get('tags', {}).get('title')!r}")
     ok((v["codec_name"], v["width"], v["height"], v["pix_fmt"]) == ("h264", 1920, 1080, "yuv420p"),
        f"video h264 1920x1080 yuv420p ({v['codec_name']} {v['width']}x{v['height']} {v['pix_fmt']})")
+    tags = tuple(v.get(k) for k in ("color_space", "color_primaries", "color_transfer"))
+    ok(tags == ("bt709",) * 3, f"colour tags bt709 (space, primaries, transfer: {tags})")
     ok(v["r_frame_rate"] == "30/1" and v["avg_frame_rate"] == "30/1", f"30 fps ({v['avg_frame_rate']})")
     ok(int(v["nb_read_frames"]) == FRAMES, f"{v['nb_read_frames']} frames, timeline {FRAMES}")
     ok((a["codec_name"], int(a["sample_rate"]), a["channels"]) == ("aac", 48000, 2),
@@ -84,20 +86,27 @@ def loudness(path):
     return i, lra, tp
 
 
-def motion(path):
-    """blackdetect and freezedetect in one decoding pass. The film is drawn on a near-black indigo ground, and
-    many reasoning shots are a few thin lines on it, so a picture counts as black only when 99.9 % of its
-    pixels are (blackdetect's default of 98 % flags those designed shots, not dropped frames)."""
-    log = sp.run(["ffmpeg", "-hide_banner", "-nostats", "-i", path, "-an", "-vf",
-                  "blackdetect=d=0.5:pix_th=0.10:pic_th=0.999,freezedetect=n=-60dB:d=8", "-f", "null", "-"],
-                 capture_output=True, text=True).stderr
+# A frame is black when 98 % of its pixels are below 2 % luma: a dropped shot still carries its burned-in
+# caption (about 2 % of the frame), so the check must not need the whole picture dark. The film's near-black
+# indigo ground and its sparse Manim diagrams sit above 2 %, so no designed shot (nor the opening fade) trips it.
+BLACK = "blackdetect=d=0.5:pix_th=0.02:pic_th=0.98"
+FREEZE = "freezedetect=n=-60dB:d=8"
+
+
+def detect(path, end=None):
+    """(black spans, frozen spans) of a video, in one decoding pass."""
+    log = sp.run(["ffmpeg", "-hide_banner", "-nostats", "-i", str(path), "-an", "-vf", f"{BLACK},{FREEZE}",
+                  "-f", "null", "-"], capture_output=True, text=True).stderr
     blacks = [(float(a), float(b)) for a, b in re.findall(r"black_start:([\d.]+) black_end:([\d.]+)", log)]
     starts = [float(x) for x in re.findall(r"freeze_start: ([\d.]+)", log)]
     ends = [float(x) for x in re.findall(r"freeze_end: ([\d.]+)", log)]
-    ends += [timeline.TOTAL] * (len(starts) - len(ends))  # a freeze running to the end has no end line
-    freezes = list(zip(starts, ends))
-    bad_black = [(a, b) for a, b in blacks if b > 1.0]  # the film fades in from black over its first 0.5 s
-    ok(not bad_black, f"no black stretch over 0.5 s after the opening fade (found {blacks})")
+    ends += [end if end is not None else float("inf")] * (len(starts) - len(ends))  # a freeze to the end has no end line
+    return blacks, list(zip(starts, ends))
+
+
+def motion(path):
+    blacks, freezes = detect(path, timeline.TOTAL)
+    ok(not blacks, f"no black stretch over 0.5 s ({BLACK}; found {blacks})")
     holds = planned_holds()
     planned, unplanned = [], []
     for a, b in freezes:
