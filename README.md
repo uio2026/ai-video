@@ -66,6 +66,11 @@ Each film has its own production approach. Many educational films pair a female 
 | 56 | **The Slowest Crash** · 最慢的车祸 | Science | plate tectonics, told in modelling clay as an insurance claim for the collision of India and Asia, with continents that move by a real plate model | 5:51 | [`moving-earth-video`](moving-earth-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 57 | **Everyone Is Listening** · 隔墙有耳 | Mathematics | how two strangers can agree on a secret while everybody listens, told on a night train by a suitcase, a thermos flask and a gramophone horn in a raincoat | 5:39 | [`secret-codes-video`](secret-codes-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 58 | **The Room with No Windows** · 没有窗的房间 | Science | how the brain guesses what is out there, as a film noir about a detective in a sealed office who has never seen light, with four experiments on the viewer | 4:42 | [`brain-video`](brain-video/) | Claude Code | Claude Opus 5.6 | Finished |
+| 59 | **Who Is Dreaming?** · 谁在做梦 | Literature & myth | eight stories from the *Zhuangzi*, in Chinese, painted in living ink: a fish that becomes a bird, a useless tree, some fish who are not consulted, a grave and a butterfly | 6:43 | [`zhuangzi-video`](zhuangzi-video/) | Claude Code | Claude Opus 5.6 | Finished |
+
+### Who Is Dreaming? · 谁在做梦
+
+A man dreams that he is a butterfly, and then somebody wakes up. The film tells eight stories by and about Zhuangzi in Mandarin, painted with a brush that runs dry and ink that creeps into the paper. His friend Hui Shi, the logician, wins every argument and misses every point, until there is nobody left to argue with. There is one colour, and it belongs to the butterfly. See [the film and production notes](zhuangzi-video/).
 
 ### The Room with No Windows · 没有窗的房间
 

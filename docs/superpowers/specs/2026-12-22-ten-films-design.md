@@ -183,10 +183,10 @@ Films 2–10 have English-Chinese subtitles, burned in and as `.srt` files. Eigh
 | 1 | The Cloud Shepherd | all | Finished (No. 55) |
 | 2 | The Slowest Crash | all ([plan](../plans/2026-12-22-moving-earth-film.md)) | Finished (No. 56) |
 | 3 | Everyone Is Listening | all | Finished (No. 57) |
-| 4 | Who Is Dreaming? | sound, papers, covers; rendering again with finer grain | In progress |
+| 4 | Who Is Dreaming? | all | Finished (No. 59) |
 | 5 | The Room with No Windows | all | Finished (No. 58) |
 | 6 | Point Five Oh Six | sound, papers, covers; rendering | In progress |
-| 7 | Punchline First | script and voice | In progress |
+| 7 | Punchline First | sound, papers, covers; rendering | In progress |
 | 8 | Two Metres of Wool | none | Not started |
 | 9 | Nobody Asked the Cat | none | Not started |
 | 10 | The Applause | none | Not started |

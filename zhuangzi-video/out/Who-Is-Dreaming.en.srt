@@ -1,0 +1,455 @@
+1
+00:00:02,100 --> 00:00:04,249
+A man had a dream.
+
+2
+00:00:04,249 --> 00:00:06,852
+In it, he was a butterfly.
+
+3
+00:00:07,452 --> 00:00:09,102
+He was having a lovely time,
+
+4
+00:00:09,102 --> 00:00:12,145
+and had no idea that he was a man.
+
+5
+00:00:12,945 --> 00:00:15,093
+Then somebody woke up.
+
+6
+00:00:15,693 --> 00:00:17,668
+The question is, who?
+
+7
+00:00:25,468 --> 00:00:29,041
+His name was Zhuang Zhou, and people call him Zhuangzi.
+
+8
+00:00:29,041 --> 00:00:32,033
+He lived more than two thousand three hundred years ago.
+
+9
+00:00:32,433 --> 00:00:35,514
+We know very little about him.
+
+10
+00:00:35,514 --> 00:00:38,783
+He left a book, and he had a friend.
+
+11
+00:00:39,183 --> 00:00:41,491
+He didn't write all of the book.
+
+12
+00:00:41,491 --> 00:00:45,377
+Some of the stories are by students, and by people who came later.
+
+13
+00:00:45,777 --> 00:00:49,236
+The friend was Hui Shi, a logician.
+
+14
+00:00:49,236 --> 00:00:51,510
+They argued all their lives.
+
+15
+00:00:51,910 --> 00:00:54,882
+Hui Shi was right every time.
+
+16
+00:00:54,882 --> 00:00:57,482
+And every time, he missed the point.
+
+17
+00:00:59,182 --> 00:01:02,016
+The book begins with a fish.
+
+18
+00:01:02,616 --> 00:01:05,510
+In the northern dark there is a fish, and its name is Kun.
+
+19
+00:01:05,510 --> 00:01:08,777
+Kun is so big that no one knows how many thousand miles it measures.
+
+20
+00:01:09,577 --> 00:01:12,506
+Then it turns into a bird.
+
+21
+00:01:12,506 --> 00:01:14,416
+The book does not explain.
+
+22
+00:01:15,216 --> 00:01:18,547
+It rouses itself and flies, and its wings are like clouds hung across the sky.
+
+23
+00:01:20,347 --> 00:01:24,453
+A cicada and a little dove saw it, and they laughed.
+
+24
+00:01:24,453 --> 00:01:28,087
+"We fly as far as that tree.
+
+25
+00:01:28,087 --> 00:01:30,615
+Ninety thousand miles? What for?"
+
+26
+00:01:31,215 --> 00:01:33,341
+They weren't wrong.
+
+27
+00:01:33,341 --> 00:01:35,799
+They just hadn't been.
+
+28
+00:01:37,499 --> 00:01:42,644
+Hui Shi listened, and said: "Your words are like a big tree I have.
+
+29
+00:01:42,644 --> 00:01:46,774
+It's huge and it's crooked, and no carpenter gives it a glance."
+
+30
+00:01:47,274 --> 00:01:50,846
+"And that," said Zhuangzi, "is why it's still there."
+
+31
+00:01:51,446 --> 00:01:54,811
+"Why don't you have a nap under it?"
+
+32
+00:01:55,411 --> 00:01:58,252
+Hui Shi did not consider this an answer.
+
+33
+00:02:00,052 --> 00:02:03,747
+A cook called Ding was cutting up an ox for his lord.
+
+34
+00:02:03,747 --> 00:02:07,626
+His knife went in and out in time, like music.
+
+35
+00:02:08,026 --> 00:02:11,779
+A good cook, he said, needs a new knife every year.
+
+36
+00:02:11,779 --> 00:02:14,796
+An ordinary cook needs one every month.
+
+37
+00:02:15,196 --> 00:02:17,394
+My knife is nineteen years old,
+
+38
+00:02:17,394 --> 00:02:19,823
+and its edge might have left the whetstone this morning.
+
+39
+00:02:20,523 --> 00:02:23,360
+His secret was not to hit the bones.
+
+40
+00:02:23,860 --> 00:02:27,876
+There are gaps between the joints, and the edge has no thickness.
+
+41
+00:02:27,876 --> 00:02:31,466
+If a thing with no thickness goes into a gap,
+
+42
+00:02:31,466 --> 00:02:32,848
+there is plenty of room.
+
+43
+00:02:33,348 --> 00:02:37,192
+When he came to a hard place, he stopped, and looked,
+
+44
+00:02:37,192 --> 00:02:39,613
+and moved the knife a very little.
+
+45
+00:02:40,513 --> 00:02:42,954
+"I see," said his lord.
+
+46
+00:02:42,954 --> 00:02:45,678
+"You have been telling me how to live."
+
+47
+00:02:47,378 --> 00:02:50,812
+One day, the two friends were strolling on a bridge.
+
+48
+00:02:51,212 --> 00:02:54,939
+"Look how freely the fish are swimming," said Zhuangzi.
+
+49
+00:02:54,939 --> 00:02:56,933
+"That is what makes fish happy."
+
+50
+00:02:57,433 --> 00:02:58,486
+Hui Shi said:
+
+51
+00:02:58,486 --> 00:03:01,080
+"You are not a fish. How do you know what makes fish happy?"
+
+52
+00:03:01,680 --> 00:03:02,710
+Zhuangzi said:
+
+53
+00:03:02,710 --> 00:03:05,787
+"You are not me. How do you know that I don't know?"
+
+54
+00:03:06,387 --> 00:03:11,114
+Hui Shi was delighted. "I am not you, so I don't know you.
+
+55
+00:03:11,114 --> 00:03:14,123
+You are not a fish, so you don't know fish.
+
+56
+00:03:14,123 --> 00:03:15,667
+Proved."
+
+57
+00:03:16,267 --> 00:03:19,492
+"Let's go back to the beginning," said Zhuangzi.
+
+58
+00:03:19,492 --> 00:03:21,454
+"You asked me how I know.
+
+59
+00:03:21,454 --> 00:03:24,211
+So you knew that I know."
+
+60
+00:03:24,811 --> 00:03:27,987
+"I know it from up here, on the bridge."
+
+61
+00:03:28,787 --> 00:03:31,136
+The fish made no comment.
+
+62
+00:03:33,336 --> 00:03:37,739
+The king of Chu sent two officials to offer Zhuangzi a high post.
+
+63
+00:03:37,739 --> 00:03:40,680
+He was fishing, and didn't turn his head.
+
+64
+00:03:41,080 --> 00:03:46,245
+"I hear there's a sacred turtle in Chu," he said. "It has been dead for three thousand years.
+
+65
+00:03:46,245 --> 00:03:49,939
+The king keeps it wrapped in a box, in the temple."
+
+66
+00:03:50,439 --> 00:03:52,343
+"Tell me. Would that turtle
+
+67
+00:03:52,343 --> 00:03:55,817
+rather be dead, and have its bones revered?
+
+68
+00:03:55,817 --> 00:03:59,854
+Or alive, and dragging its tail in the mud?"
+
+69
+00:04:00,354 --> 00:04:03,167
+"In the mud," said the officials.
+
+70
+00:04:03,667 --> 00:04:05,904
+"Then goodbye, gentlemen.
+
+71
+00:04:05,904 --> 00:04:08,017
+I shall be dragging my tail in the mud."
+
+72
+00:04:10,917 --> 00:04:13,813
+Later, Zhuangzi's wife died.
+
+73
+00:04:14,613 --> 00:04:17,899
+Hui Shi came to mourn with him, and found him sitting on the ground,
+
+74
+00:04:17,899 --> 00:04:20,448
+drumming on a bowl, and singing.
+
+75
+00:04:20,948 --> 00:04:23,553
+"It's bad enough not to weep," said Hui Shi.
+
+76
+00:04:23,553 --> 00:04:26,077
+"But singing? Isn't that going too far?"
+
+77
+00:04:26,677 --> 00:04:29,113
+"No," said Zhuangzi.
+
+78
+00:04:29,113 --> 00:04:32,614
+"When she had just died, how could I not have grieved?"
+
+79
+00:04:33,614 --> 00:04:40,705
+"But then I thought: at the beginning she had no life, no body, not even breath.
+
+80
+00:04:40,705 --> 00:04:44,963
+Then there was breath, and a body, and a life.
+
+81
+00:04:44,963 --> 00:04:47,597
+And now she has changed again."
+
+82
+00:04:48,397 --> 00:04:50,131
+"Like spring, summer, autumn and winter,
+
+83
+00:04:50,131 --> 00:04:51,708
+one after another."
+
+84
+00:04:53,308 --> 00:04:57,147
+"She is asleep, in the great house of the world.
+
+85
+00:04:57,147 --> 00:05:01,174
+If I went on crying beside her, I'd have understood nothing.
+
+86
+00:05:01,174 --> 00:05:03,344
+So I stopped."
+
+87
+00:05:06,644 --> 00:05:09,245
+Later still, Hui Shi died too.
+
+88
+00:05:10,045 --> 00:05:12,776
+One day, Zhuangzi was passing his grave.
+
+89
+00:05:12,776 --> 00:05:16,585
+He turned round, and told the others a story.
+
+90
+00:05:17,185 --> 00:05:20,939
+Once there was a man who had a speck of plaster on the tip of his nose,
+
+91
+00:05:20,939 --> 00:05:23,061
+as thin as a fly's wing.
+
+92
+00:05:23,361 --> 00:05:27,055
+He asked a mason to take it off with an axe.
+
+93
+00:05:27,055 --> 00:05:30,121
+The mason swung, and there was a rush of wind.
+
+94
+00:05:30,121 --> 00:05:32,739
+The plaster was gone, and the nose was fine.
+
+95
+00:05:33,239 --> 00:05:34,645
+The man just stood there,
+
+96
+00:05:34,645 --> 00:05:36,321
+and never changed his expression.
+
+97
+00:05:37,021 --> 00:05:40,161
+A duke heard of it, and wanted to see it done.
+
+98
+00:05:40,161 --> 00:05:43,722
+"I can still swing the axe," said the mason.
+
+99
+00:05:43,722 --> 00:05:47,665
+"But the man I did it with has been dead a long time."
+
+100
+00:05:49,065 --> 00:05:51,620
+"Since he died," said Zhuangzi,
+
+101
+00:05:51,620 --> 00:05:53,309
+"I have had no partner either."
+
+102
+00:05:53,909 --> 00:05:55,770
+"There is no one left for me to talk to."
+
+103
+00:06:00,370 --> 00:06:02,631
+Once Zhuang Zhou dreamed that he was a butterfly,
+
+104
+00:06:02,631 --> 00:06:04,534
+a butterfly fluttering about.
+
+105
+00:06:05,334 --> 00:06:06,423
+Suddenly he woke,
+
+106
+00:06:06,423 --> 00:06:08,395
+and there he was, solid and plain, Zhuang Zhou.
+
+107
+00:06:09,395 --> 00:06:11,785
+He did not know if he was Zhou, who had dreamed of being a butterfly,
+
+108
+00:06:11,785 --> 00:06:14,001
+or a butterfly, dreaming that it was Zhou.
+
+109
+00:06:15,601 --> 00:06:17,392
+He left it there.
+
+110
+00:06:17,392 --> 00:06:20,879
+If Hui Shi had been around, he would have had something to say.
+
+111
+00:06:22,079 --> 00:06:24,672
+That was more than two thousand three hundred years ago.
+
+112
+00:06:24,672 --> 00:06:27,848
+So far, nobody has woken anybody up.
+
+113
+00:06:31,648 --> 00:06:35,150
+This video was created by Uio and Claude.
+
+114
+00:06:35,150 --> 00:06:36,708
+Thanks for watching!
