@@ -133,7 +133,7 @@ All seven have English narration and English-Chinese subtitles, burned in and as
 
 - After each step, update the progress table and commit, so that the next session knows where to start.
 - A session continues the first film that is not finished, at the first step that is not done, after checking what is really in the film's folder and in Git.
-- Only one session works on the batch at a time. The working session rewrites `build/batch-heartbeat.txt` in the repository root (ignored by Git) at least at every step and every long render. If that file changed less than 90 minutes ago and another session wrote it, stop.
+- Only one session works on the batch at a time. The working session rewrites `test/batch-heartbeat.txt` (ignored by Git) at least at every step and every long render. If that file changed less than 90 minutes ago and another session wrote it, stop.
 - If a step fails twice for the same reason, write down why under the table, and leave the decision to the user.
 - When all seven are finished, remove the scheduled task that restarts the work.
 
