@@ -1,0 +1,559 @@
+1
+00:00:01,500 --> 00:00:02,414
+Click.
+
+2
+00:00:03,064 --> 00:00:04,971
+Before your finger came up again,
+
+3
+00:00:04,971 --> 00:00:09,271
+the machine in front of you had followed more than a billion instructions.
+
+4
+00:00:09,271 --> 00:00:10,935
+Not one of them was clever.
+
+5
+00:00:11,485 --> 00:00:14,401
+Meet the idiot. It can't guess what you mean.
+
+6
+00:00:14,401 --> 00:00:16,467
+It does exactly what you say.
+
+7
+00:00:16,817 --> 00:00:18,291
+Bring me a bottle of milk.
+
+8
+00:00:18,291 --> 00:00:20,504
+And if there are eggs, bring six.
+
+9
+00:00:21,854 --> 00:00:23,335
+Six bottles of milk.
+
+10
+00:00:23,335 --> 00:00:24,531
+There were eggs.
+
+11
+00:00:25,381 --> 00:00:29,048
+What it has is speed. And we've built the modern world on it.
+
+12
+00:00:29,048 --> 00:00:31,323
+So let's go inside, and see how.
+
+13
+00:00:31,323 --> 00:00:32,442
+You, wait here.
+
+14
+00:00:39,392 --> 00:00:42,240
+Down through the lid. This is the main board,
+
+15
+00:00:42,240 --> 00:00:43,905
+which is mostly roads.
+
+16
+00:00:44,255 --> 00:00:47,328
+This is the chip. It's the size of a fingernail,
+
+17
+00:00:47,328 --> 00:00:48,508
+and it's a city.
+
+18
+00:00:48,858 --> 00:00:52,104
+This one has twenty-eight billion inhabitants.
+
+19
+00:00:52,104 --> 00:00:55,379
+If you counted one every second, without sleeping,
+
+20
+00:00:55,379 --> 00:00:58,141
+you'd be done in nearly nine hundred years.
+
+21
+00:00:58,591 --> 00:01:01,077
+And they're very nearly all the same person.
+
+22
+00:01:01,077 --> 00:01:02,470
+Let's visit one.
+
+23
+00:01:03,920 --> 00:01:06,411
+This is a transistor. It's a switch.
+
+24
+00:01:06,761 --> 00:01:09,434
+Electricity would like to go from here to there,
+
+25
+00:01:09,434 --> 00:01:11,127
+and there's a gap in the way.
+
+26
+00:01:11,477 --> 00:01:14,577
+Put a little charge on the gate above, and the gap closes.
+
+27
+00:01:14,577 --> 00:01:15,015
+On.
+
+28
+00:01:15,015 --> 00:01:15,927
+Take it away.
+
+29
+00:01:15,927 --> 00:01:16,723
+Off.
+
+30
+00:01:17,273 --> 00:01:18,810
+That's its whole life.
+
+31
+00:01:18,810 --> 00:01:20,872
+It's made of sand, more or less,
+
+32
+00:01:20,872 --> 00:01:24,215
+cleaned until only one atom in a billion is wrong.
+
+33
+00:01:24,665 --> 00:01:28,263
+There's just one thing that makes it better than the switch on your wall.
+
+34
+00:01:28,263 --> 00:01:29,650
+You don't need a finger.
+
+35
+00:01:29,650 --> 00:01:31,671
+One switch can press another.
+
+36
+00:01:33,021 --> 00:01:35,637
+So let two switches stand in a row,
+
+37
+00:01:35,637 --> 00:01:39,282
+and the wire at the end goes dark only when both of them are on.
+
+38
+00:01:39,632 --> 00:01:42,867
+Not both. Engineers call it a NAND gate.
+
+39
+00:01:42,867 --> 00:01:45,837
+It's the most stubborn opinion a wire can have.
+
+40
+00:01:46,187 --> 00:01:49,833
+But two of them make an and. Three of them make an or.
+
+41
+00:01:49,833 --> 00:01:52,966
+You can build all of logic out of this one refusal.
+
+42
+00:01:53,316 --> 00:01:58,799
+In 1937, a student of twenty-one showed, for his master's degree,
+
+43
+00:01:58,799 --> 00:02:01,074
+that switches can do logic.
+
+44
+00:02:01,074 --> 00:02:04,273
+It may be the most useful homework ever handed in.
+
+45
+00:02:05,523 --> 00:02:07,387
+Now, let's teach it to add.
+
+46
+00:02:07,387 --> 00:02:11,178
+It only has two fingers, so it counts in ones and zeros.
+
+47
+00:02:11,528 --> 00:02:15,263
+Nothing and nothing is nothing. One and nothing is one.
+
+48
+00:02:15,263 --> 00:02:16,538
+One and one is nothing,
+
+49
+00:02:16,538 --> 00:02:17,625
+carry one.
+
+50
+00:02:18,075 --> 00:02:21,769
+Put eight of those side by side, and pass the carry along.
+
+51
+00:02:21,769 --> 00:02:23,082
+Twenty-seven and fifteen
+
+52
+00:02:23,082 --> 00:02:24,307
+is forty-two.
+
+53
+00:02:24,757 --> 00:02:27,425
+Nobody in there knows any arithmetic.
+
+54
+00:02:27,425 --> 00:02:31,460
+The switches fell over, and the answer is the shape they fell in.
+
+55
+00:02:32,710 --> 00:02:35,569
+It would also be nice if it remembered things.
+
+56
+00:02:35,569 --> 00:02:39,447
+Take two gates, and let each of them tell the other what to say.
+
+57
+00:02:39,797 --> 00:02:40,749
+You said one.
+
+58
+00:02:40,749 --> 00:02:41,524
+You said one.
+
+59
+00:02:41,524 --> 00:02:42,677
+You said one.
+
+60
+00:02:43,027 --> 00:02:46,022
+That's a memory. It's a rumour with two sources,
+
+61
+00:02:46,022 --> 00:02:47,478
+and each is the other.
+
+62
+00:02:47,928 --> 00:02:53,403
+Most of your memory is cheaper than that. It's a tiny bucket of charge, and it leaks.
+
+63
+00:02:53,403 --> 00:02:57,904
+So something comes round and fills it up again, about fifteen times a second.
+
+64
+00:02:58,254 --> 00:03:01,198
+Which is why, when somebody trips over the cable,
+
+65
+00:03:01,198 --> 00:03:04,454
+the city forgets everything, including your essay.
+
+66
+00:03:05,904 --> 00:03:09,601
+Now there are billions of switches, all pressing each other.
+
+67
+00:03:09,601 --> 00:03:12,073
+Without some order, that's just a crowd.
+
+68
+00:03:12,323 --> 00:03:15,956
+So there's a clock. On each tick, everybody takes one step,
+
+69
+00:03:15,956 --> 00:03:17,593
+and then everybody waits.
+
+70
+00:03:18,443 --> 00:03:21,463
+It ticks about four billion times a second.
+
+71
+00:03:21,463 --> 00:03:25,700
+Between two ticks, light itself, the fastest thing there is,
+
+72
+00:03:25,700 --> 00:03:28,275
+gets about as far as the width of your hand.
+
+73
+00:03:29,625 --> 00:03:31,520
+Now we can build the idiot.
+
+74
+00:03:31,520 --> 00:03:34,370
+It has a desk, with room for a few numbers.
+
+75
+00:03:34,370 --> 00:03:37,561
+It has a finger, pointing at a line in a long list.
+
+76
+00:03:37,911 --> 00:03:40,175
+Read the line. Do what it says.
+
+77
+00:03:40,175 --> 00:03:41,525
+Move the finger down.
+
+78
+00:03:41,525 --> 00:03:43,452
+That's everything it will ever do.
+
+79
+00:03:43,902 --> 00:03:47,339
+And the lines are numbers too. This one means add.
+
+80
+00:03:47,339 --> 00:03:50,080
+This one means: go back up to line two.
+
+81
+00:03:50,430 --> 00:03:53,398
+Here it's adding up all the numbers from one to ten.
+
+82
+00:03:53,398 --> 00:03:56,773
+It goes round, and round, and it's never bored.
+
+83
+00:03:56,773 --> 00:03:57,969
+Fifty-five.
+
+84
+00:03:59,319 --> 00:04:01,577
+It will do exactly what you say.
+
+85
+00:04:01,577 --> 00:04:04,184
+Which is not always the same as what you meant.
+
+86
+00:04:04,634 --> 00:04:10,181
+In 1996, a new rocket took off with a piece of software from the old one.
+
+87
+00:04:10,181 --> 00:04:12,294
+The new rocket was faster.
+
+88
+00:04:12,294 --> 00:04:16,198
+A number came along that was too big for the space it had been given.
+
+89
+00:04:16,548 --> 00:04:20,564
+So the guidance computer stopped, and sent an error message.
+
+90
+00:04:20,564 --> 00:04:22,939
+And the main computer, very politely,
+
+91
+00:04:22,939 --> 00:04:24,901
+steered by the error message.
+
+92
+00:04:25,451 --> 00:04:29,746
+There was nobody on board. The flight took less than forty seconds.
+
+93
+00:04:29,746 --> 00:04:32,247
+Every single instruction was followed.
+
+94
+00:04:33,797 --> 00:04:37,024
+So why doesn't everyone who writes a program go mad?
+
+95
+00:04:37,024 --> 00:04:39,290
+Because nobody looks all the way down.
+
+96
+00:04:39,640 --> 00:04:44,263
+Somebody wires switches into gates, and says: just use the gates.
+
+97
+00:04:44,263 --> 00:04:47,788
+Somebody builds an adder, and says: just say add.
+
+98
+00:04:47,788 --> 00:04:50,663
+Somebody writes a program that turns words into numbers,
+
+99
+00:04:50,663 --> 00:04:52,551
+so that you can use words.
+
+100
+00:04:53,001 --> 00:04:55,546
+Each floor is a promise to the floor above:
+
+101
+00:04:55,546 --> 00:04:56,913
+you don't have to know.
+
+102
+00:04:57,363 --> 00:05:00,020
+And at the top, somebody draws a button,
+
+103
+00:05:00,020 --> 00:05:02,166
+and you never think about any of this.
+
+104
+00:05:03,416 --> 00:05:07,674
+There's one more trick. You seem to be running fifty programs at once.
+
+105
+00:05:07,674 --> 00:05:09,691
+You have a handful of idiots.
+
+106
+00:05:10,041 --> 00:05:14,232
+So the operating system gives each program a few thousandths of a second.
+
+107
+00:05:14,232 --> 00:05:18,199
+Then: stop. Remember where you were. Next.
+
+108
+00:05:18,549 --> 00:05:20,749
+It's one waiter with fifty tables,
+
+109
+00:05:20,749 --> 00:05:24,101
+who is so quick that everyone believes they have their own.
+
+110
+00:05:25,551 --> 00:05:27,993
+So. Once more, and slowly this time.
+
+111
+00:05:28,243 --> 00:05:31,567
+Click. A tiny switch closes under your finger.
+
+112
+00:05:31,567 --> 00:05:33,975
+The mouse sends a number down the wire.
+
+113
+00:05:34,225 --> 00:05:37,375
+The idiot is told: stop. Remember where you were.
+
+114
+00:05:37,375 --> 00:05:40,118
+Somebody pressed something. Where was the arrow?
+
+115
+00:05:40,368 --> 00:05:43,774
+It checks every window. It finds the button.
+
+116
+00:05:43,774 --> 00:05:46,149
+It finds the list that belongs to the button,
+
+117
+00:05:46,149 --> 00:05:48,343
+and puts its finger on line one.
+
+118
+00:05:48,593 --> 00:05:51,253
+Fetch. Add. Compare. Go back.
+
+119
+00:05:51,253 --> 00:05:54,228
+A few million coloured dots are worked out, one by one,
+
+120
+00:05:54,228 --> 00:05:55,870
+and the picture changes.
+
+121
+00:05:56,220 --> 00:05:58,360
+And your finger begins to come up.
+
+122
+00:06:00,210 --> 00:06:04,309
+In 1843, long before there was one to try,
+
+123
+00:06:04,309 --> 00:06:06,921
+Ada Lovelace wrote that such a machine could do
+
+124
+00:06:06,921 --> 00:06:09,561
+whatever we know how to order it to perform.
+
+125
+00:06:10,011 --> 00:06:13,617
+Today some of them write poems, and hold conversations.
+
+126
+00:06:13,617 --> 00:06:16,792
+It's still the same switches, pressing each other.
+
+127
+00:06:16,792 --> 00:06:19,098
+Add, multiply, next line.
+
+128
+00:06:19,548 --> 00:06:21,072
+Can you make something clever,
+
+129
+00:06:21,072 --> 00:06:22,872
+out of enough things that aren't?
+
+130
+00:06:22,872 --> 00:06:24,610
+It's a very good question.
+
+131
+00:06:25,060 --> 00:06:27,762
+You have eighty-six billion brain cells,
+
+132
+00:06:27,762 --> 00:06:29,908
+and not one of them has ever read a book.
+
+133
+00:06:32,258 --> 00:06:33,765
+Oh. You're still here.
+
+134
+00:06:34,415 --> 00:06:36,585
+I said wait, and it waited.
+
+135
+00:06:36,585 --> 00:06:39,044
+That's about one and a half trillion ticks.
+
+136
+00:06:39,594 --> 00:06:41,480
+Thank you. You can go now.
+
+137
+00:06:43,730 --> 00:06:45,134
+I should have said where.
+
+138
+00:06:47,084 --> 00:06:50,242
+This video was created by Uio and Claude.
+
+139
+00:06:50,242 --> 00:06:51,629
+Thanks for watching!
+
+140
+00:06:52,279 --> 00:06:53,211
+Stop.

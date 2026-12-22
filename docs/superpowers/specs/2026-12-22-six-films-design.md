@@ -139,6 +139,8 @@ All seven have English narration and English-Chinese subtitles, burned in and as
 
 ## Progress
 
+The November news film took number 52 while this batch was in work, so *A Very Fast Idiot* is film 53 in the README and *Some Assembly Required* film 54.
+
 | No. | Film | Last finished step | Status |
 |---|---|---|---|
 | 47 | A Very Small Cut | all | Finished |
@@ -146,7 +148,7 @@ All seven have English narration and English-Chinese subtitles, burned in and as
 | 49 | This Sentence Has No Proof | all | Finished |
 | 50 | The Empty Chairs | all | Finished |
 | 51 | The Stone at the Bottom of the Sea | all | Finished |
-| 52 | A Very Fast Idiot | none | Not started |
+| 52 | A Very Fast Idiot | all | Finished |
 | 53 | Some Assembly Required | none | Not started |
 
 ## Decided by the user

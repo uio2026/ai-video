@@ -60,10 +60,15 @@ Each film has its own production approach. Many educational films pair a female 
 | 50 | **The Empty Chairs** · 空着的座位 | Science | the periodic table as a candlelit dinner, where every element burns in the colour of its own spectrum and Mendeleev leaves chairs for guests nobody has met | 7:06 | [`periodic-table-video`](periodic-table-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 51 | **The Stone at the Bottom of the Sea** · 海底的石币 | History & culture | what money is, told as a series of engraved banknotes that move, from a stone lost at sea that went on being spent to a phone that beeps | 7:30 | [`money-video`](money-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 52 | **November, with a Chance of Comments** · 十一月，局部有争论 | News | what people in tech discussed on Hacker News in November 2026, sorted by subject and told as a weather forecast that was wrong about everything; the first film of a monthly series | 10:57 | [`hn-2026-11-video`](hn-2026-11-video/) | Claude Code | Claude Opus 5.6 | In progress |
+| 53 | **A Very Fast Idiot** · 飞快的傻瓜 | Science | how a computer works, as a walk through a model city: one click followed down to a single switch and back up, with a yellow cube that does exactly what it is told | 6:55 | [`computer-video`](computer-video/) | Claude Code | Claude Opus 5.6 | Finished |
 
 ### November, with a Chance of Comments · 十一月，局部有争论
 
 The first film of a monthly series, *The Hacker News Weather*. The 744 most popular stories of November 2026 stand on one map as mountains: the taller, the more votes, and the worse the weather, the more comments for each vote. A forecaster who is always wrong flies over it subject by subject, from a chief executive who left for eleven days to two proofs on one day, a storm over encryption that became light rain, and a very good button. Every claim is listed with its source, and what was not settled is called open. The film was made with Claude and says so before it reports on Anthropic. The engine for the following months is in [`tools/hn-weather`](tools/hn-weather/). See [the film and production notes](hn-2026-11-video/).
+
+### A Very Fast Idiot · 飞快的傻瓜
+
+Before your finger comes up from a mouse button, the machine has followed more than a billion instructions, and not one of them was clever. The film follows one click through a pale model city down to a single switch in the dark, and climbs back through gates, a sum, a memory, a clock and a list, to the words people write on top. The guide is a yellow cube that was sent for milk and came back with six bottles. The lamps are honest: the adder and the little processor are really simulated. See [the film and production notes](computer-video/).
 
 ### The Stone at the Bottom of the Sea · 海底的石币
 
