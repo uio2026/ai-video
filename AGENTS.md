@@ -12,13 +12,13 @@ Make films engaging and give them a sense of humor. Open with a hook, such as a 
 
 Use any tool or technique that suits the film's theme or gives a better result: live footage, 2D or 3D animation, simulation, shaders, compositing, image, video or music generation, code or editing software. Choose them afresh for each film and combine them freely. Learn or install a new one when it serves the film better, and reuse earlier techniques only when they are still the best fit.
 
-For new films, consider these open-source tools, and leave finished films as they are unless asked to migrate them. Record the licences of any model weights in the film's `CREDITS.md`.
+The open-source tools below are options for new films, not requirements. Choose the tools for each film by its goal and content, whether or not they are on this list. Leave finished films as they are unless asked to migrate them. Record the licences of any model weights in the film's `CREDITS.md`.
 
 - **Explainer animation:** Manim, Motion Canvas
 - **Shaders:** ModernGL, glslViewer
 - **Stylized 3D:** Blender with Grease Pencil, Goo Engine or Malt
 - **AI video:** ComfyUI with Wan or ControlNet
-- **Text-to-speech, instead of edge-tts:** Kokoro, CosyVoice, Chatterbox
+- **Text-to-speech, as alternatives to edge-tts:** Kokoro, CosyVoice, Chatterbox
 - **Subtitle alignment:** WhisperX, stable-ts
 - **Frame interpolation and upscaling:** RIFE, Real-ESRGAN
 
