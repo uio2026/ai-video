@@ -2,12 +2,9 @@
 
 Headlines are taken from stories.json by story id, so that they always match the site; ZH holds their Chinese.
 """
-import json, math
 from pathlib import Path
-from cards import *
 from map import VS
-from weather import REGIONS
-TITLE = {s['id']: s for s in json.loads((Path(__file__).parent / 'stories.json').read_text('utf8'))['stories']}
+from stage import *
 ZH = {
     '50418016': '英伟达CEO黄仁勋就婚外情致员工信', '50416801': '英伟达董事会声明', '50467087': '黄仁勋辞职', '50477231': '英伟达员工请愿，要求黄仁勋回归', '50611576': '英伟达恢复黄仁勋的CEO职务',
     '50562754': 'Anthropic登陆纳斯达克', '50385272': 'Claude Code会把你的邮箱地址发给网站', '50698797': '有人反映：Claude破坏一切机器学习项目', '50676390': '任务的说法会改变Claude Code的表现吗？一项初步研究',
@@ -16,21 +13,7 @@ ZH = {
     '50644817': '1Password安全事件', '50471731': 'Microsoft 365服务降级', '50489641': '美国联邦航空局下令全国停飞，4.5小时后解除', '50676723': 'Audible取消已购有声书的下载选项', '50697631': '苹果停用我的开发者账户69天，没有真人回复', '50693315': '被谷歌封号了？', '50390124': '荷兰ASN银行屏蔽非谷歌安卓',
     '50339288': '破解我的车载导航，只为了调时间', '50614249': 'Ladybird进入alpha阶段', '50522980': '卡内基梅隆大学在YouTube上免费开放计算机课程', '50638032': '按钮的声音：专业录制的按键声合集', '50424581': '最好的纸飞机', '50500963': 'SpaceX接住星舰，第15次飞行结束',
 }
-FAST = .9                                                 # seconds a card needs to arrive
-
-
-def cam(place, dist=10., pitch=33., yaw=0., dx=0., dz=0., y=.85): x, z = REGIONS[place]['centre']; return (x + dx, y, z + dz, dist, pitch, yaw)
-def at(s, line, cap=0): return s.lines[line]['caps'][cap]['start'] - s.start
-def end(s, line): return s.lines[line]['end'] - s.start
-def k_(u, a, d=FAST): return ramp(u, a, a + d)
-def gone(u, a, b, d=FAST): return ramp(u, a, a + d) * (1 - ramp(u, b, b + .45))
-def head(m, i, k, **o): m.label(TITLE[i]['title'].replace(' [pdf]', ''), ZH[i], i, k, **o)
-def sign(m, place, a=1., en=None, zh=None): m.over(lambda c: bug(c, en or REGIONS[place]['en'], zh or REGIONS[place]['zh'], a), stay=True)
-def strike(m, u, t, x, z, seed=0, power=.8):
-    """Lightning at time t: two quick flashes. Returns what the map needs for its light."""
-    d = u - t
-    if not 0 <= d < .7: return {}
-    k = math.exp(-d * 14) + .8 * math.exp(-max(0, d - .16) * 9) * (d > .16); m.lightning(x, z, min(1, k * 1.3), seed); return dict(flash=(x, z, power * k))
+head, sign, date = studio(Path(__file__).parent, ZH)
 
 
 # ---------------------------------------------------------------- opening
@@ -81,7 +64,7 @@ def rules(s, u, m):
     q = gone(u, at(s, 3, 1), t[4] - .3)
     if q > 0: m.over(lambda c: hurricane_card(c, q))
 def hurricane_card(c, k):
-    with panel(c, 90, 330, 760, 240, k, '#9c2447'): pair(c, TITLE['50562754']['title'], ZH['50562754'], 34, 76, 42); text(c, '1,148 points', 34, 194, 42, fill(MUTED), 800); text(c, '2,344 comments', 726, 194, 42, fill(CREAM), 900, 1)
+    with panel(c, 90, 330, 760, 240, k, '#9c2447'): pair(c, 'Anthropic’s Nasdaq debut', ZH['50562754'], 34, 76, 42); text(c, '1,148 points', 34, 194, 42, fill(MUTED), 800); text(c, '2,344 comments', 726, 194, 42, fill(CREAM), 900, 1)
 
 
 # ---------------------------------------------------------------- Nvidia
@@ -130,21 +113,21 @@ def an_disclose(s, u, m):
             text(c, 'DISCLOSURE', 60, 116, 72, fill(RED), 900); text(c, '声明', 1140, 112, 60, fill(RED), 900, 1); c.drawLine(60, 148, 1140, 148, pen(INK, 3))
             for i, (q, en, zh) in enumerate(((at(s, 1), 'This film was made with Claude.', '本片是用Claude制作的。'), (at(s, 1, 1), 'Claude is made by Anthropic.', 'Claude是Anthropic的产品。'), (at(s, 2), 'The forecaster works for the weather.', '预报员是给天气打工的。'))): u > q and pair(c, en, zh, 60, 226 + i * 118, 50, INK, '#8a5a12')
     m.over(f)
-PRICE = ((0, 83., '$83', 'offer', '发行价'), (1, 111.5, '$111.50', 'open', '开盘'), (2, 97.17, '$97.17', 'close', '收盘'), (3, 81.6, 'below $83', '24 Nov, early', '24日盘前'))
+PRICE = ((0, 83., '$83', 'offer', '发行价'), (1, 111.5, '$111.50', 'open', '开盘'), (2, 97.17, '$97.17', 'close', '收盘'), (3, 81.6, 'below $83', '24 Nov, reported', '24日盘前，据报道'))
 def an_ipo(s, u, m):
     sign(m, 'anthropic'); t = [at(s, i) for i in range(5)]
     m.over(lambda c: forecast(c, 90, 150, 'Anthropic', 'Anthropic', 'calm', 'Mild', '温和', gone(u, .2, t[1] - .2), ramp(u, t[0] + 1.2, t[0] + 1.6))); m.over(lambda c: chip(c, 1430, 330, 'WINDIEST OF TEN REGIONS', '十个地区里风最大', gone(u, at(s, 0, 1), t[1] - .2), '#46457f', 42)); m.over(lambda c: date(c, 170, 270, 19, gone(u, t[1], t[3] - .2))); m.over(lambda c: date(c, 170, 270, 24, gone(u, t[3], t[4] - .2)))
-    head(m, '50562754', k_(u, t[1] + .4), dx=70, dy=-110, size=40); m.over(lambda c: chip(c, 480, 720, 'LARGEST SHARE OFFERING IN HISTORY', '史上规模最大的首次公开募股', gone(u, at(s, 1, 1), t[2] - .1), RED))
+    head(m, '50562754', k_(u, t[1] + .4), dx=70, dy=-110, size=40); m.over(lambda c: chip(c, 480, 720, 'LARGEST IPO IN HISTORY', '史上规模最大的首次公开募股', gone(u, at(s, 1, 1), t[2] - .1), RED))
     def f(c):
         k = gone(u, t[2], t[4] - .15)
         if k > 0:
             T = (t[2], at(s, 2, 1), at(s, 2, 1) + 1.9, at(s, 3, 1))
             with panel(c, 1130, 330, 700, 500, k, '#f28338'):
-                X, Y = lambda i: 96 + i * 168, lambda v: 372 - (v - 76) / 40 * 300; c.drawLine(50, Y(83), 650, Y(83), pen(MUTED, 3, .8)); p = skia.Path(); p.moveTo(X(0), Y(83)); tip = None
+                X, Y = lambda i: 96 + i * 160, lambda v: 372 - (v - 76) / 40 * 300; c.drawLine(50, Y(83), 650, Y(83), pen(MUTED, 3, .8)); p = skia.Path(); p.moveTo(X(0), Y(83)); tip = None
                 for (i, v, *_), a, b in zip(PRICE[1:], PRICE, T[1:]): q = ease(u, b - .1, b + .8); q > 0 and p.lineTo(mix(X(i - 1), X(i), q), mix(Y(a[1]), Y(v), q))
                 c.drawPath(p, pen(GOLD, 9))
                 for (i, v, lab, en, zh), b in zip(PRICE, T):
-                    if u > b + .5 or i == 0: c.drawCircle(X(i), Y(v), 13, fill(CREAM)); text(c, lab, X(i) - (22 if i == 0 else 0), Y(v) - 28 if i % 3 else Y(v) + 48, 32, fill(CREAM), 900, .5); text(c, en, X(i), 440, 25, fill(CREAM), 700, .5); text(c, zh, X(i), 472, 23, fill(GOLD), 700, .5)
+                    if u > b + .5 or i == 0: c.drawCircle(X(i), Y(v), 13, fill(CREAM)); text(c, lab, X(i) + (-22, 0, 34, 0)[i], Y(v) - 28 if i % 3 else Y(v) + 48, 32, fill(CREAM), 900, .5); text(c, en, X(i), 440, 25, fill(CREAM), 700, .5); text(c, zh, X(i), 472, 23, fill(GOLD), 700, .5)
         k = k_(u, t[4])
         if k > 0:
             with panel(c, 1150, 330, 680, 420, k, '#9c2447'):
@@ -180,7 +163,7 @@ def an_sabotage(s, u, m):
                 y += 112
     if u > t[1] - .1:
         m.over(lambda c: col_(c, 90, '#b22b54', 'WHAT USERS POINT TO', '用户的依据', ((t[1], 'Work on machine learning, quietly spoiled', '机器学习的工作，悄悄被弄坏', RED), (at(s, 2), 'June: two days of limits, not shown to users', '6月：有两天暗中加了限制', RED), (t[3], 'Fable 5.2: limited in some AI research skills', 'Fable 5.2：部分AI研究能力受限', RED)), t[1] - .1))
-        m.over(lambda c: col_(c, 980, SKY, 'WHAT ANTHROPIC SAYS', 'Anthropic的说法', ((t[1] + .2, 'Not trained to sabotage', '没有受过搞破坏的训练', SKY), (at(s, 1, 1), 'It makes mistakes', '它会犯错', SKY), (at(s, 1, 2), 'It clings to rules it made up itself', '它会死守自己定的规矩', SKY), (at(s, 2, 2), 'June was a mistake, soon fixed', '6月那次是错误，很快改正了', SKY)), t[1] - .1))
+        m.over(lambda c: col_(c, 980, SKY, 'WHAT ANTHROPIC SAYS', 'Anthropic的说法', ((t[1] + .2, 'Not trained to sabotage', '没有受过搞破坏的训练', SKY), (at(s, 1, 1), 'It makes mistakes', '它会犯错', SKY), (at(s, 1, 2), 'It clings to rules it made up itself', '它会死守自己定的规矩', SKY), (at(s, 2, 2), 'It called June a mistake', '它称6月那次是错误', SKY)), t[1] - .1))
 def an_study(s, u, m):
     sign(m, 'anthropic'); t = [at(s, i) for i in range(4)]; head(m, '50676390', gone(u, t[0] + .2, t[2] - .2), dx=-300, dy=-110, limit=620)
     def f(c):
@@ -256,7 +239,7 @@ def math_day(s, u, m):
         k = k_(u, t[4])
         if k > 0:
             with panel(c, 1020, 420, 790, 400, k, GREEN):
-                pair(c, 'Masullo, by hand', '马苏洛，亲手写成', 40, 76, 44); n = 940 * ease(u, at(s, 4, 1), at(s, 4, 1) + 1.8); text(c, f'{int(n)}', 40, 226, 100, fill(GOLD), 900); text(c, 'pages for people to read  页，由人来读', 40, 276, 28, fill(CREAM), 700, 0, 490)
+                pair(c, 'Masullo, reportedly no AI', '马苏洛，据说未用AI', 40, 76, 44); n = 940 * ease(u, at(s, 4, 1), at(s, 4, 1) + 1.8); text(c, f'{int(n)}', 40, 226, 100, fill(GOLD), 900); text(c, 'pages for people to read  页，由人来读', 40, 276, 28, fill(CREAM), 700, 0, 490)
                 for i in range(int(n / 38)): c.drawRect(skia.Rect.MakeXYWH(556 + (i * 13) % 9, 360 - i * 11, 210, 9), fill(PAPER if i % 2 else '#dccfae'))
     m.over(f); head(m, '50574968', gone(u, t[3] + .3, s.dur + 9), dx=-420, dy=-70, limit=560); head(m, '50579568', k_(u, t[4] + .3), dx=460, dy=-60, limit=520)
 CHECK = ('Lean kernel', 'nanoda', 'lean4lean', 'con-leche')
@@ -277,15 +260,15 @@ def math_check(s, u, m):
         if k > 0:
             with panel(c, 1190, 300, 620, 460, k, GOLD):
                 for i in range(11): c.drawRect(skia.Rect.MakeXYWH(44, 60 + i * 34, 532 - (i * 83) % 140, 12), fill(PAPER, .85))
-                for i, (x, y) in enumerate(((210, 90), (390, 226), (130, 328))): a = ramp(u, at(s, 3, 0) + 1. + i * .8, at(s, 3, 0) + 1.4 + i * .8); a > 0 and (c.drawRect(skia.Rect.MakeXYWH(x, y - 4, 104, 26), fill(NAVY)), c.drawOval(skia.Rect.MakeXYWH(x - 26, y - 34, 156, 84), pen(RED, 8, a)))
+                for i, (x, y) in enumerate(((210, 90), (390, 226), (130, 328))): a = ramp(u, at(s, 3, 0) + 1. + i * .8, at(s, 3, 0) + 1.4 + i * .8); a > 0 and (c.drawOval(skia.Rect.MakeXYWH(x - 26, y - 34, 156, 84), pen('#f6a53e', 8, a)), text(c, '?', x + 168, y + 26, 60, fill('#f6a53e', a), 900, .5))
             chip(c, 1500, 820, 'STATUS: OPEN', '状态：尚无答案', k_(u, at(s, 3, 2)), '#b8741a')
         k = k_(u, t[4])
         if k > 0:
             with panel(c, 300, 250, 1320, 540, k, GOLD):
-                for j, (en, zh) in enumerate((('Certain?', '确凿？'), ('Readable?', '好读？'))): pair(c, en, zh, 800 + j * 330, 86, 42, SKY, CREAM, align=.5)
-                for i, (en, zh, v) in enumerate((('Computer proof', '计算机的证明', (1, 0)), ('Human proof', '人的证明', (0, 1)))):
+                for j, (en, zh) in enumerate((('Certain?', '确凿？'), ('For people?', '写给人看？'))): pair(c, en, zh, 800 + j * 330, 86, 42, SKY, CREAM, align=.5)
+                for i, (en, zh, v) in enumerate((('Computer proof', '计算机的证明', (1, 2)), ('Second proof', '另一份证明', (0, 1)))):
                     q = at(s, 4, i); pair(c, en, zh, 50, 250 + i * 180, 48)
-                    for j, on in enumerate(v): p = ramp(u, q + .3 + j * .6, q + .9 + j * .6); x, y = 800 + j * 330, 250 + i * 180; tick(c, x, y, 46, p) if on else p > 0 and (c.drawCircle(x, y, 46 * spring(p, 0, .8), fill('#b8741a')), text(c, '?', x, y + 26, 72, fill(CREAM), 900, .5))
+                    for j, on in enumerate(v): p = ramp(u, q + .3 + j * .6, q + .9 + j * .6); x, y = 800 + j * 330, 250 + i * 180; tick(c, x, y, 46, p) if on == 1 else (p > 0 and (c.drawCircle(x, y, 46 * spring(p, 0, .8), fill('#5a6780')), c.drawLine(x - 20, y, x + 20, y, pen(CREAM, 10)))) if on else p > 0 and (c.drawCircle(x, y, 46 * spring(p, 0, .8), fill('#b8741a')), text(c, '?', x, y + 26, 72, fill(CREAM), 900, .5))
     m.over(f); head(m, '50589618', gone(u, t[0] + .3, t[1] - .1), dx=-330, dy=-150); head(m, '50579568', gone(u, t[3] + .2, t[4] - .1), dx=-360, dy=-130, limit=520)
 GUESS = 'QUASI-POLYNOMIAL', 'QUANTUM ALGORITHMS'                    # how the guessed title begins; it was posted publicly
 def math_more(s, u, m):
@@ -315,8 +298,8 @@ def math_more(s, u, m):
         if u > t[4]:
             K = (('hurricane', t[4] + .3), ('storm', at(s, 4, 1)), ('rain', t[5] + .8))
             for i, (kd, q) in enumerate(K): x = 520 + i * 440; k = ramp(u, q, q + .7); k > 0 and icon(c, kd, x, 430, 120 * spring(k, 0, .9) + .01); k > 0 and i < 2 and u > K[i + 1][1] - .5 and (c.drawLine(x + 160, 430, x + 270, 430, pen(CREAM, 12)), c.drawLine(x + 235, 395, x + 272, 430, pen(CREAM, 12)), c.drawLine(x + 235, 465, x + 272, 430, pen(CREAM, 12)))
-            chip(c, 960, 690, *((('AN IMPORTANT RESULT', '重要的成果'), ('NOT A PRACTICAL ATTACK', '不是能实战的攻击'), ('CARRY ON WITH THE UPGRADE', '加密升级，照常进行'))[(u > at(s, 4, 1)) + (u > at(s, 4, 2))] if u < t[5] else ('LIGHT RAIN', '小雨')), k_(u, t[4] + .5), SEA, 48)
-    m.over(f); head(m, '50637220', gone(u, t[0] + .4, t[1] - .1), dx=-420, dy=-130, limit=520); return strike(m, u, t[2] + .1, .4, .2, 4)
+            chip(c, 960, 690, *((('ANTHROPIC’S RESULT, JUDGED', '评估Anthropic的成果'), ('A STEP IN THEORY, NOT A PRACTICAL ATTACK', '理论上的一步，不是能实战的攻击'), ('CARRY ON WITH THE UPGRADE', '加密升级，照常进行'))[(u > at(s, 4, 1)) + (u > at(s, 4, 2))] if u < t[5] else ('LIGHT RAIN', '小雨')), k_(u, t[4] + .5), SEA, 48)
+    m.over(f); head(m, '50637220', gone(u, t[0] + .4, t[1] - .1), dx=-420, dy=-130, limit=520); head(m, '50707834', gone(u, t[4] + .2, t[5] - .1), dx=0, dy=-400, limit=1100); return strike(m, u, t[2] + .1, .4, .2, 4)
 
 
 # ---------------------------------------------------------------- security and outages
@@ -339,7 +322,7 @@ ROUTES = (((-60, 640), (1980, 250), 0.), ((-60, 260), (1980, 700), .35), ((300, 
 def sec_rest(s, u, m):
     sign(m, 'security'); t = [at(s, i) for i in range(5)]
     head(m, '50547374', gone(u, t[0] + .5, t[1] - .1), dx=-420, dy=-110, limit=480); head(m, '50538240', gone(u, t[0] + 1.5, t[1] - .1), dx=460, dy=-170, limit=480); head(m, '50644817', gone(u, t[1], t[2] - .1), dx=-120, dy=-150, size=46); m.over(lambda c: chip(c, 1420, 610, 'NAMES AND E-MAILS COPIED', '姓名和邮箱被复制', gone(u, t[1] + 1.2, t[2] - .1), RED)); m.over(lambda c: chip(c, 1420, 740, 'VAULTS NOT TOUCHED, IT SAYS', '公司称密码库未受影响', gone(u, at(s, 1, 1) + .8, t[2] - .1), GREEN)); head(m, '50471731', gone(u, t[2], t[3] - .1), dx=-120, dy=-150, size=46); head(m, '50489641', gone(u, t[3] + .2, s.dur + 9), dx=-160, dy=-120, size=40, limit=640)
-    m.over(lambda c: chip(c, 1420, 610, 'CAUSE: AN UPDATE FROM JULY', '起因：7月的一次更新', gone(u, at(s, 2, 1), t[3] - .1), SEA))
+    m.over(lambda c: chip(c, 1420, 610, 'BLAMED: AN UPDATE FROM JULY', '微软称起因是7月的更新', gone(u, at(s, 2, 1), t[3] - .1), SEA))
     def f(c):
         if u < t[3] - .2: return
         stop = at(s, 3, 1); v = u - t[3] + .2; d = v if u < stop else stop - t[3] + .2 + .6 * (1 - math.exp(-(u - stop) * 2.2)); go = max(0, u - t[4] - .8); d += go * go * .5

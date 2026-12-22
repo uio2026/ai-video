@@ -16,8 +16,9 @@ def subtitles(timeline):
     return {lang: '\n'.join(f"{i}\n{clock(q['start'])} --> {clock(q['end'])}\n{f(q)}\n" for i, q in enumerate(caps, 1)) for lang, f in (('en', lambda q: q['en']), ('zh', lambda q: q['zh']), ('en-zh', lambda q: q['en'] + '\n' + q['zh']))}
 def export(edition):
     """The shots are already at delivery quality, so the picture is only joined with the sound."""
-    e, q = Path(edition), info(edition); B, N = e / 'build', e / 'out' / q['FILE']; N.parent.mkdir(exist_ok=True); tmp = B / 'picture.mp4'
-    for lang, s in subtitles(json.loads((B / 'timeline.json').read_text('utf8'))).items(): Path(f'{N}.{lang}.srt').write_text(s, 'utf8')
+    from steps import need
+    need(edition, 'build/timeline.json', 'build/picture.mkv', 'build/mix.wav'); e, q = Path(edition), info(edition); B, N = e / 'build', e / 'out' / q['FILE']; N.parent.mkdir(exist_ok=True); tmp = B / 'picture.mp4'
+    for lang, s in subtitles(json.loads((B / 'timeline.json').read_text('utf8'))).items(): Path(f'{N}.{lang}.srt').write_text(s, 'utf8', newline='\n')
     sp.run(['ffmpeg', '-v', 'error', '-y', '-i', str(B / 'picture.mkv'), '-c', 'copy', '-video_track_timescale', '30000', str(tmp)], check=True)      # a fine clock, so that every frame can sit exactly on its thirtieth of a second
     sp.run(['ffmpeg', '-v', 'error', '-y', '-i', str(tmp), '-i', str(B / 'mix.wav'), '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-bsf:v', 'setts=pts=round(PTS/1000)*1000:dts=round(DTS/1000)*1000:duration=1000', '-video_track_timescale', '30000', '-c:a', 'aac', '-b:a', '256k',
             '-metadata', 'title=' + q['TITLE'], '-metadata', 'artist=Uio and Claude', '-metadata:s:a:0', 'language=eng', '-shortest', '-movflags', '+faststart', f'{N}.mp4'], check=True); tmp.unlink()
@@ -35,4 +36,6 @@ if __name__ == '__main__':
         print('==', step, flush=True)
         if step == 'export': export(edition)
         elif step == 'clean': clean(edition)
-        else: sp.run([sys.executable, str(HERE / STEPS[step][0]), *(edition if a == '@' else a for a in STEPS[step][1:])], check=True)
+        else:
+            code = sp.run([sys.executable, str(HERE / STEPS[step][0]), *(edition if a == '@' else a for a in STEPS[step][1:])]).returncode
+            if code: sys.exit(code)                                        # the step has already said why

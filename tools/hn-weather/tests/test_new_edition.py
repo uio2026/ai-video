@@ -24,7 +24,7 @@ class NewEditionTest(unittest.TestCase):
 
     def test_every_file_of_the_new_edition_can_be_read(self):
         folder = new_edition('2027-01', self.root)
-        for f in ('script.py', 'edition.py'): runpy.run_path(str(folder / f))
+        for f in ('script.py', 'edition.py', 'sound.py', 'covers.py'): runpy.run_path(str(folder / f))
         self.assertIn('January', runpy.run_path(str(folder / 'edition.py'))['TITLE'])
 
 

@@ -9,6 +9,7 @@ from pathlib import Path
 import numpy as np, skia
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from look import *
+from steps import need
 FLY, KEEP = 2.8, ('weather', 'dusk', 'gloom', 'rise', 'expo', 'lens')
 BASE = dict(weather=1., dusk=0., gloom=0., rise=1., expo=1., lens=.05)
 
@@ -57,7 +58,7 @@ def leave(s, u):
 
 class Film:
     def __init__(self, edition):
-        self.dir = Path(edition); spec = importlib.util.spec_from_file_location('scenes', self.dir / 'scenes.py'); self.shots = []
+        need(edition, 'stories.json', 'build/timeline.json', 'scenes.py', 'fonts/Overpass.ttf'); self.dir = Path(edition); spec = importlib.util.spec_from_file_location('scenes', self.dir / 'scenes.py'); self.shots = []
         for d in json.loads((self.dir / 'build/timeline.json').read_text('utf8'))['shots']: self.shots.append(Shot(d, self.shots[-1] if self.shots else None))
         for a, b in zip(self.shots, self.shots[1:]): a.next = b
         self.scenes = importlib.util.module_from_spec(spec); sys.modules['scenes'] = self.scenes; spec.loader.exec_module(self.scenes)

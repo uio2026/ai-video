@@ -28,6 +28,10 @@ class ScriptTest(unittest.TestCase):
     def test_shot_ids_are_unique(self):
         self.assertIn('twice', ' '.join(check([('a', 0, [], 0), ('a', 0, [], 0)], FACTS)))
 
+    def test_a_caption_too_long_to_read_is_found(self):
+        self.assertIn('long', problems('One ' * 24, '一', .3, ['f1']))
+        self.assertIn('long', problems('One', '一' * 40, .3, ['f1']))
+
 
 if __name__ == '__main__':
     unittest.main()

@@ -10,9 +10,29 @@ SAY tells the voice how to pronounce a word.
 SAY = {{}}
 SHOTS = []
 '''
-SCENES = '''"""What each shot of {name} shows: LOOKS holds camera, weather and light, SCENES the cards over the map."""
+SCENES = '''"""What each shot of {name} shows. LOOKS holds camera, weather and light, SCENES one function(shot, seconds, map) each."""
+from pathlib import Path
+from stage import *
+ZH = {{}}                                                   # story id: its headline in Chinese
+head, sign, date = studio(Path(__file__).parent, ZH)
 LOOKS = {{}}
 SCENES = {{}}
+'''
+SOUND = '''"""How {name} sounds.
+
+MUSIC gives every shot a mood from MOODS in score.py, or a function(shot) returning [(seconds, mood, key)].
+"""
+from stage import at, end
+from score import *
+MUSIC = {{}}
+
+
+def extra(note, film): """Single notes: note(time, instrument, key, loudness, length)."""
+def effects(put, film): """Noises: put(time, noise, loudness, side from -1 to 1)."""
+'''
+COVERS = '''"""The covers of {name}: each function gets the map and returns a PIL image."""
+def wide(m): raise SystemExit('covers.py: draw the wide cover, 1920 x 1080')
+def tall(m): raise SystemExit('covers.py: draw the vertical cover, 1080 x 1920')
 '''
 EDITION = '''"""The names of this edition."""
 FILE = 'The-Hacker-News-Weather-{month}'
@@ -25,7 +45,7 @@ def new_edition(month, root=ROOT):
     d = Path(root) / f'hn-{month}-video'; d.mkdir()                    # FileExistsError when the month was begun before
     for f in ('build.ps1', 'build.sh', 'clean.ps1', 'clean.sh'): shutil.copy(LIKE / f, d / f)
     q = dict(month=month, name=f'{calendar.month_name[int(month[5:])]} {month[:4]}')
-    for f, s in (('script.py', SCRIPT), ('scenes.py', SCENES), ('edition.py', EDITION)): (d / f).write_text(s.format(**q), 'utf8')
+    for f, s in (('script.py', SCRIPT), ('scenes.py', SCENES), ('sound.py', SOUND), ('covers.py', COVERS), ('edition.py', EDITION)): (d / f).write_text(s.format(**q), 'utf8')
     for f, x in (('regions.json', {}), ('facts.json', [])): (d / f).write_text(json.dumps(x) + '\n', 'utf8')
     return d
 

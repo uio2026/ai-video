@@ -2,6 +2,7 @@
 import json, math, sys
 from dataclasses import dataclass
 from pathlib import Path
+from steps import need
 SHOWN = 200                                                                       # points a story needs to be on the map
 LIMITS = ((.30, 'calm'), (.75, 'breeze'), (1.0, 'wind'), (1.5, 'storm'))          # comments per point; above: hurricane
 
@@ -29,7 +30,7 @@ def kind(points, comments): return next((k for lim, k in LIMITS if comments / po
 
 
 def read(edition):
-    e = Path(edition); S = [s for s in json.loads((e / 'stories.json').read_text('utf8'))['stories'] if s['points'] >= SHOWN]
+    need(edition, 'stories.json', 'regions.json'); e = Path(edition); S = [s for s in json.loads((e / 'stories.json').read_text('utf8'))['stories'] if s['points'] >= SHOWN]
     where = json.loads((e / 'regions.json').read_text('utf8'))
     lost = [s['id'] for s in S if s['id'] not in where]; odd = sorted({r for r in where.values() if r not in REGIONS})
     if lost: raise ValueError(f'{len(lost)} stories without a region: {" ".join(lost)}')

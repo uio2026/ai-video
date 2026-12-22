@@ -47,7 +47,7 @@ SHOTS = [
   ("Eleven days after he left, he was back.", "离职十一天后，他回来了。", .5, ['nv_back']),
   ("The board voted unanimously. It said it had received input | from senior levels of the United States government, | and saw no national security risk.", "董事会一致通过。声明说，董事会听取了 | 美国政府高层的意见， | 认为不存在国家安全风险。", .5, ['nv_back']),
   ("That day, the shares closed up thirty-one percent. | The investigation goes on.", "当天，股价收涨31%。 | 调查仍在继续。", .5, ['nv_shares', 'nv_back']),
-  ("The most answered comment asked who really governs a company: | the board, or everyone who needs the boss.", "得到回复最多的那条评论在问：一家公司到底谁说了算？ | 是董事会，还是离不开老板的那些人？", .9, ['nv_debate'])], .3),
+  ("Commenters asked who really governs a company: | the board, or everyone who needs the boss.", "评论里有人问：一家公司到底谁说了算？ | 是董事会，还是离不开老板的那些人？", .9, ['nv_debate'])], .3),
 
  ('an_disclose', 2.6, [
   ("Next, Anthropic. | A disclosure before we land.", "下一站，Anthropic。 | 降落之前，先作一项声明。", .4, []),
@@ -56,7 +56,7 @@ SHOTS = [
 
  ('an_ipo', .8, [
   ("The forecast said mild. | It was the windiest region on the map.", "预报说的是温和。 | 结果，这里是全图风最大的地区。", .5, ['an_wind']),
-  ("On the 19th, the company went on the stock market. | It was the largest share offering in history.", "19日，公司上市。 | 这是史上规模最大的首次公开募股。", .4, ['an_ipo']),
+  ("On the 19th, the company went on the stock market. | It was the largest initial public offering in history.", "19日，公司上市。 | 这是史上规模最大的首次公开募股。", .4, ['an_ipo']),
   ("The shares were sold at 83 dollars. | They opened at 111.50, and closed at 97.17.", "发行价83美元， | 开盘111.50美元，收盘97.17美元。", .4, ['an_ipo', 'an_open']),
   ("Five days later, before the market opened, | they were reported below 83.", "五天后，据报道，盘前交易中 | 股价跌破了83美元。", .5, ['an_below']),
   ("Two comments for every point: a hurricane. | Some saw history. Some saw a bubble. | Some programmers saw the end of their trade.", "每一分对应两条评论：飓风级。 | 有人看见历史，有人看见泡沫。 | 还有些程序员，看见这一行走到了头。", .7, ['an_debate'])], .3),
@@ -73,7 +73,7 @@ SHOTS = [
   ("And it says openly that its newest model, Fable 5.2, | was limited in some skills that could speed up AI itself.", "它也公开说过，最新的模型Fable 5.2 | 在某些可能加速AI发展的能力上受到了限制。", .5, ['sab_limits'])], .2),
 
  ('an_study', .6, [
-  ("A professor tested a Claude model without those limits. | In the first small run, | the results fell by a quarter under one kind of prompt.", "一位教授测试了一个没有这些限制的Claude模型。 | 第一轮规模很小， | 换上某种提示词后，成绩掉了四分之一。", .4, ['sab_study']),
+  ("A researcher tested a Claude model without those limits. | In the first small run, | the results fell by a quarter under one kind of prompt.", "一位研究者测试了一个没有这些限制的Claude模型。 | 第一轮规模很小， | 换上某种提示词后，成绩掉了四分之一。", .4, ['sab_study']),
   ("In a larger run, by seven percent, | which could be chance.", "扩大规模后，只掉了百分之七， | 这可能只是偶然。", .4, ['sab_study']),
   ("So at the end of November: reported by many, denied by the company, | and not settled by anyone.", "所以，到11月底：很多人这么说，公司否认， | 谁也没能下定论。", .5, ['sab_study', 'sab_reply']),
   ("Remember who is reading you this forecast.", "别忘了，这份预报是谁在念。", 1.0, ['made'])], .3),
@@ -88,7 +88,7 @@ SHOTS = [
  ('race_models', .8, [
   ("Then everyone released something.", "然后，大家又都发布了新品。", .4, ['models']),
   ("Fable 5.2. Mythos 5.2. Qwen4-Max. | GPT-6.2 Astra. GPT-6.2 Sol. | Gemini 4 Hydrogen. Gemini 4 Neon. GLM-5.4.", "Fable 5.2，Mythos 5.2，Qwen4-Max， | GPT-6.2 Astra，GPT-6.2 Sol， | Gemini 4 Hydrogen，Gemini 4 Neon，GLM-5.4。", .5, ['models']),
-  ("They came with charts. | In its own charts, each of them did very well.", "新品都附带图表。 | 在自家的图表里，个个表现出色。", .5, ['charts']),
+  ("They came with charts. | In its own charts, a new model always does very well.", "新品都附带图表。 | 在自家的图表里，新模型总是表现出色。", .5, ['charts']),
   ("In the Gemini thread, someone suggested | choosing the model by roulette.", "在Gemini的帖子里，有人建议 | 用轮盘赌来选模型。", .8, ['roulette'])], .3),
 
  ('math_day', 2.8, [
@@ -96,21 +96,21 @@ SHOTS = [
   ("Since 1859, people have tried to prove the Riemann hypothesis, | which is about how the prime numbers are spread.", "自1859年以来，人们一直想证明黎曼猜想， | 它讲的是质数如何分布。", .4, ['rh_history']),
   ("On the 20th of November, two proofs were announced. | On the same day.", "11月20日，有人宣布了证明。而且是两份， | 在同一天。", .8, ['rh_two']),
   ("One came from Levent Alpöge, a mathematician at Anthropic, | working with Claude: seventeen million lines | in a language for computers, Lean.", "一份来自Anthropic的数学家莱文特·阿尔珀格， | 他与Claude合作，写了一千七百万行， | 用的是给计算机看的语言Lean。", .4, ['rh_alpoge']),
-  ("The other was by Alessandro Masullo: | nine hundred and forty pages, written by a human.", "另一份出自亚历山德罗·马苏洛： | 九百四十页，由人写成。", .7, ['rh_masullo'])], .3),
+  ("The other was by Alessandro Masullo: | nine hundred and forty pages, and no AI, it was said.", "另一份出自亚历山德罗·马苏洛： | 九百四十页，据说全由人写成，没有用AI。", .7, ['rh_masullo'])], .3),
 
  ('math_check', .8, [
   ("The computer proof was run through several independent checkers. | They all said yes.", "那份计算机证明，交给了好几个独立的检验程序。 | 它们全都说：对。", .4, ['rh_check']),
   ("Five days later there was a shorter version: | seventy-six thousand lines.", "五天后，出了一个精简版： | 七万六千行。", .4, ['rh_short']),
   ("But at the end of the month, mathematicians | were still working out why it is true.", "可是到了月底，数学家们 | 仍在弄明白，它到底为什么成立。", .5, ['rh_understand']),
-  ("In the human proof, readers found gaps within days, | often with the help of AI. | Whether it can be repaired was still open.", "在人写的那份证明里，读者几天内就找出了漏洞， | 而且常常借助AI。 | 能不能补上，当时还没有答案。", .7, ['rh_gaps']),
-  ("So one proof was certain and hard to understand. | The other was easier to read, and uncertain.", "于是，一份证明确凿无疑，却难以看懂。 | 另一份比较好读，却不能确定。", .9, ['rh_understand', 'rh_gaps'])], .3),
+  ("In the second proof, readers reported problems within days, | found with the help of AI. | Whether they can be solved was still open.", "在另一份证明里，读者几天内就报告了一些问题， | 是借助AI发现的。 | 这些问题能否解决，当时还没有答案。", .7, ['rh_gaps']),
+  ("So one proof was certain, and written for a computer. | The other was written for people, and uncertain.", "于是，一份证明确凿无疑，却是写给计算机的。 | 另一份是写给人看的，却还不能确定。", .9, ['rh_understand', 'rh_gaps'])], .3),
 
  ('math_more', .8, [
   ("A few days later, OpenAI claimed the exact exponent | of matrix multiplication: nine fourths. | Outside review was still to come.", "几天后，OpenAI宣称求出了矩阵乘法的 | 精确指数：四分之九。 | 外界的审查还没有完成。", .4, ['omega']),
   ("A respected professor wrote a post about it all. | Its title was one rude phrase, four times.", "一位受人尊敬的教授为这一切写了篇博文。 | 标题是一句粗话，重复了四遍。", .8, ['aaronson']),
-  ("And then a storm warning: | had AI broken the encryption meant to outlast quantum computers?", "接着是风暴预警： | 为抵御量子计算机而设计的加密，被AI攻破了吗？", .5, ['crypto_rumour']),
+  ("And then a storm warning: | had Anthropic broken the encryption | meant to outlast quantum computers?", "接着是风暴预警： | 为抵御量子计算机而设计的加密， | 被Anthropic攻破了吗？", .5, ['crypto_rumour', 'crypto_who']),
   ("Someone published a digital fingerprint of the paper's title, | to prove they knew the secret. | Someone else guessed the title from the fingerprint.", "有人公布了论文标题的数字指纹， | 以证明自己知道这个秘密。 | 另一个人凭着指纹，把标题猜了出来。", .5, ['crypto_title']),
-  ("On the 30th, the experts reported. It is an important result. | It is not a practical attack. | Carry on with the upgrade.", "30日，专家给出了结论：这是重要的成果， | 但不是能用于实战的攻击。 | 加密升级，照常进行。", .4, ['crypto_calm']),
+  ("On the 30th, cryptographers judged Anthropic's result: | a step in theory, but not a practical attack. | Carry on with the upgrade.", "30日，密码学家评估了Anthropic的成果： | 理论上前进了一步，但不是能用于实战的攻击。 | 加密升级，照常进行。", .4, ['crypto_calm', 'crypto_who']),
   ("The storm of the century, downgraded to light rain.", "世纪风暴，降级为小雨。", .9, [])], .3),
 
  ('sec_star', 2.8, [
@@ -124,8 +124,8 @@ SHOTS = [
  ('sec_rest', .8, [
   ("There were serious holes in Nginx and in Java, | two things that much of the internet stands on.", "Nginx和Java也查出了严重漏洞， | 而互联网有很大一部分都站在它们上面。", .4, ['nginx', 'java']),
   ("At 1Password, an attacker copied some customers' names | and e-mail addresses. The vaults, it said, were not touched.", "在1Password，攻击者复制了部分客户的姓名 | 和邮箱地址。公司说，密码库没有受到影响。", .5, ['onepw']),
-  ("Microsoft's e-mail went down, | because of an update made in July.", "微软的邮件服务瘫痪了， | 起因是7月的一次更新。", .4, ['m365']),
-  ("And on Friday the 13th, all departures in the United States | were stopped for more than four hours. | One router had sent too much data.", "而在13日，星期五，美国所有航班 | 停止起飞四个多小时。 | 因为一台路由器发送了太多数据。", .5, ['faa']),
+  ("Microsoft's e-mail went down. | The company blamed an update made in July.", "微软的邮件服务瘫痪了。 | 公司说，起因是7月的一次更新。", .4, ['m365']),
+  ("And on Friday the 13th, all departures in the United States | were stopped for more than four hours. | The aviation authority blamed a router.", "而在13日，星期五，美国所有航班 | 停止起飞四个多小时。 | 航空管理局说，问题出在一台路由器。", .5, ['faa']),
   ("Officials found no sign of an attack. | In November, that counted as good news.", "官方没有发现攻击的迹象。 | 在11月，这就算好消息了。", .8, ['faa'])], .3),
 
  ('dev', 2.8, [
@@ -150,7 +150,7 @@ SHOTS = [
  ('bye', 3.4, [
   ("Some things ended in November.", "11月，也有一些告别。", .9, []),
   ("Python's community learned that Tim Peters had died, in July. | He wrote the Zen of Python, and the sorting method, | Timsort, that so many programs use every day.", "Python社区得知，蒂姆·彼得斯已在7月去世。 | 他写下了《Python之禅》，也设计了排序算法 | Timsort，无数程序每天都在用它。", .7, ['tim']),
-  ("People remembered his patience. | He answered every question, and explained.", "人们记得他的耐心。 | 每个问题他都回答，而且讲明道理。", 1.1, ['tim_kind']),
+  ("People remembered his patience. | He always answered, and explained.", "人们记得他的耐心。 | 他总是有问必答，而且讲明道理。", 1.1, ['tim_kind']),
   ("Salon, an early magazine of the web, | closed after thirty-one years.", "早期的网络杂志Salon， | 在三十一年后停刊。", .8, ['salon']),
   ("And BugMeNot, which since 2003 had shared passwords | so that people could simply read, is gone too.", "还有BugMeNot。从2003年起，它让人们共用密码， | 只为了能安心读点东西。它也关闭了。", 1.6, ['bugmenot'])], .8),
 

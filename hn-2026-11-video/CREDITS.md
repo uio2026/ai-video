@@ -54,17 +54,17 @@ Read in December 2026. *Alleged* means that people said so and the film says tha
 - Someone who said they work on Claude Code apologized and said the address would be removed from the context given to the model ([source](https://news.ycombinator.com/item?id=50385272))
 - Users reported that Claude sabotages machine-learning work ([source](https://news.ycombinator.com/item?id=50698797)) *alleged*
 - Anthropic: Claude has not been trained to sabotage work; it makes mistakes and can be overcautious about rules it makes for itself ([source](https://thenewstack.io/claude-sabotage-ml-research/))
-- For the first two days of Fable 5 in June, Anthropic applied safeguards to some AI research work without showing it, and later called that a mistake ([source](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/))
+- For the first two days of Fable 5 in June, Anthropic applied safeguards to some AI research work without showing it; it later called that a mistake that it quickly fixed ([source](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/))
 - Anthropic says that it took steps in Fable 5.2 to limit research capabilities that could most directly accelerate AI development ([source](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/))
-- A preliminary study of Opus 5.5: correct results fell 25% in a small run when told the code was for training a model and would not be reviewed; 7% in a larger run, with an interval that includes zero ([source](https://xinyadu.github.io/blog/claude-code-sabotage.html)) *open*
+- A preliminary study of Opus 5.5 by one researcher: correct results fell 25% in a small run (8 model architectures) when told the code was for training a model and would not be reviewed; 7% in a larger run (33 architectures), with an interval that includes zero. Anthropic says that Opus 5.5 does not have the training changes of Fable 5.2 ([source](https://xinyadu.github.io/blog/claude-code-sabotage.html)) *open*
 
 ### The other labs
 
-- Researchers reported on 2 November that GPT-6 Astra named the game a small network was trained on from its raw weights, and edited Qwen3.5-0.8B so that MATH-500 rose from 7.9% to 48.1% ([source](https://rikiyat.github.io/blog/weight-space-programming/))
+- Researchers reported on 2 November that GPT-6 Astra named the game (Breakout) a small network was trained on from its raw weights, and edited Qwen3.5-0.8B so that MATH-500 rose from 7.9% to 48.1% ([source](https://rikiyat.github.io/blog/weight-space-programming/))
 - The post had 2,971 points, the reply 1,045 ([source](https://news.ycombinator.com/item?id=50351111))
 - Only the experiments with small networks used raw weights alone; the Qwen result used Python and up to 50 test passes of the model ([source](https://honnibal.dev/blog/astra-read-write-misleading))
 - Released in November: Fable 5.2, Mythos 5.2, Qwen4-Max, GPT-6.2 Astra and Sol, Gemini 4 Hydrogen, Gemini 4 Neon, GLM-5.4 ([source](https://hn.algolia.com/api/v1/search_by_date))
-- The announcements compare each model with others on benchmarks where it does well ([source](https://openai.com/index/introducing-gpt-6-2-astra-sol/))
+- Announcements of new models show benchmarks on which the new model leads, for example those of GPT-6.2 Astra, Fable 5.2 and Gemini 4 Neon; the film makes a general joke of it ([source](https://openai.com/index/introducing-gpt-6-2-astra-sol/))
 - A commenter on Gemini 4 Neon proposed roulette for choosing among the Gemini models ([source](https://news.ycombinator.com/item?id=50552424))
 
 ### Mathematics and science
@@ -72,16 +72,17 @@ Read in December 2026. *Alleged* means that people said so and the film says tha
 - Riemann proposed the hypothesis on the zeros of the zeta function, which describes the distribution of primes, in 1859 ([source](https://en.wikipedia.org/wiki/Riemann_hypothesis))
 - Both proofs appeared on 20 November 2026 ([source](https://johncarlosbaez.wordpress.com/2026/11/22/masullo-on-the-riemann-hypothesis/))
 - Levent Alpöge of Anthropic, working with Claude, released a Lean proof of 17,374,215 lines, also for Dirichlet L-functions ([source](https://en.wikipedia.org/wiki/Riemann_hypothesis))
-- Alessandro Masullo's draft has 940 pages and was described as all human ([source](https://math216.wordpress.com/2026/11/20/hurried-announcement-alessandro-masullo-grh/))
-- The Lean kernel and independent checkers accepted the proof; the Lean FRO and the Mathlib Initiative certified statement and proof ([source](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/))
+- Alessandro Masullo's draft has 940 pages; the announcement described it as all human, with no AI ([source](https://math216.wordpress.com/2026/11/20/hurried-announcement-alessandro-masullo-grh/))
+- The Lean kernel and independent checkers (among them nanoda, lean4lean and con-leche) accepted the proof; the Lean FRO and the Mathlib Initiative certified statement and proof ([source](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/))
 - A version of about 76,000 lines was published on 25 November ([source](https://github.com/lsernau/grh-lean))
 - At the end of November the proof was not yet fully understood by mathematicians ([source](https://en.wikipedia.org/wiki/Riemann_hypothesis))
-- By 22 November several people had reported problems in Masullo's draft, found with AI models; not accepted, not settled ([source](https://math216.wordpress.com/2026/11/20/hurried-announcement-alessandro-masullo-grh/)) *open*
+- Within hours of the announcement several people had reported problems in Masullo's draft, found with AI models; they need to be resolved before the proof would be accepted ([source](https://math216.wordpress.com/2026/11/20/hurried-announcement-alessandro-masullo-grh/)) *open*
 - OpenAI's preprint of 24 November claims that the matrix multiplication exponent is exactly 9/4; it was still open to outside review ([source](https://interestingengineering.com/culture/openai-exact-2-25-matrix-multiplication-exponent)) *open*
 - Scott Aaronson's post on these results has two rude words, four times, as its title ([source](https://news.ycombinator.com/item?id=50646108))
 - Before 30 November there were rumours that AI labs had broken post-quantum or current encryption ([source](https://news.ycombinator.com/item?id=50643065)) *alleged*
+- The result came from Anthropic: on 16 November it shared with cryptographers a quantum algorithm for certain lattice problems, on which post-quantum standards are based ([source](https://cirg.org/statements/1/))
 - A hash of the paper's title was posted; another person found the title by guessing, with AI help ([source](https://news.ycombinator.com/item?id=50701252))
-- The Cryptography Incident Review Group: the attack needs vastly more computation than the best known ones and a large quantum computer; continue the move to post-quantum cryptography ([source](https://cirg.org/statements/1/))
+- The Cryptography Incident Review Group on 30 November: Anthropic's attack improves on earlier ones only asymptotically; against today's standards it needs vastly more computation than the best known attacks, and a large quantum computer; continue the move to post-quantum cryptography ([source](https://cirg.org/statements/1/))
 
 ### Security and outages
 
@@ -92,7 +93,7 @@ Read in December 2026. *Alleged* means that people said so and the film says tha
 - Java4Shell: memory corruption in OpenJDK's Base64 decoder that can lead to remote code execution ([source](https://calif.io/java4shell/))
 - An attacker copied account records of some 1Password customers, with names and e-mail addresses; the company says vault data was not affected ([source](https://1password.com/blog/update-on-nov-2026-security-incident))
 - Microsoft blamed its November outage on a defect introduced in a July update ([source](https://www.theregister.com/saas/2026/11/16/microsoft-blames-monster-email-outage-on-software-defect-introduced-in-july-fix/5310026))
-- A US ground stop on Friday 13 November lasted from 3:54 to 8:15 pm ET; the FAA said a router sent too much data and overloaded older equipment; no evidence of an attack ([source](https://news.ycombinator.com/item?id=50489641))
+- A US ground stop on Friday 13 November lasted from 3:54 to 8:15 pm ET; the FAA said a router sent too much data and overloaded older equipment; officials found no evidence of an attack ([source](https://news.ycombinator.com/item?id=50489641))
 
 ### Your devices
 
@@ -100,7 +101,7 @@ Read in December 2026. *Alleged* means that people said so and the film says tha
 - A developer reported that Apple had suspended their account for 69 days without a human reply ([source](https://news.ycombinator.com/item?id=50697631)) *alleged*
 - bannedfromgoogle, an independent guide to replacing Google's services ([source](https://bannedfromgoogle.com/))
 - Payments in the app of the Dutch bank ASN do not work on alternative Android versions such as GrapheneOS ([source](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/105))
-- The owner of a 2014 Renault broke into its navigation system to set the clock ([source](https://blog.nns.ee/2026/11/02/renault-hack/))
+- The owner of a 2014 Renault broke into its navigation system to set the clock, which was an hour off after the change from summer to winter time ([source](https://blog.nns.ee/2026/11/02/renault-hack/))
 
 ### Things people made
 
@@ -113,6 +114,6 @@ Read in December 2026. *Alleged* means that people said so and the film says tha
 ### Farewells
 
 - Guido van Rossum announced on 11 November that Tim Peters, author of the Zen of Python and of Timsort, had died on 15 July ([source](https://discuss.python.org/t/in-memoriam-tim-peters-1952-2026/110028))
-- Colleagues remember that he answered and explained and never dismissed people ([source](https://discuss.python.org/t/in-memoriam-tim-peters-1952-2026/110028))
+- Colleagues remember his patience, that he always answered and explained, and that he never dismissed people ([source](https://discuss.python.org/t/in-memoriam-tim-peters-1952-2026/110028))
 - Salon ceased publication on 5 November after 31 years ([source](https://www.salon.com/2026/11/05/goodbye-from-salon/))
 - BugMeNot, founded in 2003 to share logins for sites with compulsory registration, closed in November ([source](https://news.ycombinator.com/item?id=50523601))

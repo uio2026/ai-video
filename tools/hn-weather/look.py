@@ -41,6 +41,7 @@ def glyph_runs(text):
     out = []
     for ch in text:
         f = out[-1][0] if ch == ' ' and out else face_for(ch)
+        if not f: raise ValueError(f'no typeface has the letter {ch} (U+{ord(ch):04X}) in "{text}"; add one to FACES in look.py')
         if out and out[-1][0] == f: out[-1] = (f, out[-1][1] + ch)
         else: out.append((f, ch))
     return out

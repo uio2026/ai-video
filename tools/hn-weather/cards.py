@@ -36,7 +36,7 @@ def forecast(c, x, y, place, place_zh, kind, en, zh, k, wrong=0., w=560, at=.60)
     with panel(c, x, y, w, 214, k, GOLD):
         text(c, 'FORECAST  ' + place.upper(), 26, 52, 25, fill(GOLD), 800, 0, w - 150); text(c, '预报 · ' + place_zh, 26, 84, 22, fill(MUTED), 700); icon(c, kind, w - 64, 58, 42); pair(c, en, zh, 26, 146, 40, fit=w - 52)
     stamp(c, x + w * at, y + 128, 'WRONG', '错', wrong)
-def date(c, x, y, day, k, month='NOVEMBER', zh='11月'):
+def date(c, x, y, day, k, month, zh):
     """A page from a calendar that drops into place."""
     if k <= 0: return
     c.save(); c.translate(x, y - 60 * (1 - spring(k, 0, .8))); c.rotate(-3 + 9 * (1 - ramp(k, 0, .5))); a = ramp(k, 0, .15); r = skia.Rect.MakeXYWH(-88, -98, 176, 196); c.drawRect(r.makeOffset(5, 10), shadow(11, .45 * a)); c.drawRect(r, fill(PAPER, a)); c.drawRect(skia.Rect.MakeXYWH(-88, -98, 176, 46), fill(RED, a))
@@ -52,7 +52,7 @@ def bar(c, x, y, w, h, share, k, colour, en, zh, value):
     """A lying bar with its words above it and its value at the end."""
     text(c, en, x, y - 40, 27, fill(CREAM), 700, 0, w); text(c, zh, x, y - 11, 22, fill(GOLD), 700, 0, w); c.drawRect(skia.Rect.MakeXYWH(x, y, w, h), fill('#ffffff', .10)); q = w * share * ease(k); c.drawRect(skia.Rect.MakeXYWH(x, y, q, h), fill(colour))
     if k > .5: text(c, value, x + q + 14 if q < w * .72 else x + q - 14, y + h * .74, h * .74, fill(CREAM), 900, 0 if q < w * .72 else 1)
-def bug(c, region, zh, a, month='NOV 2026'):
+def bug(c, region, zh, a, month):
     """The channel's sign in the corner."""
     if a <= 0: return
     p = lambda h, k=1.: fill(h, a * k); c.drawRect(skia.Rect.MakeXYWH(48, 40, 8, 62), p(GOLD)); text(c, 'THE HACKER NEWS WEATHER', 70, 66, 23, p(CREAM), 900); text(c, '黑客新闻天气预报', 70, 98, 22, p(CREAM, .85), 700); s = f'{month}  ·  {region}'; text(c, s, W - 50, 66, 23, p(CREAM), 800, 1); text(c, zh, W - 50, 98, 22, p(GOLD), 700, 1)

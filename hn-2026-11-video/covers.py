@@ -5,7 +5,7 @@ import numpy as np, skia
 from PIL import Image
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from cards import *
-from scenes import cam
+from stage import cam
 import math
 SHOT = dict(weather=1., gloom=.45, dusk=0., lens=.03, hole=('50467087', 1.15), focus=None)
 

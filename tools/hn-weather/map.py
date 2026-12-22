@@ -41,7 +41,7 @@ def _clouds(peaks, n=512):
 
 QUAD = '#version 430\nin vec2 q; out vec2 uv; void main(){ uv=q*.5+.5; gl_Position=vec4(q,0,1); }'
 GROUND = '''#version 430
-in vec2 uv; uniform sampler2D hm; const vec2 S=vec2(36.,24.); const float VS=2.6, N=16.;
+in vec2 uv; uniform sampler2D hm; uniform float peak; const vec2 S=vec2(36.,24.); const float VS=2.6, N=16.;
 float hash(vec2 p){ vec3 q=fract(vec3(p.xyx)*.1031); q+=dot(q,q.yzx+33.33); return fract((q.x+q.y)*q.z); }
 float vn(vec2 p){ vec2 i=floor(p),f=fract(p); f=f*f*(3.-2.*f); return mix(mix(hash(i),hash(i+vec2(1,0)),f.x),mix(hash(i+vec2(0,1)),hash(i+vec2(1,1)),f.x),f.y); }
 float hraw(vec2 p){ return textureLod(hm,p/S+.5,0.).r; }
@@ -49,7 +49,7 @@ const float RW=.13;                                                           //
 float terr(float h){ float a=h*N, f=fract(a); return (floor(a)+smoothstep(1.-RW,1.,f))/N; }
 '''
 BAKE = GROUND + '''out vec4 o; uniform vec3 sun; uniform float batch; uniform float batches;
-float hit(vec3 p, vec3 d, float far){ float t=.03; for(int i=0;i<44;i++){ vec3 q=p+d*t; if(q.y>VS*1.05||t>far) return 1.; float g=q.y-VS*terr(hraw(q.xz)); if(g<0.) return 0.; t+=max(.028,g*.22); } return 1.; }
+float hit(vec3 p, vec3 d, float far){ float t=.03; for(int i=0;i<44;i++){ vec3 q=p+d*t; if(q.y>VS*peak*1.05||t>far) return 1.; float g=q.y-VS*terr(hraw(q.xz)); if(g<0.) return 0.; t+=max(.028,g*.22); } return 1.; }
 void main(){ vec2 w=(uv-.5)*S; float h=hraw(w); vec3 p=vec3(w.x,VS*terr(h)+.012,w.y); float s=0.,a=0.; vec3 u=normalize(cross(sun,vec3(0,1,0))), v=cross(u,sun);
  for(int i=0;i<6;i++){ vec2 r=vec2(hash(gl_FragCoord.xy+vec2(batch*7.3,float(i)*3.1)),hash(gl_FragCoord.yx+vec2(float(i)*5.7,batch*2.9))); float R=sqrt(r.x), t=6.2832*r.y;
   s+=hit(p,normalize(sun+(u*cos(t)+v*sin(t))*R*.16),9.); vec3 d=vec3(R*cos(t),sqrt(1.-r.x),R*sin(t)); a+=hit(p,d,1.6); }
@@ -65,7 +65,7 @@ float dens(vec3 p, out float cv, out float lo){ float b; cv=cover(p.xz,b); lo=ma
  return clamp((shape-n*1.02)*7.,0.,1.)*4.6; }
 void main(){ vec2 px=(gl_FragCoord.xy+jit-vec2(960.,540.))/540.*tan(fov*.5); vec3 rd=normalize(cam*vec3(px,-1.)); vec3 fp=eye+rd*(focal/dot(rd,-cam[2])); float la=6.2832*rnd.x, lr=sqrt(rnd.y)*lens; vec3 ro=eye+(cam[0]*cos(la)+cam[1]*sin(la))*lr; rd=normalize(fp-ro);
  vec3 sc=mix(vec3(1.62,1.46,1.22),vec3(1.05,.44,.20),dusk), am=mix(vec3(.50,.60,.72),vec3(.17,.19,.34),dusk); sc*=1.-.72*gloom; am*=mix(vec3(1.),vec3(.50,.56,.68),gloom); float T=1e4; vec3 c=skyc(rd); bool ground=false; vec3 P=vec3(0);
- float top=VS*1.03*rise+.01; float t0=ro.y>top?(ro.y-top)/max(-rd.y,1e-4):0.; float t1=rd.y<0.?ro.y/-rd.y:1e4;
+ float top=VS*peak*1.03*rise+.01; float t0=ro.y>top?(ro.y-top)/max(-rd.y,1e-4):0.; float t1=rd.y<0.?ro.y/-rd.y:1e4;
  if(rd.y<0.){ float s=t0, prev=t0; for(int i=0;i<150;i++){ vec3 q=ro+rd*s; if(s>t1) break; if(any(greaterThan(abs(q.xz),S*.5))){ s+=.25; prev=s; continue; } float g=q.y-VS*rise*terr(hraw(q.xz)); if(g<0.){ ground=true; break; } prev=s; s+=max(.006+.0006*s,g*.20); }
   if(ground){ float a=prev,b=s; for(int i=0;i<9;i++){ float m=.5*(a+b); vec3 q=ro+rd*m; if(q.y<VS*rise*terr(hraw(q.xz))) b=m; else a=m; } T=b; P=ro+rd*T; if(P.y<.012) ground=false; }
   if(!ground){ T=t1; P=ro+rd*T; } 
@@ -115,7 +115,7 @@ class Map:
         import moderngl
         self.peaks = {p.id: p for p in peaks}; self.passes = passes; c = self.ctx = moderngl.create_standalone_context(require=430)
         full = c.buffer(np.array([-1, -1, 3, -1, -1, 3], 'f4').tobytes()); self.P = {k: c.program(vertex_shader=QUAD, fragment_shader=f) for k, f in (('bake', BAKE), ('scene', SCENE), ('post', POST))}
-        self.q = {k: c.vertex_array(p, [(full, '2f', 'q')]) for k, p in self.P.items()}; h = relief(peaks, size); self.h = h; self.cache = cache and Path(cache)
+        self.q = {k: c.vertex_array(p, [(full, '2f', 'q')]) for k, p in self.P.items()}; h = relief(peaks, size); self.h = h; high = max(1., float(h.max())); self.P['bake']['peak'] = self.P['scene']['peak'] = high; self.cache = cache and Path(cache)
         self.sun = np.array([-.52, .74, -.43]); self.sun /= np.linalg.norm(self.sun); self.t_h = self._tex(h, 1); X, Z = _grid(512)
         d = np.array([np.hypot(X - g['centre'][0], Z - g['centre'][1]) - g['radius'] for g in REGIONS.values()]); self.t_reg = c.texture((512, 512), 1, d.argmin(0).astype('u1').tobytes()); self.t_reg.filter = (c.NEAREST, c.NEAREST)
         self.t_wx = self._tex(_clouds(peaks), 3); self.t_n = self._noise3(); self.t_bake = self._bake(h)

@@ -7,8 +7,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 def main(edition):
     from map import Map
+    from steps import need
     from weather import load
-    e = Path(edition); s = importlib.util.spec_from_file_location('edition_covers', e / 'covers.py'); m = importlib.util.module_from_spec(s); s.loader.exec_module(m); M = Map(load(e), passes=48, cache=e / 'build')
+    need(edition, 'covers.py', 'stories.json', 'fonts/Overpass.ttf'); e = Path(edition); s = importlib.util.spec_from_file_location('edition_covers', e / 'covers.py'); m = importlib.util.module_from_spec(s); s.loader.exec_module(m); M = Map(load(e), passes=48, cache=e / 'build')
     for name, size, draw in (('cover.jpg', (1920, 1080), m.wide), ('cover-vertical.jpg', (1080, 1920), m.tall)):
         im = draw(M); assert im.size == size, (name, im.size); im.save(e / name, quality=95, subsampling=0, optimize=True)
         with Image.open(e / name) as q: assert JpegImagePlugin.get_sampling(q) == 0

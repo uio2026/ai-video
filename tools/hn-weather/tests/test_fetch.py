@@ -34,4 +34,10 @@ class Fetch(unittest.TestCase):
         self.assertEqual((got[0]['url'], got[0]['comments']), (None, 0))
 
 
+    def test_a_story_read_twice_does_not_hide_a_lost_one(self):    # a new story can shift the pages while they are read
+        pages = [dict(hits=[hit(0), hit(1)], nbPages=2, nbHits=3), dict(hits=[hit(1)], nbPages=2, nbHits=3)]
+        with self.assertRaises(RuntimeError):
+            fetch_day(0, lambda url: pages[int(url.split('page=')[1].split('&')[0])])
+
+
 if __name__ == '__main__': unittest.main()

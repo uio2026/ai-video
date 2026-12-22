@@ -4,10 +4,11 @@ Writes build/voice.wav (48 kHz mono) and build/timeline.json in the edition: sho
 seconds. Lines are cached in build/voice by text, so only changed lines are spoken again.
 The forecaster is the same in every edition: af_heart, a woman (coin flip of December 2026).
 """
-import hashlib, json, re, runpy, sys
+import hashlib, json, re, sys
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 import numpy as np, soundfile as sf
+from steps import script
 SR, VOICE, SPEED = 48000, 'af_heart', .97
 _pipe = None
 
@@ -64,8 +65,8 @@ def layout(shots, clips):
 
 def main(edition, workers=2):
     from scipy.signal import resample_poly
-    edition = Path(edition); cache = edition / 'build/voice'; cache.mkdir(parents=True, exist_ok=True)
-    script = runpy.run_path(str(edition / 'script.py')); shots, say = script['SHOTS'], script['SAY']
+    edition = Path(edition); words = script(edition); cache = edition / 'build/voice'; cache.mkdir(parents=True, exist_ok=True)
+    shots, say = words['SHOTS'], words['SAY']
     lines = [l[0] for s in shots for l in s[2]]
     file = lambda en: cache / key(spoken(en.replace(' | ', ' '), say) + str(en.count(' | ')))
     todo = [(en, say, str(cache)) for en in dict.fromkeys(lines) if not file(en).with_suffix('.json').exists()]

@@ -1,6 +1,7 @@
 """How November 2026 sounds: a mood of the band for every shot, and the noises that go with the pictures."""
 import math
-from scenes import CALL, at, end
+from scenes import CALL
+from stage import at, end
 from score import ball, button, click, creak, ding, paper, pop, rain, rumble, stamp, thunder, thunk, whoosh, wind
 
 MUSIC = dict(

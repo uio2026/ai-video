@@ -122,7 +122,8 @@ def ball(d):
 
 def load(edition):
     from film import Film
-    f = Film(edition); spec = importlib.util.spec_from_file_location('sound', Path(edition) / 'sound.py'); m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m); return f, m
+    from steps import need
+    need(edition, 'sound.py', 'build/voice.wav', 'sf/MuseScore_General.sf3'); f = Film(edition); spec = importlib.util.spec_from_file_location('sound', Path(edition) / 'sound.py'); m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m); return f, m
 def noises(f, sound, total):
     from film import pose
     buf = np.zeros((int((total + 4) * SR), 2))

@@ -8,7 +8,7 @@ The first film of **The Hacker News Weather · 黑客新闻天气预报**: what 
 | Nvidia and the chips | A resignation, eleven days, and a return |
 | Anthropic | A stock market debut, an e-mail address that got around, and an accusation that is not settled |
 | The other labs | A model that edits another model, a reply that calls the post misleading, and eight new names |
-| Mathematics and science | Two proofs on one day, one certain and one readable; a storm over encryption that became light rain |
+| Mathematics and science | Two proofs on one day, one certain and one still open; a storm over encryption that became light rain |
 | Security and outages | One star with two meanings, and a Friday the 13th without departures |
 | Your devices | Audiobooks, accounts, a bank and a car clock |
 | Things people made | A browser, lectures, buttons, paper airplanes and a slightly larger aircraft |
@@ -34,7 +34,7 @@ The stories were counted on 22 December 2026. The film is not made by Hacker New
 
 ## Watch
 
-After a build, `out/November-with-a-Chance-of-Comments.mp4` is the film (1920 × 1080, 30 fps, stereo, open captions, 10:57). Caption files lie beside it in English, Chinese and both. The covers are `cover.jpg` and `cover-vertical.jpg`. [CREDITS.md](CREDITS.md) lists the source and status of every fact.
+After a build, `out/November-with-a-Chance-of-Comments.mp4` is the film (1920 × 1080, 30 fps, stereo, open captions, 11:00). Caption files lie beside it in English, Chinese and both. The covers are `cover.jpg` and `cover-vertical.jpg`. [CREDITS.md](CREDITS.md) lists the source and status of every fact.
 
 ## Rebuild
 

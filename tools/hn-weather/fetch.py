@@ -33,7 +33,8 @@ def fetch_day(start, get=get):
         q = urllib.parse.urlencode(dict(tags='story', numericFilters=f'created_at_i>={start},created_at_i<{start + DAY},points>=50', hitsPerPage=100, page=page))
         r = get(API + q); pages = r['nbPages']; page += 1
         out += [dict(id=h['objectID'], title=h['title'], url=h.get('url'), points=h['points'], comments=h.get('num_comments') or 0, created=h['created_at']) for h in r['hits']]
-    if len(out) != r['nbHits']: raise RuntimeError(f'day {start}: {len(out)} of {r["nbHits"]} stories')
+    n = len({s['id'] for s in out})
+    if n != r['nbHits']: raise RuntimeError(f'day {start}: {n} of {r["nbHits"]} stories; try again')
     return out
 
 
