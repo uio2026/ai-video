@@ -53,6 +53,11 @@ Each film has its own production approach. Many educational films pair a female 
 | 43 | **The Seventeen** · 十七种对称 | Mathematics | the 17 wallpaper groups: the four moves of the plane, lattices, why there is no five-fold symmetry, all seventeen groups with real examples, Conway's magic theorem and how to recognize a pattern's group | 22:28 | [`wallpaper-groups-video`](wallpaper-groups-video/) | Claude Code | Claude Opus 5.5 | Finished |
 | 44 | **The Flower Calendar** · 花历 | History & culture | how growers time a bloom and how flowers carry meaning in art, gatherings and remembrance | 5:10 | [`floriculture-video`](floriculture-video/) | Codex | `GPT-6` | Finished |
 | 45 | **The Fly in the Bottle** · 瓶中之蝇 | History & culture | the life and two philosophies of Ludwig Wittgenstein, from a poker in Cambridge to language as a picture, language as a game and the way out of the fly-bottle | 8:45 | [`wittgenstein-video`](wittgenstein-video/) | Claude Code | Claude Opus 5.6 | Finished |
+| 46 | **You, in Sixteen Chapters** · 十六章里的你 | Science | an introduction to the textbook *Psychology and Life* by Richard J. Gerrig and Philip Zimbardo, which tries its own experiments on the viewer and says which of them have held up | 9:00 | [`psychology-and-life-video`](psychology-and-life-video/) | Claude Code | Claude Opus 5.6 | Finished |
+
+### You, in Sixteen Chapters · 十六章里的你
+
+An introduction to *Psychology and Life*, the textbook that Floyd Ruch began in 1937 and that Philip Zimbardo and Richard J. Gerrig carried on, narrated in English with English and Chinese captions. It opens by giving the viewer twelve words to remember, because there will be a test. Then a paper pop-up book on a desk tells who wrote it, how its sixteen chapters are built and what happens in four of them: a top hat that looks taller than it is, a raccoon who won't part with a coin, a memory that fills its own gaps and a room where everyone else gives the wrong answer. The Stanford prison experiment is shown with the case against it, and the film asks which of the famous studies still stand. It is not quite honest about its own desk, and says so in the end. See [the film and production notes](psychology-and-life-video/).
 
 ### The Fly in the Bottle · 瓶中之蝇
 
