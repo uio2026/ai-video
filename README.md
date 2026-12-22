@@ -71,6 +71,11 @@ Each film has its own production approach. Many educational films pair a female 
 | 61 | **Point Five Oh Six** · 点五零六 | Mathematics | how three missing decimals ruined a weather forecast and founded chaos theory, drawn by a pen plotter on 1961 computer paper from equations that are really solved | 4:16 | [`chaos-video`](chaos-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 62 | **Two Metres of Wool** · 两米毛线 | Science | DNA as a knitting pattern: four stitches, a proofreader, a photograph, a banana and a third sleeve, in a film knitted stitch by stitch | 4:16 | [`dna-video`](dna-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 63 | **Nobody Asked the Cat** · 没人问过那只猫 | Science | what is strange about quantum mechanics and what is only badly explained, in wet watercolour whose waves are solved from the Schrödinger equation, with a cat that has an opinion | 4:27 | [`quantum-video`](quantum-video/) | Claude Code | Claude Opus 5.6 | Finished |
+| 64 | **The Applause** · 掌声 | Art & music | Beethoven's Ninth movement by movement, scratched into black film from the real notes of two 1923 recordings, and the evening when an audience clapped so that he could see it | 6:40 | [`ninth-video`](ninth-video/) | Claude Code | Claude Opus 5.6 | Finished |
+
+### The Applause · 掌声
+
+Vienna, 7 May 1824. The hall is roaring, and the composer has his back to it, still turning the pages. The film goes through Beethoven's Ninth to find out what the noise was about: two shivering notes, a joke with a drum in it, a meeting that turns down three movements, and a tune of hardly more than five notes. Everything is scratched into black film, following notes found in two recordings of 1923. When it hears as he did, the soundtrack along the edge goes blank and the picture goes on. See [the film and production notes](ninth-video/).
 
 ### Nobody Asked the Cat · 没人问过那只猫
 

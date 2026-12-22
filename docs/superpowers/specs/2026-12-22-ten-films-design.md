@@ -189,17 +189,18 @@ Films 2–10 have English-Chinese subtitles, burned in and as `.srt` files. Eigh
 | 7 | Punchline First | all | Finished (No. 60) |
 | 8 | Two Metres of Wool | all | Finished (No. 62) |
 | 9 | Nobody Asked the Cat | all | Finished (No. 63) |
-| 10 | The Applause | voice, recordings | In progress |
+| 10 | The Applause | all | Finished (No. 64) |
 
 ### How the films are being made
 
 Notes for whoever continues.
 
 - Film 7 has painted 2D (`gouache.py`), and film 8 turns the same kind of drawing into knitting (`knit.py`).
+- Film 9 has watercolour with real waves (`wet.py`, `waves.py`), and film 10 has scratched film that follows the notes in a recording (`scratch.py`, `score.py`).
 - Films 3, 5 and 6 share one engine, a list of solids that a shader ray-marches: `toybox.py` with `toys.glsl`. Copy the newest version and replace the characters. Film 2 has the clay table and globe, film 4 the ink.
 - `film.py` has the same commands everywhere (`sheet`, `at`, `render`), `build.py` the steps, `verify.py` the checks. Keep film grain at .010 or below: more of it makes the file huge and fails the comparison with redrawn frames.
 - Kokoro voices so far: 2 `bf_emma`, 3 `bm_george`, 5 `af_heart`, 6 `af_bella`, 7 `am_puck`. Planned: 8 `am_michael`, 9 `am_fenrir`, 10 `bf_isabella`. Film 4 uses edge-tts.
-- A film gets its row and summary in the root README, and its commit, only after `verify.py` passes. Numbers follow the order in which films are finished; 55 to 63 are taken.
+- A film gets its row and summary in the root README, and its commit, only after `verify.py` passes. Numbers follow the order in which films are finished; 55 to 64 are taken.
 
 ## Decided by the user
 
