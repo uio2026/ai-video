@@ -58,6 +58,11 @@ Each film has its own production approach. Many educational films pair a female 
 | 48 | **Dragon Bones** · 龙骨 | History & culture | Chinese characters from oracle bones to phones, through every surface they were written on, with the pun that saved them and a turtle that nobody told | 8:26 | [`hanzi-video`](hanzi-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 49 | **This Sentence Has No Proof** · 此句无法证明 | Mathematics | Gödel's incompleteness theorems, told in an office with a clerk who owns two stamps and a sentence that waits at the counter until somebody brings it a chair | 8:32 | [`godel-video`](godel-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 50 | **The Empty Chairs** · 空着的座位 | Science | the periodic table as a candlelit dinner, where every element burns in the colour of its own spectrum and Mendeleev leaves chairs for guests nobody has met | 7:06 | [`periodic-table-video`](periodic-table-video/) | Claude Code | Claude Opus 5.6 | Finished |
+| 51 | **The Stone at the Bottom of the Sea** · 海底的石币 | History & culture | what money is, told as a series of engraved banknotes that move, from a stone lost at sea that went on being spent to a phone that beeps | 7:30 | [`money-video`](money-video/) | Claude Code | Claude Opus 5.6 | Finished |
+
+### The Stone at the Bottom of the Sea · 海底的石币
+
+On the island of Yap, a family stayed rich on a stone that nobody had seen since it sank in a storm. The film follows the idea through clay tablets, a coin with a lion, burning sticks, iron coins and the two typed lines that make a bank loan, to the day New York became poorer because somebody put a label on a drawer. Every shot is an engraved banknote, shaded only with lines, and the only witness is a fish. See [the film and production notes](money-video/).
 
 ### The Empty Chairs · 空着的座位
 
