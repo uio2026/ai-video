@@ -25,7 +25,7 @@ def end(s, line): return s.lines[line]['end'] - s.start
 def k_(u, a, d=FAST): return ramp(u, a, a + d)
 def gone(u, a, b, d=FAST): return ramp(u, a, a + d) * (1 - ramp(u, b, b + .45))
 def head(m, i, k, **o): m.label(TITLE[i]['title'].replace(' [pdf]', ''), ZH[i], i, k, **o)
-def sign(m, place, a=1., en=None, zh=None): m.over(lambda c: bug(c, en or REGIONS[place]['en'], zh or REGIONS[place]['zh'], a))
+def sign(m, place, a=1., en=None, zh=None): m.over(lambda c: bug(c, en or REGIONS[place]['en'], zh or REGIONS[place]['zh'], a), stay=True)
 def strike(m, u, t, x, z, seed=0, power=.8):
     """Lightning at time t: two quick flashes. Returns what the map needs for its light."""
     d = u - t
@@ -447,4 +447,4 @@ LOOKS = dict(
     math_more=lambda s: dict(cam=[(0, cam('science', 9.4, 30, 8, dx=1., y=1.)), (at(s, 2), cam('science', 10.4, 30, 2)), (at(s, 5) + 2, cam('science', 11, 36, -4))], focus='science', weather=.9, gloom=.4, hole=('50637220', .9)),
     sec_star=lambda s: dict(cam=[(0, cam('security', 10.6, 34, -8, dx=1.4)), (at(s, 4), cam('security', 9.4, 28, 0, dx=.8, y=1.1))], focus='security', weather=.35, hole=('50378228', 1.2)), sec_rest=lambda s: dict(cam=[(0, cam('security', 9.6, 30, 8, dx=.8, y=1.)), (at(s, 3), cam('security', 10.5, 40, 0))], focus='security', weather=.5, gloom=.15, hole=('50547374', 1.2)),
     dev=dict(cam=[(0, cam('platforms', 10, 34, -8, dx=1.1)), (34, cam('platforms', 9.4, 30, 8, dx=1.1))], focus='platforms', weather=.45, hole=('50676723', 1.2)), make=dict(cam=[(0, cam('makers', 11.5, 38, -10, dx=.8)), (30, cam('makers', 10.4, 30, 8, dx=.8))], focus='makers', weather=.12, expo=1.06, hole=('50614249', 1.5)), ship=dict(cam=[(0, cam('makers', 10.4, 27, 6, dx=1.4, y=1.3)), (17, cam('makers', 10, 24, 0, dx=1.4, y=1.4))], focus='makers', weather=.1, hole=('50500963', 1.2)),
-    bye=dict(cam=[(0, cam('people', 9.4, 17, -10, dx=-1.7, y=1.35)), (34, cam('people', 8.4, 15, 2, dx=-1.7, y=1.35))], dusk=1., weather=0., expo=.92, fly=3.6), next=dict(cam=[(0, (0, 0, .4, 22, 40, -6)), (24, WIDE)], dusk=0., weather=1., gloom=.55, fly=3.4), end=dict(cam=[(0, WIDE), (9, (0, 0, .4, 27, 46, 4))], weather=.8, gloom=.5))
+    bye=dict(cam=[(0, cam('people', 9.4, 17, -10, dx=-1.7, y=1.35)), (34, cam('people', 8.4, 15, 2, dx=-1.7, y=1.35))], dusk=1., weather=0., expo=.92, fly=3.6, leave=1.6), next=dict(cam=[(0, (0, 0, .4, 22, 40, -6)), (24, WIDE)], dusk=0., weather=1., gloom=.55, fly=3.4), end=dict(cam=[(0, WIDE), (9, (0, 0, .4, 27, 46, 4))], weather=.8, gloom=.5))

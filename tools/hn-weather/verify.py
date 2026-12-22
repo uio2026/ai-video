@@ -48,8 +48,8 @@ def ssim(a, b):
     return float((((2 * ma * mb + 6.5) * (2 * vc + 58.5)) / ((ma * ma + mb * mb + 6.5) * (va + vb + 58.5))).mean())
 def fidelity(count=24):
     """Frames of the film against the same frames drawn again."""
-    fs = [int(x) for x in np.linspace(40, F.total - 40, count)]; got = lambda f: np.frombuffer(run('-ss', f'{(f - .5) / 30:.4f}', '-i', M, '-frames:v', '1', '-vf', 'scale=in_color_matrix=bt709:in_range=tv,format=gray', '-f', 'rawvideo', '-').stdout, 'u1').reshape(1080, 1920).astype('f4')
-    q = [ssim(got(f), F.frame(f / 30).astype('f4') @ np.array([.2126, .7152, .0722], 'f4')) for f in fs]; i = int(np.argmin(q)); assert np.mean(q) >= .98 and min(q) > .95, (np.mean(q), q[i], fs[i] / 30)
+    luma = np.array([.2126, .7152, .0722], 'f4'); fs = [int(x) for x in np.linspace(40, F.total - 40, count)]; got = lambda f: np.frombuffer(run('-ss', f'{(f - .5) / 30:.4f}', '-i', M, '-frames:v', '1', '-vf', 'scale=in_color_matrix=bt709:in_range=tv,format=rgb24', '-f', 'rawvideo', '-').stdout, 'u1').reshape(1080, 1920, 3).astype('f4') @ luma
+    q = [ssim(got(f), F.frame(f / 30).astype('f4') @ luma) for f in fs]; i = int(np.argmin(q)); assert np.mean(q) >= .98 and min(q) > .95, (np.mean(q), q[i], fs[i] / 30)
     return f'picture: against frames drawn again SSIM {np.mean(q):.4f}, lowest {q[i]:.4f} at {fs[i] / 30:.1f} s'
 
 

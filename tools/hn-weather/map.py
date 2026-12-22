@@ -93,13 +93,19 @@ in vec2 uv; uniform sampler2D src; uniform sampler2D airt; uniform float passes;
 float hash(vec2 p){ vec3 q=fract(vec3(p.xyx)*.1031); q+=dot(q,q.yzx+33.33); return fract((q.x+q.y)*q.z); }
 vec3 tone(vec3 x){ return clamp((x*(2.51*x+.03))/(x*(2.43*x+.59)+.14),0.,1.); }
 void main(){ vec3 c=texture(src,uv).rgb/passes; vec4 a=vec4(0); float ws=0.; for(int y=-3;y<=3;y++) for(int x=-3;x<=3;x++){ float g=exp(-float(x*x+y*y)/5.); a+=g*texelFetch(airt,clamp(ivec2(gl_FragCoord.xy)+ivec2(x,y),ivec2(0),ivec2(1919,1079)),0); ws+=g; } a/=ws*passes; c=(c*a.a+a.rgb)*expo; vec2 d=(uv-.5)*vec2(1.1,1.); c*=1.-vig*.42*smoothstep(.16,.75,dot(d,d)*1.6); c=tone(c*.78); float l=dot(c,vec3(.2126,.7152,.0722)); c=mix(vec3(l),c,1.02); c=pow(clamp(c,0.,1.),vec3(1./2.2)); c*=1.-shade*.55*smoothstep(.22,.02,uv.y);
- c+=(hash(gl_FragCoord.xy+frame*7.13)+hash(gl_FragCoord.yx+frame*3.77)-1.)*.010; vec4 t=texture(over,vec2(uv.x,1.-uv.y)); o=vec4(mix(c,t.rgb,t.a),1); }'''
+ c+=(hash(gl_FragCoord.xy+frame*7.13)+hash(gl_FragCoord.yx+frame*3.77)-1.)*.0045; vec4 t=texture(over,vec2(uv.x,1.-uv.y)); o=vec4(mix(c,t.rgb,t.a),1); }'''
 
 
 def halton(i, b):
     f, r = 1., 0.
     while i: f /= b; r += f * (i % b); i //= b
     return r
+
+
+def veil(fn, k):
+    """fn drawn as a whole with opacity k."""
+    def f(c): c.saveLayerAlpha(None, round(255 * k)); fn(c); c.restore()
+    return f
 
 
 class Map:
@@ -114,7 +120,7 @@ class Map:
         d = np.array([np.hypot(X - g['centre'][0], Z - g['centre'][1]) - g['radius'] for g in REGIONS.values()]); self.t_reg = c.texture((512, 512), 1, d.argmin(0).astype('u1').tobytes()); self.t_reg.filter = (c.NEAREST, c.NEAREST)
         self.t_wx = self._tex(_clouds(peaks), 3); self.t_n = self._noise3(); self.t_bake = self._bake(h)
         self.acc = c.texture((W, H), 4, dtype='f4'); self.air = c.texture((W, H), 4, dtype='f4'); self.facc = c.framebuffer([self.acc, self.air]); self.fin = c.texture((W, H), 4); self.ffin = c.framebuffer([self.fin]); self.t_over = c.texture((W, H), 4)
-        self.surf = skia.Surface.MakeRasterN32Premul(W, H); self.todo = []
+        self.surf = skia.Surface.MakeRasterN32Premul(W, H); self.staying = set(); self.todo = []
     def _tex(self, a, n): t = self.ctx.texture(a.shape[1::-1], n, a.astype('f4').tobytes(), dtype='f4'); t.filter = (self.ctx.LINEAR, self.ctx.LINEAR); t.repeat_x = t.repeat_y = False; return t
     def _noise3(self, n=64):
         r = np.random.default_rng(4); f = lambda s: gaussian_filter(r.random((n, n, n)), s, mode='wrap'); u = lambda a: (np.argsort(np.argsort(a.ravel())).reshape(a.shape) / a.size).astype('f4')
@@ -143,7 +149,10 @@ class Map:
         return None if q[2] > -.1 else (960 + q[0] / -q[2] * k, 540 - q[1] / -q[2] * k, k / -q[2])
 
     # ---- over the picture
-    def over(self, fn): self.todo.append(fn)
+    def over(self, fn, stay=False):
+        """Draw fn(canvas) over the picture; what stays is not faded at the end of a shot."""
+        self.todo.append(fn); stay and self.staying.add(fn)
+    def fade(self, k): self.todo = [f if k >= 1 or f in self.staying else veil(f, k) for f in self.todo]
     def label(self, title, zh, pid, k=1., dx=0, dy=-120, size=34, align=.5, points=True, limit=560):
         """A headline tied to its mountain; k runs from 0 (hidden) to 1."""
         if k > 0: self.todo.append(lambda c: self._label(c, title, zh, pid, k, dx, dy, size, align, points, limit))
@@ -191,7 +200,7 @@ class Map:
         for i in range(n): j = [halton(i + 1, b) for b in (2, 3, 5, 7)]; p['jit'] = (j[0] - .5 + (tile or (0, 0))[0], j[1] - .5 + (tile or (0, 0))[1]); p['rnd'] = (j[2], j[3], (i + .5) / n, (i * .618 + t * 7.3) % 1); self.q['scene'].render()
         c.disable(c.BLEND); cv = self.surf.getCanvas(); cv.clear(0)
         for fn in self.todo: fn(cv)
-        self.todo = []; self.t_over.write(self.surf.toarray(colorType=skia.kRGBA_8888_ColorType).tobytes()); self.acc.use(0); self.t_over.use(1); self.air.use(2); o = self.P['post']; o['src'] = 0; o['over'] = 1; o['airt'] = 2; o['passes'] = float(n); o['expo'] = expo; o['frame'] = float(round(t * FPS) % 997); o['shade'] = caption; o['vig'] = 0. if tile else 1.
+        self.todo = []; self.staying = set(); self.t_over.write(self.surf.toarray(colorType=skia.kRGBA_8888_ColorType).tobytes()); self.acc.use(0); self.t_over.use(1); self.air.use(2); o = self.P['post']; o['src'] = 0; o['over'] = 1; o['airt'] = 2; o['passes'] = float(n); o['expo'] = expo; o['frame'] = float(round(t * FPS) % 997); o['shade'] = caption; o['vig'] = 0. if tile else 1.
         self.ffin.use(); self.q['post'].render(); return np.frombuffer(self.ffin.read(components=3, alignment=1), 'u1').reshape(H, W, 3)[::-1]
 
 

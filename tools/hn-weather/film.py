@@ -14,7 +14,7 @@ BASE = dict(weather=1., dusk=0., gloom=0., rise=1., expo=1., lens=.05)
 
 
 class Shot:
-    def __init__(s, d, prev=None): s.id, s.start, s.end, s.lines, s.prev, s.look = d['id'], d['start'], d['end'], d['lines'], prev, {}; s.dur = s.end - s.start
+    def __init__(s, d, prev=None): s.id, s.start, s.end, s.lines, s.prev, s.look = d['id'], d['start'], d['end'], d['lines'], prev, {}; s.next = None; s.dur = s.end - s.start
     def line(s, i): l = s.lines[i]; return dict(start=l['start'] - s.start, end=l['end'] - s.start)
     def cue(s, word, n=0):
         """When a word is spoken, in seconds from the start of the shot; n counts repeats."""
@@ -50,11 +50,16 @@ def pose(s, u):
     eye = (x + d * math.cos(p) * math.sin(yaw), y + d * math.sin(p), z + d * math.cos(p) * math.cos(yaw))
     return dict(st, view=v, eye=eye, target=(x, y, z), focus=fo, focusk=fk if fo else 0., hole=_hole(s, u))
 
+def leave(s, u):
+    """1 while a shot runs, falling to 0 at its end: cards and lamps go before the next shot begins."""
+    d = s.look.get('leave', .4); return 1 - ramp(u, s.dur - d, s.dur) if s.next else 1.
+
 
 class Film:
     def __init__(self, edition):
         self.dir = Path(edition); spec = importlib.util.spec_from_file_location('scenes', self.dir / 'scenes.py'); self.shots = []
         for d in json.loads((self.dir / 'build/timeline.json').read_text('utf8'))['shots']: self.shots.append(Shot(d, self.shots[-1] if self.shots else None))
+        for a, b in zip(self.shots, self.shots[1:]): a.next = b
         self.scenes = importlib.util.module_from_spec(spec); sys.modules['scenes'] = self.scenes; spec.loader.exec_module(self.scenes)
         missing = {s.id for s in self.shots} ^ set(self.scenes.SCENES)
         if missing: raise ValueError(f'scenes and script differ: {sorted(missing)}')
@@ -77,7 +82,8 @@ class Film:
                 if a > 0: self.map.over(lambda c, q=q, a=a: caption(c, q['en'], q['zh'], a))
     def frame(self, t, caps=True):
         s = next((x for x in self.shots if x.start <= t < x.end), self.shots[-1]); u = t - s.start; q = pose(s, u); q.pop('view'); q['caption'] = 1. if caps else 0.
-        q.update(self.scenes.SCENES[s.id](s, u, self.map) or {})
+        q.update(self.scenes.SCENES[s.id](s, u, self.map) or {}); k = leave(s, u); self.map.fade(k)
+        if q.get('lamps'): q['lamps'] = [(*l[:3], l[3] * k) for l in q['lamps']]
         if caps: self.captions(t)
         return self.map.draw(t, **q)
 

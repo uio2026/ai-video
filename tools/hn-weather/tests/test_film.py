@@ -3,7 +3,8 @@ import sys
 import unittest
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
-from film import Shot, pose
+from film import Shot, leave, pose
+from map import veil
 
 
 def shot(prev=None, start=0., **look):
@@ -38,6 +39,20 @@ class FilmTest(unittest.TestCase):
         self.assertEqual(pose(c, 9.)['hole'], ('n', 1.))
         self.assertEqual(pose(d, 0.)['hole'], ('n', 1.))
         self.assertIsNone(pose(d, 9.)['hole'])
+
+    def test_cards_and_lights_leave_before_the_shot_ends(self):
+        a = shot(); b = shot(a, 10., leave=2.); a.next = b
+        self.assertEqual([leave(a, 5.), leave(a, 9.59)], [1., 1.])
+        self.assertLess(leave(a, 9.97), .1)
+        self.assertAlmostEqual(leave(shot(leave=2.), 9.), 1.)      # the last shot has its own ending
+        b.next = a
+        self.assertAlmostEqual(leave(b, 9.), .5, delta=.05)
+
+    def test_a_veil_fades_what_is_drawn_through_it(self):
+        import skia
+        s = skia.Surface.MakeRasterN32Premul(8, 8); red = lambda c: c.drawColor(skia.ColorRED)
+        veil(red, .5)(s.getCanvas())
+        self.assertAlmostEqual(s.toarray(colorType=skia.kRGBA_8888_ColorType)[4, 4, 3], 128, delta=2)
 
 
 if __name__ == '__main__':
