@@ -1,0 +1,374 @@
+1
+00:00:01,500 --> 00:00:04,757
+In the winter of 1961, a man typed .506,
+1961年冬天，有个人输入了 .506，
+
+2
+00:00:04,757 --> 00:00:07,431
+and went for a coffee.
+然后去喝咖啡了。
+
+3
+00:00:08,081 --> 00:00:11,393
+He'd left something out. One, two, seven, at the end.
+他漏掉了一点东西：末尾的 1、2、7。
+
+4
+00:00:12,043 --> 00:00:13,233
+When he came back,
+等他回来，
+
+5
+00:00:13,233 --> 00:00:14,604
+it was different weather.
+天气已经是另一种天气了。
+
+6
+00:00:21,554 --> 00:00:25,742
+For three hundred years, people thought of the universe as a clock.
+三百年来，人们把宇宙想成一只钟。
+
+7
+00:00:25,742 --> 00:00:30,521
+If you knew exactly how it stands now, you could work out everything to come.
+只要确切知道它现在的样子，就能算出将来的一切。
+
+8
+00:00:30,871 --> 00:00:33,116
+And if you knew it nearly exactly?
+那如果只是差不多知道呢？
+
+9
+00:00:33,116 --> 00:00:34,801
+Then you'd be nearly right.
+那就差不多算得对。
+
+10
+00:00:35,351 --> 00:00:37,306
+It's a very reasonable idea.
+这个想法非常合理。
+
+11
+00:00:37,306 --> 00:00:38,393
+It's wrong.
+但它是错的。
+
+12
+00:00:39,943 --> 00:00:42,552
+Edward Lorenz had some weather of his own.
+爱德华·洛伦茨有一份自己的天气：
+
+13
+00:00:42,552 --> 00:00:46,664
+It was twelve equations, in a computer the size of a desk.
+十二个方程，装在一台书桌大小的计算机里。
+
+14
+00:00:46,664 --> 00:00:49,358
+Line by line, it printed its days.
+它一行一行，打印出一天又一天。
+
+15
+00:00:49,708 --> 00:00:54,208
+Margaret Hamilton had programmed it, and Ellen Fetter after her.
+玛格丽特·汉密尔顿给它编过程序，后来是艾伦·费特。
+
+16
+00:00:54,208 --> 00:00:59,838
+A few years later, Hamilton was leading the team that wrote the software for the Moon landing.
+几年以后，汉密尔顿带队写出了登月用的软件。
+
+17
+00:01:00,288 --> 00:01:04,113
+One day, Lorenz wanted to see a stretch of weather again.
+有一天，洛伦茨想把一段天气再看一遍。
+
+18
+00:01:04,113 --> 00:01:06,637
+So he typed in the numbers from the printout.
+他就照着打印纸，把数字输了进去。
+
+19
+00:01:06,987 --> 00:01:09,154
+The printout had three decimals.
+打印纸上只有三位小数。
+
+20
+00:01:09,154 --> 00:01:11,385
+The machine had been thinking in six.
+机器心里，想的是六位。
+
+21
+00:01:12,835 --> 00:01:15,519
+At first, the two lines ran together.
+起初，两条线走在一起。
+
+22
+00:01:17,369 --> 00:01:18,726
+Then, not quite.
+后来，有一点不一样。
+
+23
+00:01:20,776 --> 00:01:22,587
+Then one of them had a storm,
+再后来，一边是风暴，
+
+24
+00:01:22,587 --> 00:01:24,582
+and the other had a lovely day.
+另一边是大晴天。
+
+25
+00:01:25,432 --> 00:01:29,151
+The machine wasn't broken. Nobody had made a mistake.
+机器没有坏，谁也没有算错。
+
+26
+00:01:29,151 --> 00:01:32,318
+One part in four thousand had eaten all the rest.
+是四千分之一，吃掉了剩下的全部。
+
+27
+00:01:33,768 --> 00:01:35,558
+It's because the gap doubles.
+因为差距会翻倍。
+
+28
+00:01:35,558 --> 00:01:36,808
+And doubles again.
+再翻倍。
+
+29
+00:01:36,808 --> 00:01:37,839
+And again.
+再翻倍。
+
+30
+00:01:38,389 --> 00:01:40,933
+Doubling keeps quiet for a long time.
+翻倍很久都不声不响。
+
+31
+00:01:40,933 --> 00:01:42,646
+And then there's nothing else.
+然后，就只剩下它了。
+
+32
+00:01:44,296 --> 00:01:46,994
+Here's a pendulum hanging from a pendulum.
+这是一个挂在摆上的摆。
+
+33
+00:01:46,994 --> 00:01:50,082
+And here's another one, let go from the same place,
+这是另一个，从同一个地方放开，
+
+34
+00:01:50,082 --> 00:01:51,725
+give or take a hair.
+只差一根头发丝。
+
+35
+00:01:55,775 --> 00:01:58,116
+The same rules. The same push.
+同样的规则，同样的起点。
+
+36
+00:01:58,116 --> 00:01:59,912
+There's no chance in it anywhere.
+里面没有一点运气。
+
+37
+00:02:02,762 --> 00:02:04,037
+And there they go.
+瞧，分道扬镳了。
+
+38
+00:02:08,287 --> 00:02:11,767
+That's what chaos means. It doesn't mean random.
+这就是混沌的意思。它不是随机。
+
+39
+00:02:11,767 --> 00:02:14,169
+It means that nearly isn't good enough.
+它是说：差不多，是不够的。
+
+40
+00:02:15,719 --> 00:02:18,869
+Lorenz boiled his weather down to three equations,
+洛伦茨把天气浓缩成三个方程，
+
+41
+00:02:18,869 --> 00:02:20,339
+and drew where they went.
+画出了它们走过的地方。
+
+42
+00:02:22,989 --> 00:02:24,673
+It never repeats itself.
+它从不重复自己。
+
+43
+00:02:24,673 --> 00:02:26,169
+And it never leaves.
+它也从不离开。
+
+44
+00:02:27,419 --> 00:02:30,122
+He used to talk about the flap of a seagull.
+他原来说的，是海鸥扇一下翅膀。
+
+45
+00:02:30,122 --> 00:02:35,060
+For a lecture in 1972, somebody changed the title to a butterfly,
+1972年的一次演讲，有人把题目改成了蝴蝶，
+
+46
+00:02:35,060 --> 00:02:37,506
+while he was abroad and couldn't be asked.
+当时他在国外，没法问他。
+
+47
+00:02:38,056 --> 00:02:40,121
+The picture had been one all along.
+而那张图，其实一直就是只蝴蝶。
+
+48
+00:02:41,371 --> 00:02:44,535
+And no, a butterfly doesn't make a storm.
+还有，蝴蝶造不出风暴。
+
+49
+00:02:44,535 --> 00:02:47,217
+It's one breath among a great many billions.
+它只是亿万次呼吸里的一次。
+
+50
+00:02:48,767 --> 00:02:52,450
+Now for the strange part. Here's a rule about rabbits.
+奇怪的来了。有一条关于兔子的规则：
+
+51
+00:02:52,450 --> 00:02:56,164
+Rabbits make more rabbits. Too many rabbits go hungry.
+兔子会生兔子；兔子太多，就会挨饿。
+
+52
+00:02:56,514 --> 00:03:00,134
+Turn up the births. At first, the number settles down.
+把出生率调高。一开始，数目会稳定下来。
+
+53
+00:03:00,134 --> 00:03:01,809
+Then it jumps between two.
+接着，它在两个数之间跳。
+
+54
+00:03:01,809 --> 00:03:03,646
+Then four. Then eight.
+然后是四个，八个。
+
+55
+00:03:03,646 --> 00:03:05,023
+Then it goes mad.
+然后，它疯了。
+
+56
+00:03:06,273 --> 00:03:08,345
+But look at the madness closely.
+可是，凑近看看这片疯狂。
+
+57
+00:03:08,345 --> 00:03:11,133
+There are gaps in it, where everything is calm.
+里面有些空隙，一切都很平静。
+
+58
+00:03:11,133 --> 00:03:14,758
+And in the gaps is the whole picture again, very small.
+空隙里，又是整张图，小小的。
+
+59
+00:03:16,708 --> 00:03:19,014
+So is the forecast no use?
+那么，天气预报没用吗？
+
+60
+00:03:19,014 --> 00:03:21,464
+For about ten days, it's rather good.
+十天左右，它相当准。
+
+61
+00:03:21,464 --> 00:03:24,193
+At around two weeks, there seems to be a wall.
+到两个星期上下，似乎有一堵墙。
+
+62
+00:03:24,643 --> 00:03:27,825
+And there's a trick. Don't ask for one answer.
+有个窍门：别只要一个答案。
+
+63
+00:03:27,825 --> 00:03:30,894
+Start dozens of forecasts, each a little different.
+同时启动几十个预报，每个都差一点点。
+
+64
+00:03:32,144 --> 00:03:34,233
+If they stay together, trust them.
+如果它们走在一起，就相信它们。
+
+65
+00:03:34,233 --> 00:03:37,271
+If they don't, take an umbrella. And a hat.
+如果散开了，带把伞，再戴顶帽子。
+
+66
+00:03:37,921 --> 00:03:40,756
+And the climate? That's another question.
+那么气候呢？那是另一个问题。
+
+67
+00:03:40,756 --> 00:03:43,544
+I can't tell you where this dot will be next year.
+我说不出这个点明年会在哪儿。
+
+68
+00:03:43,544 --> 00:03:46,244
+I can tell you that it'll be on the butterfly.
+但我能告诉你，它一定在那只蝴蝶上。
+
+69
+00:03:48,194 --> 00:03:51,598
+There is a perfect forecast for the whole of next year.
+明年全年的完美预报，是存在的。
+
+70
+00:03:51,598 --> 00:03:54,048
+All it needs is every number in the world,
+它只需要世界上的每一个数字，
+
+71
+00:03:54,048 --> 00:03:55,927
+down to the last decimal.
+精确到最后一位小数。
+
+72
+00:03:56,777 --> 00:03:58,570
+There isn't a last decimal.
+可是，没有最后一位。
+
+73
+00:04:00,020 --> 00:04:02,272
+Lorenz had only gone out for an hour.
+洛伦茨只不过出去了一个小时。
+
+74
+00:04:05,322 --> 00:04:08,568
+This video was created by Uio and Claude.
+本片由 Uio 与 Claude 制作。
+
+75
+00:04:08,568 --> 00:04:09,983
+Thanks for watching!
+感谢观看！

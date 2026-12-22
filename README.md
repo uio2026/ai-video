@@ -68,6 +68,11 @@ Each film has its own production approach. Many educational films pair a female 
 | 58 | **The Room with No Windows** · 没有窗的房间 | Science | how the brain guesses what is out there, as a film noir about a detective in a sealed office who has never seen light, with four experiments on the viewer | 4:42 | [`brain-video`](brain-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 59 | **Who Is Dreaming?** · 谁在做梦 | Literature & myth | eight stories from the *Zhuangzi*, in Chinese, painted in living ink: a fish that becomes a bird, a useless tree, some fish who are not consulted, a grave and a butterfly | 6:43 | [`zhuangzi-video`](zhuangzi-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 60 | **Punchline First** · 包袱先到 | Science | what happens to a message on its way to the next room, in one painted shot that goes right round the world with four envelopes and a joke whose end arrives first | 3:53 | [`internet-video`](internet-video/) | Claude Code | Claude Opus 5.6 | Finished |
+| 61 | **Point Five Oh Six** · 点五零六 | Mathematics | how three missing decimals ruined a weather forecast and founded chaos theory, drawn by a pen plotter on 1961 computer paper from equations that are really solved | 4:16 | [`chaos-video`](chaos-video/) | Claude Code | Claude Opus 5.6 | Finished |
+
+### Point Five Oh Six · 点五零六
+
+In the winter of 1961 a man typed .506, went for a coffee, and came back to different weather. The machine had been thinking .506127. A pen plotter draws the rest on computer paper: two pendulums that part company, the butterfly that was once a seagull, rabbits that never settle, and why the forecast gives up after a fortnight. Every curve is worked out from its equations, and a cup of coffee keeps coming back. See [the film and production notes](chaos-video/).
 
 ### Punchline First · 包袱先到
 

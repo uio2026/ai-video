@@ -185,7 +185,7 @@ Films 2–10 have English-Chinese subtitles, burned in and as `.srt` files. Eigh
 | 3 | Everyone Is Listening | all | Finished (No. 57) |
 | 4 | Who Is Dreaming? | all | Finished (No. 59) |
 | 5 | The Room with No Windows | all | Finished (No. 58) |
-| 6 | Point Five Oh Six | sound, papers, covers; rendering | In progress |
+| 6 | Point Five Oh Six | all | Finished (No. 61) |
 | 7 | Punchline First | all | Finished (No. 60) |
 | 8 | Two Metres of Wool | voice and pictures | In progress |
 | 9 | Nobody Asked the Cat | none | Not started |
@@ -199,7 +199,7 @@ Notes for whoever continues.
 - Films 3, 5 and 6 share one engine, a list of solids that a shader ray-marches: `toybox.py` with `toys.glsl`. Copy the newest version and replace the characters. Film 2 has the clay table and globe, film 4 the ink.
 - `film.py` has the same commands everywhere (`sheet`, `at`, `render`), `build.py` the steps, `verify.py` the checks. Keep film grain at .010 or below: more of it makes the file huge and fails the comparison with redrawn frames.
 - Kokoro voices so far: 2 `bf_emma`, 3 `bm_george`, 5 `af_heart`, 6 `af_bella`, 7 `am_puck`. Planned: 8 `am_michael`, 9 `am_fenrir`, 10 `bf_isabella`. Film 4 uses edge-tts.
-- A film gets its row and summary in the root README, and its commit, only after `verify.py` passes. Numbers follow the order in which films are finished; 55 to 60 are taken.
+- A film gets its row and summary in the root README, and its commit, only after `verify.py` passes. Numbers follow the order in which films are finished; 55 to 61 are taken.
 
 ## Decided by the user
 
