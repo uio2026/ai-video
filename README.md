@@ -52,6 +52,11 @@ Each film has its own production approach. Many educational films pair a female 
 | 42 | **Tomorrow, Imagined** · 想象明天 | Literature & myth | a history of science fiction, from Lucian's voyage to the Moon through Shelley, Verne and Wells, the pulps, the space age and cyberpunk to Liu Cixin and the century of many voices | 15:15 | [`scifi-video`](scifi-video/) | Claude Code | Claude Opus 5.5 | Finished |
 | 43 | **The Seventeen** · 十七种对称 | Mathematics | the 17 wallpaper groups: the four moves of the plane, lattices, why there is no five-fold symmetry, all seventeen groups with real examples, Conway's magic theorem and how to recognize a pattern's group | 22:28 | [`wallpaper-groups-video`](wallpaper-groups-video/) | Claude Code | Claude Opus 5.5 | Finished |
 | 44 | **The Flower Calendar** · 花历 | History & culture | how growers time a bloom and how flowers carry meaning in art, gatherings and remembrance | 5:10 | [`floriculture-video`](floriculture-video/) | Codex | `GPT-6` | Finished |
+| 45 | **The Fly in the Bottle** · 瓶中之蝇 | History & culture | the life and two philosophies of Ludwig Wittgenstein, from a poker in Cambridge to language as a picture, language as a game and the way out of the fly-bottle | 8:45 | [`wittgenstein-video`](wittgenstein-video/) | Claude Code | Claude Opus 5.6 | Finished |
+
+### The Fly in the Bottle · 瓶中之蝇
+
+A cartoon introduction to Ludwig Wittgenstein, narrated in English with English and Chinese captions. In 1946 he may have threatened Karl Popper with a poker, and a room full of philosophers could not agree on what they saw. The film follows the man with the poker through his two answers to one question, how words connect to the world: the ruled blueprint of the *Tractatus*, where a sentence is a picture, and the warm, crooked city of the *Philosophical Investigations*, where meaning is use. A fly, a poker and a rhinoceros that slowly becomes a hippopotamus keep it company, with Schubert and Brahms on the piano, now and then whistled. See [the film and production notes](wittgenstein-video/).
 
 ### The Flower Calendar · 花历
 
