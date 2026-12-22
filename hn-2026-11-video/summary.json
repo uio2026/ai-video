@@ -1,0 +1,61 @@
+{
+ "month": "2026-11",
+ "counted_on": "2026-12-22",
+ "all": {
+  "stories": 1933,
+  "points": 496670,
+  "comments": 276702
+ },
+ "regions": {
+  "anthropic": {
+   "stories": 38,
+   "points": 25351,
+   "comments": 20008
+  },
+  "labs": {
+   "stories": 47,
+   "points": 24779,
+   "comments": 11874
+  },
+  "chips": {
+   "stories": 43,
+   "points": 26700,
+   "comments": 19955
+  },
+  "open": {
+   "stories": 30,
+   "points": 15758,
+   "comments": 5700
+  },
+  "science": {
+   "stories": 77,
+   "points": 37255,
+   "comments": 22326
+  },
+  "security": {
+   "stories": 88,
+   "points": 44203,
+   "comments": 20776
+  },
+  "platforms": {
+   "stories": 76,
+   "points": 44629,
+   "comments": 25247
+  },
+  "people": {
+   "stories": 89,
+   "points": 40761,
+   "comments": 28411
+  },
+  "makers": {
+   "stories": 207,
+   "points": 91315,
+   "comments": 34422
+  },
+  "elsewhere": {
+   "stories": 49,
+   "points": 20455,
+   "comments": 14752
+  }
+ }
+}
