@@ -33,4 +33,4 @@ Checked in December 2026 by web search, mostly from the search engine's summarie
 - "In the banana" means that a gene has a recognisable relative there. The two are alike in only about four places out of ten.
 - The changes behind milk drinking lie in a switch, not in a part that spells out a protein.
 - Patients treated by gene editing have been followed for years, not for a lifetime.
-- The line to the Sun counts some thirty million million cells with a nucleus as an upper figure. Most of the body's cells are red blood cells without one, so estimates differ a lot. With three million million cells it is still about twenty times there and back.
+- The line to the Sun counts about three million million cells with a nucleus, which makes some twenty trips there and back. Most of the body's thirty or so million million cells are red blood cells, which have no DNA. Estimates differ.

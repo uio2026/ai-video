@@ -70,6 +70,11 @@ Each film has its own production approach. Many educational films pair a female 
 | 60 | **Punchline First** · 包袱先到 | Science | what happens to a message on its way to the next room, in one painted shot that goes right round the world with four envelopes and a joke whose end arrives first | 3:53 | [`internet-video`](internet-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 61 | **Point Five Oh Six** · 点五零六 | Mathematics | how three missing decimals ruined a weather forecast and founded chaos theory, drawn by a pen plotter on 1961 computer paper from equations that are really solved | 4:16 | [`chaos-video`](chaos-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 62 | **Two Metres of Wool** · 两米毛线 | Science | DNA as a knitting pattern: four stitches, a proofreader, a photograph, a banana and a third sleeve, in a film knitted stitch by stitch | 4:16 | [`dna-video`](dna-video/) | Claude Code | Claude Opus 5.6 | Finished |
+| 63 | **Nobody Asked the Cat** · 没人问过那只猫 | Science | what is strange about quantum mechanics and what is only badly explained, in wet watercolour whose waves are solved from the Schrödinger equation, with a cat that has an opinion | 4:27 | [`quantum-video`](quantum-video/) | Claude Code | Claude Opus 5.6 | Finished |
+
+### Nobody Asked the Cat · 没人问过那只猫
+
+Drop some wet paint on paper and ask where it is. An electron is a bit like that, until you look. Every wave in this watercolour is worked out from the real equation, and dries as a dot when it is measured. Two friends in two rooms play a game ten thousand times and win more often than any plan allows, which rules out the comfortable answer. The most famous cat in physics, who was only ever a complaint, is asked at last. See [the film and production notes](quantum-video/).
 
 ### Two Metres of Wool · 两米毛线
 
