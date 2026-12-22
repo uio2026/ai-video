@@ -21,6 +21,13 @@ An introduction to music theory for anyone who listens to music, with every idea
 | 14 | Beyond twelve equal notes · 十二平均律之外 | The Pythagorean comma, equal temperament and its cost in cents, a pure and a tempered third (the beats measured from the audio), maqam Rast, gamelan slendro, raga Yaman over a tanpura drone |
 | | Closing | The opening phrase again, now with its chords named, and the credit line |
 
+## Goal
+
+Explain music theory to a general audience, every concept heard as well as seen: sound and pitch, the harmonic series, notes and notation, intervals, scales and keys, the circle of fifths, chords and harmony, rhythm and meter, melody and form, modes, and tunings beyond equal temperament.
+
+- **Narration:** English, male voice (coin flip)
+- **Subtitles:** English-Chinese
+
 ## How it looks and sounds
 
 The film takes place inside a grand piano at night, lit by one warm lamp; the full art direction is in [ART.md](ART.md). The picture is drawn in Python with [Skia](https://skia.org/) over a ground of figured rosewood, a real texture from Poly Haven, with golden strings out of focus at the top of the frame. Each of the twelve pitch classes has one colour, taken from a hue wheel laid out in circle-of-fifths order: C is gold, and each fifth turns the hue by 30°. These colours are the film's palette. A struck key takes on its note's colour, and every sounding note throws a pool of that colour onto the wood, so a chord colours the room.

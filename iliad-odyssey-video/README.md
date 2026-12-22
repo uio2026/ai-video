@@ -9,6 +9,13 @@ return to Ithaca as a beggar, the old dog Argos, the scar, the bow and the bed r
 
 **24 min · 1920×1080 · 30 fps · stereo · Mandarin narration (female voice) · Chinese subtitles**
 
+## Goal
+
+Tell the stories of the *Iliad* and the *Odyssey* clearly from beginning to end, entirely in Chinese, with one consistent, polished visual style built on John Flaxman's outline drawings.
+
+- **Narration:** Mandarin, female voice
+- **Subtitles:** Chinese only
+
 ## One look, one artist
 
 To keep the pictures consistent the whole film uses a single set of drawings: **John Flaxman's outline compositions

@@ -13,6 +13,13 @@ Everything is made by code in this folder:
 * **Subtitles**: bilingual English and Chinese, burned into the picture and also written as `.srt` files.
 * **Music**: an original 90 BPM groove in D major, synthesized sample by sample in Python, that changes with each chapter and ducks under the voice. No samples or recordings.
 
+## Goal
+
+Teach beginners to solve the 3×3 cube, the Pyraminx and the Megaminx, with one real solve of each shown move by move.
+
+- **Narration:** English, female voice
+- **Subtitles:** English-Chinese
+
 ## Output
 
 | File | What it is |

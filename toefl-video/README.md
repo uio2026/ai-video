@@ -6,6 +6,13 @@ A female American neural voice narrates in English, with English and Chinese sub
 
 > This is an independent educational film. It is not made or endorsed by ETS. Test details, fees and policies change by country and over time, so check the official TOEFL pages at [ets.org/toefl](https://www.ets.org/toefl) before you book. Facts were checked on 15 December 2026; see [`CREDITS.md`](CREDITS.md).
 
+## Goal
+
+Help people planning to take the TOEFL iBT understand the 2026 test (sections, every task type, adaptive modules, the 1–6 scores and CEFR levels, booking and test day) and prepare for it with a practical plan.
+
+- **Narration:** English, female voice
+- **Subtitles:** English-Chinese
+
 ## Chapters
 
 - 00:00 — Opening: a stop called TOEFL

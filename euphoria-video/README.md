@@ -4,6 +4,13 @@ A waltz for an empty concert hall. Each key has its own colour. The first few no
 
 **2 min 20 s · 3/4 · 92 bars · 1,037 notes · 1920×1080 at 60 fps**
 
+## Goal
+
+A solo waltz opens a concert hall to the sky with light from every note.
+
+- **Narration:** None
+- **Subtitles:** None
+
 ## The performance
 
 | Time | Passage | Listen for |

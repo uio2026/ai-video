@@ -13,6 +13,13 @@ An introduction to Maxwell's equations, narrated in English with English and Chi
 | 6 | Light · 光 | A shaken charge radiates, the wave equation, 1/√(μ₀ε₀), Hertz, the spectrum |
 | 7 | Four lines · 四行 | Maxwell's twenty equations, Heaviside, the Lorentz force, Einstein |
 
+## Goal
+
+Explain Maxwell's four equations to a general audience, one at a time in plain words with their history, and show how together they predict light.
+
+- **Narration:** English, female voice
+- **Subtitles:** English-Chinese
+
 ## How it looks and sounds
 
 Every field is calculated on the GPU from its sources and drawn as flowing grain, like iron filings on paper. Electric fields are gold and magnetic fields blue. The grain runs along the field and glows brighter where it is stronger. Magnets are modelled as current sheets, so their field lines really do close through the magnet. The radiating charge uses the exact field of an oscillating dipole, the solution Hertz drew in 1889. Portraits, Coulomb's balance, Faraday's ring and the first page of Maxwell's 1865 paper come from Wikimedia Commons. The score, the hum of the currents and the sparks are synthesized.

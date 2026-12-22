@@ -9,6 +9,13 @@ A 4 min 50 s promotional film about the beauty of mathematics. It moves through 
 
 The video is not hand-animated. The narration's word timings drive everything: each visual event is cued to the moment a word is spoken, and the music's hits and chapter stingers land on scene changes.
 
+## Goal
+
+A short, upbeat promotional film that makes viewers feel the beauty of mathematics, from a notched bone to a machine-checked proof and the maths of everyday life.
+
+- **Narration:** English, female voice
+- **Subtitles:** English-Chinese
+
 ## Output
 
 | File | What it is |

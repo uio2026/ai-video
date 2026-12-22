@@ -2,6 +2,13 @@
 
 An 11 minute 10 second journey from a molecule of air to Neptune. The film pairs English narration with Chinese and English subtitles. It uses animated diagrams, illustrated landscapes and rotating planets. See [sources and interpretation](CREDITS.md).
 
+## Goal
+
+Explain scattering and human color vision on Earth, then compare surface skies and atmospheric views across the other seven planets.
+
+- **Narration:** English, female voice
+- **Subtitles:** English-Chinese
+
 ## Chapters
 
 - 00:00 — Two paths for sunlight

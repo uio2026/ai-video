@@ -4,6 +4,13 @@ A comet passes the camera, an icy blue tail turns to fire, and a salt basin sees
 
 **Release** · `out/Second-Sun-4K.mp4` · 30 seconds · 3840×2160 · 24 fps · Rec. 709 H.264 · 48 kHz stereo AAC. The two untitled covers are extracted from the movie. There is a bright flash and a sudden impact sound at 16.5 seconds.
 
+## Goal
+
+Follow a comet from orbit to a salt basin and watch its blast spread across Earth.
+
+- **Narration:** None
+- **Subtitles:** None
+
 ## Production
 
 The GPU renderer traces a rotating, irregular solid against a textured globe. A turbulent trail, a bow shock and particles follow the nucleus. The ground shot composites the incoming body, reflected light, a ray-marched fireball, ballistic fragments and an expanding dust front over a dawn landscape. The orbit shot places a second wave on the globe. Scale, timing, sound and geography are expressive choices. The simulation is illustrative. Each release frame combines three temporal samples in a floating-point buffer before bloom and tone mapping.

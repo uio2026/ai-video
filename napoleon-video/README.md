@@ -19,6 +19,13 @@ It sets the record beside the legend. Twenty thousand Russians drowned at Auster
 | 8 | Napoléon | 1821–2021 | The legend, the legacy, the count of the dead |
 | | La page | 1806 | What Beethoven wrote in place of the name |
 
+## Goal
+
+Introduce Napoleon's life and impact in depth, in French, through the changes and erasures of his name: the record beside the legend, and the contested and dark sides beside the achievements.
+
+- **Narration:** French, male voice (by request)
+- **Subtitles:** French-Chinese
+
 ## How it looks and sounds
 
 One painted lead soldier stands for a thousand men, from first to last. Thirty-eight of them cross into Italy. Austerlitz and Waterloo are played on modelled ground made from real elevation data. Four hundred and twenty-two march into Russia on an engraved map and ten come back, following the figures on Charles Minard's chart of 1869. At the end, three thousand stand in the dark.

@@ -6,6 +6,13 @@ What are finger bones doing inside a whale? A family resemblance leads us back t
 
 The film combines 47 illustrated sequences, English narration, bilingual subtitles and original stereo music. The animal and habitat reconstructions are interpretations. The comparative limb diagram represents a generalized whale. The number of digits varies by lineage. See the [scientific sources and media credits](CREDITS.md) and the [illustration register](ART.md).
 
+## Goal
+
+Trace the history of life from microbial mats to modern biodiversity through fossils, DNA and shared anatomy.
+
+- **Narration:** English, female voice
+- **Subtitles:** English-Chinese
+
 ## Local files
 
 - [Watch the chaptered film](out/the-hand-in-the-flipper.mp4)

@@ -18,6 +18,13 @@ Everything is made by code in this folder:
 * **Subtitles**: bilingual English and Chinese, burned into the picture and also written as `.srt` files.
 * **Music**: an original, contemplative 66 BPM score in D minor, synthesized sample by sample in Python: felt piano, strings, a soft bass and glass bells. Each chapter opens with a five-note motif, and the conclusion turns to D major. It ducks under the voice. No samples or recordings.
 
+## Goal
+
+A complete, step-by-step proof with Galois theory that the general quintic cannot be solved by radicals, assuming only school algebra.
+
+- **Narration:** English, female voice
+- **Subtitles:** English-Chinese
+
 ## Output
 
 | File | What it is |

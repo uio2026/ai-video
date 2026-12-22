@@ -14,6 +14,13 @@ An introduction to astronomy, narrated in English with English and Chinese capti
 | VII | The whole universe · 整个宇宙 | The Big Bang, the microwave background, dark matter and dark energy, exoplanets, open questions |
 | VIII | Your turn · 轮到你了 | Dark skies, star charts and binoculars |
 
+## Goal
+
+Introduce astronomy to a general audience, from the sky anyone can see tonight through the planets, the lives of stars and the galaxies to the universe as a whole, with the most beautiful real imagery available.
+
+- **Narration:** English, female voice (coin flip)
+- **Subtitles:** English-Chinese
+
 ## How it looks and sounds
 
 The film is built on real pictures and real data. Photographs from Webb, Hubble, the ESO observatories, the Event Horizon Telescope, Voyager, Cassini, New Horizons and SDO carry the deep-space views. The night sky is drawn on the GPU from 41,000 stars of the HYG catalogue, each in its real place, brightness and colour, over the ESO Milky Way panorama aligned to the same sky. The star trails, the celestial sphere, Orion seen from the side, the loop of Mars in 2022–23, and the Pleiades and Jupiter in binoculars all come from that sky. The planets are lit, turning globes with clouds, night lights and Saturn's shadowed rings, painted with the Solar System Scope maps. Diagrams are drawn as fine gold lines on the dark, like the engraving on an astrolabe. The score is synthesized: slow pads, glass bells and deep blooms at the chapter turns, the supernova and the Big Bang.

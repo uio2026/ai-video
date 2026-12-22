@@ -4,6 +4,13 @@ A short, visual introduction to AI's long development: from the mathematical ide
 
 The film is narrated in English by a female neural voice, with English and Chinese subtitles. Its original score is composed in Python. Five original AI-generated scene plates are combined with statement-by-statement Canvas animation and data visualization. The plates are optional local assets; code-rendered backgrounds keep the film buildable when they are absent.
 
+## Goal
+
+Introduce the development of AI, from early ideas and symbolic reasoning through machine learning and deep learning to today's generative models.
+
+- **Narration:** English, female voice
+- **Subtitles:** English-Chinese
+
 ## Build it
 
 ### Prerequisites

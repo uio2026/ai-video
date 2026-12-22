@@ -6,6 +6,13 @@ The camera appears to move through still photographs. A depth map is estimated f
 
 Travel facts were checked in December 2026. [CREDITS.md](CREDITS.md) lists the sources for them and the author and licence of every picture. Opening days, fares and train times change.
 
+## Goal
+
+A practical first-trip guide to France by train (Paris, Strasbourg, Lyon, Avignon, Nice): when to go, what to book, what to eat, with a polished look built on real photographs, footage and a relief map.
+
+- **Narration:** English, female voice
+- **Subtitles:** English-Chinese
+
 ## Watch
 
 After a build, `out/Twelve-Days-in-France.mp4` is the main film (1920 × 1080, 30 fps, stereo, open captions) and `out/Twelve-Days-in-France-compact.mp4` is a smaller copy. Caption files are `out/france.en.srt` and `out/france.zh.srt`. The covers are `cover.jpg` and `cover-vertical.jpg`.

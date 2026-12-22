@@ -4,6 +4,13 @@ A short personal essay about a lit window and the last train. What changes when 
 
 Watch `out/What-Is-Art.mp4` or `out/What-Is-Art-compact.mp4`. Both cuts run 1:50 at 1920 × 1080, 24 fps, with English narration, English and Chinese open captions, and 48 kHz stereo AAC. Matching subtitle files and the uncompressed stereo mix are in `out/`. Both JPEG posters are in the project root.
 
+## Goal
+
+Show how a small story changes the meaning of a lit window.
+
+- **Narration:** English, female voice
+- **Subtitles:** English-Chinese
+
 ## Production
 
 `story.txt` pairs the spoken lines and their translations. `voice.py` produces the readings, including continuous takes across two subtitle breaks. `timing.py` sets the cue points. `paint.py` draws the architecture, objects and railway at different scales. `film.py` moves the camera through the painted layers and runs `rain.frag` for weather, light, ripples and the train. `sound.py` performs the original piano miniature and synthesizes the environment.

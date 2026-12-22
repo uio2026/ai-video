@@ -17,6 +17,13 @@ Everything except the pictures is made by code in this folder:
   * the seeress's theme returns with her refrain, and Heimdall's horn answers the Gjallarhorn;
   * Ragnarök drives on deep drums, and the world's rising turns to D major.
 
+## Goal
+
+Retell the Norse myths as one story, from creation to Ragnarök, through real public-domain art.
+
+- **Narration:** English, female voice
+- **Subtitles:** English-Chinese
+
 ## Output
 
 | File | What it is |

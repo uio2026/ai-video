@@ -4,6 +4,13 @@ A 2 minute 55 second architectural short. A question about the castle's white wa
 
 The diagrams explain sequence and function. They are not measured reconstructions. The terrain, machinery, foundation stone, masonry bond, openings and steelwork are illustrative. The two worksites share one simplified elevation to show their overlapping schedules. The cutaway isolates the brickwork before revealing the stone so both materials are legible. It does not establish the exact order in which the masons installed each facing block. See [sources and licences](CREDITS.md).
 
+## Goal
+
+Follow the construction from the ridge to the steel frame of the Throne Hall.
+
+- **Narration:** English, female voice
+- **Subtitles:** English-Chinese
+
 ## Watch
 
 The main file is `out/Neuschwanstein.mp4`. The smaller `out/Neuschwanstein-compact.mp4` keeps the 1920 × 1080 frame and 24 fps. Both have stereo audio and open captions. The build also writes English and Chinese SRTs, the stereo mix `out/Ridge.wav`, and two JPEG covers in this folder.

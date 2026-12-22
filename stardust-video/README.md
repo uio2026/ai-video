@@ -13,6 +13,13 @@ Everything is made by code in this repository:
 
 The narration's word timings drive everything. Each visual event is cued to the moment a word is spoken, and the score's tempo is fitted so that the title hit, the chapter changes, the cosmic explosions and the final chord land where the picture needs them.
 
+## Goal
+
+Tell, in one thread, how the universe came to understand itself, from the Big Bang to machines that learn; narrated by Claude as co-author.
+
+- **Narration:** English, female voice
+- **Subtitles:** English-Chinese
+
 ## Output
 
 | File | What it is |

@@ -6,6 +6,13 @@ A British female neural voice narrates in English, with English and Chinese subt
 
 > This is an independent educational film. It is not made or endorsed by the British Council, IDP or Cambridge University Press & Assessment. Test details change by country and over time, so check the official IELTS pages before you book. Facts were checked on 11 December 2026; see [`CREDITS.md`](CREDITS.md).
 
+## Goal
+
+Help people planning to take the IELTS understand the test (versions, the four skills, test day, how scores and rounding work) and prepare for it with a practical plan.
+
+- **Narration:** English, female voice
+- **Subtitles:** English-Chinese
+
 ## Chapters
 
 - 00:00 — Opening: two hours forty-five, four skills, one band

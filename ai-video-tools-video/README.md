@@ -4,6 +4,13 @@ An English-narrated, bilingual field guide to choosing and using AI video tools.
 
 Tool and model details were checked on December 9, 2026. Credit rates, included models and plan limits change often; the video shows the source links and explains what to check before generating.
 
+## Goal
+
+A practical guide to choosing AI video tools (Flow/Veo, Runway, Kling, Firefly, Pika, Luma): styles, cost and a step-by-step workflow.
+
+- **Narration:** English, female voice
+- **Subtitles:** English-Chinese
+
 ## Build it
 
 ### Prerequisites

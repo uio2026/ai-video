@@ -4,6 +4,13 @@ One minute, eleven shots, no dialogue. A little wanderer crosses the snow with a
 
 The melody doubles as a language. The traveller sings E, G and D. Listen for the same call two octaves lower and for the way it spreads across the stereo field. The English title appears at the end.
 
+## Goal
+
+A small traveller asks a snowy valley a question in three flashes of light.
+
+- **Narration:** None
+- **Subtitles:** None
+
 ## Watch
 
 - `out/are-you-awake-4K.mp4` is the native 3840 × 2160 master.

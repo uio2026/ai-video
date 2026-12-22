@@ -274,7 +274,7 @@ ai-video/
 ├── CLAUDE.md            points Claude Code to AGENTS.md
 ├── package.json         npm workspaces: shared dependencies for npm workspaces
 ├── <name>-video/
-│   ├── README.md        what the film is, its chapters, and how to build it
+│   ├── README.md        what the film is, its goal, and how to build it
 │   ├── script.json      narration and subtitles where applicable
 │   ├── web/             browser renderer where used
 │   ├── tools/           production scripts where used
@@ -294,7 +294,7 @@ Uio supplies the creative brief. The selected production agent chooses the tools
 
 For compatible productions, [the shared script generator](tools/gen-scripts.mjs) can create build and cleanup scripts from a film's entry. Run `node tools/gen-scripts.mjs . <name>-video` for that entry. Other productions can supply their own scripts.
 
-Before committing, run `npm run check`. [The repository check](tools/check-repo.mjs) confirms that the two film tables agree and that every film has its README, credits, build and cleanup scripts, a summary here and valid covers. It also confirms that no media, local paths or e-mail addresses are tracked.
+Before committing, run `npm run check`. [The repository check](tools/check-repo.mjs) confirms that the film table is consistent and that every film has its README with a goal, credits, build and cleanup scripts, a summary here and valid covers. It also confirms that no media, local paths or e-mail addresses are tracked.
 
 ## Credits
 

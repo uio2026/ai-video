@@ -23,6 +23,13 @@ The film complements [*A History of Artificial Intelligence*](../ai-history-vide
 | XIV | Rules for AI · 治理 | Safety research, the EU AI Act and its delay, China, the US, the summits |
 | XV | Futures · 未来 | Three paths, a fan of forecasts, the choices that decide; Turing's last sentence |
 
+## Goal
+
+Introduce AI's history, the boom of 2022–2026 with dated and sourced facts, and its possible futures and effects on work, science, education, creativity, risk and governance, with speculation marked as such.
+
+- **Narration:** English, female voice
+- **Subtitles:** English-Chinese
+
 ## How it looks and sounds
 
 Every picture is made of the same 64,000 points of light. Photographs, type, charts, a globe of Natural Earth land, MNIST digits and an AlphaFold protein are sampled into target positions; between shots each point flies to its next place along its own swirling path, so pictures settle out of noise the way a diffusion model's images do, and the narration says so. Archival photographs show faintly beneath their points once they have formed. Crisp type, chart axes and the captions are drawn over the points. The score is synthesized in Python: pads and bell-like plucks for the history, a soft pulse for the boom, open fifths for the future, a swell under every chapter card and a breath of air at each change of picture. The music ducks under the voice.

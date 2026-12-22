@@ -43,6 +43,13 @@ The film has three parts:
 * **Pictures**: ten public-domain or CC0 works from Wikimedia Commons (`art/catalog.json`), labelled and credited on screen
   while they are shown, and listed in [`CREDITS.md`](CREDITS.md). Everything else on screen is drawn by `web/`.
 
+## Goal
+
+Introduce Qu Yuan's *Li Sao*, entirely in Chinese: Chu, the poet's life, the poem's story and imagery (香草美人, the journey to heaven, 彭咸), then the complete poem read aloud, written in columns over painted Chu lacquer and silk scenes, with a modern Chinese rendering on screen.
+
+- **Narration:** Mandarin, male voice (by request)
+- **Subtitles:** Chinese only: the poem written in vertical columns as it is read, modern rendering below
+
 ## Output
 
 | File | What it is |

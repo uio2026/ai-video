@@ -15,7 +15,7 @@ const err = m => errors.push(m), warn = m => warnings.push(m);
 const read = f => fs.readFileSync(path.join(root, f), 'utf8');
 const exists = f => fs.existsSync(path.join(root, f));
 
-// ---------- the two film tables ----------
+// ---------- the film table ----------
 const STATUSES = ['Not started', 'In progress', 'Finished'];
 function table(file, heading) {
   const lines = read(file).split('\n');
@@ -31,48 +31,53 @@ function table(file, heading) {
     if (/^-+$/.test(cells[0].replace(/:/g, ''))) continue;
     const get = name => cells[header.indexOf(name)];
     const folder = (get('folder') || '').match(/`([^`]+)`/)?.[1];
-    const title = (get('film') || get('video') || '').match(/\*\*(.+?)\*\*/)?.[1] || (get('video') || '').split(' · ')[0];
-    rows.push({ no: Number(get('no.')), folder, title, status: get('status'), file });
+    const title = (get('film') || '').match(/\*\*(.+?)\*\*/)?.[1];
+    rows.push({ no: Number(get('no.')), folder, title, status: get('status') });
   }
   return rows;
 }
-const agents = table('AGENTS.md', '## Videos in this repository');
-const readme = table('README.md', '## The films');
-
-for (const rows of [agents, readme]) {
-  rows.forEach((r, i) => {
-    if (r.no !== i + 1) err(`${r.file}: row ${i + 1} is numbered ${r.no}; numbers must run 1, 2, 3 ... without gaps`);
-    if (!r.folder) err(`${r.file}: row ${r.no} has no \`folder\` in its Folder column`);
-    if (!STATUSES.includes(r.status)) err(`${r.file}: row ${r.no} has status "${r.status}" (use ${STATUSES.join(', ')})`);
-  });
-}
-if (agents.length !== readme.length) err(`AGENTS.md lists ${agents.length} films, README.md lists ${readme.length}`);
-for (let i = 0; i < Math.min(agents.length, readme.length); i++) {
-  const a = agents[i], b = readme[i];
-  if (a.folder !== b.folder) err(`film ${a.no}: folder is \`${a.folder}\` in AGENTS.md but \`${b.folder}\` in README.md`);
-  if (a.status !== b.status) err(`film ${a.no} (${a.folder}): status is "${a.status}" in AGENTS.md but "${b.status}" in README.md`);
-}
+const films = table('README.md', '## The films');
+if (!films.length) err('README.md: the film table is empty');
+films.forEach((r, i) => {
+  if (r.no !== i + 1) err(`README.md: row ${i + 1} is numbered ${r.no}; numbers must run 1, 2, 3 ... without gaps`);
+  if (!r.folder) err(`README.md: row ${r.no} has no \`folder\` in its Folder column`);
+  if (!STATUSES.includes(r.status)) err(`README.md: row ${r.no} has status "${r.status}" (use ${STATUSES.join(', ')})`);
+});
 
 // ---------- film folders ----------
-const listed = new Map(agents.map(r => [r.folder, r]));
+const listed = new Set(films.map(r => r.folder));
 const IGNORE = new Set(['node_modules', 'docs', 'tools', 'music', 'papers', 'test']);
 const dirs = fs.readdirSync(root, { withFileTypes: true })
   .filter(d => d.isDirectory() && !d.name.startsWith('.') && !IGNORE.has(d.name)).map(d => d.name);
-for (const d of dirs) if (!listed.has(d)) err(`${d}/ is not in the film tables (or add it to IGNORE in tools/check-repo.mjs)`);
+for (const d of dirs) if (!listed.has(d)) err(`${d}/ is not in the film table (or add it to IGNORE in tools/check-repo.mjs)`);
 
 const readmeText = read('README.md');
 const REQUIRED = ['README.md', 'CREDITS.md', 'build.ps1', 'build.sh', 'clean.ps1', 'clean.sh'];
-for (const r of agents) {
+for (const r of films) {
   if (!r.folder) continue;
   if (!exists(r.folder)) { err(`film ${r.no}: folder ${r.folder}/ does not exist`); continue; }
   if (r.status === 'Not started') continue;
   if (!/-video$/.test(r.folder) && r.no >= 16) warn(`${r.folder}/: new film folders are named <topic>-video`);
   for (const f of REQUIRED) if (!exists(`${r.folder}/${f}`)) err(`${r.folder}/${f} is missing`);
+  if (exists(`${r.folder}/README.md`)) checkGoal(`${r.folder}/README.md`);
   // The root README has the table row and a short summary under a heading with the film's title.
-  const title = readme[r.no - 1]?.title;
-  if (title && !readmeText.split('\n').some(l => l.startsWith('### ') && l.slice(4).split(' · ')[0].trim() === title))
-    err(`README.md: no "### ${title}" summary for ${r.folder}`);
+  if (!r.title) err(`README.md: row ${r.no} has no **title** in its Film column`);
+  else if (!readmeText.split('\n').some(l => l.startsWith('### ') && l.slice(4).split(' · ')[0].trim() === r.title))
+    err(`README.md: no "### ${r.title}" summary for ${r.folder}`);
   if (r.status === 'Finished') checkCovers(r.folder);
+}
+
+// Each film README says what the film is for, so that a rebuild keeps its purpose, voice and languages.
+function checkGoal(file) {
+  const lines = read(file).split(/\r?\n/);
+  const start = lines.findIndex(l => /^## Goal\s*$/.test(l));
+  if (start < 0) { err(`${file}: no "## Goal" section`); return; }
+  const rest = lines.slice(start + 1);
+  const end = rest.findIndex(l => /^#{1,2} /.test(l));
+  const body = end < 0 ? rest : rest.slice(0, end);
+  if (!body.some(l => /^[^\s\-#]/.test(l))) err(`${file}: the Goal section does not state a goal`);
+  for (const name of ['Narration', 'Subtitles'])
+    if (!body.some(l => l.startsWith(`- **${name}:** `) && l.trim().length > name.length + 8)) err(`${file}: the Goal section has no "- **${name}:**" line`);
 }
 
 // ---------- npm workspaces ----------
@@ -142,5 +147,5 @@ for (const f of tracked) {
 // ---------- report ----------
 for (const w of warnings) console.log(`warning: ${w}`);
 for (const e of errors) console.log(`error:   ${e}`);
-console.log(`${agents.length} films checked: ${errors.length} error(s), ${warnings.length} warning(s)`);
+console.log(`${films.length} films checked: ${errors.length} error(s), ${warnings.length} warning(s)`);
 process.exit(errors.length ? 1 : 0);

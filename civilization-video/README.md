@@ -18,6 +18,13 @@ Everything except the photographs and scans is made by code in this repository:
 
 The narration's word timings drive everything. Map routes reach Asia, Australia, Europe and the Americas on those words, each farming centre sprouts as it is named, the stylus presses clay as the scribes are mentioned, the screen flashes white on "atomic", and the timpani lands on "six billion more".
 
+## Goal
+
+The human story from the first campfires to the forces shaping the next century, framed by Zhuangzi's image of the fire passed on.
+
+- **Narration:** English, female voice
+- **Subtitles:** English-Chinese
+
 ## Output
 
 | File | What it is |

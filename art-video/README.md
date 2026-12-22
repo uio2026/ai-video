@@ -16,6 +16,13 @@ Everything except the artworks themselves is made by code in this repository:
 
 The narration's word timings drive everything. Camera moves, annotations and musical events are cued to the moment a word is spoken. For example, the camera reaches the mirror on "convex mirror", the close-up of the clay soldiers' faces arrives on "each one finished by hand", and a timpani lands on Caravaggio's "single beam of light".
 
+## Goal
+
+A brief history of art through the question each age asked, with Claude's own views on art.
+
+- **Narration:** English, female voice
+- **Subtitles:** English-Chinese
+
 ## Output
 
 | File | What it is |

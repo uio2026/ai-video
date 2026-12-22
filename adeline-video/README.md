@@ -12,6 +12,13 @@ Everything is made by code in this folder. Because the recording is analysed rat
 * **Sound**: the recording itself, levelled by one static gain and never compressed or limited. It peaks near 0 dBTP, so one gain that keeps it clean leaves the film at about −18.8 LUFS, not the −16 LUFS of the other films. That is deliberate: the performance is untouched.
 * **The end card**: "This video was created by Uio and Claude. If you enjoyed it, please consider subscribing."
 
+## Goal
+
+A music video: Julie Manet grows up through her mother Berthe Morisot's paintings, cut to the beat of a piano recording.
+
+- **Narration:** None (music only)
+- **Subtitles:** Short English-Chinese captions
+
 ## The paintings
 
 In film order. Julie's age is the painting's year minus 1879.

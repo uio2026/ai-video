@@ -4,6 +4,13 @@
 
 English narration by a synthetic male voice, English and simplified Chinese captions, and an original piano score. The historical artworks and short excerpts of real footage are intercut with newly imagined scenes and animated diagrams. The example schedules and the fictional family illustrate the ideas. [Credits and sources](CREDITS.md) distinguish the historical objects, footage, research and illustrations.
 
+## Goal
+
+Introduce floriculture and floral culture through a Dutch bouquet, forcing tulips, timing chrysanthemums, Chinese embroidery, Japanese hanami and Mexican marigold offerings.
+
+- **Narration:** English, male voice (coin flip)
+- **Subtitles:** English-Chinese
+
 ## Watch and share
 
 | Local file | Contents |

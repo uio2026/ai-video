@@ -2,6 +2,13 @@
 
 A 48-second, wordless animated short by Uio and Codex. The camera flies with a migrating flock. Its own primary feathers brush the edges of the frame as it banks above feeding flamingos, climbs through an alpine conifer valley and threads the arches of a canal city and emerges among floating garden domes above the clouds. The final climb opens onto the rings of a gas giant. A recurring musical phrase changes register along the route.
 
+## Goal
+
+Fly with a migrating flock from marsh and alpine forest through two future cities to a ringed planet.
+
+- **Narration:** None
+- **Subtitles:** None
+
 ## Build
 
 Install Python 3.10 or later, FFmpeg with libx264 and AAC on the command path, and an OpenGL 3.3 graphics driver. For the covers, install Georgia or DejaVu Serif. From this folder, install the Python dependencies once with `python -m pip install -r requirements.txt`.

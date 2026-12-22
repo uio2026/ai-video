@@ -8,6 +8,13 @@ The film opens on the gods' golden game pieces in a summer meadow. Frost grows o
 
 The gods and monsters are shadow-play silhouettes, cut like puppets and lit by fire, lightning and low sun. The two meadow scenes that frame the film are the only solid, three-dimensional things in it. Ten short lines of verse appear on screen in English and Chinese. They are new translations from the Old Norse *Völuspá* and Snorri's *Gylfaginning*. The other film about these myths in this repository, [*Twilight of the Gods*](../norse-video/), tells the whole cycle with narration. This one shows the end of the world.
 
+## Goal
+
+An animated Ragnarök without narration, in luminous shadow play, from the gods' golden game through winter, fire and flood to the green world rising again.
+
+- **Narration:** None
+- **Subtitles:** Short English-Chinese verse captions from the *Völuspá*
+
 ## Watch
 
 A build writes `out/Wolf-Age - 4K.mp4` (3840 × 2160) and `out/Wolf-Age.mp4` (1920 × 1080). The covers are the JPEG files `cover.jpg` (1920 × 1080) and `cover-vertical.jpg` (1080 × 1920). These files are generated locally and are not stored in Git.

@@ -15,6 +15,13 @@ A history of science fiction for everyone, narrated in English with English and 
 | VIII | Many worlds · 众声 | Liu Cixin's *Three-Body Problem*, the Hugo in translation, Worldcon in Chengdu, Jemisin, Okorafor, Ted Chiang, Hao Jingfang, climate fiction, machines that talk |
 | | Closing | Rehearsing tomorrow; Lucian, Aldrin and Earthrise; the Moon and the question |
 
+## Goal
+
+Introduce the history of science fiction to a general audience, from Lucian's voyage to the Moon through Shelley, Verne and Wells, the pulps and golden age, the New Wave and Apollo, and cyberpunk to the world-wide science fiction of today, each age shown in its own visual style.
+
+- **Narration:** English, male voice (coin flip)
+- **Subtitles:** English-Chinese
+
 ## How it looks and sounds
 
 Every age imagined the future in its own style, so the film changes its look with each chapter while the narration and captions stay the same. The seventeenth century is printed on old paper, with an engraved Moon whose lines follow the globe and cross in its shadows; the Gothic chapter is a rainy night with lightning; Verne's age sits in Hetzel's red-and-gold bindings and wood engravings; the silent-film age flickers through a projector, scratched and dusty, with a black Art Deco intertitle; the pulps are printed in two-ink halftone under a sunburst; the space age is warm Kodachrome; the eighties glow on a curved cathode-ray tube with scanlines and a vector-wireframe Moon; and the present is clean and clear. Each chapter card shows the Moon as its age drew it: engraved, storm-wrapped, as Bayard and de Neuville's engraving, as Méliès's Man in the Moon, in pulp halftone, as a photograph, in wireframe and as it looks today. The covers cut one Moon into those eight strips.

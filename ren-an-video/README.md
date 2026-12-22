@@ -19,6 +19,13 @@ Everything in the film is made by the code in this folder, except the pictures, 
 * **Subtitles and timing**: the voice reports when each word is spoken; `tools/tts.py` turns that into the time of every character. The story's subtitles are short phrases timed to the speech; in the letter, the characters on the scroll are themselves the subtitles. Both are also written as `.srt` files.
 * **Music**: a sustained score synthesized in Python (`tools/music.py`): a bowed-string ensemble pad moving through slow D-minor chord progressions, one per scene, darker with low drum pulses under the Li Ling chapter; a *xiao*-like bamboo flute sings a short phrase over each chapter card and the opening; a bronze bell marks the title, the word cards and the seal. It plays throughout, about 9.5 LU under the voice, swelling between scenes and settling a little lower under the reading of the letter. There are no plucked notes between lines or paragraphs.
 
+## Goal
+
+Introduce Sima Qian's *Letter to Ren An*, entirely in Chinese: the story behind it (Li Ling, the castration, the *Shiji*, Ren An's death sentence), then the full classical text read aloud with a modern Chinese translation on screen.
+
+- **Narration:** Mandarin, male voice (by request)
+- **Subtitles:** Chinese only: the letter inked onto a scroll as it is read, modern translation below
+
 ## Output
 
 | File | What it is |

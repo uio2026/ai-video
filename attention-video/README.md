@@ -28,6 +28,13 @@ Everything is made by code in this folder:
   * each chapter opens on an eight-note glass-bell motif;
   * in the multi-head chapter the motif enters in eight voices, one per head, which meet on one chord when the heads are concatenated.
 
+## Goal
+
+Explain the Transformer paper to engineers, block by block, with every tensor shape and attention worked out with real numbers.
+
+- **Narration:** English, male voice (by request)
+- **Subtitles:** English-Chinese
+
 ## Output
 
 | File | What it is |

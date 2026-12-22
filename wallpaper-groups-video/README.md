@@ -15,6 +15,13 @@ History runs through it: Owen Jones's *Grammar of Ornament* (1856), Jordan and K
 | VI | Spot the group · 认出它的群 | Schattschneider's questions, a quiz of four photographs, the Alhambra question |
 | | Closing | Von Laue's X-rays and the 230 space groups |
 
+## Goal
+
+Introduce the 17 two-dimensional symmetry (wallpaper) groups to curious viewers with school maths, with their history, so that a viewer can name the group of a real pattern and explain why there are exactly 17, including why rotations are limited to 2, 3, 4 and 6-fold.
+
+- **Narration:** English, male voice (coin flip)
+- **Subtitles:** English-Chinese
+
 ## How it looks and sounds
 
 The reasoning is animated with [Manim Community](https://www.manim.community/): the four moves acting on a tiled floor, three points fixing a move, lattices morphing into one another, the shortest-centre argument and the trace 2cos(2π/n), Conway's costs adding up to 2, and the recognition chart. The patterns are drawn on the GPU with ModernGL, each one computed per pixel from its group's operations and grown from one motif, with its rotation centres, mirrors and glide axes overlaid in the usual notation and its two names, the crystallographic (IUC) symbol and Conway's orbifold symbol. History is told over public-domain plates and photographs under free licences, with slow camera moves and dated labels. The narration is spoken by Kokoro; the score is an original piece synthesized in Python, a theme in D major moved the way the film moves a pattern (transposed, rotated, inverted and played backwards), with a small sound for each move and each group.

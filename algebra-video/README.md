@@ -11,6 +11,13 @@ Everything is made by code in this repository:
 
 The narration's word timings drive everything. Each visual event is cued to the moment a word is spoken, and the music's tempo is fitted so that the title hit, the chapter changes and the final chord land on the beat.
 
+## Goal
+
+Show a general audience the idea of symmetry and groups, and where it leads: Galois, crystals, physics, the Rubik's cube, cryptography.
+
+- **Narration:** English, female voice
+- **Subtitles:** English-Chinese
+
 ## Output
 
 | File | What it is |

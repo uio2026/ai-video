@@ -2,6 +2,13 @@
 
 In 2841, two orbital construction crews are working fourteen light-years apart. At Pelago and Orison they fit the final sections of two enormous gates. A field of solar collectors opens like flowers. The first ships reach Orison before the last ship has left Pelago. Over the next two centuries, the crews build a home above Orison and a swarm of collectors around its star.
 
+## Goal
+
+Two worlds build paired gates, deploy solar collectors and construct a rotating city and a Dyson swarm.
+
+- **Narration:** None
+- **Subtitles:** None
+
 ## Watching
 
 The two-minute extended cut is the default build. Watch `out/Lightspan-Extended.mp4` for the high-bitrate version or `out/Lightspan-Extended-compact.mp4` for the smaller copy. The two versions share 2,880 frames at 1920 × 1080, 24 fps, with 48 kHz stereo AAC. The extended score and effects mix is `out/Two Shores - Extended.wav`. The new posters are `out/extended/cover.jpg` and `out/extended/cover-vertical.jpg`.

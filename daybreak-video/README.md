@@ -2,6 +2,13 @@
 
 After 117 years of darkness, the courier *Peregrine* has one chance to ignite a manufactured sun. This two-minute science-fiction film follows a single ember from its cryostat to the first sunrise in living memory.
 
+## Goal
+
+A courier carries a spark through an asteroid belt to restart an orbital sun.
+
+- **Narration:** None
+- **Subtitles:** None
+
 ## Watching and editing
 
 - `out/Daybreak.mp4` is the master. `out/Daybreak-compact.mp4` is the smaller copy. Both run at 24 fps in a 1920 × 1080 frame, with a 1920 × 816 widescreen picture and stereo audio. Brief English intertitles carry the premise. There is no dialogue.

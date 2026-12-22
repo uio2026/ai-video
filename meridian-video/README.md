@@ -4,6 +4,13 @@ A piano plays to an empty hall the size of the Earth. A four-note question rises
 
 **2 min 33 s · solo piano · 6/8 · 68 bars · 30 fps**
 
+## Goal
+
+An original solo piano performance with changing landscapes and an orbit around Earth.
+
+- **Narration:** None
+- **Subtitles:** None
+
 ## Listen and watch
 
 | Time | Passage | Picture |

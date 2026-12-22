@@ -9,6 +9,13 @@ A nine-year-old and her grandfather get up before dawn to watch the first ship l
 - [English subtitles](out/The-Day-We-Leave.en.srt) and [Chinese subtitles](out/The-Day-We-Leave.zh.srt). Both languages are already visible in the picture.
 - [Horizontal cover](cover.jpg) and [vertical cover](cover-vertical.jpg)
 
+## Goal
+
+Imagine a future of shared prosperity, human choice and ecological repair through a grandfather and granddaughter watching an interstellar launch.
+
+- **Narration:** English, male voice
+- **Subtitles:** English-Chinese
+
 ## Production
 
 The film combines camera moves across fourteen painted illustrations with light, steam, drifting particles, an animated rocket and its reflection. The town meeting cuts to a procedural 3D model of rising water. It illustrates the decision facing the town and makes no prediction about an actual river. The characters are illustrated stills. The script, recording breaks and subtitle text live in [story.txt](story.txt), one shot name, pause in seconds, English line and Chinese line per row. The reading determines the edit, score cues and launch timing.

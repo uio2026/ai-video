@@ -16,6 +16,13 @@ An introduction to physics for everyone, narrated in English with English and Ch
 | IX | Inside matter · 物质深处 | Rutherford's gold foil, the atom as a stadium, protons, neutrons and quarks, the four forces, the Standard Model and the Higgs boson |
 | X | What we don't know · 未解之谜 | Dark matter in the Bullet Cluster, gravity and the quantum, a last drop |
 
+## Goal
+
+Introduce physics to a general audience, from motion, gravity, energy and heat through electricity, magnetism and light to relativity, the quantum and the inside of matter, with the most polished visuals possible.
+
+- **Narration:** English, male voice (coin flip)
+- **Subtitles:** English-Chinese
+
 ## How it looks and sounds
 
 The experiments are rendered on the GPU in two original engines written for this film. A small raymarched studio lights polished objects on a dark stage with soft shadows and reflections: Galileo's wooden ramp with brass gates, a brass pendulum, a chrome Newton's cradle, a copper coil with a magnet, a ball of metal heated until it glows, and a nucleus of protons and neutrons opening onto three quarks. An analytic water surface carries real wave physics: drops send out spreading packets of rings, two steady sources interfere, and a plane wave passes two slits and spreads into bands. Fields, orbits, gases and electrons are simulated and drawn as fine lines and glowing points; the formulas are typeset in Computer Modern. Real photographs and NASA footage carry the history and the wider world: portraits from Aristotle to Rutherford, the Apollo 15 hammer and feather, the Artemis I launch, the Sun, LIGO and the ATLAS detector. The score is synthesized: slow pads and glass bells with a soft, clockwork pulse, and the sounds of the experiments themselves (drops, Galileo's bells a second apart, the cradle's clicks, two light clocks ticking at different rates, LIGO's chirp).

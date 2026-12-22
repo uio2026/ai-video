@@ -16,6 +16,13 @@ No physics is assumed. People who already know some will find real data, current
 | 7 | What it leaves out · 它没有说的 | Gravity, dark matter, neutrino mass, antimatter, nineteen numbers, the W |
 | | The collision again | The same event, read line by line |
 
+## Goal
+
+Introduce the Standard Model of particle physics with its history and evidence, from the electron to the Higgs boson and what the theory leaves out, so that a viewer can read one real CERN collision.
+
+- **Narration:** English, female voice
+- **Subtitles:** English-Chinese
+
 ## How it looks and sounds
 
 Everything is drawn in beads of light, like tracks in a bubble chamber, with the small crosses that such photographs carry for measuring. The collision, the muon pairs and the four-lepton events are drawn from the CMS record. Chapters open over real bubble-chamber photographs.

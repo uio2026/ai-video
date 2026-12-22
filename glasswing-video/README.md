@@ -2,6 +2,13 @@
 
 A note travels down a silver string and sets a clockwork garden in motion. A butterfly appears between the chimes. When the bass fractures the mechanism, its pieces make a tunnel back to the garden, now in gold.
 
+## Goal
+
+An electronic instrumental brings a glass butterfly to life inside a clockwork garden.
+
+- **Narration:** None
+- **Subtitles:** None
+
 ## Watch and listen
 
 - `out/Glasswing.mp4` and `out/Glasswing-compact.mp4` are the high-bitrate and compact cuts. Each runs 2:40 at 1920 × 1080, 30 fps with stereo AAC. There are fast camera moves and brief bright transitions.

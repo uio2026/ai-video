@@ -13,6 +13,13 @@ Everyone in Japan knows them by three verses about a bird that will not sing. Ki
 | 四 | 徳川家康 | The hostage, Sekigahara, Edo, the bell, Osaka |
 | 結 | 天下餅とほととぎす | A forbidden print, the three verses turned round, and the bird |
 
+## Goal
+
+Introduce Oda Nobunaga, Toyotomi Hideyoshi and Tokugawa Ieyasu through the three cuckoo verses, setting the records against the later legends.
+
+- **Narration:** Japanese, female voice
+- **Subtitles:** Japanese-Chinese
+
 ## How it looks and sounds
 
 Paintings stand as folding screens in a dark room, with lamplight moving over their gold, or fill the frame under a slow camera. Between chapters, gold clouds like those in the screens close over the picture and open again. A relief map of Japan takes each ruler's colour as it spreads. The moonlit valley and the little cuckoo are drawn in code.
