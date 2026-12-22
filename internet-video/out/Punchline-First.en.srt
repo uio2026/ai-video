@@ -1,0 +1,339 @@
+1
+00:00:01,100 --> 00:00:02,975
+It only wanted to get next door!
+
+2
+00:00:04,225 --> 00:00:06,095
+I'm sorry. That was the end of the joke.
+
+3
+00:00:06,095 --> 00:00:07,575
+It got here first.
+
+4
+00:00:08,225 --> 00:00:09,290
+That isn't a mistake.
+
+5
+00:00:09,290 --> 00:00:10,978
+It's how the internet works.
+
+6
+00:00:17,528 --> 00:00:20,558
+Mia is in the kitchen. Her brother is in the next room.
+
+7
+00:00:20,558 --> 00:00:22,077
+She sends him a joke.
+
+8
+00:00:22,527 --> 00:00:25,205
+The phone cuts the message into pieces.
+
+9
+00:00:25,205 --> 00:00:27,005
+Each piece goes into an envelope,
+
+10
+00:00:27,005 --> 00:00:29,884
+with an address, a return address, and a number.
+
+11
+00:00:30,334 --> 00:00:31,423
+They're called packets.
+
+12
+00:00:31,423 --> 00:00:33,780
+From here on, they don't travel together.
+
+13
+00:00:35,130 --> 00:00:36,512
+First, though, a problem.
+
+14
+00:00:36,512 --> 00:00:39,225
+Mia's phone knows the name of the chat service.
+
+15
+00:00:39,225 --> 00:00:40,988
+It doesn't know where that is.
+
+16
+00:00:41,338 --> 00:00:43,809
+So it asks. There are machines that do nothing else
+
+17
+00:00:43,809 --> 00:00:45,749
+but turn names into numbers.
+
+18
+00:00:46,199 --> 00:00:48,151
+It takes a few hundredths of a second.
+
+19
+00:00:48,151 --> 00:00:50,389
+Nobody has ever said thank you.
+
+20
+00:00:51,639 --> 00:00:54,280
+Out of the flat, down the stairs, under the street.
+
+21
+00:00:54,280 --> 00:00:56,406
+At every crossing sits a router.
+
+22
+00:00:56,756 --> 00:00:58,321
+A router doesn't know the way.
+
+23
+00:00:58,321 --> 00:01:00,524
+It knows who might be a little closer.
+
+24
+00:01:00,974 --> 00:01:02,214
+"Not here. Try her."
+
+25
+00:01:02,214 --> 00:01:05,077
+That's the whole job, a few billion times a day.
+
+26
+00:01:06,327 --> 00:01:09,172
+On the way, the joke keeps changing its clothes.
+
+27
+00:01:09,172 --> 00:01:12,484
+From the phone to the box on the shelf, it's a radio wave.
+
+28
+00:01:12,484 --> 00:01:16,604
+Down the old wires, it's electricity. In the glass, it's light.
+
+29
+00:01:17,054 --> 00:01:18,294
+It's still the same joke.
+
+30
+00:01:18,294 --> 00:01:19,924
+It isn't getting any better.
+
+31
+00:01:21,474 --> 00:01:23,954
+Now, the joke is only going next door.
+
+32
+00:01:23,954 --> 00:01:27,216
+But the chat service keeps its machines where it likes.
+
+33
+00:01:27,216 --> 00:01:28,966
+Sometimes that's down the road.
+
+34
+00:01:28,966 --> 00:01:31,660
+Sometimes it's on the other side of an ocean.
+
+35
+00:01:32,110 --> 00:01:34,462
+And there's no satellite in this story.
+
+36
+00:01:34,462 --> 00:01:36,412
+Nearly everything between the continents
+
+37
+00:01:36,412 --> 00:01:38,593
+goes along the bottom of the sea.
+
+38
+00:01:39,143 --> 00:01:41,892
+The cable is about as thick as a garden hose.
+
+39
+00:01:41,892 --> 00:01:44,580
+Inside it are glass threads, as thin as a hair,
+
+40
+00:01:44,580 --> 00:01:45,539
+and light.
+
+41
+00:01:46,389 --> 00:01:47,900
+The fish are not impressed.
+
+42
+00:01:49,650 --> 00:01:52,849
+And here's where it was going. A hall the size of a field,
+
+43
+00:01:52,849 --> 00:01:55,706
+full of machines that belong to somebody else.
+
+44
+00:01:56,156 --> 00:01:57,421
+People call it the cloud.
+
+45
+00:01:57,421 --> 00:02:00,098
+It's the least cloud-like thing you've ever seen.
+
+46
+00:02:00,648 --> 00:02:02,815
+One of them looks at the joke, sees who it's for,
+
+47
+00:02:02,815 --> 00:02:05,913
+and sends it back the way it came. More or less.
+
+48
+00:02:07,263 --> 00:02:09,550
+On the way, packet three disappears.
+
+49
+00:02:09,550 --> 00:02:13,238
+Perhaps a router was too busy. Routers may simply drop things.
+
+50
+00:02:13,238 --> 00:02:14,569
+It's in the rules.
+
+51
+00:02:15,119 --> 00:02:17,127
+So the other end sends back a note.
+
+52
+00:02:17,127 --> 00:02:18,827
+"I have one, two and four."
+
+53
+00:02:18,827 --> 00:02:20,434
+And three is sent again.
+
+54
+00:02:21,084 --> 00:02:22,612
+The network promises nothing.
+
+55
+00:02:22,612 --> 00:02:24,327
+Only the two ends care.
+
+56
+00:02:25,777 --> 00:02:31,459
+The first message on the ARPANET was sent in October 1969, from Los Angeles.
+
+57
+00:02:31,459 --> 00:02:33,790
+It was supposed to say "login".
+
+58
+00:02:34,240 --> 00:02:37,031
+They typed L. It arrived. They typed O. It arrived.
+
+59
+00:02:37,031 --> 00:02:39,811
+They typed G, and the other computer crashed.
+
+60
+00:02:40,561 --> 00:02:43,013
+So the first word on the network was "lo".
+
+61
+00:02:44,663 --> 00:02:48,048
+Seventeen years later, the network nearly stopped for good.
+
+62
+00:02:48,048 --> 00:02:51,010
+Whenever something got lost, everybody sent it again.
+
+63
+00:02:51,010 --> 00:02:54,083
+So there was more traffic. So more got lost.
+
+64
+00:02:54,533 --> 00:02:59,153
+In 1986, one busy line slowed down to a thousandth of its speed.
+
+65
+00:02:59,603 --> 00:03:00,956
+The cure was good manners.
+
+66
+00:03:00,956 --> 00:03:03,068
+If your post gets lost, slow down.
+
+67
+00:03:03,068 --> 00:03:05,126
+If it gets through, speed up a little.
+
+68
+00:03:05,676 --> 00:03:07,463
+Billions of machines still do that,
+
+69
+00:03:07,463 --> 00:03:09,101
+and no one is in charge.
+
+70
+00:03:10,651 --> 00:03:12,340
+Back we come, by other roads.
+
+71
+00:03:12,340 --> 00:03:14,590
+One of them is cut. Nobody notices.
+
+72
+00:03:14,590 --> 00:03:16,617
+The routers point the other way.
+
+73
+00:03:17,167 --> 00:03:18,657
+Up the stairs, through the wall,
+
+74
+00:03:18,657 --> 00:03:20,330
+and into her brother's phone.
+
+75
+00:03:20,880 --> 00:03:22,220
+Two. Four. One. Three.
+
+76
+00:03:22,220 --> 00:03:23,953
+The phone puts them in order.
+
+77
+00:03:25,603 --> 00:03:27,725
+Why did the parcel cross the ocean?
+
+78
+00:03:29,175 --> 00:03:31,076
+It only wanted to get next door.
+
+79
+00:03:33,326 --> 00:03:34,841
+It took a quarter of a second.
+
+80
+00:03:34,841 --> 00:03:35,916
+He's in the next room.
+
+81
+00:03:35,916 --> 00:03:37,088
+He didn't laugh.
+
+82
+00:03:38,738 --> 00:03:39,394
+She'd like to know
+
+83
+00:03:39,394 --> 00:03:40,652
+whether it arrived.
+
+84
+00:03:43,302 --> 00:03:46,239
+This video was created by Uio and Claude.
+
+85
+00:03:46,239 --> 00:03:47,579
+Thanks for watching!

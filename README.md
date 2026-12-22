@@ -67,6 +67,11 @@ Each film has its own production approach. Many educational films pair a female 
 | 57 | **Everyone Is Listening** · 隔墙有耳 | Mathematics | how two strangers can agree on a secret while everybody listens, told on a night train by a suitcase, a thermos flask and a gramophone horn in a raincoat | 5:39 | [`secret-codes-video`](secret-codes-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 58 | **The Room with No Windows** · 没有窗的房间 | Science | how the brain guesses what is out there, as a film noir about a detective in a sealed office who has never seen light, with four experiments on the viewer | 4:42 | [`brain-video`](brain-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 59 | **Who Is Dreaming?** · 谁在做梦 | Literature & myth | eight stories from the *Zhuangzi*, in Chinese, painted in living ink: a fish that becomes a bird, a useless tree, some fish who are not consulted, a grave and a butterfly | 6:43 | [`zhuangzi-video`](zhuangzi-video/) | Claude Code | Claude Opus 5.6 | Finished |
+| 60 | **Punchline First** · 包袱先到 | Science | what happens to a message on its way to the next room, in one painted shot that goes right round the world with four envelopes and a joke whose end arrives first | 3:53 | [`internet-video`](internet-video/) | Claude Code | Claude Opus 5.6 | Finished |
+
+### Punchline First · 包袱先到
+
+Mia sends her brother a joke. He is in the next room, and the last line arrives first, because the joke travels in four envelopes that don't stay together. The film goes with them under the street, along the bottom of the sea, through a hall of other people's computers and home by another road, in one sideways shot through a painted world whose ends meet. A tune with eight bars arrives out of order too. See [the film and production notes](internet-video/).
 
 ### Who Is Dreaming? · 谁在做梦
 

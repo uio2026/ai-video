@@ -1,0 +1,424 @@
+1
+00:00:01,100 --> 00:00:02,975
+It only wanted to get next door!
+它只是想去隔壁！
+
+2
+00:00:04,225 --> 00:00:06,095
+I'm sorry. That was the end of the joke.
+抱歉，那是笑话的结尾。
+
+3
+00:00:06,095 --> 00:00:07,575
+It got here first.
+它先到了。
+
+4
+00:00:08,225 --> 00:00:09,290
+That isn't a mistake.
+这不是出错。
+
+5
+00:00:09,290 --> 00:00:10,978
+It's how the internet works.
+互联网就是这么工作的。
+
+6
+00:00:17,528 --> 00:00:20,558
+Mia is in the kitchen. Her brother is in the next room.
+米娅在厨房，她哥哥在隔壁房间。
+
+7
+00:00:20,558 --> 00:00:22,077
+She sends him a joke.
+她给他发了一个笑话。
+
+8
+00:00:22,527 --> 00:00:25,205
+The phone cuts the message into pieces.
+手机把这条消息切成几块。
+
+9
+00:00:25,205 --> 00:00:27,005
+Each piece goes into an envelope,
+每一块装进一个信封，
+
+10
+00:00:27,005 --> 00:00:29,884
+with an address, a return address, and a number.
+写上收信地址、寄信地址，还有编号。
+
+11
+00:00:30,334 --> 00:00:31,423
+They're called packets.
+它们叫数据包。
+
+12
+00:00:31,423 --> 00:00:33,780
+From here on, they don't travel together.
+从这里开始，它们各走各的。
+
+13
+00:00:35,130 --> 00:00:36,512
+First, though, a problem.
+不过，先有个问题。
+
+14
+00:00:36,512 --> 00:00:39,225
+Mia's phone knows the name of the chat service.
+米娅的手机知道聊天服务叫什么名字，
+
+15
+00:00:39,225 --> 00:00:40,988
+It doesn't know where that is.
+却不知道它在哪儿。
+
+16
+00:00:41,338 --> 00:00:43,809
+So it asks. There are machines that do nothing else
+所以它去问。有些机器，专门做一件事：
+
+17
+00:00:43,809 --> 00:00:45,749
+but turn names into numbers.
+把名字变成号码。
+
+18
+00:00:46,199 --> 00:00:48,151
+It takes a few hundredths of a second.
+只要百分之几秒。
+
+19
+00:00:48,151 --> 00:00:50,389
+Nobody has ever said thank you.
+从来没有人说过谢谢。
+
+20
+00:00:51,639 --> 00:00:54,280
+Out of the flat, down the stairs, under the street.
+出了门，下了楼，钻到街道底下。
+
+21
+00:00:54,280 --> 00:00:56,406
+At every crossing sits a router.
+每个路口，都坐着一台路由器。
+
+22
+00:00:56,756 --> 00:00:58,321
+A router doesn't know the way.
+路由器不认识路。
+
+23
+00:00:58,321 --> 00:01:00,524
+It knows who might be a little closer.
+它只知道，谁大概更近一点。
+
+24
+00:01:00,974 --> 00:01:02,214
+"Not here. Try her."
+“不是这儿，问问她。”
+
+25
+00:01:02,214 --> 00:01:05,077
+That's the whole job, a few billion times a day.
+全部的工作就是这个，每天几十亿次。
+
+26
+00:01:06,327 --> 00:01:09,172
+On the way, the joke keeps changing its clothes.
+一路上，这个笑话不停地换衣服。
+
+27
+00:01:09,172 --> 00:01:12,484
+From the phone to the box on the shelf, it's a radio wave.
+从手机到架子上的盒子，它是无线电波；
+
+28
+00:01:12,484 --> 00:01:16,604
+Down the old wires, it's electricity. In the glass, it's light.
+在老电线里，它是电；在玻璃里，它是光。
+
+29
+00:01:17,054 --> 00:01:18,294
+It's still the same joke.
+笑话还是那个笑话。
+
+30
+00:01:18,294 --> 00:01:19,924
+It isn't getting any better.
+并没有变得更好笑。
+
+31
+00:01:21,474 --> 00:01:23,954
+Now, the joke is only going next door.
+这个笑话，不过是要去隔壁。
+
+32
+00:01:23,954 --> 00:01:27,216
+But the chat service keeps its machines where it likes.
+可是，聊天服务爱把机器放哪儿就放哪儿。
+
+33
+00:01:27,216 --> 00:01:28,966
+Sometimes that's down the road.
+有时候就在附近，
+
+34
+00:01:28,966 --> 00:01:31,660
+Sometimes it's on the other side of an ocean.
+有时候在大洋对岸。
+
+35
+00:01:32,110 --> 00:01:34,462
+And there's no satellite in this story.
+而且，这个故事里没有卫星。
+
+36
+00:01:34,462 --> 00:01:36,412
+Nearly everything between the continents
+大陆之间，几乎所有的数据，
+
+37
+00:01:36,412 --> 00:01:38,593
+goes along the bottom of the sea.
+都走海底。
+
+38
+00:01:39,143 --> 00:01:41,892
+The cable is about as thick as a garden hose.
+海底电缆，大约和浇花的水管一样粗。
+
+39
+00:01:41,892 --> 00:01:44,580
+Inside it are glass threads, as thin as a hair,
+里面是细如发丝的玻璃纤维，
+
+40
+00:01:44,580 --> 00:01:45,539
+and light.
+还有光。
+
+41
+00:01:46,389 --> 00:01:47,900
+The fish are not impressed.
+鱼对此不以为然。
+
+42
+00:01:49,650 --> 00:01:52,849
+And here's where it was going. A hall the size of a field,
+它要去的地方就是这儿：一座跟田地一样大的大厅，
+
+43
+00:01:52,849 --> 00:01:55,706
+full of machines that belong to somebody else.
+里面全是别人的机器。
+
+44
+00:01:56,156 --> 00:01:57,421
+People call it the cloud.
+人们管它叫“云”。
+
+45
+00:01:57,421 --> 00:02:00,098
+It's the least cloud-like thing you've ever seen.
+你从没见过这么不像云的东西。
+
+46
+00:02:00,648 --> 00:02:02,815
+One of them looks at the joke, sees who it's for,
+其中一台看了看笑话，看清是给谁的，
+
+47
+00:02:02,815 --> 00:02:05,913
+and sends it back the way it came. More or less.
+又把它送了回去，差不多原路返回。
+
+48
+00:02:07,263 --> 00:02:09,550
+On the way, packet three disappears.
+半路上，三号包不见了。
+
+49
+00:02:09,550 --> 00:02:13,238
+Perhaps a router was too busy. Routers may simply drop things.
+也许是哪台路由器太忙。路由器可以直接把东西丢掉。
+
+50
+00:02:13,238 --> 00:02:14,569
+It's in the rules.
+规则就是这么写的。
+
+51
+00:02:15,119 --> 00:02:17,127
+So the other end sends back a note.
+于是，另一头回了张条子：
+
+52
+00:02:17,127 --> 00:02:18,827
+"I have one, two and four."
+“一、二、四收到了。”
+
+53
+00:02:18,827 --> 00:02:20,434
+And three is sent again.
+三号就再寄一次。
+
+54
+00:02:21,084 --> 00:02:22,612
+The network promises nothing.
+网络什么都不保证。
+
+55
+00:02:22,612 --> 00:02:24,327
+Only the two ends care.
+真正在乎的，只有两头。
+
+56
+00:02:25,777 --> 00:02:31,459
+The first message on the ARPANET was sent in October 1969, from Los Angeles.
+阿帕网上的第一条消息，是1969年10月从洛杉矶发出的。
+
+57
+00:02:31,459 --> 00:02:33,790
+It was supposed to say "login".
+它本来应该是“login”。
+
+58
+00:02:34,240 --> 00:02:37,031
+They typed L. It arrived. They typed O. It arrived.
+他们输入 L，到了。输入 O，也到了。
+
+59
+00:02:37,031 --> 00:02:39,811
+They typed G, and the other computer crashed.
+输入 G，对面的计算机死机了。
+
+60
+00:02:40,561 --> 00:02:43,013
+So the first word on the network was "lo".
+所以，网上第一个词是“lo”：瞧！
+
+61
+00:02:44,663 --> 00:02:48,048
+Seventeen years later, the network nearly stopped for good.
+十七年后，它差点彻底堵死。
+
+62
+00:02:48,048 --> 00:02:51,010
+Whenever something got lost, everybody sent it again.
+只要丢了东西，大家就再发一遍。
+
+63
+00:02:51,010 --> 00:02:54,083
+So there was more traffic. So more got lost.
+于是更挤，于是丢得更多。
+
+64
+00:02:54,533 --> 00:02:59,153
+In 1986, one busy line slowed down to a thousandth of its speed.
+1986年，一条繁忙的线路，慢到了原来的千分之一。
+
+65
+00:02:59,603 --> 00:03:00,956
+The cure was good manners.
+药方，是讲礼貌。
+
+66
+00:03:00,956 --> 00:03:03,068
+If your post gets lost, slow down.
+你的信丢了，就慢一点。
+
+67
+00:03:03,068 --> 00:03:05,126
+If it gets through, speed up a little.
+寄到了，再稍微快一点。
+
+68
+00:03:05,676 --> 00:03:07,463
+Billions of machines still do that,
+几十亿台机器，至今都这么做，
+
+69
+00:03:07,463 --> 00:03:09,101
+and no one is in charge.
+而且没有人管着它们。
+
+70
+00:03:10,651 --> 00:03:12,340
+Back we come, by other roads.
+回程，走的是别的路。
+
+71
+00:03:12,340 --> 00:03:14,590
+One of them is cut. Nobody notices.
+有条路断了，没有人发现。
+
+72
+00:03:14,590 --> 00:03:16,617
+The routers point the other way.
+路由器换个方向一指。
+
+73
+00:03:17,167 --> 00:03:18,657
+Up the stairs, through the wall,
+上楼，穿墙，
+
+74
+00:03:18,657 --> 00:03:20,330
+and into her brother's phone.
+进了她哥哥的手机。
+
+75
+00:03:20,880 --> 00:03:22,220
+Two. Four. One. Three.
+二、四、一、三。
+
+76
+00:03:22,220 --> 00:03:23,953
+The phone puts them in order.
+手机把它们排好。
+
+77
+00:03:25,603 --> 00:03:27,725
+Why did the parcel cross the ocean?
+包裹为什么要横渡大洋？
+
+78
+00:03:29,175 --> 00:03:31,076
+It only wanted to get next door.
+它只是想去隔壁。
+
+79
+00:03:33,326 --> 00:03:34,841
+It took a quarter of a second.
+总共用了四分之一秒。
+
+80
+00:03:34,841 --> 00:03:35,916
+He's in the next room.
+他就在隔壁。
+
+81
+00:03:35,916 --> 00:03:37,088
+He didn't laugh.
+他没笑。
+
+82
+00:03:38,738 --> 00:03:39,394
+She'd like to know
+她想知道，
+
+83
+00:03:39,394 --> 00:03:40,652
+whether it arrived.
+收到了没有。
+
+84
+00:03:43,302 --> 00:03:46,239
+This video was created by Uio and Claude.
+本片由 Uio 与 Claude 制作。
+
+85
+00:03:46,239 --> 00:03:47,579
+Thanks for watching!
+感谢观看！
