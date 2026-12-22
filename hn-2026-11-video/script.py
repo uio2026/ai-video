@@ -12,25 +12,27 @@ SAY = {
     'Qwen': '[Qwen](/kwˈɛn/)',
     'Riemann': '[Riemann](/ɹˈimɑn/)',
     'Uio': '[Uio](/jˈu ˈI ˈO/)',
+    '111.50': '[111.50](/wˈʌn ᵻlˈɛvən fˈɪfti/)',
+    '97.17': '[97.17](/nˈInti sˈɛvən sˌɛvəntˈin/)',
 }
 
 SHOTS = [
  ('open', 1.4, [
   ("Good evening. | Here is the forecast for November 2026.", "晚上好。 | 现在播报2026年11月的天气预报。", .5, ['count']),
   ("Nvidia: settled, with no change at the top. | Anthropic: mild. | Mathematics: nothing expected for a hundred years.", "英伟达：天气稳定，高层没有变动。 | Anthropic：温和。 | 数学：未来一百年，预计无事发生。", .9, []),
-  ("We have since received some complaints.", "后来，我们收到了一些投诉。", .8, [])], .3),
+  ("We have since received some complaints.", "后来，我们收到了一些投诉。", .8, [])], 2.4),
 
  ('title', .8, [
   ("This is The Hacker News Weather.", "这里是《黑客新闻天气预报》。", 2.6, [])], .3),
 
- ('rules', .8, [
+ ('rules', 1.4, [
   ("Hacker News is a site where people in tech | post links, vote on them, and disagree.", "黑客新闻是科技圈的一个网站： | 大家在那里贴链接、投票，然后争论。", .4, []),
   ("In November, 1,933 stories got fifty points or more. | We put the biggest 744 on one map.", "11月，有1933个帖子拿到了50分以上。 | 我们把其中最大的744个放上了一张地图。", .5, ['count']),
   ("The higher the mountain, the more votes. | The worse the weather, the more comments per vote.", "山越高，票数越多。 | 天气越坏，每一票引来的评论越多。", .5, []),
   ("So a calm mountain is something people admired. | A hurricane is something people had opinions about.", "所以，晴天里的高山，是大家佩服的事。 | 刮飓风的地方，是大家都有话要说的事。", .5, []),
   ("We counted on the 22nd of December. | Neither Hacker News nor its owner, Y Combinator, | had any part in this film.", "统计日期是12月22日。 | 本片与黑客新闻及其所有者 | Y Combinator无关。", .7, ['count'])], .3),
 
- ('nv_letter', 1.0, [
+ ('nv_letter', 3.0, [
   ("We begin in the west, with Nvidia. | Forecast: settled.", "先看西部的英伟达。 | 预报：稳定。", .7, []),
   ("On November 8th, Jensen Huang, who had run the company | since 1993, wrote to the staff to apologize for an affair.", "11月8日，自1993年起执掌公司的黄仁勋 | 致信员工，为一段婚外情道歉。", .4, ['nv_letter']),
   ("The board opened an independent investigation. | Its question was national security.", "董事会启动了独立调查。 | 要查的是国家安全。", .5, ['nv_letter']),
@@ -47,7 +49,7 @@ SHOTS = [
   ("That day, the shares closed up thirty-one percent. | The investigation goes on.", "当天，股价收涨31%。 | 调查仍在继续。", .5, ['nv_shares', 'nv_back']),
   ("The most answered comment asked who really governs a company: | the board, or everyone who needs the boss.", "得到回复最多的那条评论在问：一家公司到底谁说了算？ | 是董事会，还是离不开老板的那些人？", .9, ['nv_debate'])], .3),
 
- ('an_disclose', 1.0, [
+ ('an_disclose', 2.6, [
   ("Next, Anthropic. | A disclosure before we land.", "下一站，Anthropic。 | 降落之前，先作一项声明。", .4, []),
   ("This film was made with Claude, | and Claude is made by Anthropic.", "本片是用Claude制作的， | 而Claude是Anthropic的产品。", .4, ['made']),
   ("So the forecaster works for the weather. | Please keep that in mind.", "也就是说，预报员是给天气打工的。 | 请各位心里有数。", .9, [])], .2),
@@ -76,7 +78,7 @@ SHOTS = [
   ("So at the end of November: reported by many, denied by the company, | and not settled by anyone.", "所以，到11月底：很多人这么说，公司否认， | 谁也没能下定论。", .5, ['sab_study', 'sab_reply']),
   ("Remember who is reading you this forecast.", "别忘了，这份预报是谁在念。", 1.0, ['made'])], .3),
 
- ('race_astra', 1.0, [
+ ('race_astra', 2.8, [
   ("To the other labs. | Forecast: quiet, as everyone has just released something.", "再看其他实验室。 | 预报：平静，因为大家都刚发布过新品。", .6, []),
   ("On the 2nd, researchers said that OpenAI's Astra | could read the raw weights of a small network | and tell which game it had been trained to play.", "2日，研究人员说，OpenAI的Astra | 能读懂一个小型神经网络的原始权重， | 并说出它受训玩的是哪个游戏。", .4, ['astra']),
   ("It even edited another model, | and its maths score rose from 8 percent to 48.", "它甚至修改了另一个模型， | 让对方的数学成绩从8%升到48%。", .5, ['astra']),
@@ -89,7 +91,7 @@ SHOTS = [
   ("They came with charts. | In its own charts, each of them did very well.", "新品都附带图表。 | 在自家的图表里，个个表现出色。", .5, ['charts']),
   ("In the Gemini thread, someone suggested | choosing the model by roulette.", "在Gemini的帖子里，有人建议 | 用轮盘赌来选模型。", .8, ['roulette'])], .3),
 
- ('math_day', 1.0, [
+ ('math_day', 2.8, [
   ("Mathematics. Forecast: | nothing for a hundred years.", "数学。预报： | 一百年内无事发生。", .7, []),
   ("Since 1859, people have tried to prove the Riemann hypothesis, | which is about how the prime numbers are spread.", "自1859年以来，人们一直想证明黎曼猜想， | 它讲的是质数如何分布。", .4, ['rh_history']),
   ("On the 20th of November, two proofs were announced. | On the same day.", "11月20日，有人宣布了证明。而且是两份， | 在同一天。", .8, ['rh_two']),
@@ -111,7 +113,7 @@ SHOTS = [
   ("On the 30th, the experts reported. It is an important result. | It is not a practical attack. | Carry on with the upgrade.", "30日，专家给出了结论：这是重要的成果， | 但不是能用于实战的攻击。 | 加密升级，照常进行。", .4, ['crypto_calm']),
   ("The storm of the century, downgraded to light rain.", "世纪风暴，降级为小雨。", .9, [])], .3),
 
- ('sec_star', 1.0, [
+ ('sec_star', 2.8, [
   ("Security. Forecast: | please remember your password.", "安全。预报： | 请记好您的密码。", .7, []),
   ("On some Linux servers, set up in one particular way, | that was optional. | An account that no one could log in to | would accept any password that was long enough.", "在某些以特定方式配置的Linux服务器上， | 这倒不是必需的。 | 一个谁都不该登录的账户， | 只要密码够长，随便什么都放行。", .5, ['star']),
   ("The reason was one star. Since 1980, it had meant: no entry. | In 2012, one library also began to use it for: | something went wrong.", "原因是一个星号。从1980年起，它的意思是：禁止进入。 | 2012年，有个程序库开始也用它来表示： | 出错了。", .5, ['star_history']),
@@ -126,7 +128,7 @@ SHOTS = [
   ("And on Friday the 13th, all departures in the United States | were stopped for more than four hours. | One router had sent too much data.", "而在13日，星期五，美国所有航班 | 停止起飞四个多小时。 | 因为一台路由器发送了太多数据。", .5, ['faa']),
   ("Officials found no sign of an attack. | In November, that counted as good news.", "官方没有发现攻击的迹象。 | 在11月，这就算好消息了。", .8, ['faa'])], .3),
 
- ('dev', 1.0, [
+ ('dev', 2.8, [
   ("Your own devices. | Forecast: they are yours.", "您自己的设备。 | 预报：它们是您的。", .8, []),
   ("Audible removed the button | that let its American customers download, from its website, | the audiobooks they had paid for.", "Audible在美国网站上取消了一个按钮， | 顾客原本可以用它下载 | 自己花钱买的有声书。", .5, ['audible']),
   ("A developer said that Apple had suspended their account | for 69 days, and no human would answer.", "一位开发者说，苹果停用了自己的账户， | 整整69天，没有一个真人回复。", .4, ['apple']),
@@ -134,25 +136,25 @@ SHOTS = [
   ("And at a Dutch bank, paying by app stopped working | on phones with an independent version of Android.", "荷兰一家银行的应用内付款， | 在装有独立版安卓的手机上用不了了。", .5, ['bank']),
   ("Someone else broke into the computer in a car. | Their own car. | They wanted to change the clock.", "还有一个人，攻破了一辆车的电脑。 | 那是自己的车。 | 目的是把时间调准。", 1.0, ['car'])], .3),
 
- ('make', 1.0, [
+ ('make', 2.8, [
   ("And now, sunshine: | the things people made.", "现在，阳光来了： | 看看大家做出来的东西。", .5, []),
   ("Ladybird, a web browser built from nothing, | is ready to try. | It will crash sometimes, said its makers, cheerfully.", "从零写起的浏览器Ladybird， | 可以试用了。 | 作者们高高兴兴地说：它有时会崩溃。", .5, ['ladybird']),
   ("Carnegie Mellon put computer science courses online for free. | 2,390 points, and hardly a breath of wind.", "卡内基梅隆大学把计算机课程免费放上了网。 | 2390分，几乎一丝风都没有。", .5, ['cmu']),
   ("Someone recorded the sound of buttons. | Good buttons, professionally recorded.", "有人录下了按钮的声音。 | 好按钮，专业录音。", 1.1, ['buttons']),
   ("And a website about folding paper airplanes | got 1,301 points.", "还有一个教人折纸飞机的网站， | 得了1301分。", .6, ['paper'])], .3),
 
- ('ship', .8, [
+ ('ship', 2.0, [
   ("A slightly larger aircraft had 1,767. | On the 14th, a Starship came back from orbit, | and the tower caught it.", "一架稍大一点的飞行器得了1767分。 | 14日，一艘星舰从轨道返回， | 被发射塔接住了。", .6, ['ship']),
   ("No one had ever caught a ship from orbit before. | Painted on its side were the words: Don't Panic.", "从来没有人接住过从轨道返回的飞船。 | 它身上写着：别慌。", 1.2, ['ship'])], .5),
 
- ('bye', 1.8, [
+ ('bye', 3.4, [
   ("Some things ended in November.", "11月，也有一些告别。", .9, []),
   ("Python's community learned that Tim Peters had died, in July. | He wrote the Zen of Python, and the sorting method, | Timsort, that so many programs use every day.", "Python社区得知，蒂姆·彼得斯已在7月去世。 | 他写下了《Python之禅》，也设计了排序算法 | Timsort，无数程序每天都在用它。", .7, ['tim']),
   ("People remembered his patience. | He answered every question, and explained.", "人们记得他的耐心。 | 每个问题他都回答，而且讲明道理。", 1.1, ['tim_kind']),
   ("Salon, an early magazine of the web, | closed after thirty-one years.", "早期的网络杂志Salon， | 在三十一年后停刊。", .8, ['salon']),
   ("And BugMeNot, which since 2003 had shared passwords | so that people could simply read, is gone too.", "还有BugMeNot。从2003年起，它让人们共用密码， | 只为了能安心读点东西。它也关闭了。", 1.6, ['bugmenot'])], .8),
 
- ('next', 1.2, [
+ ('next', 2.8, [
   ("And so, the forecast for December, | issued, with our usual punctuality, on the 22nd of December.", "最后是12月的天气预报。 | 本台一向准时，发布日期：12月22日。", .6, ['count']),
   ("Nvidia: settled. | No story will reach 4,060 points. | Anthropic will not be the windiest region.", "英伟达：稳定。 | 没有任何帖子会达到4060分。 | Anthropic不会是风最大的地区。", .5, ['nv_points', 'an_wind']),
   ("And in mathematics, | nothing for a hundred years.", "至于数学， | 一百年内无事发生。", .8, []),
