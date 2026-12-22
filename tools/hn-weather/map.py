@@ -76,7 +76,7 @@ void main(){ vec2 px=(gl_FragCoord.xy+jit-vec2(960.,540.))/540.*tan(fov*.5); vec
    float cb; float cs=1.-.55*smoothstep(.15,.9,cover(P.xz+sun.xz/sun.y*1.6,cb)); c=al*(sc*max(dot(n,sun),0.)*sh*cs+am*ao*(.65+.35*n.y)); float r=inb?textureLod(reg,uvp,0.).r*255.:0.; float off=focus<0.?0.:step(.5,abs(r-focus)); c=mix(c,mix(vec3(dot(c,vec3(.3,.6,.1))),c,.55)*.62,off*focusk);
   } else { vec2 q=P.xz; float sf=inb?bk.b:0.; vec2 w=vec2(vn(q*2.6+vec2(t*.22,t*.10))-.5,vn(q*2.6+vec2(9.-t*.13,t*.2))-.5)*.10+vec2(vn(q*9.+t*.6)-.5,vn(q*9.+7.-t*.5)-.5)*.05; vec3 n=normalize(vec3(w.x,1.,w.y)); float fr=.03+.97*pow(1.-max(dot(n,-rd),0.),5.);
    vec3 deep=mix(vec3(.006,.045,.10),vec3(.012,.020,.055),dusk), sh=mix(vec3(.03,.25,.31),vec3(.03,.07,.14),dusk); c=mix(deep,sh,smoothstep(.05,.8,sf)); float ring=abs(fract(sf*7.-t*.10)-.5); c+=mix(vec3(.10,.24,.27),vec3(.10,.10,.16),dusk)*smoothstep(.44,.5,ring)*smoothstep(.06,.3,sf)*(1.-smoothstep(.62,.9,sf));
-   c*=.45+.55*bk.r*bk.g; vec3 rf=reflect(rd,n); c=mix(c,skyc(vec3(rf.x,abs(rf.y),rf.z)),fr*.75); c+=sc*pow(max(dot(rf,sun),0.),190.)*1.6*bk.r; vec2 gl=abs(fract(q/3.)-.5)*3.; c+=vec3(.05,.10,.13)*(1.-dusk)*smoothstep(.02+T*.0006,.0,min(gl.x,gl.y))*.35*(inb?1.:.6); }
+   c*=.45+.55*bk.r*bk.g; vec3 rf=reflect(rd,n); c=mix(c,skyc(vec3(rf.x,abs(rf.y),rf.z)),fr*.75); c+=sc*pow(max(dot(rf,sun),0.),190.)*.22*bk.r; vec2 gl=abs(fract(q/3.)-.5)*3.; c+=vec3(.05,.10,.13)*(1.-dusk)*smoothstep(.02+T*.0006,.0,min(gl.x,gl.y))*.35*(inb?1.:.6); }
   if(clear<.5) for(int i=0;i<4;i++) if(lamps[i].w>0.){ vec3 d=lamps[i].xyz-P; c+=vec3(1.,.56,.20)*lamps[i].w*.34/(.12+dot(d,d)); }
   if(bolt.w>0.){ vec3 d=bolt.xyz-P; c+=vec3(.75,.85,1.)*bolt.w*1.5/(.5+dot(d,d))*(.4+c*2.); }
   c=mix(c,skyc(vec3(rd.x,.02,rd.z)),fogk(T)); }
@@ -93,7 +93,7 @@ in vec2 uv; uniform sampler2D src; uniform sampler2D airt; uniform float passes;
 float hash(vec2 p){ vec3 q=fract(vec3(p.xyx)*.1031); q+=dot(q,q.yzx+33.33); return fract((q.x+q.y)*q.z); }
 vec3 tone(vec3 x){ return clamp((x*(2.51*x+.03))/(x*(2.43*x+.59)+.14),0.,1.); }
 void main(){ vec3 c=texture(src,uv).rgb/passes; vec4 a=vec4(0); float ws=0.; for(int y=-3;y<=3;y++) for(int x=-3;x<=3;x++){ float g=exp(-float(x*x+y*y)/5.); a+=g*texelFetch(airt,clamp(ivec2(gl_FragCoord.xy)+ivec2(x,y),ivec2(0),ivec2(1919,1079)),0); ws+=g; } a/=ws*passes; c=(c*a.a+a.rgb)*expo; vec2 d=(uv-.5)*vec2(1.1,1.); c*=1.-.42*smoothstep(.16,.75,dot(d,d)*1.6); c=tone(c*.78); float l=dot(c,vec3(.2126,.7152,.0722)); c=mix(vec3(l),c,1.02); c=pow(clamp(c,0.,1.),vec3(1./2.2)); c*=1.-shade*.55*smoothstep(.22,.02,uv.y);
- c+=(hash(gl_FragCoord.xy+frame*7.13)+hash(gl_FragCoord.yx+frame*3.77)-1.)*.010; vec4 t=texture(over,vec2(uv.x,1.-uv.y)); o=vec4(c*(1.-t.a)+t.rgb,1); }'''
+ c+=(hash(gl_FragCoord.xy+frame*7.13)+hash(gl_FragCoord.yx+frame*3.77)-1.)*.010; vec4 t=texture(over,vec2(uv.x,1.-uv.y)); o=vec4(mix(c,t.rgb,t.a),1); }'''
 
 
 def halton(i, b):
@@ -152,7 +152,7 @@ class Map:
         if not q: return
         p = self.peaks[pid]; hue = heat(p.height); x, y = q[0] + dx, q[1] + dy; lines = wrap(title, size, 800, limit); lh = size * 1.12; zs = size * .74; num = f'{round(p.height ** 2 * 4000):,}' if points else ''
         nw = width(num, size * .92, 900) + 34 if points else 14; w = max([width(l, size, 800) for l in lines] + [width(zh, zs, 700) if zh else 0]) + nw + 46; h = lh * len(lines) + (zs * 1.38 if zh else 0) + 26; a = ramp(k, 0, .35); g = ease(k, .15, 1)
-        X = min(max(40, x - w * align), W - 40 - w); Y = max(36, y - h); ex = min(max(q[0], X + 24), X + w - 24); c.drawLine(q[0], q[1], mix(q[0], ex, a), mix(q[1], Y + h, a), pen('#000000', 7, .28 * a)); c.drawLine(q[0], q[1], mix(q[0], ex, a), mix(q[1], Y + h, a), pen(CREAM, 3, a)); c.drawCircle(q[0], q[1], 7 * a, fill(CREAM)); c.drawCircle(q[0], q[1], 4 * a, fill(hue))
+        X = min(max(40, x - w * align), W - 40 - w); Y = max(124 if X < 440 or X + w > W - 500 else 36, y - h); ex = min(max(q[0], X + 24), X + w - 24); c.drawLine(q[0], q[1], mix(q[0], ex, a), mix(q[1], Y + h, a), pen('#000000', 7, .28 * a)); c.drawLine(q[0], q[1], mix(q[0], ex, a), mix(q[1], Y + h, a), pen(CREAM, 3, a)); c.drawCircle(q[0], q[1], 7 * a, fill(CREAM)); c.drawCircle(q[0], q[1], 4 * a, fill(hue))
         c.save(); c.clipRect(skia.Rect.MakeXYWH(X - 30, Y - 30, (w + 60) * g, h + 70)); r = skia.Rect.MakeXYWH(X, Y, w, h); c.drawRect(r.makeOffset(4, 8), shadow(9, .42)); c.drawRect(r, fill(NAVY, .94)); c.drawRect(skia.Rect.MakeXYWH(X, Y, nw, h), fill(hue))
         if points: text(c, num, X + nw / 2, Y + h / 2 + size * .33, size * .92, fill(NAVY if p.height < .72 else '#ffffff'), 900, .5)
         for i, l in enumerate(lines): text(c, l, X + nw + 22, Y + 13 + lh * (i + .80), size, fill(CREAM), 800)
@@ -204,7 +204,7 @@ def _wind(c, w, h=CREAM):
     for y, a, b, r in ((-.24, -.62, .30, .17), (.02, -.70, .52, .20), (.28, -.46, .16, .15)):
         p = skia.Path(); p.moveTo(a, y); p.lineTo(b, y); p.arcTo(skia.Rect.MakeXYWH(b - r, y - 2 * r, 2 * r, 2 * r), 90, -250, False); c.drawPath(p, pen(h, w))
 def icon(c, kind, x, y, s, back=True):
-    c.save(); c.translate(x, y); c.scale(s, s); face_ = {'calm': '#2f86c5', 'breeze': '#3c78b5', 'wind': '#4a6a9c', 'storm': '#46457f', 'hurricane': '#9c2447'}[kind]
+    c.save(); c.translate(x, y); c.scale(s, s); face_ = {'calm': '#2f86c5', 'breeze': '#3c78b5', 'wind': '#4a6a9c', 'storm': '#46457f', 'rain': '#4a6a9c', 'hurricane': '#9c2447'}[kind]
     if back: c.drawCircle(.05, .10, 1.04, shadow(.10, .45)); c.drawCircle(0, 0, 1.04, fill('#f7efdc')); c.drawCircle(0, 0, .93, fill(face_)); c.save(); q = skia.Path(); q.addCircle(0, 0, .93); c.clipPath(q, True); c.drawCircle(-.25, -.55, .95, fill('#ffffff', .10)); c.restore()
     def sun(a, b, r):
         for i in range(8): u = i * math.pi / 4 + .2; c.drawLine(a + math.cos(u) * r * 1.38, b + math.sin(u) * r * 1.38, a + math.cos(u) * r * 1.85, b + math.sin(u) * r * 1.85, pen(GOLD, r * .26))
@@ -212,6 +212,7 @@ def icon(c, kind, x, y, s, back=True):
     if kind == 'calm': sun(0, 0, .36)
     if kind == 'breeze': sun(.24, -.26, .25); c.drawPath(_cloud(-.08, .16, .92), fill(CREAM))
     if kind == 'wind': _wind(c, .115)
+    if kind == 'rain': c.drawPath(_cloud(0, -.14, 1.0), fill('#dfe3ee')); [c.drawLine(x, .34, x - .10, .62, pen('#7cc4ef', .09)) for x in (-.26, .04, .34)]
     if kind == 'storm':
         c.drawPath(_cloud(0, -.16, 1.0), fill('#dfe3ee')); p = skia.Path(); [p.lineTo(*q) if i else p.moveTo(*q) for i, q in enumerate(((.10, .10), (-.20, .50), (.0, .50), (-.10, .84), (.28, .38), (.07, .38), (.22, .10)))]; p.close(); c.drawPath(p, fill(GOLD))
     if kind == 'hurricane':
