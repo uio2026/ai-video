@@ -55,6 +55,11 @@ Each film has its own production approach. Many educational films pair a female 
 | 45 | **The Fly in the Bottle** · 瓶中之蝇 | History & culture | the life and two philosophies of Ludwig Wittgenstein, from a poker in Cambridge to language as a picture, language as a game and the way out of the fly-bottle | 8:45 | [`wittgenstein-video`](wittgenstein-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 46 | **You, in Sixteen Chapters** · 十六章里的你 | Science | an introduction to the textbook *Psychology and Life* by Richard J. Gerrig and Philip Zimbardo, which tries its own experiments on the viewer and says which of them have held up | 9:00 | [`psychology-and-life-video`](psychology-and-life-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 47 | **A Very Small Cut** · 一道小伤口 | Science | the immune system, followed from a paper cut to the memory it leaves behind, as a newsreel about a government department that needs a form for everything | 7:33 | [`immune-video`](immune-video/) | Claude Code | Claude Opus 5.6 | Finished |
+| 48 | **Dragon Bones** · 龙骨 | History & culture | Chinese characters from oracle bones to phones, through every surface they were written on, with the pun that saved them and a turtle that nobody told | 8:26 | [`hanzi-video`](hanzi-video/) | Claude Code | Claude Opus 5.6 | Finished |
+
+### Dragon Bones · 龙骨
+
+Three thousand years of Chinese characters for people who may not read any, told surface by surface: bone, bronze, bamboo, paper, lead and screens, each lit like an object in a museum. It opens with medicine that could write, shows why pictures run out at "because", and finds the way out in a bad joke that several civilizations made independently. The two halves of a character are taken apart until a viewer can read *whale*. A turtle walks through the whole film in the form its character had at the time. See [the film and production notes](hanzi-video/).
 
 ### A Very Small Cut · 一道小伤口
 

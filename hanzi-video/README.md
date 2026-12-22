@@ -1,0 +1,66 @@
+# Dragon Bones · 龙骨
+
+In 1899, so the story goes, a sick scholar in Beijing looked closely at his medicine and found that it could write. This film follows Chinese characters from those bones to a phone, through every surface they have been written on. It starts with little pictures, shows why pictures run out, and gets out of trouble with a pun. A turtle comes along for the whole three thousand years and is the last to be told about anything. No Chinese is needed.
+
+| Section | |
+|---|---|
+| Bone | The medicine, the legend and its versions; a king's questions, a heated shell and a crack; Lady Hao has a baby |
+| Pictures | A dozen characters in a minute, and then "because", "perhaps" and "the day after tomorrow" |
+| The pun | Wheat and "come", and the same bad joke in Egypt, Mesopotamia and among the Maya |
+| The machine | Half a sound and half a hint: mother, horse, whale, oxygen, and why the sounds have drifted |
+| Tools | Bronze, seven kinds of horse, the seal script, the clerks and their brushes, a dictionary of 9,353 |
+| Machines | Type, the telegraph, the typewriter, the simplified forms, the keyboard, emoji |
+| Rain | The signs that nobody can read, and the one that every child can |
+
+## Goal
+
+Show viewers who may not read Chinese how the characters work and why they look as they do, so that they can say why pictures were not enough, what the two halves of most characters do, and how bone, bronze, bamboo, paper, lead and screens each left their mark on the shapes.
+
+- **Narration:** English, female voice (coin flip), synthesized with Kokoro's `bf_isabella`
+- **Subtitles:** English-Chinese
+
+## How it looks and sounds
+
+Every shot is a surface under a moving lamp. The shapes are drawn as flat layers, and a shader turns them into bone, bronze, bamboo, stone, paper, lead, wood or a screen, with carving, casting, ink and light. The old forms of the characters are real ones, taken from drawings on Wikimedia Commons. They are kept as distance fields, so they can be written stroke by stroke and one form can turn into the next. In the section on how characters are built, the part with the meaning is red and the part with the sound is blue.
+
+The music, written for this film, is for plucked strings, wood blocks and drums, on the five notes G A B D E. A plodding tune belongs to the turtle. The tools are the percussion: scratching, a crack, poured metal, a brush, type, Morse code, keys. All the effects are synthesized.
+
+## Watch
+
+After a build, `out/Dragon-Bones.mp4` is the film (1920 × 1080, 30 fps, stereo, open captions, 8:26). Caption files lie beside it in English, Chinese and both. The covers are `cover.jpg` and `cover-vertical.jpg`. [CREDITS.md](CREDITS.md) lists the sources of the facts and the letterforms, and what the film simplifies.
+
+## Rebuild
+
+Needs Python 3.10 or later, FFmpeg with libx264 on PATH, and a graphics driver with OpenGL 3.3. Tested on Windows 11 with an AMD card; macOS and Linux should work with the same packages but were not tested. Nothing is paid for.
+
+```powershell
+python -m pip install -r requirements.txt
+./build.ps1
+```
+
+On macOS or Linux run `./build.sh`. The first run downloads the letterforms, the typefaces, the sound font and the Kokoro voice model, so it needs an internet connection; later runs reuse them. Wikimedia Commons limits how fast files may be fetched, so the 41 letterforms take a quarter of an hour or more. If the server refuses for too long, run the step `assets` again later. `./clean.ps1` and `./clean.sh` remove rendered output and keep the downloads and the recorded speech.
+
+Run one step with its name, for example `./build.ps1 sound export`. The steps are `assets`, `voice`, `sound`, `picture`, `covers`, `export` and `verify`. While working on a shot:
+
+- `python film.py sheet wheat qin` puts six frames of each shot on a contact sheet in `build/check`
+- `python film.py still 101.5` draws one frame
+- `python film.py render wheat` renders only that shot again and joins the film
+- `python check_sound.py` transcribes the finished mix with Whisper and compares it with the script
+
+| File | Purpose |
+|---|---|
+| `script.py` | the narration in English and Chinese, broken into captions |
+| `voice.py` | speech, and the time of every word, which the drawings use as cues |
+| `matter.py` | the engine: layers, letterforms as distance fields, materials and light |
+| `scenes.py`, `scenes_b.py` | one function for each shot |
+| `film.py`, `covers.py` | captions, transitions, rendering and the covers |
+| `score.py` | the music, the effects and the mix |
+| `assets.py` | the downloads |
+| `verify.py` | decodes the film and checks streams, motion, sound, captions, covers and picture quality |
+
+## Choices
+
+- The captions are in simplified characters. The characters the film explains are shown in their full forms, because their parts are easier to see there.
+- The simplification of 1956 is told with both sides of the argument and without a verdict.
+- The discovery of 1899 is called a story told in several versions, because it is one.
+- Each shot is encoded once, at delivery quality, so there is no separate master.
