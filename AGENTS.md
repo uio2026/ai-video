@@ -8,6 +8,8 @@ The [root README](README.md#the-films) lists every film. Before rebuilding or ed
 
 Choose the narrative structure and visual language that best serve each film. Prioritize storytelling, originality, natural movement, sound and emotional impact.
 
+Make films engaging and give them a sense of humor. Open with a hook, such as a question, a surprise or a problem, and keep the viewer curious with changes of pace, concrete examples and payoffs. Let the humor grow out of the subject: wry narration, a visual gag, comic timing or a running joke that returns at the end. Keep facts accurate and explanations clear, and never joke at the expense of victims or of people's cultures and beliefs. In grave or solemn films, use humor sparingly or leave it out. When a film has captions in two languages, adapt a joke so that it works in both instead of translating it word for word.
+
 Use any tool or technique that suits the film's theme or gives a better result: live footage, 2D or 3D animation, simulation, shaders, compositing, image, video or music generation, code or editing software. Choose them afresh for each film and combine them freely. Learn or install a new one when it serves the film better, and reuse earlier techniques only when they are still the best fit.
 
 Fetch any resource that improves the film: footage, photographs, artwork, music, sound effects, 3D models, maps, datasets, fonts, references and research. Search widely, choose the strongest material and download the highest quality available. Sources are not limited to public-domain or Creative Commons collections. Record the source and terms of each item, and tell the user before delivery about any whose terms may limit publishing the film.
