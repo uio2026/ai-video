@@ -98,7 +98,7 @@ def rect(x, y, w, h, color, a=1., r=0., shade=None, sa=1., frm=None, to=None):
 def line(pts, w, color, a=1., prog=1., smooth=True, cap=True, dash=None, phase=0.):
     if prog <= 0 or a <= 0: return
     q = skia.Paint(AntiAlias=True, Style=skia.Paint.kStroke_Style, StrokeWidth=w, Color=col(color, a), StrokeCap=skia.Paint.kRound_Cap if cap else skia.Paint.kButt_Cap, StrokeJoin=skia.Paint.kRound_Join)
-    if prog < 1: q.setPathEffect(skia.TrimPathEffect.Make(0, max(prog, 1e-4)))
+    if prog < .999: q.setPathEffect(skia.TrimPathEffect.Make(0, max(prog, 1e-3)))
     elif dash: q.setPathEffect(skia.DashPathEffect.Make(list(dash), phase))
     c.drawPath(path(pts, False, smooth), q)
 def dot(x, y, r, color, a=1.): c.drawCircle(x, y, max(r, 0), fill(color, a))

@@ -54,11 +54,11 @@ Each film has its own production approach. Many educational films pair a female 
 | 44 | **The Flower Calendar** · 花历 | History & culture | how growers time a bloom and how flowers carry meaning in art, gatherings and remembrance | 5:10 | [`floriculture-video`](floriculture-video/) | Codex | `GPT-6` | Finished |
 | 45 | **The Fly in the Bottle** · 瓶中之蝇 | History & culture | the life and two philosophies of Ludwig Wittgenstein, from a poker in Cambridge to language as a picture, language as a game and the way out of the fly-bottle | 8:45 | [`wittgenstein-video`](wittgenstein-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 46 | **You, in Sixteen Chapters** · 十六章里的你 | Science | an introduction to the textbook *Psychology and Life* by Richard J. Gerrig and Philip Zimbardo, which tries its own experiments on the viewer and says which of them have held up | 9:00 | [`psychology-and-life-video`](psychology-and-life-video/) | Claude Code | Claude Opus 5.6 | Finished |
-| 47 | **A Very Small Cut** · 一道小伤口 | Science | the immune system, followed from a paper cut to the memory it leaves behind, as a newsreel about a government department that needs a form for everything | 7:33 | [`immune-video`](immune-video/) | Claude Code | Claude Opus 5.6 | In progress |
+| 47 | **A Very Small Cut** · 一道小伤口 | Science | the immune system, followed from a paper cut to the memory it leaves behind, as a newsreel about a government department that needs a form for everything | 7:33 | [`immune-video`](immune-video/) | Claude Code | Claude Opus 5.6 | Finished |
 
 ### A Very Small Cut · 一道小伤口
 
-What happens after a paper cut, told as a wartime newsreel about a government department. Platelets, mast cells, neutrophils and macrophages arrive in their real order, a courier carries a piece of the intruder to an office where one T cell in a great many holds the right form, and the file that is left behind explains both immunity and vaccines. Every form in the film stands for a real step. In production.
+What happens after a paper cut, told as a wartime newsreel about a government department. Platelets, mast cells, neutrophils and macrophages arrive in their real order, a courier carries a piece of the intruder to an office where one T cell in a great many holds the right form, and the file that is left behind explains both immunity and vaccines. Every form in the film stands for a real step. See [the film and production notes](immune-video/).
 
 ### You, in Sixteen Chapters · 十六章里的你
 

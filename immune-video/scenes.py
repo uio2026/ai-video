@@ -12,7 +12,7 @@ def counter_room(u, number, open_=1.):
     rect(0, 610, W, 14, 'deep'); rect(0, 624, W, 456, blend('sand', 'amber', .35), shade='brick', sa=.75, frm=(0, 700), to=(0, 1120))
     for i in range(-3, 13): line([(W / 2 + (i - 4.5) * 190, 624), (W / 2 + (i - 4.5) * 420, H)], 3, 'brick', .35, smooth=False)
     rect(1290, 84, 520, 150, 'black', .3); rect(1280, 74, 520, 150, 'navy', r=6); text('LYMPH NODE · ENQUIRIES', 1540, 138, 50, 'cream'); text('淋巴结问询处', 1540, 194, 42, 'mustard', f='zhead')
-    rect(120, 84, 330, 176, 'deep', r=8); rect(134, 98, 302, 88, 'black'); text(f'{int(number):07,}'.replace(',', ' '), 285, 172, 80, 'coral'); text('NOW ASKING  正在询问', 285, 232, 30, 'sand', f='zh')
+    rect(120, 84, 330, 176, 'deep', r=8); rect(134, 98, 302, 88, 'black'); text(f'{int(number):07,}'.replace(',', ' '), 285, 172, 80, 'coral'); text('NOW ASKING  正在询问', 285, 230, 27, 'sand', f='zh')
 def counter_desk():
     rect(1160, 560, 800, 60, 'amber', shade='brick'); rect(1190, 620, 740, 470, 'brick', shade='wine', frm=(1190, 620), to=(1300, 1000)); [rect(1230 + i * 180, 660, 140, 240, 'wine', .5) for i in range(4)]
 def clock(x, y, r, turn):
@@ -30,7 +30,7 @@ def counter(s, u):
     pos = 0.
     for i, t in enumerate(no): pos += ease(u, t + .28, t + .62)
     run = ramp(u, fast - .1, yes - 1.0); pos += 26 * (run * run * (3 - 2 * run)); last = 30; num = 1 + pos + 12470 * run ** 2
-    counter_room(u, num); clock(620, 170, 78, u * .25 + 40 * run ** 2 * math.tau * .5)
+    counter_room(u, num); clock(560, 170, 78, u * .25 + 40 * run ** 2 * math.tau * .5)
     k = ease(u, yes - .15, yes + .4)
     with cam(1 + .10 * k, W / 2 - 60 * k, H / 2 + 20 * k):
         for j in range(int(pos) + 9, int(pos) - 3, -1):
@@ -56,7 +56,14 @@ def counter(s, u):
         for i, kd in enumerate(C.KEYS): q = i * math.tau / 8 + spin * .12; C.key(kd, 980 + 205 * math.cos(q), 300 + 62 * math.sin(q), 24, 'cream', f)
     m = bump(u, s.line(2)[0], ask - .3, .3)
     if m > 0:                                             # one in a million, as dots
-        with at(960, 300, 1, a=m):
+        with at(1000, 300, .92, a=m):
             rect(-330, -170, 660, 300, 'deep', .92, r=8)
             for i in range(40):
                 for j in range(17): dot(-312 + i * 16, -152 + j * 16.6, 4.6, 'mustard' if (i, j) == (27, 9) else 'sky', 1. if (i, j) == (27, 9) else .55)
+
+
+import scenes_a  # noqa: E402  (each file adds its shots to SCENES)
+for _m in ('scenes_b', 'scenes_c'):
+    try: __import__(_m)
+    except ModuleNotFoundError as e:
+        if e.name != _m: raise

@@ -46,7 +46,7 @@ def loudness():
 def _same(f):
     """One frame of the film against the same frame drawn again."""
     import cv2
-    a = np.frombuffer(run('-ss', f'{f / 30:.4f}', '-i', M, '-frames:v', '1', '-vf', 'scale=in_color_matrix=bt709:in_range=tv,format=gray', '-f', 'rawvideo', '-').stdout, 'u1').reshape(1080, 1920).astype('f4')
+    a = np.frombuffer(run('-ss', f'{(f - .5) / 30:.4f}', '-i', M, '-frames:v', '1', '-vf', 'scale=in_color_matrix=bt709:in_range=tv,format=gray', '-f', 'rawvideo', '-').stdout, 'u1').reshape(1080, 1920).astype('f4')
     b = image(f / 30).toarray(colorType=__import__('skia').kRGBA_8888_ColorType)[..., :3].astype('f4') @ np.array([.2126, .7152, .0722], 'f4'); g = lambda x: cv2.GaussianBlur(x, (11, 11), 1.5)
     ma, mb = g(a), g(b); va, vb, vc = g(a * a) - ma * ma, g(b * b) - mb * mb, g(a * b) - ma * mb; return float((((2 * ma * mb + 6.5) * (2 * vc + 58.5)) / ((ma * ma + mb * mb + 6.5) * (va + vb + 58.5))).mean())
 def fidelity():

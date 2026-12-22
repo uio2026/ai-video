@@ -54,11 +54,11 @@ The user approved the batch plan and asked for the work to run by itself, so the
 - [x] **1 Script.** English and Chinese have the same number of caption breaks in every line; about 1,250 English words. Check: a small script asserts equal ` | ` counts and unique shot ids.
 - [x] **2 Look.** Draw the counter in the lymph node as the test shot. Check: a still at full size reads clearly and looks unlike film 45.
 - [x] **3 Voice.** Record. It runs 7:33, a little under the 8 to 10 minutes planned, and stays that way instead of being padded. Check: at least 97% of the words recognised when transcribed.
-- [ ] **4 Picture.** Draw every shot. Check: contact sheets for all shots; every cue in the script has its event on screen; nothing important under the captions.
-- [ ] **5 Sound.** March, stamps, bells. Check: levels for each shot, and the transcript of the mix.
-- [ ] **6 Export.** Covers, one compressed video, `.srt` files. Check: `verify.py` passes.
-- [ ] **7 Papers.** README, `CREDITS.md`, scripts, root README row 47 and summary. Check: `npm run check` has no errors.
-- [ ] **8 Commit** after every step, with the progress table updated.
+- [x] **4 Picture.** Draw every shot. Check: contact sheets for all shots; every cue in the script has its event on screen; nothing important under the captions.
+- [x] **5 Sound.** March, stamps, bells. Check: levels for each shot, and the transcript of the mix.
+- [x] **6 Export.** Covers, one compressed video, `.srt` files. Check: `verify.py` passes.
+- [x] **7 Papers.** README, `CREDITS.md`, scripts, root README row 47 and summary. Check: `npm run check` has no errors.
+- [x] **8 Commit** after every step, with the progress table updated.
 
 ## Most likely to go wrong
 

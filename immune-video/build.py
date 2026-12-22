@@ -14,9 +14,10 @@ def subtitles():
         Path(f'{NAME}.{lang}.srt').write_text('\n'.join(f"{i}\n{ts(q['start'])} --> {ts(q['end'])}\n{f(q)}\n" for i, q in enumerate(caps, 1)), 'utf8')
 def export():
     """The shots are already at delivery quality, so the picture is only joined with the sound."""
-    Path('out').mkdir(exist_ok=True); subtitles()
-    sp.run(['ffmpeg', '-v', 'error', '-y', '-i', 'build/picture.mkv', '-i', 'build/mix.wav', '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '256k', '-metadata', 'title=A Very Small Cut',
-            '-metadata', 'artist=Uio and Claude', '-metadata:s:a:0', 'language=eng', '-shortest', '-movflags', '+faststart', NAME + '.mp4'], check=True)
+    Path('out').mkdir(exist_ok=True); subtitles(); tmp = Path('build/picture.mp4')
+    sp.run(['ffmpeg', '-v', 'error', '-y', '-i', 'build/picture.mkv', '-c', 'copy', '-video_track_timescale', '30000', str(tmp)], check=True)      # a fine clock, so that every frame can sit exactly on its thirtieth of a second
+    sp.run(['ffmpeg', '-v', 'error', '-y', '-i', str(tmp), '-i', 'build/mix.wav', '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-bsf:v', 'setts=pts=round(PTS/1000)*1000:dts=round(DTS/1000)*1000:duration=1000', '-video_track_timescale', '30000', '-c:a', 'aac', '-b:a', '256k', '-metadata', 'title=A Very Small Cut',
+            '-metadata', 'artist=Uio and Claude', '-metadata:s:a:0', 'language=eng', '-shortest', '-movflags', '+faststart', NAME + '.mp4'], check=True); tmp.unlink()
 
 
 if __name__ == '__main__':

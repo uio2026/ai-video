@@ -56,7 +56,7 @@ def germ(seed=0, hat=True, case=True, mood='happy', look=(0, 0), walk=0., spots=
     for i in range(spots): key('star', (-58, 60, 4)[i], (-14, 18, 34)[i], (13, 12, 9)[i], 'mustard')
     eyes(4, -10, 19, 7, look, seed, mood); mouth(6, 12, 14, 9)
     if hat: shape(ell(2, -46, 54, 11), 'sand', shade='amber'); shape([(-26, -48), (-20, -78), (24, -78), (30, -48)], 'sand', smooth=False); rect(-25, -58, 54, 10, 'coral')
-    if case: line([(78, 18), (104, 30), (110, 40)], 8, 'moss'); rect(82, 42, 62, 44, 'brick', r=5, shade='wine'); rect(100, 34, 26, 8, 'wine', r=3); rect(92, 42, 6, 44, 'wine'); rect(128, 42, 6, 44, 'wine')
+    if case: line([(78, 18), (104, 30), (110, 40)], 8, 'moss'); rect(100, 33, 26, 12, 'navy', r=3); rect(82, 42, 62, 44, 'amber', r=5, shade='brick', sa=.6); rect(92, 42, 6, 44, 'navy'); rect(128, 42, 6, 44, 'navy')
 def pollen(mood='ok', look=(0, 0)):
     for i in range(16): q = i * math.tau / 16 + .05 * math.sin(P.now); shape([(74 * math.cos(q - .13), 74 * math.sin(q - .13)), (104 * math.cos(q), 104 * math.sin(q)), (74 * math.cos(q + .13), 74 * math.sin(q + .13))], 'amber', smooth=False)
     shape(ell(0, 0, 80), 'mustard', shade='amber'); [dot(56 * math.cos(q), 56 * math.sin(q), 5, 'amber') for q in (.6, 1.5, 2.6, 3.6, 5.6)]; eyes(0, -8, 24, 8, look, 7, mood, blink=False); mouth(0, 24, 14, -6)
