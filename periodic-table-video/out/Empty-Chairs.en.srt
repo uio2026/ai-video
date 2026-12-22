@@ -1,0 +1,579 @@
+1
+00:00:01,700 --> 00:00:06,091
+In 1875, a French chemist discovers a new metal.
+
+2
+00:00:06,091 --> 00:00:08,929
+It's so soft-hearted that it melts in your hand.
+
+3
+00:00:09,179 --> 00:00:12,146
+He weighs it, works out its density, and publishes:
+
+4
+00:00:12,146 --> 00:00:13,571
+four point seven.
+
+5
+00:00:13,921 --> 00:00:17,001
+Then he hears from a Russian, who says that's wrong.
+
+6
+00:00:17,001 --> 00:00:19,319
+It ought to be about five point nine.
+
+7
+00:00:19,669 --> 00:00:21,765
+The Russian has never seen the metal.
+
+8
+00:00:21,765 --> 00:00:23,705
+Nobody in Russia has.
+
+9
+00:00:24,155 --> 00:00:26,930
+The chemist purifies his sample, and tries again.
+
+10
+00:00:26,930 --> 00:00:28,424
+Five point nine.
+
+11
+00:00:35,674 --> 00:00:37,178
+How do you know the weight of a guest
+
+12
+00:00:37,178 --> 00:00:38,517
+who hasn't arrived?
+
+13
+00:00:38,867 --> 00:00:41,021
+You need a very good seating plan.
+
+14
+00:00:41,571 --> 00:00:45,309
+It's the 1860s, and chemistry is giving a dinner.
+
+15
+00:00:45,309 --> 00:00:48,078
+There are about sixty guests, and it's chaos.
+
+16
+00:00:48,328 --> 00:00:51,461
+Sodium explodes if you pour it a glass of water.
+
+17
+00:00:51,461 --> 00:00:53,311
+Fluorine attacks the plates.
+
+18
+00:00:53,311 --> 00:00:55,746
+Arsenic has brought something for the soup.
+
+19
+00:00:56,096 --> 00:00:59,054
+Each of them burns here in its own true colour.
+
+20
+00:00:59,054 --> 00:01:01,558
+And nobody knows who should sit next to whom.
+
+21
+00:01:02,708 --> 00:01:04,781
+One thing you can do is weigh them.
+
+22
+00:01:04,781 --> 00:01:07,381
+Hydrogen is the lightest. Call it one.
+
+23
+00:01:07,381 --> 00:01:08,944
+Then line up the rest.
+
+24
+00:01:09,294 --> 00:01:12,576
+And now something odd happens as you walk along the line.
+
+25
+00:01:12,576 --> 00:01:15,919
+Lithium: a soft metal that fizzes in water.
+
+26
+00:01:16,069 --> 00:01:19,922
+Seven places on, sodium. Soft, and it fizzes.
+
+27
+00:01:19,922 --> 00:01:21,385
+Seven more, potassium.
+
+28
+00:01:21,385 --> 00:01:22,989
+You may want to stand back.
+
+29
+00:01:24,139 --> 00:01:29,050
+In 1866, John Newlands told the Chemical Society in London
+
+30
+00:01:29,050 --> 00:01:32,007
+that the elements repeat like notes in a scale.
+
+31
+00:01:32,257 --> 00:01:34,319
+A gentleman rose, and asked
+
+32
+00:01:34,319 --> 00:01:37,301
+whether he had tried putting them in alphabetical order.
+
+33
+00:01:37,951 --> 00:01:39,598
+They didn't print his paper.
+
+34
+00:01:39,598 --> 00:01:42,168
+Twenty-one years later, they gave him a medal.
+
+35
+00:01:43,218 --> 00:01:46,009
+So take the line, and each time somebody fizzes,
+
+36
+00:01:46,009 --> 00:01:47,213
+start a new row.
+
+37
+00:01:47,663 --> 00:01:50,652
+Now look down the columns, not along the rows.
+
+38
+00:01:50,652 --> 00:01:52,484
+Every column is a family.
+
+39
+00:01:52,834 --> 00:01:54,587
+Here are the ones that fizz.
+
+40
+00:01:54,587 --> 00:01:56,817
+Here are the ones that bleach your curtains.
+
+41
+00:01:58,067 --> 00:02:01,083
+Saint Petersburg, 1869.
+
+42
+00:02:01,083 --> 00:02:03,896
+Dmitri Mendeleev is writing a textbook,
+
+43
+00:02:03,896 --> 00:02:06,738
+and he can't decide what goes in the next chapter.
+
+44
+00:02:06,988 --> 00:02:11,244
+They say he wrote the elements on cards, and played patience with them.
+
+45
+00:02:11,244 --> 00:02:13,601
+They say he saw the table in a dream.
+
+46
+00:02:13,951 --> 00:02:15,836
+There's no good evidence for either.
+
+47
+00:02:15,836 --> 00:02:18,187
+But good stories always find a chair.
+
+48
+00:02:19,337 --> 00:02:20,992
+What he did do was this.
+
+49
+00:02:20,992 --> 00:02:24,092
+After zinc, the next guest in line was arsenic.
+
+50
+00:02:24,092 --> 00:02:26,695
+So its chair was here, below aluminium.
+
+51
+00:02:27,145 --> 00:02:29,693
+But arsenic is nothing like aluminium.
+
+52
+00:02:29,693 --> 00:02:32,030
+It behaves exactly like phosphorus,
+
+53
+00:02:32,030 --> 00:02:33,422
+two chairs along.
+
+54
+00:02:33,872 --> 00:02:36,688
+A sensible person would give up on the plan.
+
+55
+00:02:36,688 --> 00:02:39,938
+Mendeleev moved arsenic to where it belonged.
+
+56
+00:02:40,288 --> 00:02:42,305
+And he left two chairs empty.
+
+57
+00:02:43,555 --> 00:02:46,384
+He wasn't saying that his table had holes in it.
+
+58
+00:02:46,384 --> 00:02:47,909
+He was saying that there were guests
+
+59
+00:02:47,909 --> 00:02:49,404
+whom nobody had met.
+
+60
+00:02:50,654 --> 00:02:52,581
+Then he wrote out their place cards.
+
+61
+00:02:52,581 --> 00:02:55,594
+Eka-aluminium. Eka-silicon.
+
+62
+00:02:55,594 --> 00:02:58,726
+Eka is Sanskrit for one. One below aluminium.
+
+63
+00:02:59,076 --> 00:03:00,945
+And how do you describe a stranger?
+
+64
+00:03:00,945 --> 00:03:02,450
+You ask the neighbours.
+
+65
+00:03:02,800 --> 00:03:05,521
+Heavier than this one, lighter than that one.
+
+66
+00:03:05,521 --> 00:03:08,059
+Softer than him, shinier than her.
+
+67
+00:03:08,059 --> 00:03:10,378
+Somewhere in the middle: that's your guest.
+
+68
+00:03:11,628 --> 00:03:15,273
+The first to arrive was gallium, in 1875,
+
+69
+00:03:15,273 --> 00:03:16,791
+with the wrong density.
+
+70
+00:03:17,141 --> 00:03:19,983
+Then scandium, in 1879.
+
+71
+00:03:20,233 --> 00:03:22,753
+And in 1886, germanium.
+
+72
+00:03:22,753 --> 00:03:26,853
+He'd said it would weigh seventy-two. It weighs seventy-two point six.
+
+73
+00:03:26,853 --> 00:03:29,232
+He'd said it would be grey. It was grey.
+
+74
+00:03:29,682 --> 00:03:32,251
+People stopped laughing at the empty chairs.
+
+75
+00:03:33,601 --> 00:03:35,203
+He was no wizard, though.
+
+76
+00:03:35,203 --> 00:03:39,189
+By one count, he predicted eighteen elements, and nine turned up.
+
+77
+00:03:39,539 --> 00:03:43,069
+He even laid two places for guests lighter than hydrogen.
+
+78
+00:03:43,069 --> 00:03:44,319
+They never came.
+
+79
+00:03:44,319 --> 00:03:45,808
+They're still not coming.
+
+80
+00:03:47,058 --> 00:03:50,272
+And then somebody turned up who wasn't on the plan at all.
+
+81
+00:03:50,622 --> 00:03:55,054
+In 1894, two scientists found a gas that did nothing.
+
+82
+00:03:55,054 --> 00:03:58,965
+It wouldn't burn. It wouldn't mix. It wouldn't talk to anybody.
+
+83
+00:03:59,315 --> 00:04:02,451
+They called it argon, which is Greek for lazy.
+
+84
+00:04:02,451 --> 00:04:04,676
+It had been in the room the whole time.
+
+85
+00:04:04,676 --> 00:04:07,656
+It's nearly one percent of every breath you take.
+
+86
+00:04:08,006 --> 00:04:11,520
+Mendeleev hoped it was only some odd kind of nitrogen.
+
+87
+00:04:11,520 --> 00:04:14,232
+It wasn't. And it had brought its family.
+
+88
+00:04:14,582 --> 00:04:17,734
+So they put in a whole new column, right at the end.
+
+89
+00:04:17,734 --> 00:04:19,738
+For people who hadn't come to eat.
+
+90
+00:04:21,188 --> 00:04:23,458
+One thing still bothered everyone.
+
+91
+00:04:23,458 --> 00:04:27,466
+Tellurium is heavier than iodine, but it has to sit before it.
+
+92
+00:04:27,816 --> 00:04:30,688
+Weight was almost the right order. Almost.
+
+93
+00:04:31,138 --> 00:04:36,719
+In 1913, Henry Moseley fired electrons at one element after another,
+
+94
+00:04:36,719 --> 00:04:39,171
+and measured the X-rays that came back.
+
+95
+00:04:39,421 --> 00:04:43,547
+They went up in perfect steps. One, two, three, four.
+
+96
+00:04:43,547 --> 00:04:46,042
+He was counting the charge at the heart of the atom.
+
+97
+00:04:46,392 --> 00:04:48,295
+So every chair had a number.
+
+98
+00:04:48,295 --> 00:04:50,569
+And now you could count the empty ones.
+
+99
+00:04:51,119 --> 00:04:54,313
+Moseley was killed at Gallipoli in 1915.
+
+100
+00:04:54,313 --> 00:04:55,779
+He was twenty-seven.
+
+101
+00:04:57,729 --> 00:04:58,941
+But why this shape?
+
+102
+00:04:58,941 --> 00:05:01,311
+Why two, then eight, then eight, then eighteen?
+
+103
+00:05:01,661 --> 00:05:05,418
+Because of electrons. They live around the atom in layers,
+
+104
+00:05:05,418 --> 00:05:08,044
+and each layer has only so much room.
+
+105
+00:05:08,394 --> 00:05:10,631
+What the neighbours see is the outside.
+
+106
+00:05:10,631 --> 00:05:13,569
+One electron in the outer layer, and you fizz.
+
+107
+00:05:13,569 --> 00:05:16,119
+One missing, and you bleach the curtains.
+
+108
+00:05:16,469 --> 00:05:18,266
+None missing, none to spare,
+
+109
+00:05:18,266 --> 00:05:19,841
+and you haven't come to eat.
+
+110
+00:05:20,291 --> 00:05:21,714
+That's all a column is.
+
+111
+00:05:21,714 --> 00:05:24,277
+The same outside, on a bigger inside.
+
+112
+00:05:25,527 --> 00:05:27,224
+Which leaves hydrogen.
+
+113
+00:05:27,224 --> 00:05:30,869
+It has one electron, so it sits with the metals that fizz.
+
+114
+00:05:31,219 --> 00:05:33,563
+It's also one short of a full layer,
+
+115
+00:05:33,563 --> 00:05:35,913
+so it belongs with the curtain bleachers.
+
+116
+00:05:36,263 --> 00:05:40,032
+Hydrogen makes up most of the ordinary matter in the universe,
+
+117
+00:05:40,032 --> 00:05:42,248
+and it has never known where to sit.
+
+118
+00:05:43,698 --> 00:05:46,583
+Chair forty-three stayed empty for a long time.
+
+119
+00:05:46,583 --> 00:05:48,521
+The guest had been, and gone.
+
+120
+00:05:48,521 --> 00:05:51,555
+Technetium decays, and the Earth is old.
+
+121
+00:05:51,905 --> 00:05:55,124
+In 1937 it was found again,
+
+122
+00:05:55,124 --> 00:05:58,429
+in a piece of scrap metal from a machine in California.
+
+123
+00:05:58,879 --> 00:06:02,608
+After that, we stopped waiting for guests, and began to make them.
+
+124
+00:06:02,608 --> 00:06:05,668
+Past uranium, nearly all of them are home-made.
+
+125
+00:06:06,018 --> 00:06:09,412
+The further along the table, the shorter they stay.
+
+126
+00:06:09,412 --> 00:06:12,275
+Of oganesson, number one hundred and eighteen,
+
+127
+00:06:12,275 --> 00:06:14,882
+a handful of atoms have ever been seen.
+
+128
+00:06:15,232 --> 00:06:17,997
+They stay for about a thousandth of a second.
+
+129
+00:06:17,997 --> 00:06:20,165
+They didn't even take off their coats.
+
+130
+00:06:21,615 --> 00:06:22,240
+But look.
+
+131
+00:06:22,240 --> 00:06:24,078
+Every chair has a name on it.
+
+132
+00:06:25,328 --> 00:06:27,806
+Is that the end? Nobody knows.
+
+133
+00:06:27,806 --> 00:06:29,819
+People are trying to make the next one now.
+
+134
+00:06:29,819 --> 00:06:31,326
+It would need a new row.
+
+135
+00:06:32,676 --> 00:06:34,248
+One last guest.
+
+136
+00:06:34,248 --> 00:06:38,248
+In 1955, in Berkeley, somebody made seventeen atoms
+
+137
+00:06:38,248 --> 00:06:40,256
+of element one hundred and one.
+
+138
+00:06:40,606 --> 00:06:42,360
+They called it mendelevium.
+
+139
+00:06:43,310 --> 00:06:46,379
+So the man who laid the table finally has a chair.
+
+140
+00:06:46,379 --> 00:06:48,949
+It lasts for about an hour and a quarter.
+
+141
+00:06:49,399 --> 00:06:50,773
+Which, for a dinner party,
+
+142
+00:06:50,773 --> 00:06:51,958
+is about right.
+
+143
+00:06:53,408 --> 00:06:55,322
+Hydrogen is still standing.
+
+144
+00:06:58,172 --> 00:07:01,381
+This video was created by Uio and Claude.
+
+145
+00:07:01,381 --> 00:07:02,783
+Thanks for watching!

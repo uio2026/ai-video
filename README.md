@@ -57,6 +57,11 @@ Each film has its own production approach. Many educational films pair a female 
 | 47 | **A Very Small Cut** · 一道小伤口 | Science | the immune system, followed from a paper cut to the memory it leaves behind, as a newsreel about a government department that needs a form for everything | 7:33 | [`immune-video`](immune-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 48 | **Dragon Bones** · 龙骨 | History & culture | Chinese characters from oracle bones to phones, through every surface they were written on, with the pun that saved them and a turtle that nobody told | 8:26 | [`hanzi-video`](hanzi-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 49 | **This Sentence Has No Proof** · 此句无法证明 | Mathematics | Gödel's incompleteness theorems, told in an office with a clerk who owns two stamps and a sentence that waits at the counter until somebody brings it a chair | 8:32 | [`godel-video`](godel-video/) | Claude Code | Claude Opus 5.6 | Finished |
+| 50 | **The Empty Chairs** · 空着的座位 | Science | the periodic table as a candlelit dinner, where every element burns in the colour of its own spectrum and Mendeleev leaves chairs for guests nobody has met | 7:06 | [`periodic-table-video`](periodic-table-video/) | Claude Code | Claude Opus 5.6 | Finished |
+
+### The Empty Chairs · 空着的座位
+
+How did a man in Russia know the density of a metal he had never seen? The periodic table is laid out as a dinner in a dark room: 118 chairs in their real places, each with a candle whose colour is computed from the element's measured spectral lines. Mendeleev leaves two chairs empty and describes the guests by asking the neighbours; argon turns up uninvited; Moseley numbers the chairs; and hydrogen never finds out where to sit. See [the film and production notes](periodic-table-video/).
 
 ### This Sentence Has No Proof · 此句无法证明
 
