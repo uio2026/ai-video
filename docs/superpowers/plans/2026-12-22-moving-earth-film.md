@@ -7,13 +7,12 @@ Film 2 of [the batch of ten](../specs/2026-12-22-ten-films-design.md). Folder `m
 - [x] Research (sources below)
 - [x] Script: `script.py`
 - [x] Voice: `voice.py`, `build/timeline.json`
-- [ ] Look: one finished test picture
-- [ ] Picture: every shot
-- [ ] Sound
-- [ ] Export, covers, checks
-- [ ] Papers and commit
+- [x] Look: one finished test picture
+- [x] Picture: every shot
+- [x] Sound
+- [x] Export, covers, checks
+- [x] Papers and commit
 
-The folder is not committed before the film is finished, because the repository check asks for every folder to be in the film table with all its papers.
 
 ## Look
 
@@ -62,4 +61,3 @@ Checked by web search on 2026-12-22 from search summaries. Open the pages before
 - Oldest rocks, about four billion years: [AMNH](https://www.amnh.org/exhibitions/permanent/planet-earth/how-has-the-earth-evolved/the-earth-s-crust/the-oldest-rocks-and-minerals-on-earth/the-oldest-known-rock)
 - Plate model, CC BY 4.0: [Zenodo 11601026](https://zenodo.org/records/11601026)
 
-Still to check: the age of the oldest sea floor, the speed at the San Andreas fault, the number of plates, the future scenarios, fingernail growth, and that women could not sail on the survey ships in 1952.

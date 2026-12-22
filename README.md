@@ -63,6 +63,11 @@ Each film has its own production approach. Many educational films pair a female 
 | 53 | **A Very Fast Idiot** · 飞快的傻瓜 | Science | how a computer works, as a walk through a model city: one click followed down to a single switch and back up, with a yellow cube that does exactly what it is told | 6:55 | [`computer-video`](computer-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 54 | **Some Assembly Required** · 需自行组装 | Science | the textbook *Intimate Relationships* by Rowland S. Miller, introduced as the instruction sheet that nobody gets with a partner: seven steps, one page without jokes, and a screw that is always left over | 5:29 | [`intimate-relationships-video`](intimate-relationships-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 55 | **The Cloud Shepherd** · 牧云人 | Animated short | a wordless short about a herder of clouds who loses the smallest one, and the bell it leaves behind | 2:15 | [`cloud-shepherd-video`](cloud-shepherd-video/) | Claude Code | Claude Opus 5.6 | Finished |
+| 56 | **The Slowest Crash** · 最慢的车祸 | Science | plate tectonics, told in modelling clay as an insurance claim for the collision of India and Asia, with continents that move by a real plate model | 5:51 | [`moving-earth-video`](moving-earth-video/) | Claude Code | Claude Opus 5.6 | Finished |
+
+### The Slowest Crash · 最慢的车祸
+
+There are pieces of sea creatures in the rock at the top of Mount Everest, so somebody has to fill in a form. The film handles the collision of India and Asia as an insurance claim, in modelling clay: a weather scientist with good evidence and the wrong engine, a crack in the Atlantic that a colleague called "girl talk", a sea floor that keeps a diary, and a tablecloth that explains the engine. The vehicle is still moving. The continents on the clay globe follow a published plate model, and the pins are real earthquakes. See [the film and production notes](moving-earth-video/).
 
 ### The Cloud Shepherd · 牧云人
 

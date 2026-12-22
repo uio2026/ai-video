@@ -1,0 +1,487 @@
+1
+00:00:01,100 --> 00:00:03,958
+The top of Mount Everest is made of limestone.
+
+2
+00:00:03,958 --> 00:00:06,860
+And in the limestone, there are bits of sea creatures.
+
+3
+00:00:07,510 --> 00:00:09,629
+It's nearly nine kilometres up,
+
+4
+00:00:09,629 --> 00:00:12,685
+and the nearest beach is hundreds of kilometres away.
+
+5
+00:00:13,235 --> 00:00:15,956
+Somebody is going to have to fill in a form.
+
+6
+00:00:22,006 --> 00:00:24,534
+This is a claim for damage to a continent.
+
+7
+00:00:24,534 --> 00:00:27,005
+The other party is also a continent.
+
+8
+00:00:27,555 --> 00:00:30,108
+Question one. When did the accident happen?
+
+9
+00:00:30,108 --> 00:00:32,165
+About fifty million years ago.
+
+10
+00:00:32,615 --> 00:00:35,032
+Question two. Is the vehicle still moving?
+
+11
+00:00:35,032 --> 00:00:35,939
+Yes.
+
+12
+00:00:36,889 --> 00:00:38,429
+That isn't a mistake.
+
+13
+00:00:38,429 --> 00:00:40,467
+We'd better go back to the beginning.
+
+14
+00:00:41,617 --> 00:00:43,673
+Look at a map, and you'll see it.
+
+15
+00:00:43,673 --> 00:00:47,425
+South America and Africa look like two halves of a broken plate.
+
+16
+00:00:47,775 --> 00:00:50,653
+People noticed as soon as the maps were good enough.
+
+17
+00:00:50,653 --> 00:00:53,737
+Most of them said, how nice, and got on with their day.
+
+18
+00:00:54,887 --> 00:00:58,603
+In 1912, a weather scientist called Alfred Wegener
+
+19
+00:00:58,603 --> 00:01:00,354
+did not get on with his day.
+
+20
+00:01:00,804 --> 00:01:05,207
+The same small reptile lay in the rocks of Brazil and of southern Africa.
+
+21
+00:01:05,207 --> 00:01:07,132
+It was about as long as your arm.
+
+22
+00:01:07,132 --> 00:01:09,168
+It had not swum the Atlantic.
+
+23
+00:01:09,618 --> 00:01:12,264
+Old mountain ranges stopped at one coast,
+
+24
+00:01:12,264 --> 00:01:13,734
+and went on at the other.
+
+25
+00:01:14,084 --> 00:01:16,975
+So he said that the continents had once been together,
+
+26
+00:01:16,975 --> 00:01:18,602
+and had drifted apart.
+
+27
+00:01:19,152 --> 00:01:22,527
+Geologists asked him what on earth could push a continent.
+
+28
+00:01:22,527 --> 00:01:26,352
+He suggested the spin of the planet, and the pull of the Moon and the Sun.
+
+29
+00:01:26,352 --> 00:01:27,953
+It was far too weak.
+
+30
+00:01:28,403 --> 00:01:31,271
+His evidence was good, and his engine was wrong.
+
+31
+00:01:31,271 --> 00:01:32,975
+So they threw out both.
+
+32
+00:01:33,625 --> 00:01:37,215
+Wegener died on the ice of Greenland, in 1930.
+
+33
+00:01:37,215 --> 00:01:39,660
+The rest of the evidence was under water.
+
+34
+00:01:41,010 --> 00:01:46,093
+In 1952, in New York, Marie Tharp was drawing the floor of the Atlantic,
+
+35
+00:01:46,093 --> 00:01:49,041
+from echoes that ships had sent down into the dark.
+
+36
+00:01:49,391 --> 00:01:51,169
+The ships didn't take women.
+
+37
+00:01:51,169 --> 00:01:53,175
+She got a desk, and the numbers.
+
+38
+00:01:53,625 --> 00:01:56,680
+Down the middle of the ocean ran a chain of mountains.
+
+39
+00:01:56,680 --> 00:01:59,298
+And down the middle of the mountains ran a crack.
+
+40
+00:01:59,748 --> 00:02:03,102
+A crack would mean that the sea floor was being pulled apart.
+
+41
+00:02:03,102 --> 00:02:06,047
+Her colleague, Bruce Heezen, called it girl talk.
+
+42
+00:02:06,697 --> 00:02:10,345
+Then somebody plotted the earthquakes on a map of the same size.
+
+43
+00:02:10,345 --> 00:02:12,790
+They lay in the crack, one after another.
+
+44
+00:02:13,240 --> 00:02:14,070
+He came round.
+
+45
+00:02:14,070 --> 00:02:15,682
+The crack hadn't moved.
+
+46
+00:02:15,682 --> 00:02:18,216
+Well. Two and a half centimetres a year.
+
+47
+00:02:19,566 --> 00:02:21,289
+Here's what happens in there.
+
+48
+00:02:21,289 --> 00:02:24,371
+Hot rock comes up, cools, and turns into new floor.
+
+49
+00:02:24,621 --> 00:02:25,536
+And as it sets,
+
+50
+00:02:25,536 --> 00:02:27,668
+it writes down which way north is.
+
+51
+00:02:28,118 --> 00:02:31,364
+Now and then, the magnetic field of the Earth turns over.
+
+52
+00:02:31,364 --> 00:02:32,639
+So the floor has stripes,
+
+53
+00:02:32,639 --> 00:02:34,769
+and the left side matches the right.
+
+54
+00:02:35,219 --> 00:02:37,985
+It's a tape recorder as wide as an ocean.
+
+55
+00:02:37,985 --> 00:02:40,001
+Nobody had thought to press play.
+
+56
+00:02:40,451 --> 00:02:45,319
+Lawrence Morley worked it out in 1963, and two journals turned him down.
+
+57
+00:02:45,319 --> 00:02:48,369
+Fred Vine and Drummond Matthews worked it out as well.
+
+58
+00:02:48,369 --> 00:02:49,887
+Theirs was printed.
+
+59
+00:02:51,137 --> 00:02:53,066
+If the world keeps making new floor,
+
+60
+00:02:53,066 --> 00:02:54,791
+it ought to be getting bigger.
+
+61
+00:02:54,791 --> 00:02:55,910
+It isn't.
+
+62
+00:02:56,360 --> 00:02:58,479
+So the old floor has to go somewhere.
+
+63
+00:02:58,479 --> 00:02:59,746
+It goes down.
+
+64
+00:03:00,096 --> 00:03:02,156
+By now it's cold and heavy.
+
+65
+00:03:02,156 --> 00:03:03,719
+At the edge of the ocean it bends,
+
+66
+00:03:03,719 --> 00:03:05,478
+and sinks under its neighbour.
+
+67
+00:03:05,928 --> 00:03:08,082
+And there, at last, is the engine.
+
+68
+00:03:08,082 --> 00:03:12,144
+The plates aren't mostly pushed. They're pulled, by their own sinking edge,
+
+69
+00:03:12,144 --> 00:03:15,166
+like a tablecloth that has started to slide off the table.
+
+70
+00:03:15,716 --> 00:03:17,689
+That's why the sea floor is young.
+
+71
+00:03:17,689 --> 00:03:21,089
+Almost all of it is less than two hundred million years old.
+
+72
+00:03:21,089 --> 00:03:23,479
+On land there are rocks of four billion.
+
+73
+00:03:23,829 --> 00:03:26,019
+Continents are too light to sink.
+
+74
+00:03:26,019 --> 00:03:27,969
+They float on top, and get pushed together,
+
+75
+00:03:27,969 --> 00:03:29,719
+like the skin on hot milk.
+
+76
+00:03:31,069 --> 00:03:33,362
+Which brings us to the accident.
+
+77
+00:03:33,812 --> 00:03:37,084
+India used to live in the south, next to Antarctica.
+
+78
+00:03:37,084 --> 00:03:38,721
+It came loose, and went north,
+
+79
+00:03:38,721 --> 00:03:41,015
+at well over ten centimetres a year.
+
+80
+00:03:41,365 --> 00:03:42,266
+For a continent,
+
+81
+00:03:42,266 --> 00:03:43,956
+that's reckless driving.
+
+82
+00:03:44,606 --> 00:03:48,556
+On the shallow sea floor along its front edge lay the shells of animals
+
+83
+00:03:48,556 --> 00:03:51,756
+that had died hundreds of millions of years before.
+
+84
+00:03:51,756 --> 00:03:54,051
+They weren't expecting to be promoted.
+
+85
+00:03:54,801 --> 00:03:56,470
+Then India met Asia.
+
+86
+00:03:56,470 --> 00:03:59,024
+Neither would go under. Both were too light.
+
+87
+00:03:59,474 --> 00:04:00,645
+So it folded.
+
+88
+00:04:00,645 --> 00:04:03,340
+And the floor of that sea went up, and up, and up.
+
+89
+00:04:05,390 --> 00:04:07,311
+That's the top of Everest.
+
+90
+00:04:09,161 --> 00:04:12,368
+Back to question two. Is the vehicle still moving?
+
+91
+00:04:12,368 --> 00:04:14,418
+Four or five centimetres a year.
+
+92
+00:04:14,418 --> 00:04:16,635
+It's about as fast as your fingernails.
+
+93
+00:04:17,185 --> 00:04:19,251
+The mountains are still going up.
+
+94
+00:04:19,251 --> 00:04:23,282
+Rain and ice and rivers take most of it down again, and carry it to the sea.
+
+95
+00:04:24,832 --> 00:04:26,972
+But rock doesn't give way evenly.
+
+96
+00:04:26,972 --> 00:04:30,367
+It holds for hundreds of years, and then it lets go in a minute.
+
+97
+00:04:31,017 --> 00:04:33,664
+Many millions of people live on top of it.
+
+98
+00:04:33,664 --> 00:04:36,427
+For them, this has never been a slow story.
+
+99
+00:04:38,877 --> 00:04:41,256
+Put the earthquakes of the world on one map,
+
+100
+00:04:41,256 --> 00:04:42,974
+and they draw the edges for you.
+
+101
+00:04:43,424 --> 00:04:47,085
+There are seven or eight big pieces, and a good many small ones.
+
+102
+00:04:47,085 --> 00:04:48,443
+You're on one now.
+
+103
+00:04:48,893 --> 00:04:51,063
+Where they pull apart, there's Iceland.
+
+104
+00:04:51,063 --> 00:04:54,106
+Where one goes under, there's Japan, and the Andes.
+
+105
+00:04:54,456 --> 00:04:57,680
+And where they slide past each other, there's California.
+
+106
+00:04:57,680 --> 00:05:00,555
+Los Angeles is on its way to San Francisco.
+
+107
+00:05:00,555 --> 00:05:02,569
+House prices may be affected.
+
+108
+00:05:03,919 --> 00:05:05,496
+So where is it all going?
+
+109
+00:05:05,496 --> 00:05:09,999
+Nobody can say for certain. We're talking about two hundred million years.
+
+110
+00:05:10,449 --> 00:05:13,824
+Perhaps the Atlantic grows until the Pacific is gone.
+
+111
+00:05:13,824 --> 00:05:16,353
+Perhaps the Atlantic changes its mind.
+
+112
+00:05:16,803 --> 00:05:20,217
+In most versions, everybody ends up in one piece again.
+
+113
+00:05:20,217 --> 00:05:22,537
+It has happened before, more than once.
+
+114
+00:05:23,787 --> 00:05:26,123
+Which leaves the last question on the form.
+
+115
+00:05:26,123 --> 00:05:27,553
+Whose fault was it?
+
+116
+00:05:28,203 --> 00:05:29,707
+The geologists have put down
+
+117
+00:05:29,707 --> 00:05:31,081
+several thousand.
+
+118
+00:05:32,331 --> 00:05:33,879
+As for the shells on the summit,
+
+119
+00:05:33,879 --> 00:05:36,004
+they've gone further than any climber.
+
+120
+00:05:36,004 --> 00:05:37,750
+And they never moved a muscle.
+
+121
+00:05:40,600 --> 00:05:43,771
+This video was created by Uio and Claude.
+
+122
+00:05:43,771 --> 00:05:45,154
+Thanks for watching!
