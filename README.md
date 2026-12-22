@@ -6,52 +6,52 @@ Each film has its own production approach. Many educational films pair a female 
 
 ## The films
 
-| No. | Film | Subject | Length | Folder | Coding tool | Model and version | Status |
-|---|---|---|---|---|---|---|---|
-| 1 | **The Beauty of Mathematics** · 数学之美 | the history of mathematics, from counting to today | 4:50 | [`math-video`](math-video/) | Claude Code | Claude Opus 5.5 | Finished |
-| 2 | **The Beauty of Abstract Algebra** · 抽象代数之美 | symmetry and group theory | 7:14 | [`algebra-video`](algebra-video/) | Claude Code | Claude Opus 5.5 | Finished |
-| 3 | **From Stardust to Thought** · 从星尘到思想 | how the universe came to understand itself | 6:36 | [`stardust-video`](stardust-video/) | Claude Code | Claude Opus 5.5 | Finished |
-| 4 | **Forty Thousand Years of Looking** · 四万年的凝视 | a brief history of art | 10:49 | [`art-video`](art-video/) | Claude Code | Claude Opus 5.5 | Finished |
-| 5 | **The Long Fire** · 薪火 | the history of civilization, and where it might go | 12:07 | [`civilization-video`](civilization-video/) | Claude Code | Claude Opus 5.5 | Finished |
-| 6 | **Rubik's Cube Solving Tutorial** · 魔方复原教程 | a tutorial: solving the 3×3 cube, the Pyraminx and the Megaminx | 11:54 | [`puzzle-video`](puzzle-video/) | Claude Code | Claude Opus 5.5 | Finished |
-| 7 | **Why There Is No Quintic Formula** · 为什么没有五次方程求根公式 | a complete proof, with Galois theory, that the general quintic has no solution in radicals | 47:07 | [`galois-video`](galois-video/) | Claude Code | Claude Opus 5.5 | Finished |
-| 8 | **Twilight of the Gods** · 诸神的黄昏 | the Norse myths, retold as one story through real art | 20:25 | [`norse-video`](norse-video/) | Claude Code | Claude Opus 5.5 | Finished |
-| 9 | **Attention Is All You Need, Explained** · 《Attention Is All You Need》详解 | the Transformer paper, layer by layer, for engineers | 25:39 | [`attention-video`](attention-video/) | Claude Code | Claude Opus 5.5 | Finished |
-| 10 | **Ballade pour Adeline** · 水边的阿狄丽娜 | a music video: Julie Manet grows up through her mother Berthe Morisot's paintings | 2:49 | [`adeline-video`](adeline-video/) | Claude Code | Claude Opus 5.5 | Finished |
-| 11 | **AI Video Tools, Compared** · AI 视频工具对比 | a practical guide to choosing and using AI video tools | 6:44 | [`ai-video-tools-video`](ai-video-tools-video/) | Codex | `gpt-6-luna` | Finished |
-| 12 | **A History of Artificial Intelligence** · 人工智能发展史 | the development of AI, from early ideas and symbolic reasoning to machine learning, deep learning and generative models | 5:10 | [`ai-history-video`](ai-history-video/) | Codex | `gpt-6-luna` | Finished |
-| 13 | **Why Is the Sky Blue?** · 为什么天空是蓝色的？ | Rayleigh scattering, color vision, sunsets and the skies of all eight planets | 11:10 | [`sky-colors-video`](sky-colors-video/) | Codex | `gpt-6.2-astra` | Finished |
-| 14 | **The Other Sky** | a wordless animated short following a probe and a manta ray | 2:28 | [`the-other-sky`](the-other-sky/) | Codex | `gpt-6.2-astra` | Finished |
-| 15 | **On Borrowed Wings** | a migrating bird's flight from wetland to orbit | 0:48 | [`borrowed-wings-video`](borrowed-wings-video/) | Codex | `gpt-6.2-astra` | Finished |
-| 16 | **Wolf-Age** · 狼的时代 | an animated Ragnarök without narration, from the gods' golden game to the world rising again | 3:38 | [`ragnarok-video`](ragnarok-video/) | Claude Code | Claude Opus 5.5 | Finished |
-| 17 | **Letter to Ren An** · 报任安书 | Sima Qian's letter, in Chinese: its story, then the full classical text read aloud and written onto a handscroll, with a modern translation | 21:05 | [`ren-an-video`](ren-an-video/) | Claude Code | Claude Opus 5.5 | Finished |
-| 18 | **Li Sao** · 离骚 | Qu Yuan's poem, in Chinese: Chu, the poet and the poem's imagery, then the whole poem read aloud in Chu lacquer and silk-painting scenes, with a modern rendering | 23:13 | [`li-sao-video`](li-sao-video/) | Claude Code | Claude Opus 5.5 | Finished |
-| 19 | **IELTS, Explained** · 雅思考试全解析 | a guide for test takers: the four skills, how scores work and how to prepare | 8:32 | [`ielts-video`](ielts-video/) | Claude Code | Claude Opus 5.5 | Finished |
-| 20 | **Are You Awake?** | a winter fable about the discovery of company | 1:00 | [`are-you-awake-video`](are-you-awake-video/) | Codex | `GPT-6` | Finished |
-| 21 | **The Hand in the Flipper** · 鲸鳍里的手 | a history of biological evolution | 15:29 | [`evolution-video`](evolution-video/) | Codex | `GPT-6` | Finished |
-| 22 | **Meridian** | a solo piano performance across a changing Earth | 2:33 | [`meridian-video`](meridian-video/) | Codex | `GPT-6` | Finished |
-| 23 | **Euphoria** | an original piano waltz in a palace above the clouds | 2:20 | [`euphoria-video`](euphoria-video/) | Codex | `gpt-6.3-astra` | Finished |
-| 24 | **Daybreak** | a courier races to relight an orbital sun | 2:00 | [`daybreak-video`](daybreak-video/) | Codex | `gpt-6.3-astra` | Finished |
-| 25 | **Lightspan** | two worlds build interstellar gates, a rotating city and a Dyson swarm | 2:00 | [`lightspan-video`](lightspan-video/) | Codex | `GPT-6` | Finished |
-| 26 | **Glasswing** | a piano figure sets a clockwork garden in motion | 2:40 | [`glasswing-video`](glasswing-video/) | Codex | `GPT-6` | Finished |
-| 27 | **What Is Art?** · 什么是艺术？ | a personal answer in a rainy city | 1:50 | [`what-is-art-video`](what-is-art-video/) | Codex | `GPT-6` | Finished |
-| 28 | **Building Neuschwanstein** · 新天鹅堡的建造 | the construction of a Bavarian castle from the foundations up | 2:55 | [`neuschwanstein-video`](neuschwanstein-video/) | Codex | `GPT-6` | Finished |
-| 29 | **Second Sun** | a comet strikes a salt basin at dawn | 0:30 | [`second-sun-video`](second-sun-video/) | Codex | `GPT-6` | Finished |
-| 30 | **Twelve Days in France** · 法国十二日 | a travel guide: Paris to Nice by train in five stops | 5:01 | [`france-video`](france-video/) | Claude Code | Claude Opus 5.5 | Finished |
-| 31 | **If the Cuckoo Won't Sing** · 鳴かぬなら | Japan's three unifiers: Nobunaga, Hideyoshi and Ieyasu, in the records and in legend | 12:16 | [`tenkabito-video`](tenkabito-video/) | Claude Code | Claude Opus 5.5 | Finished |
-| 32 | **The Standard Model** · 标准模型 | particle physics from the electron to the Higgs boson, built up to read one real collision | 13:49 | [`standard-model-video`](standard-model-video/) | Claude Code | Claude Opus 5.5 | Finished |
-| 33 | **Le Nom effacé** · 被抹去的名字 | the life and legacy of Napoleon, in French, followed through the name he kept rewriting | 35:46 | [`napoleon-video`](napoleon-video/) | Claude Code | Claude Opus 5.5 | Finished |
-| 34 | **Maxwell's Equations** · 麦克斯韦方程组 | the four equations of electromagnetism, read one at a time, and how together they make light | 11:00 | [`maxwell-video`](maxwell-video/) | Claude Code | Claude Opus 5.5 | Finished |
-| 35 | **The TOEFL, Mapped** · 托福考试路线图 | a guide for test takers: the 2026 TOEFL iBT, every task type, the 1–6 scores and how to prepare | 10:12 | [`toefl-video`](toefl-video/) | Claude Code | Claude Opus 5.5 | Finished |
-| 36 | **The Age of AI** · 智能时代 | AI's history, the boom of 2022–2026 and what it may mean for work, science and society | 15:27 | [`ai-age-video`](ai-age-video/) | Claude Code | Claude Opus 5.5 | Finished |
-| 37 | **Music Theory, Heard** · 听见乐理 | music theory for everyone, every idea played as it is shown: pitch, the harmonic series, scales, keys, chords, rhythm, form and tunings beyond the piano | 18:36 | [`music-theory-video`](music-theory-video/) | Claude Code | Claude Opus 5.5 | Finished |
-| 38 | **The Day We Leave** · 启程那天 | a first interstellar launch seen from a restored river | 1:41 | [`the-day-we-leave-video`](the-day-we-leave-video/) | Codex | `GPT-6` | Finished |
-| 39 | **The Iliad and the Odyssey** · 荷马史诗 | both Homeric epics told in full, in Chinese, through John Flaxman's outline drawings: the wrath of Achilles and the homecoming of Odysseus | 24:04 | [`iliad-odyssey-video`](iliad-odyssey-video/) | Claude Code | Claude Opus 5.5 | Finished |
-| 40 | **Looking Up** · 仰望星空 | an introduction to astronomy, from the turning night sky to the planets, the lives of stars, the galaxies and the universe | 12:24 | [`astronomy-video`](astronomy-video/) | Claude Code | Claude Opus 5.5 | Finished |
-| 41 | **How the World Works** · 万物之理 | an introduction to physics, from Galileo's ramps and Newton's laws through energy, heat, electromagnetism and light to relativity, the quantum and the inside of the atom | 11:44 | [`physics-video`](physics-video/) | Claude Code | Claude Opus 5.5 | Finished |
-| 42 | **Tomorrow, Imagined** · 想象明天 | a history of science fiction, from Lucian's voyage to the Moon through Shelley, Verne and Wells, the pulps, the space age and cyberpunk to Liu Cixin and the century of many voices | 15:15 | [`scifi-video`](scifi-video/) | Claude Code | Claude Opus 5.5 | Finished |
-| 43 | **The Seventeen** · 十七种对称 | the 17 wallpaper groups: the four moves of the plane, lattices, why there is no five-fold symmetry, all seventeen groups with real examples, Conway's magic theorem and how to recognize a pattern's group | 22:28 | [`wallpaper-groups-video`](wallpaper-groups-video/) | Claude Code | Claude Opus 5.5 | Finished |
-| 44 | **The Flower Calendar** · 花历 | how growers time a bloom and how flowers carry meaning in art, gatherings and remembrance | 5:10 | [`floriculture-video`](floriculture-video/) | Codex | `GPT-6` | Finished |
+| No. | Film | Category | Subject | Length | Folder | Coding tool | Model and version | Status |
+|---|---|---|---|---|---|---|---|---|
+| 1 | **The Beauty of Mathematics** · 数学之美 | Mathematics | the history of mathematics, from counting to today | 4:50 | [`math-video`](math-video/) | Claude Code | Claude Opus 5.5 | Finished |
+| 2 | **The Beauty of Abstract Algebra** · 抽象代数之美 | Mathematics | symmetry and group theory | 7:14 | [`algebra-video`](algebra-video/) | Claude Code | Claude Opus 5.5 | Finished |
+| 3 | **From Stardust to Thought** · 从星尘到思想 | Science | how the universe came to understand itself | 6:36 | [`stardust-video`](stardust-video/) | Claude Code | Claude Opus 5.5 | Finished |
+| 4 | **Forty Thousand Years of Looking** · 四万年的凝视 | Art & music | a brief history of art | 10:49 | [`art-video`](art-video/) | Claude Code | Claude Opus 5.5 | Finished |
+| 5 | **The Long Fire** · 薪火 | History & culture | the history of civilization, and where it might go | 12:07 | [`civilization-video`](civilization-video/) | Claude Code | Claude Opus 5.5 | Finished |
+| 6 | **Rubik's Cube Solving Tutorial** · 魔方复原教程 | Guide | a tutorial: solving the 3×3 cube, the Pyraminx and the Megaminx | 11:54 | [`puzzle-video`](puzzle-video/) | Claude Code | Claude Opus 5.5 | Finished |
+| 7 | **Why There Is No Quintic Formula** · 为什么没有五次方程求根公式 | Mathematics | a complete proof, with Galois theory, that the general quintic has no solution in radicals | 47:07 | [`galois-video`](galois-video/) | Claude Code | Claude Opus 5.5 | Finished |
+| 8 | **Twilight of the Gods** · 诸神的黄昏 | Literature & myth | the Norse myths, retold as one story through real art | 20:25 | [`norse-video`](norse-video/) | Claude Code | Claude Opus 5.5 | Finished |
+| 9 | **Attention Is All You Need, Explained** · 《Attention Is All You Need》详解 | AI | the Transformer paper, layer by layer, for engineers | 25:39 | [`attention-video`](attention-video/) | Claude Code | Claude Opus 5.5 | Finished |
+| 10 | **Ballade pour Adeline** · 水边的阿狄丽娜 | Music video | a music video: Julie Manet grows up through her mother Berthe Morisot's paintings | 2:49 | [`adeline-video`](adeline-video/) | Claude Code | Claude Opus 5.5 | Finished |
+| 11 | **AI Video Tools, Compared** · AI 视频工具对比 | Guide | a practical guide to choosing and using AI video tools | 6:44 | [`ai-video-tools-video`](ai-video-tools-video/) | Codex | `gpt-6-luna` | Finished |
+| 12 | **A History of Artificial Intelligence** · 人工智能发展史 | AI | the development of AI, from early ideas and symbolic reasoning to machine learning, deep learning and generative models | 5:10 | [`ai-history-video`](ai-history-video/) | Codex | `gpt-6-luna` | Finished |
+| 13 | **Why Is the Sky Blue?** · 为什么天空是蓝色的？ | Science | Rayleigh scattering, color vision, sunsets and the skies of all eight planets | 11:10 | [`sky-colors-video`](sky-colors-video/) | Codex | `gpt-6.2-astra` | Finished |
+| 14 | **The Other Sky** | Animated short | a wordless animated short following a probe and a manta ray | 2:28 | [`the-other-sky`](the-other-sky/) | Codex | `gpt-6.2-astra` | Finished |
+| 15 | **On Borrowed Wings** | Animated short | a migrating bird's flight from wetland to orbit | 0:48 | [`borrowed-wings-video`](borrowed-wings-video/) | Codex | `gpt-6.2-astra` | Finished |
+| 16 | **Wolf-Age** · 狼的时代 | Literature & myth | an animated Ragnarök without narration, from the gods' golden game to the world rising again | 3:38 | [`ragnarok-video`](ragnarok-video/) | Claude Code | Claude Opus 5.5 | Finished |
+| 17 | **Letter to Ren An** · 报任安书 | Literature & myth | Sima Qian's letter, in Chinese: its story, then the full classical text read aloud and written onto a handscroll, with a modern translation | 21:05 | [`ren-an-video`](ren-an-video/) | Claude Code | Claude Opus 5.5 | Finished |
+| 18 | **Li Sao** · 离骚 | Literature & myth | Qu Yuan's poem, in Chinese: Chu, the poet and the poem's imagery, then the whole poem read aloud in Chu lacquer and silk-painting scenes, with a modern rendering | 23:13 | [`li-sao-video`](li-sao-video/) | Claude Code | Claude Opus 5.5 | Finished |
+| 19 | **IELTS, Explained** · 雅思考试全解析 | Guide | a guide for test takers: the four skills, how scores work and how to prepare | 8:32 | [`ielts-video`](ielts-video/) | Claude Code | Claude Opus 5.5 | Finished |
+| 20 | **Are You Awake?** | Animated short | a winter fable about the discovery of company | 1:00 | [`are-you-awake-video`](are-you-awake-video/) | Codex | `GPT-6` | Finished |
+| 21 | **The Hand in the Flipper** · 鲸鳍里的手 | Science | a history of biological evolution | 15:29 | [`evolution-video`](evolution-video/) | Codex | `GPT-6` | Finished |
+| 22 | **Meridian** | Music video | a solo piano performance across a changing Earth | 2:33 | [`meridian-video`](meridian-video/) | Codex | `GPT-6` | Finished |
+| 23 | **Euphoria** | Music video | an original piano waltz in a palace above the clouds | 2:20 | [`euphoria-video`](euphoria-video/) | Codex | `gpt-6.3-astra` | Finished |
+| 24 | **Daybreak** | Animated short | a courier races to relight an orbital sun | 2:00 | [`daybreak-video`](daybreak-video/) | Codex | `gpt-6.3-astra` | Finished |
+| 25 | **Lightspan** | Animated short | two worlds build interstellar gates, a rotating city and a Dyson swarm | 2:00 | [`lightspan-video`](lightspan-video/) | Codex | `GPT-6` | Finished |
+| 26 | **Glasswing** | Music video | a piano figure sets a clockwork garden in motion | 2:40 | [`glasswing-video`](glasswing-video/) | Codex | `GPT-6` | Finished |
+| 27 | **What Is Art?** · 什么是艺术？ | Art & music | a personal answer in a rainy city | 1:50 | [`what-is-art-video`](what-is-art-video/) | Codex | `GPT-6` | Finished |
+| 28 | **Building Neuschwanstein** · 新天鹅堡的建造 | History & culture | the construction of a Bavarian castle from the foundations up | 2:55 | [`neuschwanstein-video`](neuschwanstein-video/) | Codex | `GPT-6` | Finished |
+| 29 | **Second Sun** | Animated short | a comet strikes a salt basin at dawn | 0:30 | [`second-sun-video`](second-sun-video/) | Codex | `GPT-6` | Finished |
+| 30 | **Twelve Days in France** · 法国十二日 | Guide | a travel guide: Paris to Nice by train in five stops | 5:01 | [`france-video`](france-video/) | Claude Code | Claude Opus 5.5 | Finished |
+| 31 | **If the Cuckoo Won't Sing** · 鳴かぬなら | History & culture | Japan's three unifiers: Nobunaga, Hideyoshi and Ieyasu, in the records and in legend | 12:16 | [`tenkabito-video`](tenkabito-video/) | Claude Code | Claude Opus 5.5 | Finished |
+| 32 | **The Standard Model** · 标准模型 | Science | particle physics from the electron to the Higgs boson, built up to read one real collision | 13:49 | [`standard-model-video`](standard-model-video/) | Claude Code | Claude Opus 5.5 | Finished |
+| 33 | **Le Nom effacé** · 被抹去的名字 | History & culture | the life and legacy of Napoleon, in French, followed through the name he kept rewriting | 35:46 | [`napoleon-video`](napoleon-video/) | Claude Code | Claude Opus 5.5 | Finished |
+| 34 | **Maxwell's Equations** · 麦克斯韦方程组 | Science | the four equations of electromagnetism, read one at a time, and how together they make light | 11:00 | [`maxwell-video`](maxwell-video/) | Claude Code | Claude Opus 5.5 | Finished |
+| 35 | **The TOEFL, Mapped** · 托福考试路线图 | Guide | a guide for test takers: the 2026 TOEFL iBT, every task type, the 1–6 scores and how to prepare | 10:12 | [`toefl-video`](toefl-video/) | Claude Code | Claude Opus 5.5 | Finished |
+| 36 | **The Age of AI** · 智能时代 | AI | AI's history, the boom of 2022–2026 and what it may mean for work, science and society | 15:27 | [`ai-age-video`](ai-age-video/) | Claude Code | Claude Opus 5.5 | Finished |
+| 37 | **Music Theory, Heard** · 听见乐理 | Art & music | music theory for everyone, every idea played as it is shown: pitch, the harmonic series, scales, keys, chords, rhythm, form and tunings beyond the piano | 18:36 | [`music-theory-video`](music-theory-video/) | Claude Code | Claude Opus 5.5 | Finished |
+| 38 | **The Day We Leave** · 启程那天 | Animated short | a first interstellar launch seen from a restored river | 1:41 | [`the-day-we-leave-video`](the-day-we-leave-video/) | Codex | `GPT-6` | Finished |
+| 39 | **The Iliad and the Odyssey** · 荷马史诗 | Literature & myth | both Homeric epics told in full, in Chinese, through John Flaxman's outline drawings: the wrath of Achilles and the homecoming of Odysseus | 24:04 | [`iliad-odyssey-video`](iliad-odyssey-video/) | Claude Code | Claude Opus 5.5 | Finished |
+| 40 | **Looking Up** · 仰望星空 | Science | an introduction to astronomy, from the turning night sky to the planets, the lives of stars, the galaxies and the universe | 12:24 | [`astronomy-video`](astronomy-video/) | Claude Code | Claude Opus 5.5 | Finished |
+| 41 | **How the World Works** · 万物之理 | Science | an introduction to physics, from Galileo's ramps and Newton's laws through energy, heat, electromagnetism and light to relativity, the quantum and the inside of the atom | 11:44 | [`physics-video`](physics-video/) | Claude Code | Claude Opus 5.5 | Finished |
+| 42 | **Tomorrow, Imagined** · 想象明天 | Literature & myth | a history of science fiction, from Lucian's voyage to the Moon through Shelley, Verne and Wells, the pulps, the space age and cyberpunk to Liu Cixin and the century of many voices | 15:15 | [`scifi-video`](scifi-video/) | Claude Code | Claude Opus 5.5 | Finished |
+| 43 | **The Seventeen** · 十七种对称 | Mathematics | the 17 wallpaper groups: the four moves of the plane, lattices, why there is no five-fold symmetry, all seventeen groups with real examples, Conway's magic theorem and how to recognize a pattern's group | 22:28 | [`wallpaper-groups-video`](wallpaper-groups-video/) | Claude Code | Claude Opus 5.5 | Finished |
+| 44 | **The Flower Calendar** · 花历 | History & culture | how growers time a bloom and how flowers carry meaning in art, gatherings and remembrance | 5:10 | [`floriculture-video`](floriculture-video/) | Codex | `GPT-6` | Finished |
 
 ### The Flower Calendar · 花历
 

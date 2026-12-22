@@ -32,7 +32,7 @@ function table(file, heading) {
     const get = name => cells[header.indexOf(name)];
     const folder = (get('folder') || '').match(/`([^`]+)`/)?.[1];
     const title = (get('film') || '').match(/\*\*(.+?)\*\*/)?.[1];
-    rows.push({ no: Number(get('no.')), folder, title, status: get('status') });
+    rows.push({ no: Number(get('no.')), folder, title, category: get('category'), status: get('status') });
   }
   return rows;
 }
@@ -41,6 +41,7 @@ if (!films.length) err('README.md: the film table is empty');
 films.forEach((r, i) => {
   if (r.no !== i + 1) err(`README.md: row ${i + 1} is numbered ${r.no}; numbers must run 1, 2, 3 ... without gaps`);
   if (!r.folder) err(`README.md: row ${r.no} has no \`folder\` in its Folder column`);
+  if (!r.category) err(`README.md: row ${r.no} has no category`);
   if (!STATUSES.includes(r.status)) err(`README.md: row ${r.no} has status "${r.status}" (use ${STATUSES.join(', ')})`);
 });
 
