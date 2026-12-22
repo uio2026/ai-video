@@ -1,0 +1,7 @@
+"""Remove rendered output. Downloads (type) and recorded speech stay."""
+import os, shutil
+from pathlib import Path
+os.chdir(Path(__file__).resolve().parent); N = 'out/The-Room-with-No-Windows'
+for f in ['cover.jpg', 'cover-vertical.jpg', N + '.mp4', *(f'{N}.{x}.srt' for x in ('en', 'zh', 'en-zh')), *(f'build/{x}' for x in ('picture.mkv', 'mix.wav', 'premix.wav', 'render.log'))]: Path(f).unlink(missing_ok=True)
+for d in ('build/parts', 'build/check'):
+    if Path(d).is_dir() and not Path(d).is_symlink(): shutil.rmtree(d)

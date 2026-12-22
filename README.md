@@ -65,6 +65,11 @@ Each film has its own production approach. Many educational films pair a female 
 | 55 | **The Cloud Shepherd** · 牧云人 | Animated short | a wordless short about a herder of clouds who loses the smallest one, and the bell it leaves behind | 2:15 | [`cloud-shepherd-video`](cloud-shepherd-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 56 | **The Slowest Crash** · 最慢的车祸 | Science | plate tectonics, told in modelling clay as an insurance claim for the collision of India and Asia, with continents that move by a real plate model | 5:51 | [`moving-earth-video`](moving-earth-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 57 | **Everyone Is Listening** · 隔墙有耳 | Mathematics | how two strangers can agree on a secret while everybody listens, told on a night train by a suitcase, a thermos flask and a gramophone horn in a raincoat | 5:39 | [`secret-codes-video`](secret-codes-video/) | Claude Code | Claude Opus 5.6 | Finished |
+| 58 | **The Room with No Windows** · 没有窗的房间 | Science | how the brain guesses what is out there, as a film noir about a detective in a sealed office who has never seen light, with four experiments on the viewer | 4:42 | [`brain-video`](brain-video/) | Claude Code | Claude Opus 5.6 | Finished |
+
+### The Room with No Windows · 没有窗的房间
+
+Your brain has never seen light. It sits in the dark, in a box made of bone, and all it gets is ticks. The film gives it a hat and an office full of pipes and makes it a detective who is always certain. Then it catches the viewer's own detective at work: a suspect vanishes, two greys turn out to be one, two dots seem to move and never do, and a black-and-white photograph has a blue sky. The case is left open. See [the film and production notes](brain-video/).
 
 ### Everyone Is Listening · 隔墙有耳
 
