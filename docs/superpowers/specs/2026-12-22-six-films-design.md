@@ -1,12 +1,12 @@
-# Design: six films, Nos. 47–52
+# Design: seven films, Nos. 47–53
 
-Date: 2026-12-22. Status: **awaiting approval**. Nothing is built until this is approved.
+Date: 2026-12-22. Status: **approved by the user on 2026-12-22**. The user added film 53 the same day, right after approving the first six.
 
 This is the single plan for the batch. It says what each film is for, how it should look and sound, and how far the work has come. Any session can continue from the [progress table](#progress).
 
 ## Intent
 
-Six educational films for curious general viewers, chosen by the user on 2026-12-22 from a list of twelve topics. Each should open with a hook, be funny where the subject allows, be accurate, and look unlike the other five and unlike the 46 films before them.
+Seven educational films for curious general viewers. The user chose six on 2026-12-22 from a list of twelve topics and then asked for a seventh, an introduction to a textbook. Each should open with a hook, be funny where the subject allows, be accurate, and look unlike the others in the batch and unlike the 46 films before them.
 
 ## The films, in production order
 
@@ -18,10 +18,11 @@ Six educational films for curious general viewers, chosen by the user on 2026-12
 | 50 | **The Empty Chairs** · 空着的座位 | `periodic-table-video` | Science | ~10 min | female |
 | 51 | **The Stone at the Bottom of the Sea** · 海底的石币 | `money-video` | History & culture | ~11 min | male |
 | 52 | **A Very Fast Idiot** · 飞快的傻瓜 | `computer-video` | Science | ~14 min | female |
+| 53 | **Some Assembly Required** · 需自行组装 | `intimate-relationships-video` | Science | ~10 min | male |
 
-About 68 minutes in total. Titles are working titles. The shortest film goes first, because it also tests continuing after a usage limit. The computer film goes last, because it is the longest and needs a working processor simulation.
+About 78 minutes in total. Titles are working titles. The shortest film goes first, because it also tests continuing after a usage limit. The computer film goes last of the first six, because it is the longest and needs a working processor simulation. The textbook film was added after them.
 
-All six have English narration and English-Chinese subtitles, burned in and as `.srt` files. The narrators were picked by coin flip on 2026-12-22 and stay fixed on rebuilds. The voices are Kokoro's; each film uses one that suits its tone, and the four films with a female narrator should not all sound the same.
+All seven have English narration and English-Chinese subtitles, burned in and as `.srt` files. The narrators were picked by coin flip on 2026-12-22 and stay fixed on rebuilds. The voices are Kokoro's; each film uses one that suits its tone, and the four films with a female narrator should not all sound the same.
 
 ### 47 · A Very Small Cut
 
@@ -81,6 +82,17 @@ All six have English narration and English-Chinese subtitles, burned in and as `
 - **Look:** a continuous 3D camera move through a glowing city of circuits, in ModernGL. The gates, adder and processor on screen are really simulated, so every lit wire is correct.
 - **Sound:** an original electronic score that gains one voice for each layer.
 
+### 53 · Some Assembly Required
+
+- **Goal:** introduce the textbook *Intimate Relationships* by Rowland S. Miller to a general audience, so that a viewer knows what the book is, who wrote it, how it is built and a few of its most useful findings, and has a reason to open it.
+- **Hook:** a toaster comes with a forty-page manual. The person you will share your life with comes with nothing. Then again, somebody did write one.
+- **Story:** two people and a large flat box. The book, its author and its earlier authors; how anyone can study love at all, and the limits of doing it; then a few stops that follow the book's own order: who we are drawn to (mostly whoever is nearby), what we assume about each other, how talk goes wrong, what keeps people together, love and its kinds, conflict, endings, and upkeep. Which findings are solid and which are argued over.
+- **Running joke:** the one screw left over at the end of every step. The last scene shows what it was for.
+- **Look:** a flat-pack instruction sheet that comes alive: clean isometric line drawings, numbered steps, exploded views, arrows and crossed-out wrong ways, with one spot colour. The two people never get names, and many kinds of couples and friends appear.
+- **Sound:** a small, warm original score built from hand tools, wood knocks and a guitar.
+- **Care:** the chapter on power and violence is told plainly, without jokes, and says that abuse is never a repair job for the person being hurt. The film describes research and gives no therapy. No page, figure, cover or long quotation from the book appears. Edition, chapter list and authorship are checked against the publisher in step 1.
+- **Not a repeat of film 46:** that film ran experiments on the viewer inside a paper pop-up book. This one follows one couple through one job.
+
 ## Non-goals and failures to avoid
 
 - Existing films are not changed.
@@ -92,16 +104,16 @@ All six have English narration and English-Chinese subtitles, burned in and as `
 
 | Approach | Trade-off | Recommendation |
 |---|---|---|
-| A · One shared engine and look for all six | Fastest and cheapest, but the films look alike, which goes against the creative direction | No |
-| B · One film at a time, each with its own look; common plumbing (speech, captions, export, checks) adapted from the last two films | Each film is distinct and finished before the next starts; an interruption costs part of one film | **Recommended** |
-| C · All six in parallel, stage by stage | Scripts could be compared early, but a limit leaves six unfinished films, and renders compete for one computer | No |
+| A · One shared engine and look for all of them | Fastest and cheapest, but the films look alike, which goes against the creative direction | No |
+| B · One film at a time, each with its own look; common plumbing (speech, captions, export, checks) adapted from the last two films | Each film is distinct and finished before the next starts; an interruption costs part of one film | **Chosen by the user** |
+| C · All of them in parallel, stage by stage | Scripts could be compared early, but a limit leaves many unfinished films, and renders compete for one computer | No |
 
 ## Constraints
 
 - The build computer has an AMD graphics card and no NVIDIA one, so speech runs on the processor and local AI video generation is not practical. All pictures are drawn, simulated or taken from archives.
 - Every tool in this plan is free. Any cost needs the user's approval first.
 - 1920×1080 at 30 fps, both covers, a master and a compressed copy, as `AGENTS.md` asks.
-- The last two films took 2.8 GB and 5.8 GB of disk each. Allow about 35 GB for the batch.
+- The last two films took 2.8 GB and 5.8 GB of disk each. Allow about 40 GB for the batch.
 - The repository is public: no media, credentials, local paths or personal details in Git.
 
 ## How each film is made
@@ -121,9 +133,9 @@ All six have English narration and English-Chinese subtitles, burned in and as `
 
 - After each step, update the progress table and commit, so that the next session knows where to start.
 - A session continues the first film that is not finished, at the first step that is not done, after checking what is really in the film's folder and in Git.
-- Only one session works on the batch at a time. If another is already working, stop.
+- Only one session works on the batch at a time. The working session rewrites `build/batch-heartbeat.txt` in the repository root (ignored by Git) at least at every step and every long render. If that file changed less than 90 minutes ago and another session wrote it, stop.
 - If a step fails twice for the same reason, write down why under the table, and leave the decision to the user.
-- When all six are finished, remove the scheduled task that restarts the work.
+- When all seven are finished, remove the scheduled task that restarts the work.
 
 ## Progress
 
@@ -135,10 +147,11 @@ All six have English narration and English-Chinese subtitles, burned in and as `
 | 50 | The Empty Chairs | none | Not started |
 | 51 | The Stone at the Bottom of the Sea | none | Not started |
 | 52 | A Very Fast Idiot | none | Not started |
+| 53 | Some Assembly Required | none | Not started |
 
 ## Decided by the user
 
-- The six topics.
+- The topics, including the book for film 53.
 - The work may take a lot of time and usage, and should go on after limits reset.
 
 ## My calls, open to correction
