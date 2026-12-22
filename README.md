@@ -64,6 +64,11 @@ Each film has its own production approach. Many educational films pair a female 
 | 54 | **Some Assembly Required** · 需自行组装 | Science | the textbook *Intimate Relationships* by Rowland S. Miller, introduced as the instruction sheet that nobody gets with a partner: seven steps, one page without jokes, and a screw that is always left over | 5:29 | [`intimate-relationships-video`](intimate-relationships-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 55 | **The Cloud Shepherd** · 牧云人 | Animated short | a wordless short about a herder of clouds who loses the smallest one, and the bell it leaves behind | 2:15 | [`cloud-shepherd-video`](cloud-shepherd-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 56 | **The Slowest Crash** · 最慢的车祸 | Science | plate tectonics, told in modelling clay as an insurance claim for the collision of India and Asia, with continents that move by a real plate model | 5:51 | [`moving-earth-video`](moving-earth-video/) | Claude Code | Claude Opus 5.6 | Finished |
+| 57 | **Everyone Is Listening** · 隔墙有耳 | Mathematics | how two strangers can agree on a secret while everybody listens, told on a night train by a suitcase, a thermos flask and a gramophone horn in a raincoat | 5:39 | [`secret-codes-video`](secret-codes-video/) | Claude Code | Claude Opus 5.6 | Finished |
+
+### Everyone Is Listening · 隔墙有耳
+
+Two strangers on a night train agree on a secret, out loud, and nobody else in the carriage learns it. A suitcase, a thermos flask and a professional eavesdropper show how it's done: first with paint, then on a clock with nineteen hours. On the way E turns up in a false moustache, three inventors aren't allowed to say what they have invented, and Eve might be wearing a hat. It is stop motion without a camera, and every sum in it is real. See [the film and production notes](secret-codes-video/).
 
 ### The Slowest Crash · 最慢的车祸
 

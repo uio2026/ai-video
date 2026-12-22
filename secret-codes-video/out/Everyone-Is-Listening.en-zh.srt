@@ -1,0 +1,554 @@
+1
+00:00:01,300 --> 00:00:03,888
+Two strangers meet on a night train,
+夜行列车上，两个陌生人相遇，
+
+2
+00:00:03,888 --> 00:00:05,663
+and agree on a secret.
+约定了一个秘密。
+
+3
+00:00:06,213 --> 00:00:07,663
+The carriage is full.
+车厢里坐满了人。
+
+4
+00:00:07,663 --> 00:00:10,026
+Everybody hears every word.
+他们说的每个字，所有人都听见了。
+
+5
+00:00:10,576 --> 00:00:13,444
+And nobody else learns the secret.
+可是，没有别人知道那个秘密。
+
+6
+00:00:14,294 --> 00:00:15,605
+It isn't magic.
+这不是魔术。
+
+7
+00:00:15,605 --> 00:00:17,770
+Your phone does it every day.
+你的手机每天都在这么做。
+
+8
+00:00:24,020 --> 00:00:26,743
+This is Eve. Eve is a professional.
+这是伊芙，专业人士。
+
+9
+00:00:26,743 --> 00:00:29,851
+She hears everything, and she writes it all down.
+她什么都听得见，而且全都记下来。
+
+10
+00:00:30,401 --> 00:00:31,995
+You'd expect her to win.
+你会以为赢的是她。
+
+11
+00:00:31,995 --> 00:00:34,414
+And for most of history, she did.
+在历史上的大部分时间里，确实如此。
+
+12
+00:00:35,665 --> 00:00:40,910
+The old ciphers moved the letters along. A turns into D, and B into E.
+古老的密码，是把字母往后挪：A 变成 D，B 变成 E。
+
+13
+00:00:40,910 --> 00:00:42,703
+Julius Caesar did it.
+尤利乌斯·凯撒就这么干。
+
+14
+00:00:43,052 --> 00:00:45,816
+There are only twenty-five ways to do that.
+这样的挪法，一共只有二十五种。
+
+15
+00:00:45,816 --> 00:00:47,967
+Eve was done before the soup.
+汤还没上，伊芙就试完了。
+
+16
+00:00:48,517 --> 00:00:51,212
+So people shuffled the whole alphabet.
+于是，人们把整个字母表打乱。
+
+17
+00:00:51,212 --> 00:00:54,950
+Now there are four hundred million billion billion ways.
+现在有四百亿亿亿种排法。
+
+18
+00:00:55,400 --> 00:00:56,881
+Eve didn't try them.
+伊芙没有一种一种地试。
+
+19
+00:00:56,881 --> 00:00:58,139
+She counted.
+她数数。
+
+20
+00:00:59,389 --> 00:01:04,156
+In the ninth century, a scholar called al-Kindi wrote down how it's done.
+九世纪，学者肯迪写下了方法。
+
+21
+00:01:04,156 --> 00:01:07,862
+In every language, some letters work harder than others.
+在任何一种语言里，总有些字母比别的更忙。
+
+22
+00:01:08,212 --> 00:01:09,399
+In English, it's E.
+英语里最忙的是 E。
+
+23
+00:01:09,399 --> 00:01:12,274
+So look for the busiest sign on the page.
+所以，去找那一页上最忙的符号。
+
+24
+00:01:12,274 --> 00:01:15,376
+It's probably E, in a false moustache.
+它多半就是贴了假胡子的 E。
+
+25
+00:01:16,126 --> 00:01:18,638
+The cipher had changed their faces.
+密码换掉了它们的脸，
+
+26
+00:01:18,638 --> 00:01:20,759
+It hadn't changed their habits.
+却没换掉它们的习惯。
+
+27
+00:01:22,009 --> 00:01:24,299
+There is a cipher that can't be broken.
+有一种密码是破解不了的。
+
+28
+00:01:24,299 --> 00:01:26,589
+Not by anyone. Not ever.
+谁都不行，永远不行。
+
+29
+00:01:27,039 --> 00:01:29,461
+You add a random number to each letter,
+给每个字母加上一个随机数，
+
+30
+00:01:29,461 --> 00:01:31,901
+and you never use those numbers again.
+而且这些数字永不再用。
+
+31
+00:01:32,351 --> 00:01:34,107
+It has one drawback.
+它有一个缺点：
+
+32
+00:01:34,107 --> 00:01:36,157
+The key is as long as the message,
+钥匙和信一样长，
+
+33
+00:01:36,157 --> 00:01:39,301
+and first you have to deliver it, in secret.
+而且你得先把钥匙秘密地送过去。
+
+34
+00:01:39,851 --> 00:01:41,217
+If you can do that,
+既然你能做到这个，
+
+35
+00:01:41,217 --> 00:01:43,292
+why not deliver the message?
+干吗不直接送信呢？
+
+36
+00:01:44,642 --> 00:01:47,879
+And that was the trouble, for thousands of years.
+几千年来，麻烦就在这里：
+
+37
+00:01:47,879 --> 00:01:50,229
+Before two people could share a secret,
+两个人要想共有一个秘密，
+
+38
+00:01:50,229 --> 00:01:52,154
+they had to share a secret.
+就得先共有一个秘密。
+
+39
+00:01:52,704 --> 00:01:55,995
+Kings had couriers. Banks had briefcases.
+国王有信使，银行有手提箱。
+
+40
+00:01:55,995 --> 00:01:58,649
+You would like to buy socks, from a stranger.
+而你，只想跟陌生人买双袜子。
+
+41
+00:02:00,099 --> 00:02:01,769
+So, back to the train.
+好，回到火车上。
+
+42
+00:02:01,769 --> 00:02:05,194
+Alice and Bob agree on a colour, out loud. Yellow.
+爱丽丝和鲍勃大声商定了一种颜色：黄色。
+
+43
+00:02:05,194 --> 00:02:06,877
+Eve writes it down.
+伊芙记了下来。
+
+44
+00:02:07,327 --> 00:02:09,718
+Then each of them picks another colour,
+然后，两人各选一种颜色，
+
+45
+00:02:09,718 --> 00:02:11,464
+and tells nobody.
+谁也不告诉。
+
+46
+00:02:12,014 --> 00:02:13,572
+They stir it into the yellow,
+他们把它搅进黄色里，
+
+47
+00:02:13,572 --> 00:02:15,835
+and swap tins across the table.
+隔着桌子交换罐子。
+
+48
+00:02:15,835 --> 00:02:17,442
+Eve sees both.
+两罐伊芙都看见了。
+
+49
+00:02:17,992 --> 00:02:20,931
+Now each of them adds their own colour once more.
+现在，两人各自再加一次自己的颜色。
+
+50
+00:02:20,931 --> 00:02:23,106
+Yellow, and his, and hers.
+黄色，加他的，加她的。
+
+51
+00:02:23,106 --> 00:02:25,187
+Yellow, and hers, and his.
+黄色，加她的，加他的。
+
+52
+00:02:25,637 --> 00:02:27,205
+It's the same colour.
+颜色一模一样。
+
+53
+00:02:27,205 --> 00:02:29,372
+And it has never crossed the table.
+而且，它从没经过那张桌子。
+
+54
+00:02:30,322 --> 00:02:33,432
+Eve has the yellow, and both of the mixtures.
+伊芙手里有黄色，也有那两罐混合色。
+
+55
+00:02:33,432 --> 00:02:35,582
+But you can't take paint out of paint.
+可是，颜料倒进颜料，就再也取不出来了。
+
+56
+00:02:35,582 --> 00:02:37,758
+Not even if you've written it down.
+记在本子上也没用。
+
+57
+00:02:39,308 --> 00:02:42,237
+A good laboratory could take the paint apart,
+好的实验室，还是能把颜料分析出来的，
+
+58
+00:02:42,237 --> 00:02:44,688
+so computers do it with numbers.
+所以计算机用的是数字。
+
+59
+00:02:45,038 --> 00:02:47,455
+Here's a clock with nineteen hours.
+这是一只有十九个小时的钟。
+
+60
+00:02:47,455 --> 00:02:49,643
+Start at one, and keep doubling.
+从一开始，不断翻倍。
+
+61
+00:02:49,643 --> 00:02:52,838
+When you run past nineteen, go round again.
+超过十九，就接着转圈。
+
+62
+00:02:53,388 --> 00:02:57,284
+Alice doubles seven times, and lands on fourteen.
+爱丽丝翻倍七次，停在十四。
+
+63
+00:02:57,284 --> 00:03:01,072
+Bob doubles eleven times, and lands on fifteen.
+鲍勃翻倍十一次，停在十五。
+
+64
+00:03:01,072 --> 00:03:03,589
+They call that out, across the carriage.
+他们隔着车厢，把这两个数喊了出来。
+
+65
+00:03:04,139 --> 00:03:08,882
+Now Alice goes back to one. This time she multiplies by his fifteen,
+现在爱丽丝回到一。这次她乘的是他的十五，
+
+66
+00:03:08,882 --> 00:03:10,278
+seven times.
+乘七次。
+
+67
+00:03:10,528 --> 00:03:13,200
+And Bob multiplies by her fourteen,
+鲍勃乘的是她的十四，
+
+68
+00:03:13,200 --> 00:03:14,686
+eleven times.
+乘十一次。
+
+69
+00:03:15,036 --> 00:03:15,844
+Thirteen.
+十三。
+
+70
+00:03:15,844 --> 00:03:17,340
+And thirteen.
+也是十三。
+
+71
+00:03:18,290 --> 00:03:22,252
+To catch up, Eve has to find out how many times they doubled.
+要追上他们，伊芙得查出他们翻倍了几次。
+
+72
+00:03:22,252 --> 00:03:25,015
+On this clock, she would simply try.
+在这只钟上，试一试就行。
+
+73
+00:03:25,015 --> 00:03:29,767
+A real one has more hours than there are atoms in the universe you can see.
+真正用的钟，小时数比你能看到的宇宙里的原子还多。
+
+74
+00:03:31,117 --> 00:03:35,967
+Whitfield Diffie and Martin Hellman published this in 1976,
+1976年，惠特菲尔德·迪菲和马丁·赫尔曼发表了这个方法，
+
+75
+00:03:35,967 --> 00:03:38,992
+with an idea of Ralph Merkle's behind it.
+背后还有拉尔夫·默克尔的想法。
+
+76
+00:03:38,992 --> 00:03:40,707
+It was a sensation.
+它引起了轰动。
+
+77
+00:03:41,157 --> 00:03:42,610
+They weren't the first.
+他们并不是最早的。
+
+78
+00:03:42,610 --> 00:03:47,010
+At the British listening agency, three men had already worked it out.
+在英国的监听机构里，有三个人早就想出来了。
+
+79
+00:03:47,460 --> 00:03:49,040
+But it was classified.
+但那是机密。
+
+80
+00:03:49,040 --> 00:03:52,315
+So the men who invented a way to share secrets in public
+于是，发明了公开分享秘密的人，
+
+81
+00:03:52,315 --> 00:03:55,511
+kept it secret, for more than twenty years.
+把这件事保密了二十多年。
+
+82
+00:03:56,961 --> 00:03:58,333
+There's a second trick.
+还有第二个办法：
+
+83
+00:03:58,333 --> 00:04:00,921
+Hand out open padlocks, to everyone.
+把打开的挂锁发给所有人。
+
+84
+00:04:00,921 --> 00:04:04,603
+Anybody can snap one shut. Only you have the key.
+谁都能把它扣上，只有你有钥匙。
+
+85
+00:04:05,153 --> 00:04:09,287
+The lock is a number. You get it by multiplying two primes.
+这把锁是一个数，由两个质数相乘得来。
+
+86
+00:04:09,287 --> 00:04:12,485
+Multiplying is easy. Going back isn't.
+乘起来容易，倒回去难。
+
+87
+00:04:12,935 --> 00:04:16,821
+Try it. Which two numbers make 8,051?
+试试看：哪两个数相乘，等于 8,051？
+
+88
+00:04:20,071 --> 00:04:22,403
+Eighty-three, and ninety-seven.
+83 和 97。
+
+89
+00:04:22,403 --> 00:04:24,921
+Real ones have hundreds of digits.
+真正的锁，有好几百位数。
+
+90
+00:04:26,171 --> 00:04:27,922
+One thing is still missing.
+还差一件事。
+
+91
+00:04:27,922 --> 00:04:30,560
+Alice now shares a secret with somebody.
+爱丽丝现在跟某个人有了共同的秘密。
+
+92
+00:04:30,560 --> 00:04:31,651
+With whom?
+跟谁？
+
+93
+00:04:32,301 --> 00:04:34,716
+It might be Eve, in a hat.
+说不定是戴了帽子的伊芙。
+
+94
+00:04:35,666 --> 00:04:37,331
+So there are signatures:
+所以要有签名：
+
+95
+00:04:37,331 --> 00:04:41,418
+a stamp that only Bob can make, and that anybody can check.
+只有鲍勃盖得出，而谁都能查验的章。
+
+96
+00:04:41,418 --> 00:04:45,092
+Your browser looks for one before it shows you the little padlock.
+你的浏览器要先查验它，才会显示那把小锁。
+
+97
+00:04:46,342 --> 00:04:51,859
+One day, a big quantum computer could count those doublings, and find those primes.
+总有一天，一台大型量子计算机能数出那些翻倍，也能找到那些质数。
+
+98
+00:04:51,859 --> 00:04:54,411
+Nobody has built one that's big enough.
+现在还没有人造出足够大的。
+
+99
+00:04:54,761 --> 00:04:58,044
+Eve is keeping her notebooks, just in case.
+伊芙把笔记本都留着，以防万一。
+
+100
+00:04:58,894 --> 00:05:01,722
+So the locks are being changed already.
+所以，锁已经在换了。
+
+101
+00:05:01,722 --> 00:05:05,122
+The first new standards came out in 2024.
+第一批新标准是2024年公布的。
+
+102
+00:05:05,122 --> 00:05:09,093
+They rest on other problems, which nobody knows how to solve.
+它们依靠另一些难题，还没有人知道怎么解。
+
+103
+00:05:09,643 --> 00:05:11,514
+As far as we know.
+至少，据我们所知。
+
+104
+00:05:13,364 --> 00:05:14,940
+The train pulls in.
+列车进站了。
+
+105
+00:05:14,940 --> 00:05:17,120
+Alice and Bob have a secret.
+爱丽丝和鲍勃，有了一个秘密。
+
+106
+00:05:17,770 --> 00:05:19,732
+Eve has eleven notebooks,
+伊芙有十一本笔记，
+
+107
+00:05:19,732 --> 00:05:21,774
+with every word that was said.
+记下了他们说过的每一个字。
+
+108
+00:05:22,424 --> 00:05:23,854
+She would like it known
+她希望大家知道：
+
+109
+00:05:23,854 --> 00:05:25,686
+that she heard perfectly.
+她听得清清楚楚。
+
+110
+00:05:28,336 --> 00:05:31,909
+This video was created by Uio and Claude.
+本片由 Uio 与 Claude 制作。
+
+111
+00:05:31,909 --> 00:05:33,337
+Thanks for watching!
+感谢观看！
