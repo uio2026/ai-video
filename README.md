@@ -62,6 +62,11 @@ Each film has its own production approach. Many educational films pair a female 
 | 52 | **November, with a Chance of Comments** · 十一月，局部有争论 | News | what people in tech discussed on Hacker News in November 2026, sorted by subject and told as a weather forecast that was wrong about everything; the first film of a monthly series | 11:00 | [`hn-2026-11-video`](hn-2026-11-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 53 | **A Very Fast Idiot** · 飞快的傻瓜 | Science | how a computer works, as a walk through a model city: one click followed down to a single switch and back up, with a yellow cube that does exactly what it is told | 6:55 | [`computer-video`](computer-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 54 | **Some Assembly Required** · 需自行组装 | Science | the textbook *Intimate Relationships* by Rowland S. Miller, introduced as the instruction sheet that nobody gets with a partner: seven steps, one page without jokes, and a screw that is always left over | 5:29 | [`intimate-relationships-video`](intimate-relationships-video/) | Claude Code | Claude Opus 5.6 | Finished |
+| 55 | **The Cloud Shepherd** · 牧云人 | Animated short | a wordless short about a herder of clouds who loses the smallest one, and the bell it leaves behind | 2:15 | [`cloud-shepherd-video`](cloud-shepherd-video/) | Claude Code | Claude Opus 5.6 | Finished |
+
+### The Cloud Shepherd · 牧云人
+
+A herder wakes the flock at dawn and counts it, and the count comes out wrong, because the flock is made of clouds and the smallest one won't stay in line. It follows a petal into a dry valley, finds a flower that has given up, and rains until only its bell is left. There are no words. Each cloud's bell has its own note, so you can hear who is missing. See [the film and production notes](cloud-shepherd-video/).
 
 ### November, with a Chance of Comments · 十一月，局部有争论
 

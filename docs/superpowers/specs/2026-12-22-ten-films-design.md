@@ -180,8 +180,8 @@ Films 2–10 have English-Chinese subtitles, burned in and as `.srt` files. Eigh
 
 | Order | Film | Last finished step | Status |
 |---|---|---|---|
-| 1 | The Cloud Shepherd | none | Not started |
-| 2 | The Slowest Crash | none | Not started |
+| 1 | The Cloud Shepherd | all | Finished (No. 55) |
+| 2 | The Slowest Crash | voice | In progress |
 | 3 | Everyone Is Listening | none | Not started |
 | 4 | Who Is Dreaming? | none | Not started |
 | 5 | The Room with No Windows | none | Not started |
