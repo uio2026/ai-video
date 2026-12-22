@@ -181,7 +181,7 @@ Films 2–10 have English-Chinese subtitles, burned in and as `.srt` files. Eigh
 | Order | Film | Last finished step | Status |
 |---|---|---|---|
 | 1 | The Cloud Shepherd | all | Finished (No. 55) |
-| 2 | The Slowest Crash | voice | In progress |
+| 2 | The Slowest Crash | voice ([plan](../plans/2026-12-22-moving-earth-film.md)) | In progress |
 | 3 | Everyone Is Listening | none | Not started |
 | 4 | Who Is Dreaming? | none | Not started |
 | 5 | The Room with No Windows | none | Not started |
