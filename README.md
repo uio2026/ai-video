@@ -56,6 +56,11 @@ Each film has its own production approach. Many educational films pair a female 
 | 46 | **You, in Sixteen Chapters** · 十六章里的你 | Science | an introduction to the textbook *Psychology and Life* by Richard J. Gerrig and Philip Zimbardo, which tries its own experiments on the viewer and says which of them have held up | 9:00 | [`psychology-and-life-video`](psychology-and-life-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 47 | **A Very Small Cut** · 一道小伤口 | Science | the immune system, followed from a paper cut to the memory it leaves behind, as a newsreel about a government department that needs a form for everything | 7:33 | [`immune-video`](immune-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 48 | **Dragon Bones** · 龙骨 | History & culture | Chinese characters from oracle bones to phones, through every surface they were written on, with the pun that saved them and a turtle that nobody told | 8:26 | [`hanzi-video`](hanzi-video/) | Claude Code | Claude Opus 5.6 | Finished |
+| 49 | **This Sentence Has No Proof** · 此句无法证明 | Mathematics | Gödel's incompleteness theorems, told in an office with a clerk who owns two stamps and a sentence that waits at the counter until somebody brings it a chair | 8:32 | [`godel-video`](godel-video/) | Claude Code | Claude Opus 5.6 | Finished |
+
+### This Sentence Has No Proof · 此句无法证明
+
+In 1930 Hilbert promised on the radio that mathematics will know everything, one day after a quiet man of twenty-four had mentioned that it couldn't. The film turns sentences into numbers with real arithmetic, lets one of them talk about itself, and says plainly what the theorem doesn't mean. It is printed like a Viennese poster from four inks, slightly out of register, and its café waltz never plays the last chord until the end. See [the film and production notes](godel-video/).
 
 ### Dragon Bones · 龙骨
 

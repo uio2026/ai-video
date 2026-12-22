@@ -142,9 +142,9 @@ All seven have English narration and English-Chinese subtitles, burned in and as
 | No. | Film | Last finished step | Status |
 |---|---|---|---|
 | 47 | A Very Small Cut | all | Finished |
-| 48 | Dragon Bones | voice, score; picture under way | In progress |
-| 49 | This Sentence Has No Proof | none | Not started |
-| 50 | The Empty Chairs | none | Not started |
+| 48 | Dragon Bones | all | Finished |
+| 49 | This Sentence Has No Proof | all | Finished |
+| 50 | The Empty Chairs | script, voice, score, drawings | In progress |
 | 51 | The Stone at the Bottom of the Sea | none | Not started |
 | 52 | A Very Fast Idiot | none | Not started |
 | 53 | Some Assembly Required | none | Not started |

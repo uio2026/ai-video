@@ -48,8 +48,8 @@
 - [x] Engine and letterforms
 - [x] Picture (drawn; rendering)
 - [x] Sound: scratching, casting, brush, type as percussion; an original score for plucked strings
-- [ ] Export, covers, checks
-- [ ] Papers and commit
+- [x] Export, covers, checks
+- [x] Papers and commit
 
 ## Sources found while writing
 

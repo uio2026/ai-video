@@ -1,0 +1,879 @@
+1
+00:00:01,500 --> 00:00:05,463
+Königsberg, the eighth of September, 1930.
+柯尼斯堡，1930年9月8日。
+
+2
+00:00:05,463 --> 00:00:09,558
+The most famous mathematician in the world is on the radio.
+世界上最有名的数学家，正在电台讲话。
+
+3
+00:00:09,808 --> 00:00:12,557
+In mathematics, says David Hilbert,
+大卫·希尔伯特说，在数学里，
+
+4
+00:00:12,557 --> 00:00:15,707
+there is no such thing as an unanswerable question.
+没有答不了的问题。
+
+5
+00:00:15,707 --> 00:00:17,873
+We must know. We will know.
+我们必须知道，我们必将知道。
+
+6
+00:00:18,523 --> 00:00:20,185
+It's a wonderful line.
+这句话真精彩。
+
+7
+00:00:20,185 --> 00:00:22,343
+It's now carved on his grave.
+如今就刻在他的墓碑上。
+
+8
+00:00:22,793 --> 00:00:24,673
+There was only one problem.
+只有一个问题。
+
+9
+00:00:24,673 --> 00:00:27,023
+The day before, in the same city,
+就在前一天，在同一座城市，
+
+10
+00:00:27,023 --> 00:00:31,019
+a quiet man of twenty-four had mentioned that it couldn't work.
+一个二十四岁的安静的年轻人提了一句：这行不通。
+
+11
+00:00:37,969 --> 00:00:39,770
+Here is Hilbert's dream,
+这就是希尔伯特的梦想：
+
+12
+00:00:39,770 --> 00:00:41,064
+as an office.
+一间办公室。
+
+13
+00:00:41,314 --> 00:00:43,499
+At the counter sits a clerk.
+柜台后面坐着一位办事员。
+
+14
+00:00:43,499 --> 00:00:47,099
+The clerk has a short list of things everybody agrees on,
+他有一张短短的清单，上面是人人同意的事，
+
+15
+00:00:47,099 --> 00:00:49,747
+a book of rules, and two stamps.
+有一本规则，还有两枚印章。
+
+16
+00:00:49,997 --> 00:00:50,657
+Proved.
+已证明。
+
+17
+00:00:50,657 --> 00:00:52,136
+And disproved.
+已否证。
+
+18
+00:00:52,486 --> 00:00:55,818
+The rules are so plain that a machine could follow them.
+规则简单到机器都能照办。
+
+19
+00:00:55,818 --> 00:00:59,152
+No genius is required. It's an office.
+不需要天才。这是办公室。
+
+20
+00:01:00,102 --> 00:01:02,818
+Bring any sentence about whole numbers.
+拿任何一句关于整数的话来。
+
+21
+00:01:02,818 --> 00:01:04,497
+Seven is prime.
+“七是质数。”
+
+22
+00:01:04,547 --> 00:01:05,756
+Proved.
+已证明。
+
+23
+00:01:06,006 --> 00:01:08,002
+Two and two make five.
+“二加二等于五。”
+
+24
+00:01:08,052 --> 00:01:09,540
+Disproved.
+已否证。
+
+25
+00:01:09,890 --> 00:01:12,162
+Every sentence gets a stamp.
+每句话都会盖上一个章。
+
+26
+00:01:12,162 --> 00:01:14,324
+No sentence ever gets both.
+没有哪句话会盖上两个。
+
+27
+00:01:14,324 --> 00:01:17,371
+That was the plan for the whole of mathematics.
+整个数学，都要这么办。
+
+28
+00:01:17,821 --> 00:01:20,796
+And then there's this one, at the end of the queue.
+还有队伍末尾的这一位。
+
+29
+00:01:20,796 --> 00:01:24,114
+It has a ticket. It says it's happy to wait.
+它取了号，说自己不着急。
+
+30
+00:01:25,364 --> 00:01:28,225
+Why did mathematics need an office?
+数学为什么需要办公室？
+
+31
+00:01:28,225 --> 00:01:30,569
+Because it had recently had a fright.
+因为它刚刚受过一次惊吓。
+
+32
+00:01:30,919 --> 00:01:33,393
+Sentences can talk about themselves.
+句子可以谈论自己。
+
+33
+00:01:33,393 --> 00:01:35,068
+This sentence is false.
+“这句话是假的。”
+
+34
+00:01:35,068 --> 00:01:38,965
+If it's true, it's false. If it's false, it's true.
+它要是真的，就是假的；它要是假的，就是真的。
+
+35
+00:01:39,415 --> 00:01:42,828
+And the trouble spread. A librarian writes a catalogue
+麻烦还会蔓延。一位图书管理员编了一本目录，
+
+36
+00:01:42,828 --> 00:01:45,890
+of all the catalogues that don't list themselves.
+收录所有不收录自己的目录。
+
+37
+00:01:45,890 --> 00:01:47,457
+Should it list itself?
+那它该不该收录自己？
+
+38
+00:01:47,907 --> 00:01:49,668
+If it does, it shouldn't.
+收了，就不该收。
+
+39
+00:01:49,668 --> 00:01:51,780
+If it doesn't, it must.
+不收，就非收不可。
+
+40
+00:01:51,780 --> 00:01:54,793
+Bertrand Russell sent a puzzle like that to a man
+罗素把这样一道难题寄给了一个人，
+
+41
+00:01:54,793 --> 00:01:57,193
+whose life's work was at the printer's.
+而那人毕生的著作正在付印。
+
+42
+00:01:58,343 --> 00:02:00,418
+So the rule book got strict.
+于是规则变得严格了。
+
+43
+00:02:00,418 --> 00:02:03,243
+Russell and Whitehead wrote one so careful
+罗素和怀特海写的那一本，谨慎到
+
+44
+00:02:03,243 --> 00:02:08,174
+that one and one make two arrives on page three hundred and seventy-nine.
+第379页才等来“一加一等于二”。
+
+45
+00:02:08,624 --> 00:02:12,387
+No loose talk. No sentences about sentences.
+不许闲聊。不许有谈论句子的句子。
+
+46
+00:02:12,387 --> 00:02:15,083
+At this counter, we discuss numbers.
+在这个柜台，我们只谈数。
+
+47
+00:02:15,533 --> 00:02:19,049
+Kurt Gödel read the rules very carefully.
+库尔特·哥德尔把规则读得非常仔细。
+
+48
+00:02:19,049 --> 00:02:22,020
+Then he found a way to follow every one of them.
+然后他找到了一个办法：每一条都遵守。
+
+49
+00:02:23,370 --> 00:02:26,645
+His idea was to give everything a number.
+他的主意是：给每样东西一个号码。
+
+50
+00:02:26,895 --> 00:02:29,948
+Start with the signs. Zero is number one.
+先从符号开始。“0”是1号。
+
+51
+00:02:29,948 --> 00:02:31,898
+The equals sign is number two.
+等号是2号。
+
+52
+00:02:31,898 --> 00:02:33,193
+And so on.
+以此类推。
+
+53
+00:02:33,543 --> 00:02:36,806
+Now take a sentence. Zero equals zero.
+现在拿一个句子：0=0。
+
+54
+00:02:36,806 --> 00:02:38,986
+Not a bestseller, but it's true.
+算不上畅销书，但它是真的。
+
+55
+00:02:39,236 --> 00:02:41,680
+Its signs are one, two, one.
+它的符号依次是1、2、1。
+
+56
+00:02:41,680 --> 00:02:44,230
+So multiply: two to the power of one,
+那就相乘：2的1次方，
+
+57
+00:02:44,230 --> 00:02:47,538
+three to the power of two, five to the power of one.
+3的2次方，5的1次方。
+
+58
+00:02:47,888 --> 00:02:48,727
+Ninety.
+九十。
+
+59
+00:02:48,727 --> 00:02:51,654
+The sentence is now the number ninety.
+这个句子，现在就是数字90。
+
+60
+00:02:52,704 --> 00:02:54,475
+And you can always get it back.
+而且随时可以还原。
+
+61
+00:02:54,475 --> 00:02:58,025
+Take ninety apart: one two, two threes, one five.
+把90拆开：一个2，两个3，一个5。
+
+62
+00:02:58,025 --> 00:03:01,241
+One, two, one. Zero equals zero.
+1，2，1。就是0=0。
+
+63
+00:03:01,691 --> 00:03:04,323
+There is only one way to take a number apart,
+一个数只有一种拆法，
+
+64
+00:03:04,323 --> 00:03:07,533
+so no two sentences ever share a number.
+所以没有两个句子会撞号。
+
+65
+00:03:07,884 --> 00:03:10,796
+One plus one equals two, by the way,
+顺便说一句，“一加一等于二”
+
+66
+00:03:10,796 --> 00:03:13,321
+is a number with nineteen digits.
+是个十九位数。
+
+67
+00:03:13,321 --> 00:03:15,733
+Nobody said it would be convenient.
+没人说过这会很方便。
+
+68
+00:03:16,783 --> 00:03:18,385
+Now for the clever part.
+接下来是高明之处。
+
+69
+00:03:18,385 --> 00:03:23,268
+A proof is just a list of sentences. So a proof gets a number too.
+证明不过是一串句子，所以证明也有号码。
+
+70
+00:03:23,618 --> 00:03:26,061
+And checking a proof is office work:
+而检查证明是办公室里的活儿：
+
+71
+00:03:26,061 --> 00:03:29,761
+is this line on the list, does that one follow the rules?
+这一行在清单上吗？那一行符合规则吗？
+
+72
+00:03:29,761 --> 00:03:31,931
+All of it can be done with sums.
+统统可以用算术来做。
+
+73
+00:03:32,281 --> 00:03:34,986
+So the sentence, this one has no proof,
+所以，“这一句没有证明”
+
+74
+00:03:34,986 --> 00:03:37,723
+is no longer gossip about sentences.
+不再是关于句子的闲话。
+
+75
+00:03:37,723 --> 00:03:41,989
+It's a statement about whole numbers. The office has to let it in.
+它是一个关于整数的陈述。办公室必须受理。
+
+76
+00:03:43,239 --> 00:03:44,996
+One thing is missing.
+还差一样东西。
+
+77
+00:03:44,996 --> 00:03:47,471
+How does a sentence talk about itself,
+如果不许说“我”，
+
+78
+00:03:47,471 --> 00:03:49,491
+if it isn't allowed to say I?
+句子怎么谈论自己？
+
+79
+00:03:49,841 --> 00:03:51,026
+Take these words:
+拿这几个字来：
+
+80
+00:03:51,026 --> 00:03:54,426
+has no proof, when it follows its own quotation.
+“跟在自己的引文后面，就没有证明”。
+
+81
+00:03:54,426 --> 00:03:56,847
+They're a recipe. Now follow it.
+这是一份配方。照着做。
+
+82
+00:03:57,297 --> 00:03:59,565
+Write them in quotation marks.
+先加上引号写一遍。
+
+83
+00:03:59,565 --> 00:04:01,360
+Then write them again.
+再写一遍。
+
+84
+00:04:02,410 --> 00:04:03,819
+Read what it says.
+读读它说了什么。
+
+85
+00:04:03,819 --> 00:04:06,494
+It describes one particular sentence.
+它描述了某一个句子。
+
+86
+00:04:06,494 --> 00:04:08,260
+It's the one you're reading.
+就是你正在读的这一句。
+
+87
+00:04:08,810 --> 00:04:10,956
+No I, no this, no me.
+没有“我”，没有“这”。
+
+88
+00:04:10,956 --> 00:04:13,468
+Gödel did the same thing with numbers.
+哥德尔用数字做到了同样的事。
+
+89
+00:04:14,718 --> 00:04:16,325
+Next, please.
+下一位。
+
+90
+00:04:17,175 --> 00:04:19,350
+It has waited very patiently.
+它一直等得很有耐心。
+
+91
+00:04:19,350 --> 00:04:22,350
+It's a perfectly proper sentence of arithmetic.
+它是一句完全合规的算术语句。
+
+92
+00:04:22,350 --> 00:04:26,351
+And it says: this sentence has no proof in this office.
+它说的是：本句在本办公室没有证明。
+
+93
+00:04:27,201 --> 00:04:29,358
+The clerk picks up the first stamp.
+办事员拿起第一枚印章。
+
+94
+00:04:29,358 --> 00:04:31,308
+Suppose we say, proved.
+假如盖上“已证明”。
+
+95
+00:04:31,308 --> 00:04:34,646
+Then it has a proof. So what it says is false,
+那它就有证明了。于是它说的是假话，
+
+96
+00:04:34,646 --> 00:04:37,639
+and the office has just proved something false.
+而办公室刚刚证明了一句假话。
+
+97
+00:04:38,189 --> 00:04:40,617
+The clerk puts down the first stamp.
+办事员放下了第一枚印章。
+
+98
+00:04:41,167 --> 00:04:43,491
+Suppose we say, disproved.
+假如盖上“已否证”。
+
+99
+00:04:43,491 --> 00:04:46,316
+Then the office is claiming that there is a proof.
+那办公室就等于声称：证明是有的。
+
+100
+00:04:46,316 --> 00:04:49,411
+But there isn't one. That's false as well.
+可是并没有。这也是假的。
+
+101
+00:04:49,961 --> 00:04:52,478
+The clerk puts down the second stamp.
+办事员放下了第二枚印章。
+
+102
+00:04:54,228 --> 00:04:57,024
+So an honest office can never stamp it.
+所以，诚实的办公室永远没法给它盖章。
+
+103
+00:04:57,024 --> 00:04:58,574
+It has no proof here.
+它在这里没有证明。
+
+104
+00:04:58,574 --> 00:05:00,994
+And that is exactly what it says.
+而这恰恰就是它说的话。
+
+105
+00:05:01,444 --> 00:05:02,753
+It's right.
+它说对了。
+
+106
+00:05:04,303 --> 00:05:07,237
+That is the first incompleteness theorem.
+这就是第一不完备性定理。
+
+107
+00:05:07,237 --> 00:05:09,662
+It isn't about one bad office.
+它说的不是某一间糟糕的办公室。
+
+108
+00:05:09,912 --> 00:05:13,095
+Take any office with rules a machine could check,
+任何一间办公室，只要规则能由机器检查，
+
+109
+00:05:13,095 --> 00:05:15,045
+that can do a little arithmetic,
+会做一点点算术，
+
+110
+00:05:15,045 --> 00:05:17,245
+and never contradicts itself.
+而且从不自相矛盾，
+
+111
+00:05:17,395 --> 00:05:19,313
+There will always be a sentence
+就总会有一个句子，
+
+112
+00:05:19,313 --> 00:05:22,093
+that it can neither prove nor disprove.
+它既不能证明，也不能否证。
+
+113
+00:05:23,243 --> 00:05:25,111
+There's an obvious way out.
+有个显而易见的出路。
+
+114
+00:05:25,111 --> 00:05:28,682
+If the sentence is right, put it on the list. Done.
+既然这句话是对的，把它写进清单，不就完了。
+
+115
+00:05:29,132 --> 00:05:30,919
+Certainly. That's a new list.
+当然可以。那就是一张新清单。
+
+116
+00:05:30,919 --> 00:05:32,607
+Which makes it a new office.
+也就是一间新办公室。
+
+117
+00:05:32,607 --> 00:05:33,977
+Next, please.
+下一位。
+
+118
+00:05:35,027 --> 00:05:36,690
+You can do this for ever.
+你可以永远这样做下去。
+
+119
+00:05:36,690 --> 00:05:39,314
+There will always be somebody in the queue.
+队伍里永远会有人。
+
+120
+00:05:40,564 --> 00:05:43,398
+It gets worse. An inspector calls.
+还有更糟的。检查员来了。
+
+121
+00:05:43,398 --> 00:05:45,186
+Could the office please certify
+能否请贵办公室开个证明，
+
+122
+00:05:45,186 --> 00:05:47,372
+that it never contradicts itself?
+证明自己从不自相矛盾？
+
+123
+00:05:47,722 --> 00:05:50,329
+It can't. That's the second theorem.
+开不了。这就是第二定理。
+
+124
+00:05:50,329 --> 00:05:52,829
+If the office never contradicts itself,
+如果办公室从不自相矛盾，
+
+125
+00:05:52,829 --> 00:05:55,497
+it can't prove that by its own rules.
+它就无法用自己的规则证明这一点。
+
+126
+00:05:55,847 --> 00:05:58,679
+And if it ever does hand you that certificate,
+要是哪天它真把那张证明递给你，
+
+127
+00:05:58,679 --> 00:06:00,197
+be very worried.
+那你可要当心了。
+
+128
+00:06:01,347 --> 00:06:04,671
+In Königsberg, hardly anyone had noticed.
+在柯尼斯堡，几乎没人注意到这件事。
+
+129
+00:06:04,671 --> 00:06:08,259
+One man had. His name was John von Neumann,
+有一个人注意到了。他叫约翰·冯·诺依曼，
+
+130
+00:06:08,259 --> 00:06:11,449
+and he could think faster than most people can listen.
+他想得比多数人听得还快。
+
+131
+00:06:11,799 --> 00:06:15,317
+He went home, found the second theorem by himself,
+他回到家，自己推出了第二定理，
+
+132
+00:06:15,317 --> 00:06:17,388
+and wrote to Gödel at once.
+立刻写信告诉哥德尔。
+
+133
+00:06:17,738 --> 00:06:21,765
+Gödel's paper had reached the journal three days before.
+哥德尔的论文，三天前就已经寄到编辑部了。
+
+134
+00:06:23,115 --> 00:06:26,720
+Now, this theorem gets invited to a lot of parties,
+这条定理常被请去各种场合，
+
+135
+00:06:26,720 --> 00:06:28,885
+so let's say what it doesn't mean.
+所以，我们来说说它不是什么意思。
+
+136
+00:06:29,135 --> 00:06:31,483
+It doesn't mean that nothing is certain.
+它不是说一切都不确定。
+
+137
+00:06:31,483 --> 00:06:33,541
+Two and two are still fine.
+二加二，依旧很好。
+
+138
+00:06:33,791 --> 00:06:36,183
+It doesn't mean that anything goes,
+它不是说怎么讲都行，
+
+139
+00:06:36,183 --> 00:06:39,620
+or that your brother-in-law may be right about the moon.
+也不是说你姐夫对月亮的看法可能是对的。
+
+140
+00:06:39,870 --> 00:06:43,548
+It doesn't even say that some truths can never be proved.
+它甚至没有说，有些真理永远无法证明。
+
+141
+00:06:43,548 --> 00:06:45,511
+Our sentence can be proved.
+我们这句话是可以证明的。
+
+142
+00:06:45,511 --> 00:06:47,922
+Just not here. Try next door.
+只是不在这里。请到隔壁问问。
+
+143
+00:06:48,272 --> 00:06:52,126
+It says that no single office will ever be enough.
+它说的是：一间办公室，永远不够。
+
+144
+00:06:53,276 --> 00:06:55,836
+Then couldn't a machine at least warn us,
+那么，能不能至少造一台机器提醒我们，
+
+145
+00:06:55,836 --> 00:06:59,361
+and pick out the sentences that will never be stamped?
+挑出那些永远盖不了章的句子？
+
+146
+00:06:59,711 --> 00:07:04,723
+In 1936, Alan Turing asked what a machine can do at all.
+1936年，艾伦·图灵提出一个问题：机器究竟能做什么？
+
+147
+00:07:04,723 --> 00:07:08,193
+He was twenty-four too, by the time it was printed.
+论文刊出时，他也是二十四岁。
+
+148
+00:07:08,443 --> 00:07:10,628
+To show that the answer was no,
+为了证明答案是“不能”，
+
+149
+00:07:10,628 --> 00:07:13,322
+he first had to imagine the computer.
+他只好先把计算机想象出来。
+
+150
+00:07:14,672 --> 00:07:16,632
+Perhaps you feel that's cheating.
+也许你觉得这是耍赖。
+
+151
+00:07:16,632 --> 00:07:19,919
+Who cares about sentences that talk about themselves?
+谁在乎那些谈论自己的句子？
+
+152
+00:07:19,919 --> 00:07:22,451
+All right. Here's one that doesn't.
+好吧。这儿有一个不谈自己的。
+
+153
+00:07:22,801 --> 00:07:25,576
+Take the number four, and write it with twos.
+拿数字4，用2把它写出来。
+
+154
+00:07:25,576 --> 00:07:28,551
+Turn every two into a three. Twenty-seven.
+把每个2都换成3。二十七。
+
+155
+00:07:28,551 --> 00:07:30,014
+Take away one.
+减去一。
+
+156
+00:07:30,464 --> 00:07:33,847
+Write that with threes. Turn every three into a four.
+再用3写出来，把每个3都换成4。
+
+157
+00:07:33,847 --> 00:07:34,935
+Take away one.
+减去一。
+
+158
+00:07:34,935 --> 00:07:37,712
+Forty-one. Sixty. Eighty-three.
+四十一。六十。八十三。
+
+159
+00:07:38,162 --> 00:07:40,663
+It climbs, and it goes on climbing,
+它一直往上爬，不停地爬，
+
+160
+00:07:40,663 --> 00:07:45,088
+for a number of steps that has a hundred and twenty-one million digits.
+要爬的步数，是个有一亿两千一百万位的数。
+
+161
+00:07:45,088 --> 00:07:47,683
+And then it comes down to zero.
+然后，它降到零。
+
+162
+00:07:48,233 --> 00:07:50,913
+It does that for every number you start with.
+不管你从哪个数开始，都是这样。
+
+163
+00:07:50,913 --> 00:07:52,163
+That's a fact.
+这是事实。
+
+164
+00:07:52,163 --> 00:07:55,735
+And the ordinary rules of arithmetic can't prove it.
+而普通算术的规则，证明不了它。
+
+165
+00:07:56,185 --> 00:07:58,154
+A stronger office can.
+更强的办公室可以。
+
+166
+00:07:58,154 --> 00:08:00,025
+It has a queue of its own.
+它门口也排着队。
+
+167
+00:08:01,475 --> 00:08:03,049
+So was Hilbert wrong?
+那么，希尔伯特错了吗？
+
+168
+00:08:03,049 --> 00:08:04,882
+About the office, yes.
+关于办公室，是的。
+
+169
+00:08:05,332 --> 00:08:06,950
+But look at the counter.
+可是，看看那个柜台。
+
+170
+00:08:06,950 --> 00:08:09,487
+A century later, it's still open,
+快一个世纪了，它还开着，
+
+171
+00:08:09,487 --> 00:08:11,813
+and nobody has run out of work.
+谁也没有闲下来。
+
+172
+00:08:12,363 --> 00:08:14,175
+We must know. We will know.
+我们必须知道，我们必将知道。
+
+173
+00:08:14,175 --> 00:08:16,168
+We'll just never be finished.
+只是，永远没有做完的那一天。
+
+174
+00:08:17,418 --> 00:08:20,652
+And somebody has finally brought it a chair.
+终于有人给它搬来了一把椅子。
+
+175
+00:08:23,502 --> 00:08:27,000
+This video was created by Uio and Claude.
+本视频由 Uio 与 Claude 共同制作。
+
+176
+00:08:27,000 --> 00:08:28,454
+Thanks for watching!
+感谢观看！

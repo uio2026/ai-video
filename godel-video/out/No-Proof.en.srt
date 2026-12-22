@@ -1,0 +1,703 @@
+1
+00:00:01,500 --> 00:00:05,463
+Königsberg, the eighth of September, 1930.
+
+2
+00:00:05,463 --> 00:00:09,558
+The most famous mathematician in the world is on the radio.
+
+3
+00:00:09,808 --> 00:00:12,557
+In mathematics, says David Hilbert,
+
+4
+00:00:12,557 --> 00:00:15,707
+there is no such thing as an unanswerable question.
+
+5
+00:00:15,707 --> 00:00:17,873
+We must know. We will know.
+
+6
+00:00:18,523 --> 00:00:20,185
+It's a wonderful line.
+
+7
+00:00:20,185 --> 00:00:22,343
+It's now carved on his grave.
+
+8
+00:00:22,793 --> 00:00:24,673
+There was only one problem.
+
+9
+00:00:24,673 --> 00:00:27,023
+The day before, in the same city,
+
+10
+00:00:27,023 --> 00:00:31,019
+a quiet man of twenty-four had mentioned that it couldn't work.
+
+11
+00:00:37,969 --> 00:00:39,770
+Here is Hilbert's dream,
+
+12
+00:00:39,770 --> 00:00:41,064
+as an office.
+
+13
+00:00:41,314 --> 00:00:43,499
+At the counter sits a clerk.
+
+14
+00:00:43,499 --> 00:00:47,099
+The clerk has a short list of things everybody agrees on,
+
+15
+00:00:47,099 --> 00:00:49,747
+a book of rules, and two stamps.
+
+16
+00:00:49,997 --> 00:00:50,657
+Proved.
+
+17
+00:00:50,657 --> 00:00:52,136
+And disproved.
+
+18
+00:00:52,486 --> 00:00:55,818
+The rules are so plain that a machine could follow them.
+
+19
+00:00:55,818 --> 00:00:59,152
+No genius is required. It's an office.
+
+20
+00:01:00,102 --> 00:01:02,818
+Bring any sentence about whole numbers.
+
+21
+00:01:02,818 --> 00:01:04,497
+Seven is prime.
+
+22
+00:01:04,547 --> 00:01:05,756
+Proved.
+
+23
+00:01:06,006 --> 00:01:08,002
+Two and two make five.
+
+24
+00:01:08,052 --> 00:01:09,540
+Disproved.
+
+25
+00:01:09,890 --> 00:01:12,162
+Every sentence gets a stamp.
+
+26
+00:01:12,162 --> 00:01:14,324
+No sentence ever gets both.
+
+27
+00:01:14,324 --> 00:01:17,371
+That was the plan for the whole of mathematics.
+
+28
+00:01:17,821 --> 00:01:20,796
+And then there's this one, at the end of the queue.
+
+29
+00:01:20,796 --> 00:01:24,114
+It has a ticket. It says it's happy to wait.
+
+30
+00:01:25,364 --> 00:01:28,225
+Why did mathematics need an office?
+
+31
+00:01:28,225 --> 00:01:30,569
+Because it had recently had a fright.
+
+32
+00:01:30,919 --> 00:01:33,393
+Sentences can talk about themselves.
+
+33
+00:01:33,393 --> 00:01:35,068
+This sentence is false.
+
+34
+00:01:35,068 --> 00:01:38,965
+If it's true, it's false. If it's false, it's true.
+
+35
+00:01:39,415 --> 00:01:42,828
+And the trouble spread. A librarian writes a catalogue
+
+36
+00:01:42,828 --> 00:01:45,890
+of all the catalogues that don't list themselves.
+
+37
+00:01:45,890 --> 00:01:47,457
+Should it list itself?
+
+38
+00:01:47,907 --> 00:01:49,668
+If it does, it shouldn't.
+
+39
+00:01:49,668 --> 00:01:51,780
+If it doesn't, it must.
+
+40
+00:01:51,780 --> 00:01:54,793
+Bertrand Russell sent a puzzle like that to a man
+
+41
+00:01:54,793 --> 00:01:57,193
+whose life's work was at the printer's.
+
+42
+00:01:58,343 --> 00:02:00,418
+So the rule book got strict.
+
+43
+00:02:00,418 --> 00:02:03,243
+Russell and Whitehead wrote one so careful
+
+44
+00:02:03,243 --> 00:02:08,174
+that one and one make two arrives on page three hundred and seventy-nine.
+
+45
+00:02:08,624 --> 00:02:12,387
+No loose talk. No sentences about sentences.
+
+46
+00:02:12,387 --> 00:02:15,083
+At this counter, we discuss numbers.
+
+47
+00:02:15,533 --> 00:02:19,049
+Kurt Gödel read the rules very carefully.
+
+48
+00:02:19,049 --> 00:02:22,020
+Then he found a way to follow every one of them.
+
+49
+00:02:23,370 --> 00:02:26,645
+His idea was to give everything a number.
+
+50
+00:02:26,895 --> 00:02:29,948
+Start with the signs. Zero is number one.
+
+51
+00:02:29,948 --> 00:02:31,898
+The equals sign is number two.
+
+52
+00:02:31,898 --> 00:02:33,193
+And so on.
+
+53
+00:02:33,543 --> 00:02:36,806
+Now take a sentence. Zero equals zero.
+
+54
+00:02:36,806 --> 00:02:38,986
+Not a bestseller, but it's true.
+
+55
+00:02:39,236 --> 00:02:41,680
+Its signs are one, two, one.
+
+56
+00:02:41,680 --> 00:02:44,230
+So multiply: two to the power of one,
+
+57
+00:02:44,230 --> 00:02:47,538
+three to the power of two, five to the power of one.
+
+58
+00:02:47,888 --> 00:02:48,727
+Ninety.
+
+59
+00:02:48,727 --> 00:02:51,654
+The sentence is now the number ninety.
+
+60
+00:02:52,704 --> 00:02:54,475
+And you can always get it back.
+
+61
+00:02:54,475 --> 00:02:58,025
+Take ninety apart: one two, two threes, one five.
+
+62
+00:02:58,025 --> 00:03:01,241
+One, two, one. Zero equals zero.
+
+63
+00:03:01,691 --> 00:03:04,323
+There is only one way to take a number apart,
+
+64
+00:03:04,323 --> 00:03:07,533
+so no two sentences ever share a number.
+
+65
+00:03:07,884 --> 00:03:10,796
+One plus one equals two, by the way,
+
+66
+00:03:10,796 --> 00:03:13,321
+is a number with nineteen digits.
+
+67
+00:03:13,321 --> 00:03:15,733
+Nobody said it would be convenient.
+
+68
+00:03:16,783 --> 00:03:18,385
+Now for the clever part.
+
+69
+00:03:18,385 --> 00:03:23,268
+A proof is just a list of sentences. So a proof gets a number too.
+
+70
+00:03:23,618 --> 00:03:26,061
+And checking a proof is office work:
+
+71
+00:03:26,061 --> 00:03:29,761
+is this line on the list, does that one follow the rules?
+
+72
+00:03:29,761 --> 00:03:31,931
+All of it can be done with sums.
+
+73
+00:03:32,281 --> 00:03:34,986
+So the sentence, this one has no proof,
+
+74
+00:03:34,986 --> 00:03:37,723
+is no longer gossip about sentences.
+
+75
+00:03:37,723 --> 00:03:41,989
+It's a statement about whole numbers. The office has to let it in.
+
+76
+00:03:43,239 --> 00:03:44,996
+One thing is missing.
+
+77
+00:03:44,996 --> 00:03:47,471
+How does a sentence talk about itself,
+
+78
+00:03:47,471 --> 00:03:49,491
+if it isn't allowed to say I?
+
+79
+00:03:49,841 --> 00:03:51,026
+Take these words:
+
+80
+00:03:51,026 --> 00:03:54,426
+has no proof, when it follows its own quotation.
+
+81
+00:03:54,426 --> 00:03:56,847
+They're a recipe. Now follow it.
+
+82
+00:03:57,297 --> 00:03:59,565
+Write them in quotation marks.
+
+83
+00:03:59,565 --> 00:04:01,360
+Then write them again.
+
+84
+00:04:02,410 --> 00:04:03,819
+Read what it says.
+
+85
+00:04:03,819 --> 00:04:06,494
+It describes one particular sentence.
+
+86
+00:04:06,494 --> 00:04:08,260
+It's the one you're reading.
+
+87
+00:04:08,810 --> 00:04:10,956
+No I, no this, no me.
+
+88
+00:04:10,956 --> 00:04:13,468
+Gödel did the same thing with numbers.
+
+89
+00:04:14,718 --> 00:04:16,325
+Next, please.
+
+90
+00:04:17,175 --> 00:04:19,350
+It has waited very patiently.
+
+91
+00:04:19,350 --> 00:04:22,350
+It's a perfectly proper sentence of arithmetic.
+
+92
+00:04:22,350 --> 00:04:26,351
+And it says: this sentence has no proof in this office.
+
+93
+00:04:27,201 --> 00:04:29,358
+The clerk picks up the first stamp.
+
+94
+00:04:29,358 --> 00:04:31,308
+Suppose we say, proved.
+
+95
+00:04:31,308 --> 00:04:34,646
+Then it has a proof. So what it says is false,
+
+96
+00:04:34,646 --> 00:04:37,639
+and the office has just proved something false.
+
+97
+00:04:38,189 --> 00:04:40,617
+The clerk puts down the first stamp.
+
+98
+00:04:41,167 --> 00:04:43,491
+Suppose we say, disproved.
+
+99
+00:04:43,491 --> 00:04:46,316
+Then the office is claiming that there is a proof.
+
+100
+00:04:46,316 --> 00:04:49,411
+But there isn't one. That's false as well.
+
+101
+00:04:49,961 --> 00:04:52,478
+The clerk puts down the second stamp.
+
+102
+00:04:54,228 --> 00:04:57,024
+So an honest office can never stamp it.
+
+103
+00:04:57,024 --> 00:04:58,574
+It has no proof here.
+
+104
+00:04:58,574 --> 00:05:00,994
+And that is exactly what it says.
+
+105
+00:05:01,444 --> 00:05:02,753
+It's right.
+
+106
+00:05:04,303 --> 00:05:07,237
+That is the first incompleteness theorem.
+
+107
+00:05:07,237 --> 00:05:09,662
+It isn't about one bad office.
+
+108
+00:05:09,912 --> 00:05:13,095
+Take any office with rules a machine could check,
+
+109
+00:05:13,095 --> 00:05:15,045
+that can do a little arithmetic,
+
+110
+00:05:15,045 --> 00:05:17,245
+and never contradicts itself.
+
+111
+00:05:17,395 --> 00:05:19,313
+There will always be a sentence
+
+112
+00:05:19,313 --> 00:05:22,093
+that it can neither prove nor disprove.
+
+113
+00:05:23,243 --> 00:05:25,111
+There's an obvious way out.
+
+114
+00:05:25,111 --> 00:05:28,682
+If the sentence is right, put it on the list. Done.
+
+115
+00:05:29,132 --> 00:05:30,919
+Certainly. That's a new list.
+
+116
+00:05:30,919 --> 00:05:32,607
+Which makes it a new office.
+
+117
+00:05:32,607 --> 00:05:33,977
+Next, please.
+
+118
+00:05:35,027 --> 00:05:36,690
+You can do this for ever.
+
+119
+00:05:36,690 --> 00:05:39,314
+There will always be somebody in the queue.
+
+120
+00:05:40,564 --> 00:05:43,398
+It gets worse. An inspector calls.
+
+121
+00:05:43,398 --> 00:05:45,186
+Could the office please certify
+
+122
+00:05:45,186 --> 00:05:47,372
+that it never contradicts itself?
+
+123
+00:05:47,722 --> 00:05:50,329
+It can't. That's the second theorem.
+
+124
+00:05:50,329 --> 00:05:52,829
+If the office never contradicts itself,
+
+125
+00:05:52,829 --> 00:05:55,497
+it can't prove that by its own rules.
+
+126
+00:05:55,847 --> 00:05:58,679
+And if it ever does hand you that certificate,
+
+127
+00:05:58,679 --> 00:06:00,197
+be very worried.
+
+128
+00:06:01,347 --> 00:06:04,671
+In Königsberg, hardly anyone had noticed.
+
+129
+00:06:04,671 --> 00:06:08,259
+One man had. His name was John von Neumann,
+
+130
+00:06:08,259 --> 00:06:11,449
+and he could think faster than most people can listen.
+
+131
+00:06:11,799 --> 00:06:15,317
+He went home, found the second theorem by himself,
+
+132
+00:06:15,317 --> 00:06:17,388
+and wrote to Gödel at once.
+
+133
+00:06:17,738 --> 00:06:21,765
+Gödel's paper had reached the journal three days before.
+
+134
+00:06:23,115 --> 00:06:26,720
+Now, this theorem gets invited to a lot of parties,
+
+135
+00:06:26,720 --> 00:06:28,885
+so let's say what it doesn't mean.
+
+136
+00:06:29,135 --> 00:06:31,483
+It doesn't mean that nothing is certain.
+
+137
+00:06:31,483 --> 00:06:33,541
+Two and two are still fine.
+
+138
+00:06:33,791 --> 00:06:36,183
+It doesn't mean that anything goes,
+
+139
+00:06:36,183 --> 00:06:39,620
+or that your brother-in-law may be right about the moon.
+
+140
+00:06:39,870 --> 00:06:43,548
+It doesn't even say that some truths can never be proved.
+
+141
+00:06:43,548 --> 00:06:45,511
+Our sentence can be proved.
+
+142
+00:06:45,511 --> 00:06:47,922
+Just not here. Try next door.
+
+143
+00:06:48,272 --> 00:06:52,126
+It says that no single office will ever be enough.
+
+144
+00:06:53,276 --> 00:06:55,836
+Then couldn't a machine at least warn us,
+
+145
+00:06:55,836 --> 00:06:59,361
+and pick out the sentences that will never be stamped?
+
+146
+00:06:59,711 --> 00:07:04,723
+In 1936, Alan Turing asked what a machine can do at all.
+
+147
+00:07:04,723 --> 00:07:08,193
+He was twenty-four too, by the time it was printed.
+
+148
+00:07:08,443 --> 00:07:10,628
+To show that the answer was no,
+
+149
+00:07:10,628 --> 00:07:13,322
+he first had to imagine the computer.
+
+150
+00:07:14,672 --> 00:07:16,632
+Perhaps you feel that's cheating.
+
+151
+00:07:16,632 --> 00:07:19,919
+Who cares about sentences that talk about themselves?
+
+152
+00:07:19,919 --> 00:07:22,451
+All right. Here's one that doesn't.
+
+153
+00:07:22,801 --> 00:07:25,576
+Take the number four, and write it with twos.
+
+154
+00:07:25,576 --> 00:07:28,551
+Turn every two into a three. Twenty-seven.
+
+155
+00:07:28,551 --> 00:07:30,014
+Take away one.
+
+156
+00:07:30,464 --> 00:07:33,847
+Write that with threes. Turn every three into a four.
+
+157
+00:07:33,847 --> 00:07:34,935
+Take away one.
+
+158
+00:07:34,935 --> 00:07:37,712
+Forty-one. Sixty. Eighty-three.
+
+159
+00:07:38,162 --> 00:07:40,663
+It climbs, and it goes on climbing,
+
+160
+00:07:40,663 --> 00:07:45,088
+for a number of steps that has a hundred and twenty-one million digits.
+
+161
+00:07:45,088 --> 00:07:47,683
+And then it comes down to zero.
+
+162
+00:07:48,233 --> 00:07:50,913
+It does that for every number you start with.
+
+163
+00:07:50,913 --> 00:07:52,163
+That's a fact.
+
+164
+00:07:52,163 --> 00:07:55,735
+And the ordinary rules of arithmetic can't prove it.
+
+165
+00:07:56,185 --> 00:07:58,154
+A stronger office can.
+
+166
+00:07:58,154 --> 00:08:00,025
+It has a queue of its own.
+
+167
+00:08:01,475 --> 00:08:03,049
+So was Hilbert wrong?
+
+168
+00:08:03,049 --> 00:08:04,882
+About the office, yes.
+
+169
+00:08:05,332 --> 00:08:06,950
+But look at the counter.
+
+170
+00:08:06,950 --> 00:08:09,487
+A century later, it's still open,
+
+171
+00:08:09,487 --> 00:08:11,813
+and nobody has run out of work.
+
+172
+00:08:12,363 --> 00:08:14,175
+We must know. We will know.
+
+173
+00:08:14,175 --> 00:08:16,168
+We'll just never be finished.
+
+174
+00:08:17,418 --> 00:08:20,652
+And somebody has finally brought it a chair.
+
+175
+00:08:23,502 --> 00:08:27,000
+This video was created by Uio and Claude.
+
+176
+00:08:27,000 --> 00:08:28,454
+Thanks for watching!
