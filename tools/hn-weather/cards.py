@@ -30,12 +30,12 @@ def stamp(c, x, y, en, zh, k, colour=RED, size=84, rot=-9):
     q = 1 + 1.1 * (1 - ramp(k, 0, .35)) ** 2; a = ramp(k, 0, .2); w = max(width(en, size, 900), width(zh, size * .62, 900)) + size * .7; h = size * 1.95
     c.save(); c.translate(x, y); c.rotate(rot); c.scale(q, q); r = skia.Rect.MakeXYWH(-w / 2, -h / 2, w, h); c.drawRect(r, fill(PAPER, .92 * a)); c.drawRect(r.makeInset(7, 7), pen(colour, 8, a))
     text(c, en, 0, size * .06, size, fill(colour, a), 900, .5); text(c, zh, 0, size * .74, size * .60, fill(colour, a), 900, .5); c.restore()
-def forecast(c, x, y, place, place_zh, kind, en, zh, k, wrong=0., w=560):
+def forecast(c, x, y, place, place_zh, kind, en, zh, k, wrong=0., w=560, at=.60):
     """The card that opens a section; wrong stamps it."""
     if k <= 0: return
     with panel(c, x, y, w, 214, k, GOLD):
         text(c, 'FORECAST  ' + place.upper(), 26, 52, 25, fill(GOLD), 800, 0, w - 150); text(c, '预报 · ' + place_zh, 26, 84, 22, fill(MUTED), 700); icon(c, kind, w - 64, 58, 42); pair(c, en, zh, 26, 146, 40, fit=w - 52)
-    stamp(c, x + w * .60, y + 128, 'WRONG', '错', wrong)
+    stamp(c, x + w * at, y + 128, 'WRONG', '错', wrong)
 def date(c, x, y, day, k, month='NOVEMBER', zh='11月'):
     """A page from a calendar that drops into place."""
     if k <= 0: return

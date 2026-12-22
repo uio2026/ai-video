@@ -89,10 +89,10 @@ void main(){ vec2 px=(gl_FragCoord.xy+jit-vec2(960.,540.))/540.*tan(fov*.5); vec
   } }
  o=vec4(min(c,vec3(8.)),1.); air=vec4(min(lt,vec3(8.)),tr); }'''
 POST = '''#version 430
-in vec2 uv; uniform sampler2D src; uniform sampler2D airt; uniform float passes; uniform sampler2D over; uniform float expo; uniform float frame; uniform float shade; out vec4 o;
+in vec2 uv; uniform sampler2D src; uniform sampler2D airt; uniform float passes; uniform sampler2D over; uniform float expo; uniform float frame; uniform float shade; uniform float vig; out vec4 o;
 float hash(vec2 p){ vec3 q=fract(vec3(p.xyx)*.1031); q+=dot(q,q.yzx+33.33); return fract((q.x+q.y)*q.z); }
 vec3 tone(vec3 x){ return clamp((x*(2.51*x+.03))/(x*(2.43*x+.59)+.14),0.,1.); }
-void main(){ vec3 c=texture(src,uv).rgb/passes; vec4 a=vec4(0); float ws=0.; for(int y=-3;y<=3;y++) for(int x=-3;x<=3;x++){ float g=exp(-float(x*x+y*y)/5.); a+=g*texelFetch(airt,clamp(ivec2(gl_FragCoord.xy)+ivec2(x,y),ivec2(0),ivec2(1919,1079)),0); ws+=g; } a/=ws*passes; c=(c*a.a+a.rgb)*expo; vec2 d=(uv-.5)*vec2(1.1,1.); c*=1.-.42*smoothstep(.16,.75,dot(d,d)*1.6); c=tone(c*.78); float l=dot(c,vec3(.2126,.7152,.0722)); c=mix(vec3(l),c,1.02); c=pow(clamp(c,0.,1.),vec3(1./2.2)); c*=1.-shade*.55*smoothstep(.22,.02,uv.y);
+void main(){ vec3 c=texture(src,uv).rgb/passes; vec4 a=vec4(0); float ws=0.; for(int y=-3;y<=3;y++) for(int x=-3;x<=3;x++){ float g=exp(-float(x*x+y*y)/5.); a+=g*texelFetch(airt,clamp(ivec2(gl_FragCoord.xy)+ivec2(x,y),ivec2(0),ivec2(1919,1079)),0); ws+=g; } a/=ws*passes; c=(c*a.a+a.rgb)*expo; vec2 d=(uv-.5)*vec2(1.1,1.); c*=1.-vig*.42*smoothstep(.16,.75,dot(d,d)*1.6); c=tone(c*.78); float l=dot(c,vec3(.2126,.7152,.0722)); c=mix(vec3(l),c,1.02); c=pow(clamp(c,0.,1.),vec3(1./2.2)); c*=1.-shade*.55*smoothstep(.22,.02,uv.y);
  c+=(hash(gl_FragCoord.xy+frame*7.13)+hash(gl_FragCoord.yx+frame*3.77)-1.)*.010; vec4 t=texture(over,vec2(uv.x,1.-uv.y)); o=vec4(mix(c,t.rgb,t.a),1); }'''
 
 
@@ -178,9 +178,9 @@ class Map:
         if not a or not b: return
         s = b[2] * .40 * size * k; c.drawOval(skia.Rect.MakeXYWH(a[0] - s * .55, a[1] - s * .16, s * 1.1, s * .32), shadow(s * .10, .45)); c.drawLine(a[0], a[1], b[0], b[1], pen('#f4ead6', max(2, s * .10))); icon(c, kind, b[0], b[1] - s * .75, s)
 
-    def draw(self, t, eye, target, focus=None, weather=1., rise=1., dusk=0., gloom=0., flash=None, fov=None, lens=.055, expo=1., lamps=(), caption=0., focusk=1., hole=None, passes=None):
+    def draw(self, t, eye, target, focus=None, weather=1., rise=1., dusk=0., gloom=0., flash=None, fov=None, lens=.055, expo=1., lamps=(), caption=0., focusk=1., hole=None, passes=None, tile=None):
         """One finished frame, 1080 x 1920 x 3. flash is (x, z, strength); focus is a region that stays bright;
-        hole is (story, radius): no cloud between the camera and that mountain."""
+        hole is (story, radius): no cloud between the camera and that mountain; tile shifts the frame by whole pixels, for pictures larger than a frame."""
         c, p = self.ctx, self.P['scene']; self.fov = fov or self.FOV; self._camera(eye, target)
         for i, (n, x) in enumerate((('hm', self.t_h), ('bake', self.t_bake), ('wx', self.t_wx), ('reg', self.t_reg), ('n3', self.t_n))): x.use(i); p[n] = i
         p['cam'].write(self.basis.astype('f4').tobytes()); p['eye'] = tuple(self.eye); p['fov'] = math.radians(self.fov); p['focal'] = self.dist; p['lens'] = lens * self.dist / 9; p['t'] = t; p['rise'] = max(rise, .001); p['weather'] = weather; p['dusk'] = dusk; p['gloom'] = gloom; sun = self.sun if dusk < .01 else self.sun * (1, 1 - .55 * dusk, 1); p['sun'] = tuple(sun / np.linalg.norm(sun))
@@ -188,10 +188,10 @@ class Map:
         L = np.zeros((4, 4), 'f4')
         for i, l in enumerate(lamps): L[i] = l
         p['lamps'].write(L.tobytes()); n = passes or self.passes; self.facc.use(); self.facc.clear(); c.enable(c.BLEND); c.blend_func = c.ONE, c.ONE
-        for i in range(n): j = [halton(i + 1, b) for b in (2, 3, 5, 7)]; p['jit'] = (j[0] - .5, j[1] - .5); p['rnd'] = (j[2], j[3], (i + .5) / n, (i * .618 + t * 7.3) % 1); self.q['scene'].render()
+        for i in range(n): j = [halton(i + 1, b) for b in (2, 3, 5, 7)]; p['jit'] = (j[0] - .5 + (tile or (0, 0))[0], j[1] - .5 + (tile or (0, 0))[1]); p['rnd'] = (j[2], j[3], (i + .5) / n, (i * .618 + t * 7.3) % 1); self.q['scene'].render()
         c.disable(c.BLEND); cv = self.surf.getCanvas(); cv.clear(0)
         for fn in self.todo: fn(cv)
-        self.todo = []; self.t_over.write(self.surf.toarray(colorType=skia.kRGBA_8888_ColorType).tobytes()); self.acc.use(0); self.t_over.use(1); self.air.use(2); o = self.P['post']; o['src'] = 0; o['over'] = 1; o['airt'] = 2; o['passes'] = float(n); o['expo'] = expo; o['frame'] = float(round(t * FPS) % 997); o['shade'] = caption
+        self.todo = []; self.t_over.write(self.surf.toarray(colorType=skia.kRGBA_8888_ColorType).tobytes()); self.acc.use(0); self.t_over.use(1); self.air.use(2); o = self.P['post']; o['src'] = 0; o['over'] = 1; o['airt'] = 2; o['passes'] = float(n); o['expo'] = expo; o['frame'] = float(round(t * FPS) % 997); o['shade'] = caption; o['vig'] = 0. if tile else 1.
         self.ffin.use(); self.q['post'].render(); return np.frombuffer(self.ffin.read(components=3, alignment=1), 'u1').reshape(H, W, 3)[::-1]
 
 
