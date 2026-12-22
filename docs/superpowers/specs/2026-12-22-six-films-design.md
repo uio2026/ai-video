@@ -112,7 +112,7 @@ All seven have English narration and English-Chinese subtitles, burned in and as
 
 - The build computer has an AMD graphics card and no NVIDIA one, so speech runs on the processor and local AI video generation is not practical. All pictures are drawn, simulated or taken from archives.
 - Every tool in this plan is free. Any cost needs the user's approval first.
-- 1920×1080 at 30 fps, both covers, a master and a compressed copy, as `AGENTS.md` asks.
+- 1920×1080 at 30 fps, both covers and one compressed video, `<film>.mp4`. The user does not need a full-quality master, so none is rendered or kept.
 - The last two films took 2.8 GB and 5.8 GB of disk each. Allow about 40 GB for the batch.
 - The repository is public: no media, credentials, local paths or personal details in Git.
 
@@ -124,7 +124,7 @@ All seven have English narration and English-Chinese subtitles, burned in and as
 4. **Voice:** speech and word times.
 5. **Picture:** every shot, checked on contact sheets.
 6. **Sound:** score, effects, mix.
-7. **Export:** covers, master, compressed copy, subtitle files.
+7. **Export:** covers, one compressed video, subtitle files.
 8. **Checks:** decode, motion, sound, captions, and a transcript of the mix against the script.
 9. **Papers:** README with its goal, `CREDITS.md`, build and cleanup scripts, the row and summary in the root README, `npm run check`.
 10. **Commit** locally. Nothing is pushed unless the user asks.
@@ -152,6 +152,7 @@ All seven have English narration and English-Chinese subtitles, burned in and as
 ## Decided by the user
 
 - The topics, including the book for film 53.
+- One compressed video for each film, without a master.
 - The work may take a lot of time and usage, and should go on after limits reset.
 
 ## My calls, open to correction
