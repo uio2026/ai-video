@@ -149,7 +149,7 @@ The November news film took number 52 while this batch was in work, so *A Very F
 | 50 | The Empty Chairs | all | Finished |
 | 51 | The Stone at the Bottom of the Sea | all | Finished |
 | 52 | A Very Fast Idiot | all | Finished |
-| 53 | Some Assembly Required | none | Not started |
+| 53 | Some Assembly Required | all | Finished |
 
 ## Decided by the user
 

@@ -61,10 +61,15 @@ Each film has its own production approach. Many educational films pair a female 
 | 51 | **The Stone at the Bottom of the Sea** · 海底的石币 | History & culture | what money is, told as a series of engraved banknotes that move, from a stone lost at sea that went on being spent to a phone that beeps | 7:30 | [`money-video`](money-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 52 | **November, with a Chance of Comments** · 十一月，局部有争论 | News | what people in tech discussed on Hacker News in November 2026, sorted by subject and told as a weather forecast that was wrong about everything; the first film of a monthly series | 11:00 | [`hn-2026-11-video`](hn-2026-11-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 53 | **A Very Fast Idiot** · 飞快的傻瓜 | Science | how a computer works, as a walk through a model city: one click followed down to a single switch and back up, with a yellow cube that does exactly what it is told | 6:55 | [`computer-video`](computer-video/) | Claude Code | Claude Opus 5.6 | Finished |
+| 54 | **Some Assembly Required** · 需自行组装 | Science | the textbook *Intimate Relationships* by Rowland S. Miller, introduced as the instruction sheet that nobody gets with a partner: seven steps, one page without jokes, and a screw that is always left over | 5:29 | [`intimate-relationships-video`](intimate-relationships-video/) | Claude Code | Claude Opus 5.6 | Finished |
 
 ### November, with a Chance of Comments · 十一月，局部有争论
 
 The first film of a monthly series, *The Hacker News Weather*. The 744 most popular stories of November 2026 stand on one map as mountains: the taller, the more votes, and the worse the weather, the more comments for each vote. A forecaster who is always wrong flies over it subject by subject, from a chief executive who left for eleven days to two proofs on one day, a storm over encryption that became light rain, and a very good button. Every claim is listed with its source, and what was not settled is called open. The film was made with Claude and says so before it reports on Anthropic. The engine for the following months is in [`tools/hn-weather`](tools/hn-weather/). See [the film and production notes](hn-2026-11-video/).
+
+### Some Assembly Required · 需自行组装
+
+A toaster comes with a forty-page manual, and the person you'll share your life with comes with nothing. The film introduces the textbook that fills the gap as a flat-pack instruction sheet: find the other part, look closely, connect the parts by talking, and see what holds it together. Two puzzled people build a bench, and a red screw is left over after every step. One page has no jokes. The music lacks its last note until somebody finds the screwdriver. See [the film and production notes](intimate-relationships-video/).
 
 ### A Very Fast Idiot · 飞快的傻瓜
 
