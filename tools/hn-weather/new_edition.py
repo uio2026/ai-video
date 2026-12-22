@@ -1,0 +1,33 @@
+"""Start a month: python tools/hn-weather/new_edition.py 2026-12 makes the folder hn-2026-12-video with its empty files."""
+import calendar, json, re, shutil, sys
+from pathlib import Path
+ROOT = Path(__file__).resolve().parents[2]; LIKE = ROOT / 'hn-2026-11-video'
+SCRIPT = '''"""The words of {name}. See tools/hn-weather/README.md for the rules.
+
+SHOTS holds (id, seconds before, [(English, Chinese, pause after, [fact ids])], seconds after); | parts the captions.
+SAY tells the voice how to pronounce a word.
+"""
+SAY = {{}}
+SHOTS = []
+'''
+SCENES = '''"""What each shot of {name} shows: LOOKS holds camera, weather and light, SCENES the cards over the map."""
+LOOKS = {{}}
+SCENES = {{}}
+'''
+EDITION = '''"""The names of this edition."""
+FILE = 'The-Hacker-News-Weather-{month}'
+TITLE = 'The Hacker News Weather: {name}'
+'''
+
+
+def new_edition(month, root=ROOT):
+    if not re.fullmatch(r'20\d\d-(0[1-9]|1[0-2])', month): raise ValueError(f'a month looks like 2026-12, not {month!r}')
+    d = Path(root) / f'hn-{month}-video'; d.mkdir()                    # FileExistsError when the month was begun before
+    for f in ('build.ps1', 'build.sh', 'clean.ps1', 'clean.sh'): shutil.copy(LIKE / f, d / f)
+    q = dict(month=month, name=f'{calendar.month_name[int(month[5:])]} {month[:4]}')
+    for f, s in (('script.py', SCRIPT), ('scenes.py', SCENES), ('edition.py', EDITION)): (d / f).write_text(s.format(**q), 'utf8')
+    for f, x in (('regions.json', {}), ('facts.json', [])): (d / f).write_text(json.dumps(x) + '\n', 'utf8')
+    return d
+
+
+if __name__ == '__main__': print('made', new_edition(sys.argv[1]).name, '- next: tools/hn-weather/README.md')
