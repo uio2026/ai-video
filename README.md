@@ -69,6 +69,11 @@ Each film has its own production approach. Many educational films pair a female 
 | 59 | **Who Is Dreaming?** · 谁在做梦 | Literature & myth | eight stories from the *Zhuangzi*, in Chinese, painted in living ink: a fish that becomes a bird, a useless tree, some fish who are not consulted, a grave and a butterfly | 6:43 | [`zhuangzi-video`](zhuangzi-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 60 | **Punchline First** · 包袱先到 | Science | what happens to a message on its way to the next room, in one painted shot that goes right round the world with four envelopes and a joke whose end arrives first | 3:53 | [`internet-video`](internet-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 61 | **Point Five Oh Six** · 点五零六 | Mathematics | how three missing decimals ruined a weather forecast and founded chaos theory, drawn by a pen plotter on 1961 computer paper from equations that are really solved | 4:16 | [`chaos-video`](chaos-video/) | Claude Code | Claude Opus 5.6 | Finished |
+| 62 | **Two Metres of Wool** · 两米毛线 | Science | DNA as a knitting pattern: four stitches, a proofreader, a photograph, a banana and a third sleeve, in a film knitted stitch by stitch | 4:16 | [`dna-video`](dna-video/) | Claude Code | Claude Opus 5.6 | Finished |
+
+### Two Metres of Wool · 两米毛线
+
+In nearly every cell of your body there is a knitting pattern two metres long, and nobody is sure what most of it is for. The film reads it three stitches at a time, says who took the photograph and who wasn't told, and follows one misprint, a third sleeve, until somebody finds a use for it. Every picture is really knitted, by a shader that works out each stitch, and the band's tune spells GATTACA. See [the film and production notes](dna-video/).
 
 ### Point Five Oh Six · 点五零六
 

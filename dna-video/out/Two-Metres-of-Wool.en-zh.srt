@@ -1,0 +1,374 @@
+1
+00:00:01,300 --> 00:00:05,167
+In nearly every cell of your body, there's a knitting pattern.
+你身上几乎每一个细胞里，都有一份编织图。
+
+2
+00:00:05,717 --> 00:00:07,351
+It's two metres long,
+它有两米长，
+
+3
+00:00:07,351 --> 00:00:10,171
+and it's folded into something too small to see.
+折好了，塞在小得看不见的地方。
+
+4
+00:00:10,721 --> 00:00:12,928
+It tells the cell how to make you.
+它告诉细胞，怎么把你织出来。
+
+5
+00:00:12,928 --> 00:00:15,810
+And nobody is sure what most of it is for.
+而其中大部分有什么用，谁也说不准。
+
+6
+00:00:22,560 --> 00:00:25,922
+There are only four stitches. A, C, G and T.
+针法只有四种：A、C、G、T。
+
+7
+00:00:25,922 --> 00:00:29,002
+You have three thousand million of them, in a row.
+你有三十亿针，排成一行。
+
+8
+00:00:29,452 --> 00:00:32,260
+The yarn has two strands, and they're fussy.
+毛线有两股，而且很挑剔。
+
+9
+00:00:32,260 --> 00:00:36,086
+A only goes with T, and C only goes with G.
+A 只配 T，C 只配 G。
+
+10
+00:00:36,536 --> 00:00:38,332
+So if you pull them apart,
+所以，把它们拆开以后，
+
+11
+00:00:38,332 --> 00:00:41,217
+each half remembers what the other one was.
+每一半都记得另一半是什么样。
+
+12
+00:00:42,667 --> 00:00:43,969
+That's how it's copied,
+它就是这样抄写的：
+
+13
+00:00:43,969 --> 00:00:48,095
+every time a cell divides. All of it, in a few hours.
+细胞每分裂一次，全文抄一遍，只花几个小时。
+
+14
+00:00:48,545 --> 00:00:51,199
+Somebody reads along behind the needles,
+有个校对员，跟在织针后面，
+
+15
+00:00:51,199 --> 00:00:53,160
+and unpicks the mistakes.
+把织错的拆掉。
+
+16
+00:00:53,610 --> 00:00:57,677
+In the end, about one stitch in a thousand million is wrong.
+到最后，大约十亿针里，才错一针。
+
+17
+00:00:59,027 --> 00:01:01,003
+But a pattern isn't a jumper.
+不过，编织图不是毛衣。
+
+18
+00:01:01,003 --> 00:01:03,256
+Something has to read it, and knit.
+得有谁照着它，动手织。
+
+19
+00:01:03,706 --> 00:01:06,081
+It reads three stitches at a time.
+它一次读三针。
+
+20
+00:01:06,081 --> 00:01:10,343
+Every three of them say, add this bead. Or they say, stop.
+每三针的意思是：加上这颗珠子。或者是：停。
+
+21
+00:01:10,893 --> 00:01:14,905
+The beads make a string. The string folds itself up.
+珠子连成一串，这一串自己折起来。
+
+22
+00:01:14,905 --> 00:01:18,617
+That's a protein, and proteins do nearly everything in you.
+这就是蛋白质。你身上的事，几乎都是它们在做。
+
+23
+00:01:20,067 --> 00:01:22,367
+Every cell has the whole pattern.
+每个细胞都有整份图纸。
+
+24
+00:01:22,367 --> 00:01:25,480
+The one in your eye, and the one in your toenail.
+眼睛里的有，脚趾甲里的也有。
+
+25
+00:01:25,930 --> 00:01:28,125
+The difference is in the bookmarks.
+区别在于书签。
+
+26
+00:01:28,125 --> 00:01:31,350
+The toenail never opens the page about seeing.
+脚趾甲从来不翻“怎么看东西”那一页。
+
+27
+00:01:32,000 --> 00:01:33,929
+It's probably for the best.
+这样大概最好。
+
+28
+00:01:35,579 --> 00:01:40,781
+In 1952, Rosalind Franklin and her student Raymond Gosling
+1952年，罗莎琳德·富兰克林和她的学生雷蒙德·葛斯林，
+
+29
+00:01:40,781 --> 00:01:44,468
+took the best picture of the yarn that anyone had seen.
+拍下了当时最清楚的一张毛线照片。
+
+30
+00:01:44,468 --> 00:01:47,143
+It was an X, made of dots.
+是一个由小点组成的 X。
+
+31
+00:01:47,593 --> 00:01:51,919
+A colleague showed it to James Watson. She wasn't told.
+一位同事把它给詹姆斯·沃森看了，没有告诉她。
+
+32
+00:01:51,919 --> 00:01:54,407
+Watson and Francis Crick built the model,
+沃森和弗朗西斯·克里克搭出了模型，
+
+33
+00:01:54,407 --> 00:01:55,931
+with her measurements in it.
+里面用着她测出的数据。
+
+34
+00:01:56,381 --> 00:01:59,903
+The prize went to three men, in 1962.
+1962年，奖颁给了三位男士。
+
+35
+00:01:59,903 --> 00:02:02,335
+She had died four years earlier.
+她在四年前已经去世了。
+
+36
+00:02:04,385 --> 00:02:07,455
+Now and then, a stitch comes out different.
+偶尔，会有一针跟原来不一样。
+
+37
+00:02:07,455 --> 00:02:10,831
+You have about seventy that neither of your parents had.
+你身上大约有七十针，是父母都没有的。
+
+38
+00:02:11,281 --> 00:02:13,365
+Most of them do nothing at all.
+大多数什么也不影响。
+
+39
+00:02:13,365 --> 00:02:16,190
+Some do harm, and that's nobody's fault.
+有些会带来病痛，那不是谁的错。
+
+40
+00:02:17,240 --> 00:02:18,692
+And once in a while,
+而每隔很久，
+
+41
+00:02:18,692 --> 00:02:21,412
+a jumper turns up with a third sleeve.
+会冒出一件有三只袖子的毛衣。
+
+42
+00:02:23,262 --> 00:02:26,979
+It sounds silly, until somebody finds a use for it.
+听上去很傻，直到有人发现它的用处。
+
+43
+00:02:26,979 --> 00:02:30,304
+A few thousand years ago, one changed stitch
+几千年前，有一针变了，
+
+44
+00:02:30,304 --> 00:02:33,074
+let some grown-ups go on drinking milk.
+让一些成年人能继续喝牛奶。
+
+45
+00:02:33,524 --> 00:02:37,203
+That was in Europe. In Africa, herders got there too.
+那是在欧洲。在非洲，牧民们也做到了，
+
+46
+00:02:37,203 --> 00:02:38,841
+With different stitches.
+用的是另外几针。
+
+47
+00:02:40,291 --> 00:02:42,436
+It's a very old pattern.
+这份图纸非常古老。
+
+48
+00:02:42,436 --> 00:02:45,955
+Six in ten of your genes have a cousin in the banana.
+你的基因里，十个有六个能在香蕉里找到表亲。
+
+49
+00:02:46,605 --> 00:02:49,063
+That doesn't make you mostly banana.
+这不等于说，你大半是香蕉。
+
+50
+00:02:49,063 --> 00:02:52,738
+It means that burning sugar, and dividing, and being alive
+它的意思是：怎么烧糖，怎么分裂，怎么活着，
+
+51
+00:02:52,738 --> 00:02:56,273
+were worked out once, a very long time ago.
+很久很久以前，就已经想好了。
+
+52
+00:02:57,723 --> 00:03:00,892
+And the rest? The parts that spell out proteins
+那其余的呢？真正写着蛋白质的部分，
+
+53
+00:03:00,892 --> 00:03:03,694
+are only one or two stitches in a hundred.
+一百针里只有一两针。
+
+54
+00:03:04,144 --> 00:03:07,057
+Some of the others are bookmarks and switches.
+其他的，有些是书签和开关。
+
+55
+00:03:07,057 --> 00:03:09,120
+Some are very old jokes,
+有些是很老的笑话，
+
+56
+00:03:09,120 --> 00:03:11,645
+that do nothing but copy themselves.
+除了复制自己，什么也不干。
+
+57
+00:03:12,195 --> 00:03:13,922
+How much of it matters?
+到底有多少是要紧的？
+
+58
+00:03:13,922 --> 00:03:17,822
+One study said eight per cent. Another had said eighty.
+有一项研究说，百分之八。另一项说过，百分之八十。
+
+59
+00:03:17,822 --> 00:03:20,502
+It depends on what you mean by matters.
+这要看你说的“要紧”是什么意思。
+
+60
+00:03:21,952 --> 00:03:25,222
+These days we can change a stitch on purpose.
+如今，我们能有意改动一针了。
+
+61
+00:03:25,222 --> 00:03:28,132
+There are people who were ill, and aren't any more.
+有些人原来病着，现在不病了。
+
+62
+00:03:28,682 --> 00:03:30,366
+It's a wonderful tool.
+这是了不起的工具。
+
+63
+00:03:30,366 --> 00:03:32,367
+It's also a pair of scissors.
+它也是一把剪刀。
+
+64
+00:03:34,117 --> 00:03:35,826
+So is the pattern you?
+那么，图纸就是你吗？
+
+65
+00:03:35,826 --> 00:03:38,251
+Identical twins have the same one.
+同卵双胞胎的图纸一样。
+
+66
+00:03:38,251 --> 00:03:40,630
+They still argue about the window.
+他们照样为开不开窗吵架。
+
+67
+00:03:41,280 --> 00:03:43,962
+A pattern doesn't know who'll do the knitting,
+图纸不知道谁来织，
+
+68
+00:03:43,962 --> 00:03:45,637
+or what the weather will be,
+不知道天气会怎样，
+
+69
+00:03:45,637 --> 00:03:47,316
+or where you'll go in it.
+也不知道你会穿着它去哪儿。
+
+70
+00:03:48,966 --> 00:03:53,325
+If you laid all of it end to end, everything in all your cells,
+如果把你全身细胞里的线首尾相连，
+
+71
+00:03:53,325 --> 00:03:57,168
+it'd go to the Sun and back, a good many times.
+能去太阳再回来，好多个来回。
+
+72
+00:03:57,918 --> 00:03:59,645
+And nowhere on it does it say
+而上面没有一处写着，
+
+73
+00:03:59,645 --> 00:04:01,629
+what you should do on Tuesday.
+星期二你该干什么。
+
+74
+00:04:04,679 --> 00:04:08,168
+This video was created by Uio and Claude.
+本片由 Uio 与 Claude 制作。
+
+75
+00:04:08,168 --> 00:04:09,569
+Thanks for watching!
+感谢观看！
