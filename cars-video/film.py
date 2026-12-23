@@ -63,6 +63,7 @@ FADED = {'smog': .55, 'gas1': .85, 'gas2': .85}                                 
 def photo(k):
     im = cv2.imdecode(np.fromfile(f'build/photos/{k}.jpg', 'u1'), cv2.IMREAD_COLOR)
     if k in FADED: m = np.percentile(im.reshape(-1, 3)[::97], 60, axis=0); im = (im * (1 + FADED[k] * (m.mean() / m - 1))).clip(0, 255).astype('u1')
+    if k == 'smog': im = cv2.fastNlMeansDenoisingColored(cv2.GaussianBlur(cv2.medianBlur(im, 3), (0, 0), 1.1), None, 9, 22, 5, 17)   # a coarse scan, and the colour correction made it coarser
     s = 3600 / max(im.shape[:2]); return cv2.resize(im, None, fx=s, fy=s, interpolation=cv2.INTER_AREA) if s < 1 else im
 def move(spec, u):
     a, _, b = spec.partition('>'); a = [float(x) for x in a.split(',')]; b = [float(x) for x in b.split(',')] if b else a; u = u + (ease(u) - u) * .25; x, y = (p + (q - p) * u for p, q in zip(a[:2], b[:2])); return x, y, 1 / (1 / a[2] + (1 / b[2] - 1 / a[2]) * u)
