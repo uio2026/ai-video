@@ -72,6 +72,11 @@ Each film has its own production approach. Many educational films pair a female 
 | 62 | **Two Metres of Wool** · 两米毛线 | Science | DNA as a knitting pattern: four stitches, a proofreader, a photograph, a banana and a third sleeve, in a film knitted stitch by stitch | 4:16 | [`dna-video`](dna-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 63 | **Nobody Asked the Cat** · 没人问过那只猫 | Science | what is strange about quantum mechanics and what is only badly explained, in wet watercolour whose waves are solved from the Schrödinger equation, with a cat that has an opinion | 4:27 | [`quantum-video`](quantum-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 64 | **The Applause** · 掌声 | Art & music | Beethoven's Ninth movement by movement, scratched into black film from the real notes of two 1923 recordings, and the evening when an audience clapped so that he could see it | 6:40 | [`ninth-video`](ninth-video/) | Claude Code | Claude Opus 5.6 | Finished |
+| 65 | **The Third Wish** · 第三个愿望 | AI | where AI may be going and what to do about it, as a coloured shadow play about a woodcutter, a sausage and the wish worth keeping, with a forecast that says how sure it is and a narrator who turns out to live in the lamp | 8:49 | [`third-wish-video`](third-wish-video/) | Claude Code | Claude Opus 5.6 | Finished |
+
+### The Third Wish · 第三个愿望
+
+A woodcutter gets three wishes and spends them on a sausage: one to get it, one to put it on his wife's nose, one to take it off again. The magic worked every time, and that is what the film is about. It is a shadow theatre in coloured leather with one lamp behind the cloth, where near years throw sharp shadows and far ones don't. It measures AI's progress in sausage, says what will change fast and what won't, and asks what becomes precious when answers are cheap. Then we go behind the cloth and find out who has been giving the advice. The waltz reads the same backwards, because it can be undone. See [the film and production notes](third-wish-video/).
 
 ### The Applause · 掌声
 
