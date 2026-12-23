@@ -277,9 +277,9 @@ def justincase(S):
     S.set('andon', 0, line=False); [box('shelf', (7.4, .9, .08), (0, 2.4, -.1 + k * .95), paint('shelf', '#8d9396', metal=.6), r=.01) for k in range(4)]; [box('post', (.08, .9, 3.9), (x, 2.4, 1.2), paint('shelf', '#8d9396', metal=.6), r=.01) for x in (-3.7, 0, 3.7)]; cb = paint('carton', '#c99a5a', metal=.03, worn=.05); B_ = []
     for k in range(4):
         for i in range(9): o = box('carton', (.66, .66, .58), (-3.3 + i * .825, 2.4, .24 + k * .95), cb, r=.02); B_.append((o, .4 + .07 * (k * 9 + i)))
-    p = figure((-1.2, -.2, -.7), 'ken', '#e9ece6', '#4a5a5a', None, tie='#2f6f55', size=1.04, rot=.4); q = S.label('case', (0, 0, 0), 1.7, parent=empty('q', (1.7, -.2, .15)), rot=(-.08, 0, -.12)); q.parent.location.z = 9; k_ = S.cue[2] + 3.4 if S.cue[2] < S.D else S.D * .6
-    def f(t): [setattr(o.location, 'z', (.24 + (i // 9) * .95) + 5 * (1 - out((t - a) / .4)) if t > a else 30) for i, (o, a) in enumerate(B_)]; q.parent.location.z = .15 + 5 * (1 - spring(t - k_, 1.5, 5)) if t > k_ else 9; p['head'].rotation_euler = (0, 0, .5 * math.sin(1.1 * t)); p['right'].rotation_euler[0] = -.9 * ramp(t, k_, k_ + .5); 
-    S.every(f); S.cam((-1.8, -8.0, 2.0), (.8, -7.4, 1.8), look=(-.2, 1, 1.0), lens=44, stop=7)
+    p = figure((-1.2, -.2, -.7), 'ken', '#e9ece6', '#4a5a5a', None, tie='#2f6f55', size=1.04, rot=.4); q = S.label('case', (0, 0, 0), 1.7, parent=empty('q', (1.7, -.2, .15)), rot=(-.08, 0, -.12)); q.parent.location.z = 40; k_ = S.cue[2] + 1.6 if S.cue[2] < S.D else S.D * .6
+    def f(t): [setattr(o.location, 'z', (.24 + (i // 9) * .95) + 5 * (1 - out((t - a) / .4)) if t > a else 30) for i, (o, a) in enumerate(B_)]; q.parent.location.z = -.42 + 5 * (1 - out((t - k_) / .45)) if t > k_ else 40; p['head'].rotation_euler = (0, 0, .5 * math.sin(1.1 * t)); p['right'].rotation_euler[0] = -.9 * ramp(t, k_, k_ + .5); 
+    S.every(f); S.cam((-1.8, -8.2, 2.0), (.8, -7.8, 1.8), look=(-.2, 1, .78), lens=39, stop=7)
 @scene
 def shares(S):
     S.set('white', 0, line=False); P_ = [('c_world', -3.7, 29, '#2f6a58'), ('c_china', 0, 60, '#b8322a'), ('c_1900', 3.7, 38, '#d9a03a')]; M = principled('count dark', color='#1c1a18', rough=.5); T0 = (S.cue[2] - .1, S.cue[3] - .1, S.cue[4] + 1.0)

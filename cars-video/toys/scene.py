@@ -73,7 +73,7 @@ class Scene:
         e = empty('hang', (at[0], at[1], at[2] + chain)); p = s.label(key, (0, 0, -chain), w, parent=e, **kw); m = bare()
         for d in (-.38, .38):
             for i in range(int(chain / .12)): o = lathe('link', [(.032, -.010), (.042, 0), (.032, .010), (.022, 0), (.032, -.010)], m, (d * w, .02, -chain + .25 + i * .12), 'Y' if i % 2 else 'X', 10, e); o.scale = (1, 1, 1.5)
-        def f(t): e.rotation_euler = (swing * math.sin(1.9 * t), 0, 0); e.location.z = at[2] + chain + (0 if drop is None else 6 * (1 - spring(t - drop, 1.4, 4.5)) if t > drop else 6)
+        def f(t): e.rotation_euler = (swing * math.sin(1.9 * t), 0, 0); e.location.z = at[2] + chain + (0 if drop is None else 6 * (1 - spring(t - drop, 1.4, 4.5)) if t > drop else 40)   # far off until it comes, or its shadow shows on the wall
         s.every(f); return e
     def electric(s, x=0., y=-2.35, rot=-.35, on=None, z=-.7, blink=()):
         """The car that has been waiting since 1900. on(t) is how brightly its lamps burn."""
