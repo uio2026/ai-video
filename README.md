@@ -81,6 +81,11 @@ Each film has its own production approach. Many educational films pair a female 
 | 71 | **No Vacancy** · 客满 | Mathematics | A motel with infinitely many rooms is full, and there is still room, until the lamp people come: Cantor's infinities, bent from neon tubes. | 3:42 | [`infinity-video`](infinity-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 72 | **Every Map Is Lying** · 每张地图都在撒谎 | Mathematics | Why no flat map can be right, told by a compass rose on an old engraved chart, over the objections of a sea monster. | 3:32 | [`maps-video`](maps-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 73 | **Eleven Kilometres Down** · 一万一千米 | Science | One dive without a cut, from a rubber duck to the bottom of the deepest trench and back, lit by whoever lives there. | 3:29 | [`deep-sea-video`](deep-sea-video/) | Claude Code | Claude Opus 5.6 | Finished |
+| 74 | **Thirty-Eight Microseconds** · 三十八微秒 | Science | How a phone finds a pizza, and why it has to ask Einstein twice, told inside a brass watch. | 2:55 | [`gps-video`](gps-video/) | Claude Code | Claude Opus 5.6 | Finished |
+
+### Thirty-Eight Microseconds · 三十八微秒
+
+Clocks in the sky do nothing but shout the time, and late means far. Three of them leave you two places to be, and nobody delivers to one of those. A moving clock runs slow and loses seven microseconds a day. A high clock runs fast and gains forty-five. Without the difference your pizza would be in the sea by the end of the week, so the clocks are built wrong on purpose, and in 1977 one went up with a switch: Einstein, or no Einstein. The music is for two music boxes that drift apart, and lock together when the clocks are right. See [the film and production notes](gps-video/).
 
 ### Eleven Kilometres Down · 一万一千米
 

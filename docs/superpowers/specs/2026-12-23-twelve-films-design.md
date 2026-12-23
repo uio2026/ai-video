@@ -114,7 +114,7 @@ Narrators were picked by coin flip on 2026-12-23 and stay fixed on rebuilds.
 | 6 | No Vacancy | all | Finished (No. 71) |
 | 7 | Every Map Is Lying | all | Finished (No. 72) |
 | 8 | Eleven Kilometres Down | all | Finished (No. 73) |
-| 9 | Thirty-Eight Microseconds | – | In progress |
-| 10 | Behind Door Three | – | Not started |
+| 9 | Thirty-Eight Microseconds | all | Finished (No. 74) |
+| 10 | Behind Door Three | – | In progress |
 | 11 | The Wrong Don Quixote | – | Not started |
 | 12 | The Last Case | – | Not started |

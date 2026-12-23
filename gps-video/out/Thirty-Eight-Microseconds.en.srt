@@ -1,0 +1,179 @@
+1
+00:00:01,300 --> 00:00:03,515
+Your pizza is four minutes away.
+
+2
+00:00:03,515 --> 00:00:07,267
+Your phone knows that, because it has asked Einstein. Twice.
+
+3
+00:00:13,017 --> 00:00:18,314
+Twenty thousand kilometres up, about thirty satellites go round the Earth.
+
+4
+00:00:18,314 --> 00:00:23,067
+Each of them carries a very good clock, and all it does is shout the time.
+
+5
+00:00:23,317 --> 00:00:26,704
+When your phone hears it, the time is already old.
+
+6
+00:00:26,704 --> 00:00:32,108
+Light goes thirty centimetres in a billionth of a second. So, late means far.
+
+7
+00:00:33,158 --> 00:00:35,875
+One clock says: you are somewhere on this sphere.
+
+8
+00:00:35,875 --> 00:00:38,114
+Two clocks, and you're on a circle.
+
+9
+00:00:38,364 --> 00:00:41,065
+Three clocks leave you two places to be,
+
+10
+00:00:41,065 --> 00:00:45,466
+and one of them is out in space. Nobody delivers there.
+
+11
+00:00:45,816 --> 00:00:49,092
+The fourth one is there because of the clock in your phone,
+
+12
+00:00:49,092 --> 00:00:50,588
+which is rubbish.
+
+13
+00:00:51,838 --> 00:00:55,305
+Now for Einstein. In 1905, he worked out
+
+14
+00:00:55,305 --> 00:00:57,772
+that a moving clock runs slow.
+
+15
+00:00:58,022 --> 00:01:02,357
+The satellites do fourteen thousand kilometres an hour.
+
+16
+00:01:02,357 --> 00:01:05,831
+So every day, they lose seven microseconds.
+
+17
+00:01:06,981 --> 00:01:10,115
+Ten years later, he noticed something else.
+
+18
+00:01:10,115 --> 00:01:15,184
+Gravity slows a clock as well. So a clock that's higher up runs fast.
+
+19
+00:01:15,434 --> 00:01:17,529
+Up there, gravity is weak.
+
+20
+00:01:17,529 --> 00:01:20,059
+Every day, they gain forty-five.
+
+21
+00:01:21,209 --> 00:01:24,456
+Forty-five, minus seven, is thirty-eight.
+
+22
+00:01:24,456 --> 00:01:27,899
+Thirty-eight millionths of a second a day. You wouldn't miss it.
+
+23
+00:01:28,249 --> 00:01:32,743
+But light doesn't hang about. In that time, it goes eleven kilometres.
+
+24
+00:01:32,743 --> 00:01:38,863
+So after one day, your pizza is eleven kilometres out. After a week, it's in the sea.
+
+25
+00:01:40,213 --> 00:01:42,296
+So they build the clocks wrong.
+
+26
+00:01:42,296 --> 00:01:45,472
+They should tick at ten point two three megahertz.
+
+27
+00:01:45,522 --> 00:01:48,714
+On the ground, they're set to ten point two two nine,
+
+28
+00:01:48,714 --> 00:01:51,588
+nine nine nine nine nine, five four three.
+
+29
+00:01:51,838 --> 00:01:54,323
+Then they go up, and they're right.
+
+30
+00:01:55,573 --> 00:01:59,819
+In 1977, not every engineer believed it.
+
+31
+00:01:59,819 --> 00:02:05,227
+So the first of these clocks was launched with a switch: Einstein, or no Einstein.
+
+32
+00:02:05,477 --> 00:02:08,617
+They let it run for twenty days without him.
+
+33
+00:02:08,617 --> 00:02:11,682
+It gained thirty-eight microseconds a day.
+
+34
+00:02:11,832 --> 00:02:13,720
+They switched him on.
+
+35
+00:02:15,270 --> 00:02:19,625
+It isn't only up there. In 2010, somebody lifted a clock
+
+36
+00:02:19,625 --> 00:02:22,311
+by about a foot, and it ran faster.
+
+37
+00:02:22,561 --> 00:02:24,781
+Your head is older than your feet.
+
+38
+00:02:24,781 --> 00:02:28,504
+If you'd like to stay young, live in the cellar, and keep running.
+
+39
+00:02:29,954 --> 00:02:32,675
+So there's no such thing as the time.
+
+40
+00:02:32,675 --> 00:02:37,159
+There's your time, and everybody else's, and a good deal of arithmetic.
+
+41
+00:02:37,609 --> 00:02:39,427
+And there's the door.
+
+42
+00:02:40,077 --> 00:02:43,210
+It came by scooter. So by its own clock,
+
+43
+00:02:43,210 --> 00:02:45,332
+it's a little fresher than you think.
+
+44
+00:02:47,782 --> 00:02:51,193
+This video was created by Uio and Claude.
+
+45
+00:02:51,193 --> 00:02:52,757
+Thanks for watching!

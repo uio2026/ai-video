@@ -1,0 +1,224 @@
+1
+00:00:01,300 --> 00:00:03,515
+Your pizza is four minutes away.
+你的披萨，还有四分钟就到。
+
+2
+00:00:03,515 --> 00:00:07,267
+Your phone knows that, because it has asked Einstein. Twice.
+手机能知道，是因为它问过爱因斯坦。问了两次。
+
+3
+00:00:13,017 --> 00:00:18,314
+Twenty thousand kilometres up, about thirty satellites go round the Earth.
+两万公里的高空，有三十来颗卫星绕着地球转。
+
+4
+00:00:18,314 --> 00:00:23,067
+Each of them carries a very good clock, and all it does is shout the time.
+每颗都带着一只极准的钟，而它们做的，就是大声报时。
+
+5
+00:00:23,317 --> 00:00:26,704
+When your phone hears it, the time is already old.
+等手机听见，这个时间已经旧了。
+
+6
+00:00:26,704 --> 00:00:32,108
+Light goes thirty centimetres in a billionth of a second. So, late means far.
+光走三十厘米，要十亿分之一秒。所以，晚了，就是远了。
+
+7
+00:00:33,158 --> 00:00:35,875
+One clock says: you are somewhere on this sphere.
+一只钟说：你在这个球面上的某处。
+
+8
+00:00:35,875 --> 00:00:38,114
+Two clocks, and you're on a circle.
+两只钟，你就在一个圆上。
+
+9
+00:00:38,364 --> 00:00:41,065
+Three clocks leave you two places to be,
+三只钟，只剩下两个位置，
+
+10
+00:00:41,065 --> 00:00:45,466
+and one of them is out in space. Nobody delivers there.
+其中一个在太空里。那儿不送外卖。
+
+11
+00:00:45,816 --> 00:00:49,092
+The fourth one is there because of the clock in your phone,
+还要第四只，是因为你手机里的钟，
+
+12
+00:00:49,092 --> 00:00:50,588
+which is rubbish.
+实在太差了。
+
+13
+00:00:51,838 --> 00:00:55,305
+Now for Einstein. In 1905, he worked out
+该爱因斯坦了。1905年，他算出：
+
+14
+00:00:55,305 --> 00:00:57,772
+that a moving clock runs slow.
+运动的钟，走得慢。
+
+15
+00:00:58,022 --> 00:01:02,357
+The satellites do fourteen thousand kilometres an hour.
+卫星每小时跑一万四千公里。
+
+16
+00:01:02,357 --> 00:01:05,831
+So every day, they lose seven microseconds.
+所以每天，它们会慢七微秒。
+
+17
+00:01:06,981 --> 00:01:10,115
+Ten years later, he noticed something else.
+十年以后，他又发现了一件事。
+
+18
+00:01:10,115 --> 00:01:15,184
+Gravity slows a clock as well. So a clock that's higher up runs fast.
+引力也会让钟变慢。所以，放得越高，钟走得越快。
+
+19
+00:01:15,434 --> 00:01:17,529
+Up there, gravity is weak.
+在上面，引力很弱。
+
+20
+00:01:17,529 --> 00:01:20,059
+Every day, they gain forty-five.
+每天，它们会快四十五微秒。
+
+21
+00:01:21,209 --> 00:01:24,456
+Forty-five, minus seven, is thirty-eight.
+四十五减七，等于三十八。
+
+22
+00:01:24,456 --> 00:01:27,899
+Thirty-eight millionths of a second a day. You wouldn't miss it.
+一天，百万分之三十八秒。丢了你也不会发觉。
+
+23
+00:01:28,249 --> 00:01:32,743
+But light doesn't hang about. In that time, it goes eleven kilometres.
+可是光不等人。这点时间，它能走十一公里。
+
+24
+00:01:32,743 --> 00:01:38,863
+So after one day, your pizza is eleven kilometres out. After a week, it's in the sea.
+所以过一天，你的披萨就差出十一公里。过一个星期，它已经在海里了。
+
+25
+00:01:40,213 --> 00:01:42,296
+So they build the clocks wrong.
+所以，他们故意把钟造错。
+
+26
+00:01:42,296 --> 00:01:45,472
+They should tick at ten point two three megahertz.
+本来，它该走十点二三兆赫。
+
+27
+00:01:45,522 --> 00:01:48,714
+On the ground, they're set to ten point two two nine,
+在地面上，却调成十点二二九，
+
+28
+00:01:48,714 --> 00:01:51,588
+nine nine nine nine nine, five four three.
+九九九九九，五四三。
+
+29
+00:01:51,838 --> 00:01:54,323
+Then they go up, and they're right.
+等它们上了天，就准了。
+
+30
+00:01:55,573 --> 00:01:59,819
+In 1977, not every engineer believed it.
+1977年，不是每个工程师都信。
+
+31
+00:01:59,819 --> 00:02:05,227
+So the first of these clocks was launched with a switch: Einstein, or no Einstein.
+所以，第一只这样的钟，是带着开关上天的：要爱因斯坦，还是不要。
+
+32
+00:02:05,477 --> 00:02:08,617
+They let it run for twenty days without him.
+他们先不要他，让它走了二十天。
+
+33
+00:02:08,617 --> 00:02:11,682
+It gained thirty-eight microseconds a day.
+每天，快三十八微秒。
+
+34
+00:02:11,832 --> 00:02:13,720
+They switched him on.
+他们把他打开了。
+
+35
+00:02:15,270 --> 00:02:19,625
+It isn't only up there. In 2010, somebody lifted a clock
+不光是天上。2010年，有人把一只钟抬高了
+
+36
+00:02:19,625 --> 00:02:22,311
+by about a foot, and it ran faster.
+三十三厘米，它就走快了。
+
+37
+00:02:22,561 --> 00:02:24,781
+Your head is older than your feet.
+你的头，比你的脚老。
+
+38
+00:02:24,781 --> 00:02:28,504
+If you'd like to stay young, live in the cellar, and keep running.
+想保持年轻，就住在地下室，而且一直跑。
+
+39
+00:02:29,954 --> 00:02:32,675
+So there's no such thing as the time.
+所以，并没有唯一的时间。
+
+40
+00:02:32,675 --> 00:02:37,159
+There's your time, and everybody else's, and a good deal of arithmetic.
+只有你的时间，别人的时间，和一大堆算术。
+
+41
+00:02:37,609 --> 00:02:39,427
+And there's the door.
+哦，门铃响了。
+
+42
+00:02:40,077 --> 00:02:43,210
+It came by scooter. So by its own clock,
+它是骑车送来的。所以按它自己的钟，
+
+43
+00:02:43,210 --> 00:02:45,332
+it's a little fresher than you think.
+它比你以为的，还要新鲜一点点。
+
+44
+00:02:47,782 --> 00:02:51,193
+This video was created by Uio and Claude.
+本片由 Uio 和 Claude 制作。
+
+45
+00:02:51,193 --> 00:02:52,757
+Thanks for watching!
+谢谢观看！
