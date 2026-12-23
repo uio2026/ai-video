@@ -1,0 +1,243 @@
+1
+00:00:01,300 --> 00:00:03,825
+This is the world. It's a lie.
+
+2
+00:00:04,075 --> 00:00:06,109
+So is this. And this.
+
+3
+00:00:06,459 --> 00:00:09,149
+Every flat map you have ever seen is wrong,
+
+4
+00:00:09,149 --> 00:00:11,353
+and it isn't the mapmaker's fault.
+
+5
+00:00:16,703 --> 00:00:18,994
+Take an orange, and draw the world on it.
+
+6
+00:00:18,994 --> 00:00:21,408
+Now peel it, and press the peel flat.
+
+7
+00:00:21,858 --> 00:00:24,727
+It tears. Or you can stretch it, until it doesn't.
+
+8
+00:00:24,727 --> 00:00:28,656
+Those are the only two choices, and the orange dislikes them both.
+
+9
+00:00:29,006 --> 00:00:33,545
+In 1827, Carl Friedrich Gauss proved that there's no way round it.
+
+10
+00:00:33,545 --> 00:00:37,727
+You can keep the shapes. You can keep the sizes. You can't keep both.
+
+11
+00:00:38,077 --> 00:00:41,236
+So every map has to choose what to lie about.
+
+12
+00:00:42,486 --> 00:00:46,078
+Gerard Mercator made his choice in 1569,
+
+13
+00:00:46,078 --> 00:00:47,819
+and he made it for sailors.
+
+14
+00:00:47,969 --> 00:00:50,722
+On his map, you draw a straight line from here to there,
+
+15
+00:00:50,722 --> 00:00:54,435
+read the angle, and hold your compass to it. You will arrive.
+
+16
+00:00:54,685 --> 00:00:57,248
+I'm a compass. I was very moved.
+
+17
+00:00:57,798 --> 00:01:00,069
+But to do it, he had to stretch the north,
+
+18
+00:01:00,069 --> 00:01:02,819
+and the further up you go, the more he stretched.
+
+19
+00:01:03,869 --> 00:01:06,253
+Look at Greenland. It's as big as Africa.
+
+20
+00:01:06,253 --> 00:01:07,966
+Let's take it for a walk.
+
+21
+00:01:09,216 --> 00:01:10,629
+Oh dear.
+
+22
+00:01:11,479 --> 00:01:14,661
+Africa is fourteen times the size of Greenland.
+
+23
+00:01:14,661 --> 00:01:18,281
+You'd never know. Greenland certainly never said anything.
+
+24
+00:01:19,631 --> 00:01:22,921
+All right. Let's keep the sizes, and give up the shapes.
+
+25
+00:01:22,921 --> 00:01:26,349
+Now every country gets exactly the paper it deserves.
+
+26
+00:01:26,599 --> 00:01:29,903
+One geographer said it looked like wet winter underwear,
+
+27
+00:01:29,903 --> 00:01:32,393
+hung out to dry on the Arctic Circle.
+
+28
+00:01:32,943 --> 00:01:36,633
+You can share out the damage. You can fold the world into a heart.
+
+29
+00:01:36,633 --> 00:01:40,742
+You can cut it open, and keep the cuts in the sea, where nobody will mind.
+
+30
+00:01:41,992 --> 00:01:44,431
+I'm told that somebody minds.
+
+31
+00:01:45,881 --> 00:01:48,487
+You're flying from London to Los Angeles.
+
+32
+00:01:48,487 --> 00:01:50,778
+Why is the plane over Greenland?
+
+33
+00:01:51,228 --> 00:01:52,892
+Because that's the straight way.
+
+34
+00:01:52,892 --> 00:01:55,349
+The route isn't bent. The paper is.
+
+35
+00:01:56,799 --> 00:01:58,456
+And who says that north is up?
+
+36
+00:01:58,456 --> 00:02:04,675
+Old European maps often had the east on top. The Orient. That's why we say: orientate yourself.
+
+37
+00:02:04,925 --> 00:02:08,207
+Many Arab mapmakers put the south on top.
+
+38
+00:02:08,857 --> 00:02:11,890
+There. Nothing has changed, and it feels like an insult.
+
+39
+00:02:11,890 --> 00:02:14,907
+I only point. I never said which end was up.
+
+40
+00:02:16,157 --> 00:02:18,429
+Some lies are told on purpose.
+
+41
+00:02:18,429 --> 00:02:23,710
+In the nineteen thirties, two American mapmakers invented a village, and called it Agloe.
+
+42
+00:02:23,860 --> 00:02:27,920
+It was a trap. If Agloe ever turned up on somebody else's map,
+
+43
+00:02:27,920 --> 00:02:30,165
+then somebody else had been copying.
+
+44
+00:02:30,415 --> 00:02:33,120
+And one day, there it was. Got you.
+
+45
+00:02:33,670 --> 00:02:37,234
+But we didn't copy, said the rivals. We sent a man to look.
+
+46
+00:02:37,234 --> 00:02:40,624
+And at that crossroads stood the Agloe General Store.
+
+47
+00:02:40,974 --> 00:02:43,659
+The owner had found the name on a map.
+
+48
+00:02:45,309 --> 00:02:47,506
+So what would a perfect map look like?
+
+49
+00:02:47,506 --> 00:02:51,165
+Lewis Carroll thought of one, at a scale of a mile to the mile.
+
+50
+00:02:51,415 --> 00:02:54,473
+It was never unrolled. The farmers objected.
+
+51
+00:02:54,473 --> 00:02:57,520
+It would have covered the whole country, and shut out the sun.
+
+52
+00:02:57,870 --> 00:03:01,057
+So they used the country itself, as its own map.
+
+53
+00:03:01,057 --> 00:03:02,877
+It did nearly as well.
+
+54
+00:03:04,427 --> 00:03:07,329
+A map isn't a small world. It's an answer.
+
+55
+00:03:07,329 --> 00:03:10,651
+So before you believe it, find out what the question was.
+
+56
+00:03:11,001 --> 00:03:14,260
+This one gets you to Lisbon. This one counts forests.
+
+57
+00:03:14,260 --> 00:03:16,829
+This one was only ever meant to get you home.
+
+58
+00:03:17,179 --> 00:03:20,049
+And every one of them leaves something out.
+
+59
+00:03:21,299 --> 00:03:22,615
+Sorry.
+
+60
+00:03:24,665 --> 00:03:27,807
+This video was created by Uio and Claude.
+
+61
+00:03:27,807 --> 00:03:29,284
+Thanks for watching!

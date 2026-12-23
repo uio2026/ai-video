@@ -79,6 +79,11 @@ Each film has its own production approach. Many educational films pair a female 
 | 69 | **Tea, or Cha?** · 茶 | History & culture | why nearly the whole world calls tea either *te* or *cha*, painted in cobalt on a turning vase: the first book on tea and its author's lost jokes, smugglers, two wars told without jokes, a gardener in a false pigtail, and the bag | 4:20 | [`tea-video`](tea-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 70 | **The Bees Hold a Meeting** · 蜜蜂开会 | Science | How ten thousand homeless bees choose a house with nobody in charge, in stained glass cut like a honeycomb. | 3:38 | [`bees-video`](bees-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 71 | **No Vacancy** · 客满 | Mathematics | A motel with infinitely many rooms is full, and there is still room, until the lamp people come: Cantor's infinities, bent from neon tubes. | 3:42 | [`infinity-video`](infinity-video/) | Claude Code | Claude Opus 5.6 | Finished |
+| 72 | **Every Map Is Lying** · 每张地图都在撒谎 | Mathematics | Why no flat map can be right, told by a compass rose on an old engraved chart, over the objections of a sea monster. | 3:32 | [`maps-video`](maps-video/) | Claude Code | Claude Opus 5.6 | Finished |
+
+### Every Map Is Lying · 每张地图都在撒谎
+
+Peel an orange, press the peel flat, and it tears or stretches. So every map has to choose what to lie about. Mercator chose for sailors, and Greenland came out as big as Africa until it is taken for a walk. Equal areas hang like wet underwear on the Arctic Circle, a straight flight looks bent, the south goes on top, and a village invented to catch thieves opens a shop. Every projection is computed from real coastlines, and they turn into each other. One hornpipe is stretched, levelled, cut and turned upside down in the same way as the world. Something is missing from every map, and the narrator is sorry. See [the film and production notes](maps-video/).
 
 ### No Vacancy · 客满
 

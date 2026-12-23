@@ -112,8 +112,8 @@ Narrators were picked by coin flip on 2026-12-23 and stay fixed on rebuilds.
 | 4 | Tea, or Cha? | all | Finished (No. 69) |
 | 5 | The Bees Hold a Meeting | all | Finished (No. 70) |
 | 6 | No Vacancy | all | Finished (No. 71) |
-| 7 | Every Map Is Lying | – | In progress |
-| 8 | Eleven Kilometres Down | – | Not started |
+| 7 | Every Map Is Lying | all | Finished (No. 72) |
+| 8 | Eleven Kilometres Down | – | In progress |
 | 9 | Thirty-Eight Microseconds | – | Not started |
 | 10 | Behind Door Three | – | Not started |
 | 11 | The Wrong Don Quixote | – | Not started |

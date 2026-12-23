@@ -1,0 +1,304 @@
+1
+00:00:01,300 --> 00:00:03,825
+This is the world. It's a lie.
+这是世界。它在撒谎。
+
+2
+00:00:04,075 --> 00:00:06,109
+So is this. And this.
+这张也是。这张也是。
+
+3
+00:00:06,459 --> 00:00:09,149
+Every flat map you have ever seen is wrong,
+你见过的每一张平面地图，都是错的，
+
+4
+00:00:09,149 --> 00:00:11,353
+and it isn't the mapmaker's fault.
+而且，这不怪画地图的人。
+
+5
+00:00:16,703 --> 00:00:18,994
+Take an orange, and draw the world on it.
+拿一只橙子，把世界画上去。
+
+6
+00:00:18,994 --> 00:00:21,408
+Now peel it, and press the peel flat.
+然后剥下来，把橙皮压平。
+
+7
+00:00:21,858 --> 00:00:24,727
+It tears. Or you can stretch it, until it doesn't.
+它会裂开。要么，你就使劲拉，拉到没有缝。
+
+8
+00:00:24,727 --> 00:00:28,656
+Those are the only two choices, and the orange dislikes them both.
+只有这两条路，橙子都不喜欢。
+
+9
+00:00:29,006 --> 00:00:33,545
+In 1827, Carl Friedrich Gauss proved that there's no way round it.
+1827年，高斯证明：这事没有别的办法。
+
+10
+00:00:33,545 --> 00:00:37,727
+You can keep the shapes. You can keep the sizes. You can't keep both.
+你可以保住形状，也可以保住大小，但不能两样都要。
+
+11
+00:00:38,077 --> 00:00:41,236
+So every map has to choose what to lie about.
+所以，每张地图都得选一样来撒谎。
+
+12
+00:00:42,486 --> 00:00:46,078
+Gerard Mercator made his choice in 1569,
+1569年，墨卡托做出了选择。
+
+13
+00:00:46,078 --> 00:00:47,819
+and he made it for sailors.
+他是为水手选的。
+
+14
+00:00:47,969 --> 00:00:50,722
+On his map, you draw a straight line from here to there,
+在他的地图上，从这儿到那儿画一条直线，
+
+15
+00:00:50,722 --> 00:00:54,435
+read the angle, and hold your compass to it. You will arrive.
+量出角度，让罗盘一直对着它，你就能到。
+
+16
+00:00:54,685 --> 00:00:57,248
+I'm a compass. I was very moved.
+我是罗盘。我很感动。
+
+17
+00:00:57,798 --> 00:01:00,069
+But to do it, he had to stretch the north,
+可是为了这个，他得把北方拉大。
+
+18
+00:01:00,069 --> 00:01:02,819
+and the further up you go, the more he stretched.
+越往上，拉得越厉害。
+
+19
+00:01:03,869 --> 00:01:06,253
+Look at Greenland. It's as big as Africa.
+你看格陵兰，跟非洲一样大。
+
+20
+00:01:06,253 --> 00:01:07,966
+Let's take it for a walk.
+我们带它出去走走。
+
+21
+00:01:09,216 --> 00:01:10,629
+Oh dear.
+哎呀。
+
+22
+00:01:11,479 --> 00:01:14,661
+Africa is fourteen times the size of Greenland.
+非洲有十四个格陵兰那么大。
+
+23
+00:01:14,661 --> 00:01:18,281
+You'd never know. Greenland certainly never said anything.
+从地图上，你可看不出来。格陵兰自己，也从没提过。
+
+24
+00:01:19,631 --> 00:01:22,921
+All right. Let's keep the sizes, and give up the shapes.
+好吧。那就保住大小，放弃形状。
+
+25
+00:01:22,921 --> 00:01:26,349
+Now every country gets exactly the paper it deserves.
+现在，每个国家该占多少纸，就占多少纸。
+
+26
+00:01:26,599 --> 00:01:29,903
+One geographer said it looked like wet winter underwear,
+有位地理学家说，这看上去像湿透的冬天内衣，
+
+27
+00:01:29,903 --> 00:01:32,393
+hung out to dry on the Arctic Circle.
+晾在北极圈上。
+
+28
+00:01:32,943 --> 00:01:36,633
+You can share out the damage. You can fold the world into a heart.
+你可以把损失摊开。可以把世界折成一颗心。
+
+29
+00:01:36,633 --> 00:01:40,742
+You can cut it open, and keep the cuts in the sea, where nobody will mind.
+也可以剪开它，把口子都留在海里，反正没人介意。
+
+30
+00:01:41,992 --> 00:01:44,431
+I'm told that somebody minds.
+听说，有人介意。
+
+31
+00:01:45,881 --> 00:01:48,487
+You're flying from London to Los Angeles.
+你从伦敦飞往洛杉矶。
+
+32
+00:01:48,487 --> 00:01:50,778
+Why is the plane over Greenland?
+飞机怎么跑到格陵兰上空去了？
+
+33
+00:01:51,228 --> 00:01:52,892
+Because that's the straight way.
+因为那才是直路。
+
+34
+00:01:52,892 --> 00:01:55,349
+The route isn't bent. The paper is.
+弯的不是航线，是纸。
+
+35
+00:01:56,799 --> 00:01:58,456
+And who says that north is up?
+再说，谁规定北在上面？
+
+36
+00:01:58,456 --> 00:02:04,675
+Old European maps often had the east on top. The Orient. That's why we say: orientate yourself.
+欧洲的老地图，常把东方放在上面。英语里“定位”这个词，本来就是“朝东”。
+
+37
+00:02:04,925 --> 00:02:08,207
+Many Arab mapmakers put the south on top.
+许多阿拉伯制图师，把南方放在上面。
+
+38
+00:02:08,857 --> 00:02:11,890
+There. Nothing has changed, and it feels like an insult.
+你看，什么都没变，可就是觉得别扭。
+
+39
+00:02:11,890 --> 00:02:14,907
+I only point. I never said which end was up.
+我只管指方向。哪头朝上，我可没说过。
+
+40
+00:02:16,157 --> 00:02:18,429
+Some lies are told on purpose.
+有些谎，是故意撒的。
+
+41
+00:02:18,429 --> 00:02:23,710
+In the nineteen thirties, two American mapmakers invented a village, and called it Agloe.
+20世纪30年代，两个美国制图人编了一个村子，叫阿格罗。
+
+42
+00:02:23,860 --> 00:02:27,920
+It was a trap. If Agloe ever turned up on somebody else's map,
+这是个陷阱。要是别人的地图上也出现了阿格罗，
+
+43
+00:02:27,920 --> 00:02:30,165
+then somebody else had been copying.
+那就是抄的。
+
+44
+00:02:30,415 --> 00:02:33,120
+And one day, there it was. Got you.
+有一天，它真的出现了。抓到你了。
+
+45
+00:02:33,670 --> 00:02:37,234
+But we didn't copy, said the rivals. We sent a man to look.
+对手说：我们没抄。我们派人去看过。
+
+46
+00:02:37,234 --> 00:02:40,624
+And at that crossroads stood the Agloe General Store.
+那个路口，真的有一家“阿格罗杂货店”。
+
+47
+00:02:40,974 --> 00:02:43,659
+The owner had found the name on a map.
+店主的店名，是从地图上看来的。
+
+48
+00:02:45,309 --> 00:02:47,506
+So what would a perfect map look like?
+那么，完美的地图是什么样？
+
+49
+00:02:47,506 --> 00:02:51,165
+Lewis Carroll thought of one, at a scale of a mile to the mile.
+刘易斯·卡罗尔想出过一张，比例尺是：一英里比一英里。
+
+50
+00:02:51,415 --> 00:02:54,473
+It was never unrolled. The farmers objected.
+这张地图从没打开过。农民们反对。
+
+51
+00:02:54,473 --> 00:02:57,520
+It would have covered the whole country, and shut out the sun.
+它会盖住整个国家，把太阳都遮住。
+
+52
+00:02:57,870 --> 00:03:01,057
+So they used the country itself, as its own map.
+所以，他们就拿国家本身当地图用。
+
+53
+00:03:01,057 --> 00:03:02,877
+It did nearly as well.
+差不多一样好使。
+
+54
+00:03:04,427 --> 00:03:07,329
+A map isn't a small world. It's an answer.
+地图不是缩小的世界。地图是一个答案。
+
+55
+00:03:07,329 --> 00:03:10,651
+So before you believe it, find out what the question was.
+所以，相信它之前，先弄清楚，问题是什么。
+
+56
+00:03:11,001 --> 00:03:14,260
+This one gets you to Lisbon. This one counts forests.
+这张，带你去里斯本。这张，用来数森林。
+
+57
+00:03:14,260 --> 00:03:16,829
+This one was only ever meant to get you home.
+这张，只是为了让你回家。
+
+58
+00:03:17,179 --> 00:03:20,049
+And every one of them leaves something out.
+而每一张，都漏掉了点什么。
+
+59
+00:03:21,299 --> 00:03:22,615
+Sorry.
+抱歉。
+
+60
+00:03:24,665 --> 00:03:27,807
+This video was created by Uio and Claude.
+本片由 Uio 和 Claude 制作。
+
+61
+00:03:27,807 --> 00:03:29,284
+Thanks for watching!
+谢谢观看！
