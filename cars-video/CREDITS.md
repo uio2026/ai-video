@@ -19,11 +19,11 @@ All from the [Internet Archive](https://archive.org). The Prelinger items are ma
 | Ford Cars, 1903-1917 | 1917 | Ford Motor Company | [fc-fc-4531](https://archive.org/details/fc-fc-4531) |
 | Ford Highland Park Plant | 1923 | Ford Motor Company | [fc-fc-252](https://archive.org/details/fc-fc-252) |
 | Ford Automobile Assembly Line, Service Garage, Streetcars at Ford Plant | 1924 | Ford Motor Company | [fc-fc-2575](https://archive.org/details/fc-fc-2575) |
-| Fifteen Millionth Model T Ford | 1927 | Ford Motor Company | [fc-fc-3704](https://archive.org/details/fc-fc-3704) |
-| Assembling and Test Driving the Ford Model A | 1927 | Ford Motor Company | [fc-fc-2577](https://archive.org/details/fc-fc-2577) |
 | General Motors Around the World (Part I) | 1927 | General Motors | [GeneralM1927](https://archive.org/details/GeneralM1927) |
-| Ford River Rouge Plant | 1936 | Ford Motor Company | [RiverRougePlantCa1936](https://archive.org/details/RiverRougePlantCa1936) |
+| Assembling and Test Driving the Ford Model A | 1927 | Ford Motor Company | [fc-fc-2577](https://archive.org/details/fc-fc-2577) |
+| Fifteen Millionth Model T Ford | 1927 | Ford Motor Company | [fc-fc-3704](https://archive.org/details/fc-fc-3704) |
 | Master Hands (4K scan) | 1936 | Jam Handy for Chevrolet | [masterhandscomplete4kh264](https://archive.org/details/masterhandscomplete4kh264) |
+| Ford River Rouge Plant | 1936 | Ford Motor Company | [RiverRougePlantCa1936](https://archive.org/details/RiverRougePlantCa1936) |
 | Willow Run Liberator Bomber Plant | 1943 | Ford Motor Company | [fc-fc-3335](https://archive.org/details/fc-fc-3335) |
 | Ford Contributions to the War Effort | 1944 | Ford Motor Company | [fc-fc-1181](https://archive.org/details/fc-fc-1181) |
 | Ford Assembly and Manufacturing Operations in Sao Paulo, Brazil | 1948 | Ford Motor Company | [fc-fc-4631](https://archive.org/details/fc-fc-4631) |

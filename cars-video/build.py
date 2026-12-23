@@ -2,7 +2,7 @@
 import json, os, subprocess as sp, sys
 from pathlib import Path
 os.chdir(Path(__file__).resolve().parent); os.environ['PYTHONUTF8'] = '1'; PY = sys.executable; NAME = 'out/Dont-Stop-the-Line'
-STEPS = {'assets': [['assets.py']], 'voice': [['voice.py']], 'print': [['toys/print.py'], ['toys/labels.py'], ['shots.py']], 'toys': [['toys/film_toys.py', os.environ.get('WORKERS', '3')]], 'clips': [['film.py', 'clips']], 'sound': [['score.py']], 'picture': [['film.py', 'render', '3']], 'covers': [['cover.py']], 'export': None, 'verify': [['verify.py']]}
+STEPS = {'assets': [['assets.py']], 'voice': [['voice.py']], 'print': [['toys/print.py'], ['toys/labels.py'], ['shots.py']], 'toys': [['toys/film_toys.py', os.environ.get('WORKERS', '2')]], 'clips': [['film.py', 'clips']], 'sound': [['score.py']], 'picture': [['film.py', 'render', '3']], 'covers': [['cover.py']], 'export': None, 'verify': [['verify.py']]}
 def subtitles():
     def ts(t): ms = max(0, round(t * 1000)); return f'{ms // 3600000:02}:{ms // 60000 % 60:02}:{ms // 1000 % 60:02},{ms % 1000:03}'
     caps = [q for s in json.loads(Path('build/timeline.json').read_text('utf8'))['shots'] for l in s['lines'] for q in l['caps']]

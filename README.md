@@ -85,7 +85,7 @@ Each film has its own production approach. Many educational films pair a female 
 | 75 | **Behind Door Three** · 三号门后 | Mathematics | the only show on television where everybody is wrong: chance, played for real by felt puppets on a set of 1974 | 2:54 | [`probability-video`](probability-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 76 | **The Wrong Don Quixote** · 冒牌堂吉诃德 | Literature & myth | somebody else wrote the second part, so Cervantes sent Don Quixote himself to deal with it: the most modern book of 1615, in pen and ink | 4:14 | [`quixote-video`](quixote-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 77 | **The Last Case** · 最后一例 | History & culture | how people ended smallpox, in black woodcuts, with one red thread that goes from arm to arm and stops | 4:46 | [`smallpox-video`](smallpox-video/) | Claude Code | Claude Opus 5.6 | Finished |
-| 78 | **Don't Stop the Line** · 别停线 | History & culture | the history of the car industry, from Benz to the robotaxi, told by tin toys and archive film through everyone who ever stopped the assembly line, with an electric car that has been asking since 1900 whether it is time | 46:41 | [`cars-video`](cars-video/) | Claude Code | Claude Opus 5.6 | In progress |
+| 78 | **Don't Stop the Line** · 别停线 | History & culture | the history of the car industry, from Benz to the robotaxi, told by tin toys and archive film through everyone who ever stopped the assembly line, with an electric car that has been asking since 1900 whether it is time | 46:41 | [`cars-video`](cars-video/) | Claude Code | Claude Opus 5.6 | Finished |
 
 ### Don't Stop the Line · 别停线
 

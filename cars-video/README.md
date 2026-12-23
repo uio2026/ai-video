@@ -54,7 +54,7 @@ python -m pip install -r requirements.txt
 ./build.ps1
 ```
 
-On macOS or Linux run `./build.sh`. The first run downloads about 4 GB. Wikimedia Commons slows down busy clients, and the script waits when told to. Rendering the toys is the long step: about three hours on a mid-range card. Set `WORKERS` to the number of Blender processes; each needs about 2 GB of graphics memory, and too many are slower than two. A build that is stopped goes on where it was.
+On macOS or Linux run `./build.sh`. The first run downloads about 4 GB. Wikimedia Commons slows down busy clients, and the script waits when told to. Rendering the toys is the long step: about three and a half hours on a mid-range card. Drawing the film takes another hour or more, and it can run beside the toys. Set `WORKERS` to the number of Blender processes; each needs about 2 GB of graphics memory, and too many are slower than two. A build that is stopped goes on where it was.
 
 `./clean.ps1` and `./clean.sh` remove rendered output and keep the downloads, the recorded speech and the toy frames. Add `toys` to remove those frames too.
 
@@ -64,6 +64,7 @@ Run one step with its name, for example `./build.ps1 sound export`. The steps ar
 - `python film.py still 1512.4` draws one frame
 - `blender -b --factory-startup -P toys/run.py -- still 09.grow.grow@3,11` draws a toy scene at two moments
 - `python readings.py build/mix.wav` lets a speech recogniser write down the finished sound and lists what differs from the script
+- `python score.py master` repeats only the last step of the sound, loudness and peaks
 
 | File | Purpose |
 |---|---|

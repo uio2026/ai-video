@@ -254,6 +254,14 @@ def effects(total, H):
     return buf[:int(total * SR)]
 
 
+CEIL = .70                                                                            # 3 dB down: the AAC encoder adds more than one of its own
+def master():
+    """Bring the premix to -16 LUFS and hold its peaks. `python score.py master` repeats only this."""
+    n = sf.info(str(HERE / 'build/premix.wav')).frames; B = 60 * SR
+    e = subprocess.run(['ffmpeg', '-hide_banner', '-i', str(HERE / 'build/premix.wav'), '-af', 'ebur128', '-f', 'null', '-'], capture_output=True).stderr.decode(); I = float(e[e.rindex('I:') + 2:].split()[0]); G = 10 ** ((-16 - I) / 20); q = int(.004 * SR); PAD = 4 * q; least = 1.; top = 0.
+    with sf.SoundFile(HERE / 'build/premix.wav') as src, sf.SoundFile(HERE / 'build/mix.wav', 'w', SR, 2, subtype='PCM_24') as o:
+        for a in range(0, n, B): i, j = max(0, a - PAD), min(n, a + B + PAD); src.seek(i); y = src.read(j - i, dtype='float32') * G; g = uniform_filter1d(np.minimum(1, CEIL / np.maximum(maximum_filter1d(np.abs(y).max(1), 2 * q + 1), 1e-6)), 2 * q + 1); y = (y * g[:, None])[a - i:min(n, a + B) - i]; o.write(y); least = min(least, float(g.min())); top = max(top, float(np.abs(y).max()))
+    return I, top, least
 def main():
     """The mix, a minute at a time, because three quarters of an hour of sound do not fit in memory at once. Slow levels are kept at 100 a second."""
     v, r = sf.read(HERE / 'build/voice.wav', dtype='float32'); assert r == SR; n = math.ceil(TOTAL * 30) * SR // 30; total = n / SR; v = np.pad(v, (0, max(0, n - len(v))))[:n]; HOP = SR // 100; K = n // HOP + 1; B = 60 * SR
@@ -270,9 +278,7 @@ def main():
                 y = np.stack([fftconvolve(src[:, c], ir[:, c]) for c in (0, 1)], 1).astype('f4'); y[:len(tail[j])] += tail[j][:len(y)]; tail[j][:] = 0; e = y[b - a:]; tail[j][:len(e)] = e; W.append((src + wet * y[:b - a]) * g)
             y = vv[:, None].astype('f4') + W[0] + W[1]; y *= np.minimum(1, np.minimum((q + 1) / (.05 * SR), (n - q) / (.8 * SR)))[:, None].astype('f4'); o.write(y)
             for j, z in enumerate((vv, W[0], W[1])): l = level(z); i = a // HOP; h = (b - a) // HOP; S2[j, i:i + h] = l[:h]
-    e = subprocess.run(['ffmpeg', '-hide_banner', '-i', str(HERE / 'build/premix.wav'), '-af', 'ebur128', '-f', 'null', '-'], capture_output=True).stderr.decode(); I = float(e[e.rindex('I:') + 2:].split()[0]); G = 10 ** ((-16 - I) / 20); q = int(.004 * SR); PAD = 4 * q; least = 1.; top = 0.
-    with sf.SoundFile(HERE / 'build/premix.wav') as src, sf.SoundFile(HERE / 'build/mix.wav', 'w', SR, 2, subtype='PCM_24') as o:
-        for a in range(0, n, B): i, j = max(0, a - PAD), min(n, a + B + PAD); src.seek(i); y = src.read(j - i, dtype='float32') * G; g = uniform_filter1d(np.minimum(1, .80 / np.maximum(maximum_filter1d(np.abs(y).max(1), 2 * q + 1), 1e-6)), 2 * q + 1); y = (y * g[:, None])[a - i:min(n, a + B) - i]; o.write(y); least = min(least, float(g.min())); top = max(top, float(np.abs(y).max()))
+    I, top, least = master()
     print(f'{I:.1f} LUFS before gain, peak {top:.2f}, least gain {least:.2f}'); R = lambda z: 10 * np.log10(z.mean() + 1e-12) if len(z) else -99
     for c in range(15): S_ = [s for s in T['shots'] if s['id'][:2] == f'{c:02}']; i, j = int(S_[0]['start'] * 100), int(S_[-1]['end'] * 100); k = talk[i:j]; print(f'{c:02} voice {R(S2[0, i:j][k]):6.1f}  music under it {R(S2[1, i:j][k]):6.1f}  effects under it {R(S2[2, i:j][k]):6.1f}  music alone {R(S2[1, i:j][~k]):6.1f}  effects alone {R(S2[2, i:j][~k]):6.1f}')
-if __name__ == '__main__': main()
+if __name__ == '__main__': print(master()) if sys.argv[1:] == ['master'] else main()

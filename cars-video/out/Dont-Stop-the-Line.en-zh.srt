@@ -1,0 +1,3854 @@
+1
+00:00:01,150 --> 00:00:05,457
+In 1984, in a factory in Fremont, California,
+1984年，加州弗里蒙特的一座工厂里，
+
+2
+00:00:05,457 --> 00:00:09,253
+some experienced car workers were shown a piece of rope.
+有人给一群老汽车工人看了一根绳子。
+
+3
+00:00:09,323 --> 00:00:12,889
+It hung above the assembly line, within easy reach.
+它挂在流水线上方，伸手就够得着。
+
+4
+00:00:12,889 --> 00:00:16,147
+If anything is wrong, they were told, pull it.
+有人告诉他们：发现问题，就拉它。
+
+5
+00:00:16,347 --> 00:00:17,663
+And what happens then?
+拉了会怎样？
+
+6
+00:00:17,663 --> 00:00:19,038
+The line can stop.
+流水线可能会停。
+
+7
+00:00:19,038 --> 00:00:20,038
+The whole line?
+整条线？
+
+8
+00:00:20,038 --> 00:00:21,329
+The whole line.
+整条线。
+
+9
+00:00:21,399 --> 00:00:23,688
+They kept asking the same question:
+他们反复问同一个问题：
+
+10
+00:00:23,688 --> 00:00:26,743
+Is it really okay that I can stop the line?
+我真的可以让流水线停下来吗？
+
+11
+00:00:27,843 --> 00:00:31,630
+Because for seventy years, in car factories everywhere,
+因为七十年来，在世界各地的汽车厂里，
+
+12
+00:00:31,630 --> 00:00:34,495
+there had been one rule above all the others.
+有一条规矩高于一切。
+
+13
+00:00:34,565 --> 00:00:36,381
+Don't stop the line.
+别停线。
+
+14
+00:00:37,581 --> 00:00:40,515
+This is the history of the car industry,
+这是一部汽车工业史，
+
+15
+00:00:40,515 --> 00:00:43,548
+told through the people who stopped it anyway.
+主角是那些偏偏让它停下来的人。
+
+16
+00:00:43,618 --> 00:00:47,329
+It has strikers in it, and bankers, a lawyer, a poet,
+里面有罢工工人、银行家、一位律师、一位诗人、
+
+17
+00:00:47,329 --> 00:00:50,904
+an army major, two humanoid robots, and a horse.
+一名陆军少校、两台人形机器人，还有一匹马。
+
+18
+00:00:51,104 --> 00:00:53,416
+It also has an electric car,
+还有一辆电动汽车。
+
+19
+00:00:53,416 --> 00:00:57,791
+which has been waiting beside the line since the year 1900,
+它从1900年起就等在流水线旁边，
+
+20
+00:00:57,791 --> 00:01:00,354
+and would like to know whether it is time.
+一直想知道：到时候了吗？
+
+21
+00:01:09,154 --> 00:01:10,899
+We begin with a problem.
+先从一个麻烦说起。
+
+22
+00:01:10,899 --> 00:01:16,261
+In the eighteen-nineties, New York ran on about a hundred thousand horses.
+19世纪90年代，纽约靠大约十万匹马运转。
+
+23
+00:01:16,331 --> 00:01:19,908
+A horse starts in any weather, and steers itself home.
+马不挑天气，还认得回家的路。
+
+24
+00:01:19,908 --> 00:01:22,815
+But it has no off switch, at either end.
+可它没有开关，前后两头都没有。
+
+25
+00:01:23,015 --> 00:01:25,794
+By one estimate, the city's horses produced
+据估计，全城的马每天
+
+26
+00:01:25,794 --> 00:01:29,161
+more than a thousand tonnes of exhaust a day.
+要排出一千多吨“尾气”。
+
+27
+00:01:29,231 --> 00:01:33,994
+You may have read that in 1894 the London Times predicted
+你也许读过：1894年，伦敦《泰晤士报》预言，
+
+28
+00:01:33,994 --> 00:01:38,671
+that every street would be nine feet deep in it within fifty years.
+五十年内，每条街都会被埋在九英尺深的马粪里。
+
+29
+00:01:38,741 --> 00:01:41,338
+Nobody has ever found that article.
+那篇文章谁也没找到过。
+
+30
+00:01:41,338 --> 00:01:45,254
+The manure, on the other hand, is well documented.
+马粪倒是有据可查。
+
+31
+00:01:45,454 --> 00:01:48,598
+Several people were already working on a replacement.
+早就有人在研究替代品。
+
+32
+00:01:48,598 --> 00:01:51,786
+A French army engineer, Nicolas Cugnot,
+法国陆军工程师居纽，
+
+33
+00:01:51,786 --> 00:01:58,394
+had a steam wagon rolling around 1770. It was slightly older than the United States.
+1770年前后就让一辆蒸汽车动了起来，它比美国还老几岁。
+
+34
+00:01:58,594 --> 00:02:03,439
+But the patent that everyone remembers was filed in January 1886
+但大家记住的，是1886年1月的那份专利，
+
+35
+00:02:03,439 --> 00:02:06,026
+by Karl Benz, of Mannheim.
+申请人是曼海姆的卡尔·本茨。
+
+36
+00:02:06,026 --> 00:02:10,686
+It had three wheels, because he had not yet solved the steering for four.
+车只有三个轮子，因为四个轮子怎么转向，他还没想好。
+
+37
+00:02:10,756 --> 00:02:12,859
+It had less than one horsepower.
+它不到一马力。
+
+38
+00:02:12,859 --> 00:02:16,882
+A horse, as critics may have noticed, has a whole one.
+挑剔的人也许会说：一匹马好歹是整整一马力。
+
+39
+00:02:17,082 --> 00:02:19,249
+What it did not have was customers.
+它缺的是顾客。
+
+40
+00:02:19,249 --> 00:02:23,086
+Benz was a brilliant engineer and a nervous salesman.
+本茨是杰出的工程师，却是个胆怯的推销员。
+
+41
+00:02:23,086 --> 00:02:25,201
+His wife was not nervous.
+他的妻子不胆怯。
+
+42
+00:02:25,401 --> 00:02:28,520
+Bertha Benz had put her own money into the firm.
+贝尔塔·本茨把自己的钱投进了公司。
+
+43
+00:02:28,520 --> 00:02:33,882
+One morning in August 1888 she took the car and her two teenage sons,
+1888年8月的一个早晨，她带上两个十几岁的儿子，
+
+44
+00:02:33,882 --> 00:02:37,417
+and drove away. She had not mentioned it to Karl.
+开车走了，没跟卡尔提一个字。
+
+45
+00:02:37,487 --> 00:02:41,676
+Her mother lived in Pforzheim, about a hundred kilometres away.
+她母亲住在大约一百公里外的普福尔茨海姆。
+
+46
+00:02:41,676 --> 00:02:44,038
+No car had ever gone that far.
+从没有哪辆车跑过这么远。
+
+47
+00:02:44,038 --> 00:02:48,469
+There were no petrol stations, because there was nobody to stop at them.
+路上没有加油站，因为根本没人需要加油。
+
+48
+00:02:48,669 --> 00:02:52,909
+When the tank ran low, she bought cleaning fluid from a pharmacist.
+油快没了，她就到药房买清洁剂。
+
+49
+00:02:52,909 --> 00:02:58,316
+His shop in Wiesloch is still proud of being the first filling station in the world.
+维斯洛赫的那家药房，至今以“世界第一座加油站”自豪。
+
+50
+00:02:58,386 --> 00:03:01,955
+When the fuel pipe blocked, she cleared it with a hatpin.
+油管堵了，她用帽针捅开。
+
+51
+00:03:01,955 --> 00:03:05,565
+When the ignition failed, she mended it with a garter.
+点火出了故障，她用吊袜带修好。
+
+52
+00:03:05,635 --> 00:03:09,930
+And when the wooden brakes wore down, she had a cobbler nail leather to them,
+木头刹车磨坏了，她让鞋匠钉上皮子，
+
+53
+00:03:09,930 --> 00:03:12,491
+and so invented the brake lining.
+就这样发明了刹车片。
+
+54
+00:03:12,691 --> 00:03:15,513
+On the hills, the boys got out and pushed.
+上坡时，两个儿子下来推车。
+
+55
+00:03:15,513 --> 00:03:18,663
+It was the first long road test in history,
+这是史上第一次长途路试，
+
+56
+00:03:18,663 --> 00:03:22,578
+and it ended, like all of them, with a list of complaints.
+结果也和后来的每次路试一样：一张意见清单。
+
+57
+00:03:22,648 --> 00:03:26,187
+Or so the family told it, many years later.
+至少许多年后，家里人是这么讲的。
+
+58
+00:03:26,387 --> 00:03:28,566
+Germany invented the car.
+德国人发明了汽车。
+
+59
+00:03:28,566 --> 00:03:31,188
+France invented the car business.
+法国人发明了汽车生意。
+
+60
+00:03:31,258 --> 00:03:36,033
+In Paris, two makers of woodworking machines, Panhard and Levassor,
+巴黎有两位做木工机械的，潘哈德和勒瓦索，
+
+61
+00:03:36,033 --> 00:03:41,408
+took an engine by Gottlieb Daimler and in 1891 put it at the front,
+他们买来戴姆勒的发动机，1891年把它装在车头，
+
+62
+00:03:41,408 --> 00:03:45,521
+with the gearbox behind it, and the driven wheels at the back.
+后面接变速箱，由后轮驱动。
+
+63
+00:03:45,591 --> 00:03:48,991
+Of his gearbox, Levassor is supposed to have said:
+说起自己的变速箱，据说勒瓦索讲过：
+
+64
+00:03:48,991 --> 00:03:51,270
+It is brutal, but it works.
+粗暴，但管用。
+
+65
+00:03:51,340 --> 00:03:54,216
+Most cars in the world were laid out like that
+此后七十年，
+
+66
+00:03:54,216 --> 00:03:56,157
+for the next seventy years.
+世界上大多数汽车都照这个样子布局。
+
+67
+00:03:56,357 --> 00:04:01,870
+It is thanks to the French that we say garage, chassis, automobile, and chauffeur,
+多亏了法国人，英语里才有了车库、底盘、汽车，
+
+68
+00:04:01,870 --> 00:04:04,453
+which means the man who stokes the boiler.
+还有“司机”，这个词原意是烧锅炉的。
+
+69
+00:04:04,653 --> 00:04:07,810
+These cars were built the way good furniture was.
+那时造车就像做上等家具。
+
+70
+00:04:07,810 --> 00:04:11,135
+A craftsman filed each part until it fitted.
+工匠把每个零件锉到合适为止。
+
+71
+00:04:11,135 --> 00:04:14,781
+So it fitted one car, and no other car in the world.
+于是它只配这一辆车，全世界再没有第二辆能用。
+
+72
+00:04:14,851 --> 00:04:17,543
+They were expensive toys for rich people.
+它们是有钱人的昂贵玩具。
+
+73
+00:04:17,543 --> 00:04:21,172
+I say that with respect, in a film made of toys.
+我这么说并无恶意，毕竟这部片子就是拿玩具拍的。
+
+74
+00:04:26,672 --> 00:04:31,111
+In 1900, an American who wanted a car had three choices.
+1900年，想买车的美国人有三种选择。
+
+75
+00:04:31,111 --> 00:04:34,686
+Steam: smooth, strong and well understood.
+蒸汽车：平顺、有劲、技术成熟。
+
+76
+00:04:34,686 --> 00:04:38,196
+You only had to light it first, and wait for it to boil.
+只不过得先生火，再等水烧开。
+
+77
+00:04:38,396 --> 00:04:41,816
+Petrol: noisy, smelly, and started by hand,
+汽油车：又吵又臭，还得用手摇，
+
+78
+00:04:41,816 --> 00:04:45,855
+with an iron crank that sometimes kicked back and broke your arm.
+那根铁摇把有时会反弹，把你的胳膊打断。
+
+79
+00:04:46,055 --> 00:04:50,552
+Or electricity: silent, clean, no boiler, no gears, no crank.
+或者电动车：安静、干净，没有锅炉，不用换挡，不用摇。
+
+80
+00:04:50,552 --> 00:04:52,493
+You got in, and it went.
+坐上去，就走了。
+
+81
+00:04:52,693 --> 00:04:56,988
+The census of 1900 counted the cars made in America.
+1900年的普查统计了美国造的汽车：
+
+82
+00:04:56,988 --> 00:05:00,300
+Steam: one thousand six hundred and eighty-one.
+蒸汽车1681辆，
+
+83
+00:05:00,300 --> 00:05:04,175
+Electric: one thousand five hundred and seventy-five.
+电动车1575辆，
+
+84
+00:05:04,175 --> 00:05:07,145
+Petrol: nine hundred and thirty-six.
+汽油车936辆。
+
+85
+00:05:07,345 --> 00:05:12,164
+A year earlier, in France, an electric car shaped like a torpedo
+此前一年，在法国，一辆鱼雷形的电动车
+
+86
+00:05:12,164 --> 00:05:17,021
+had been the first car to go faster than a hundred kilometres an hour.
+成了第一辆时速超过一百公里的汽车。
+
+87
+00:05:17,091 --> 00:05:21,270
+Its driver, a red-bearded Belgian called Camille Jenatzy,
+驾驶它的是红胡子的比利时人热纳茨。
+
+88
+00:05:21,270 --> 00:05:23,490
+named it The Never Satisfied.
+他给车取名“永不满足”。
+
+89
+00:05:23,690 --> 00:05:26,665
+So the electric car pulled up beside the line,
+于是，电动车停到流水线旁边，
+
+90
+00:05:26,665 --> 00:05:29,741
+and asked, politely, whether it was time.
+彬彬有礼地问：到时候了吗？
+
+91
+00:05:30,611 --> 00:05:31,357
+Not yet.
+还没有。
+
+92
+00:05:31,357 --> 00:05:35,257
+Its batteries were heavy, they ran flat in an afternoon,
+它的电池很重，一个下午就跑没电，
+
+93
+00:05:35,257 --> 00:05:38,863
+and outside the cities there was nowhere to charge them.
+出了城，连个充电的地方都没有。
+
+94
+00:05:39,063 --> 00:05:41,093
+And then petrol became cheap.
+接着，汽油变便宜了。
+
+95
+00:05:41,093 --> 00:05:46,905
+In January 1901 an oil well at Spindletop, in Texas, blew out,
+1901年1月，得克萨斯州纺锤顶的一口油井喷发，
+
+96
+00:05:46,905 --> 00:05:51,045
+and for nine days it threw a black fountain higher than the trees.
+黑色的油柱高过树梢，整整喷了九天。
+
+97
+00:05:51,245 --> 00:05:54,552
+That left the crank, and here there is a famous story.
+剩下的麻烦就是那根摇把。这里有个有名的故事。
+
+98
+00:05:54,552 --> 00:05:58,627
+One winter in Detroit, a lady's car stalls on a bridge.
+冬天，底特律，一位女士的车在桥上熄了火。
+
+99
+00:05:58,627 --> 00:06:04,229
+A gentleman called Byron Carter stops to help. The crank kicks back, and he dies.
+一位叫拜伦·卡特的绅士下车帮忙，摇把反弹，他因此丧命。
+
+100
+00:06:04,299 --> 00:06:07,720
+His friend Henry Leland, the head of Cadillac, swears
+他的朋友、凯迪拉克的老板利兰发誓：
+
+101
+00:06:07,720 --> 00:06:10,480
+that his cars will kill no more men.
+我的车不许再害死人。
+
+102
+00:06:10,550 --> 00:06:12,552
+It is a very good story.
+故事很动人。
+
+103
+00:06:12,552 --> 00:06:16,699
+Nobody seems to have written it down until 1957.
+可是直到1957年，似乎才有人把它写下来。
+
+104
+00:06:16,899 --> 00:06:21,120
+What is certain is that Leland wanted a car that started itself,
+可以确定的是：利兰想要一辆能自己启动的车，
+
+105
+00:06:21,120 --> 00:06:24,995
+and that an engineer called Charles Kettering built one.
+而工程师凯特林把它做了出来。
+
+106
+00:06:24,995 --> 00:06:29,353
+He had already put a small electric motor into a cash register.
+此前他已经给收银机装过小电动机。
+
+107
+00:06:29,553 --> 00:06:32,911
+The starter went into the Cadillac of 1912.
+启动机装进了1912年的凯迪拉克。
+
+108
+00:06:32,911 --> 00:06:35,499
+Please take a moment to enjoy this.
+请花点时间，细品一下：
+
+109
+00:06:35,499 --> 00:06:39,285
+The electric car was finished off by an electric motor.
+打败电动汽车的，是一台电动机。
+
+110
+00:06:40,385 --> 00:06:42,297
+It did not vanish at once.
+它并没有马上消失。
+
+111
+00:06:42,297 --> 00:06:46,284
+For years, one of its loyal drivers was a lady in Detroit
+多年来，它有一位忠实的司机，是底特律的一位太太。
+
+112
+00:06:46,284 --> 00:06:50,701
+who had no wish to crank anything. Her name was Clara Ford.
+她什么都不想摇。她叫克拉拉·福特。
+
+113
+00:06:50,771 --> 00:06:53,671
+Her husband was in the other business.
+她丈夫是做另一门生意的。
+
+114
+00:06:59,171 --> 00:07:02,715
+Henry Ford was a farmer's son who hated farming.
+亨利·福特是农家子弟，却讨厌种地。
+
+115
+00:07:02,715 --> 00:07:08,075
+By 1903 he had been through two car companies, and was starting a third.
+到1903年，他已经折腾过两家汽车公司，正要开第三家。
+
+116
+00:07:08,275 --> 00:07:11,861
+There was one difficulty. Somebody claimed to own the car.
+有个难题：有人声称汽车归他所有。
+
+117
+00:07:11,861 --> 00:07:14,073
+Not one car. The car.
+不是某一辆，是“汽车”本身。
+
+118
+00:07:14,073 --> 00:07:19,716
+A patent lawyer called George Selden had patented the idea, without selling a single one.
+专利律师塞尔登给这个点子申请了专利，自己却一辆也没卖过。
+
+119
+00:07:19,786 --> 00:07:23,078
+The other makers paid him a share of every sale.
+别的厂商每卖一辆都要给他分成。
+
+120
+00:07:23,078 --> 00:07:28,414
+Ford refused, spent eight years in court, and in 1911 he won.
+福特不肯，打了八年官司，1911年赢了。
+
+121
+00:07:28,614 --> 00:07:31,397
+By then he had something better than a patent.
+那时他手里已经有比专利更好的东西。
+
+122
+00:07:31,397 --> 00:07:36,397
+The Model T, of 1908, was tall, light, and not pretty,
+1908年的T型车，又高又轻，谈不上好看，
+
+123
+00:07:36,397 --> 00:07:38,433
+and you could mend it with a hammer.
+用一把锤子就能修。
+
+124
+00:07:38,503 --> 00:07:41,119
+Ford then made a strange decision.
+接着福特做了个奇怪的决定：
+
+125
+00:07:41,119 --> 00:07:43,244
+He would stop improving the car,
+不再改进汽车，
+
+126
+00:07:43,244 --> 00:07:45,574
+and start improving the factory.
+而是改进工厂。
+
+127
+00:07:45,774 --> 00:07:48,489
+None of his ideas was completely new.
+他的点子没有一个是全新的。
+
+128
+00:07:48,489 --> 00:07:51,752
+Parts that were all the same came from gun makers.
+零件全都一模一样，这是军火商的做法。
+
+129
+00:07:51,752 --> 00:07:56,889
+And the moving line, he said himself, came from the meat packers of Chicago,
+至于流动的生产线，他自己说，来自芝加哥的肉联厂。
+
+130
+00:07:56,959 --> 00:08:00,503
+where the carcasses travelled, and the men stood still.
+那里是屠体在动，人站着不动。
+
+131
+00:08:00,503 --> 00:08:03,803
+Ford's people looked at a factory that took pigs apart,
+福特的人看着一座拆猪的工厂，
+
+132
+00:08:03,803 --> 00:08:05,486
+and ran it backwards.
+然后把它倒着开了。
+
+133
+00:08:05,686 --> 00:08:10,737
+In 1913 they tried it on small parts, and then on the whole chassis,
+1913年，他们先拿小零件试，再拿整个底盘试。
+
+134
+00:08:10,737 --> 00:08:13,137
+at first with a rope and a winch,
+一开始用绳子和绞盘，
+
+135
+00:08:13,137 --> 00:08:16,814
+dragging the car across the floor past heaps of parts.
+把车从一堆堆零件旁边拖过去。
+
+136
+00:08:17,014 --> 00:08:21,974
+Before the line, putting a chassis together took about twelve and a half hours.
+没有流水线时，组装一个底盘要十二个半小时左右。
+
+137
+00:08:21,974 --> 00:08:26,232
+By the spring of 1914, it took ninety-three minutes.
+到1914年春天，只要九十三分钟。
+
+138
+00:08:27,102 --> 00:08:29,619
+That number deserves a pause.
+这个数字值得停一停。
+
+139
+00:08:30,669 --> 00:08:33,409
+It was the last one anybody got.
+此后就再也没人能停了。
+
+140
+00:08:33,609 --> 00:08:36,589
+The work was cut into very small pieces.
+活儿被切得很碎。
+
+141
+00:08:36,589 --> 00:08:39,789
+The man who put in the bolt did not put on the nut.
+装螺栓的人不拧螺母，
+
+142
+00:08:39,789 --> 00:08:42,830
+The man who put on the nut did not tighten it.
+套上螺母的人不管拧紧。
+
+143
+00:08:43,030 --> 00:08:45,514
+The men hated it, and they left.
+工人恨透了，纷纷走人。
+
+144
+00:08:45,514 --> 00:08:49,714
+In 1913 Ford hired more than fifty thousand people,
+1913年，福特雇了五万多人，
+
+145
+00:08:49,714 --> 00:08:52,860
+in order to keep fewer than fourteen thousand.
+才留住不到一万四千人。
+
+146
+00:08:53,060 --> 00:08:57,720
+So in January 1914 he shocked the other employers of America.
+于是1914年1月，他让全美国的老板大吃一惊：
+
+147
+00:08:57,720 --> 00:09:02,157
+He offered five dollars a day, about twice the usual pay.
+日薪五美元，约为通常工资的两倍。
+
+148
+00:09:02,157 --> 00:09:05,903
+Thousands of men came to the gate in the freezing cold,
+数千人冒着严寒涌到厂门口，
+
+149
+00:09:05,973 --> 00:09:07,719
+and when they would not go away,
+他们不肯散去，
+
+150
+00:09:07,719 --> 00:09:10,179
+the fire hoses were turned on them.
+厂方就用消防水龙头冲他们。
+
+151
+00:09:10,379 --> 00:09:13,165
+The five dollars also had small print.
+这五美元还有附加条款。
+
+152
+00:09:13,165 --> 00:09:15,878
+About half of it was a share of the profits,
+其中约一半算作利润分红，
+
+153
+00:09:15,878 --> 00:09:20,259
+and to earn it you had to live the way Mr Ford thought proper.
+要拿到它，你得按福特先生认可的方式生活。
+
+154
+00:09:20,329 --> 00:09:22,379
+Inspectors came to your home.
+检查员会上门。
+
+155
+00:09:22,379 --> 00:09:26,141
+They looked at your savings, your drinking, and your beds.
+他们要看你的存款、你喝不喝酒，还有你的床铺。
+
+156
+00:09:26,341 --> 00:09:30,600
+But the men stayed, and the car got cheaper almost every year:
+但工人留下来了，车也几乎年年降价：
+
+157
+00:09:30,600 --> 00:09:32,975
+from about eight hundred and fifty dollars
+从大约八百五十美元，
+
+158
+00:09:32,975 --> 00:09:36,625
+to less than three hundred by the middle of the twenties.
+降到二十年代中期的不足三百美元。
+
+159
+00:09:36,825 --> 00:09:37,913
+As for the colour:
+至于颜色：
+
+160
+00:09:37,913 --> 00:09:41,813
+the first Model Ts were red, green, blue or grey.
+最早的T型车有红、绿、蓝、灰几种。
+
+161
+00:09:41,813 --> 00:09:45,685
+From 1914, to save trouble, they were all black.
+1914年起，为了省事，一律黑色。
+
+162
+00:09:45,755 --> 00:09:48,710
+You may have heard that black paint dried faster.
+你也许听说过，那是因为黑漆干得快。
+
+163
+00:09:48,710 --> 00:09:51,285
+Ford's own records do not say so.
+福特自己的档案里可没这么说。
+
+164
+00:09:51,285 --> 00:09:55,651
+It was cheap, it was tough, and it was one thing less to decide.
+它便宜、耐用，还少了一件要操心的事。
+
+165
+00:09:55,851 --> 00:10:01,091
+By 1923, more than half of the new cars in America were Fords.
+到1923年，美国一半以上的新车都是福特。
+
+166
+00:10:01,091 --> 00:10:02,641
+The line never stopped,
+流水线从不停歇，
+
+167
+00:10:02,641 --> 00:10:06,151
+and more or less everything else now moved at its speed.
+其他的一切，差不多都得跟着它的节奏走。
+
+168
+00:10:06,351 --> 00:10:08,757
+Is it time? asked the electric car.
+到时候了吗？电动车问。
+
+169
+00:10:08,757 --> 00:10:11,660
+Nobody heard it. The line was too loud.
+没人听见。流水线太吵了。
+
+170
+00:10:17,160 --> 00:10:21,139
+How do you beat a company that sells the cheapest car in the world?
+怎样打败一家卖全世界最便宜汽车的公司？
+
+171
+00:10:21,139 --> 00:10:25,002
+Alfred Sloan, of General Motors, had an answer.
+通用汽车的斯隆有个答案：
+
+172
+00:10:25,002 --> 00:10:28,192
+You make people unhappy with the one they've got.
+让人们对自己手里那辆不满意。
+
+173
+00:10:28,392 --> 00:10:33,172
+General Motors had been put together by a man called William Durant,
+通用汽车是一个叫杜兰特的人拼起来的。
+
+174
+00:10:33,172 --> 00:10:37,472
+who collected car companies the way other people collect stamps,
+他收集汽车公司，就像别人集邮，
+
+175
+00:10:37,472 --> 00:10:40,418
+and who lost control of the collection twice.
+而且两次把整本集邮册弄丢了。
+
+176
+00:10:40,618 --> 00:10:42,949
+Sloan turned the heap into a ladder.
+斯隆把这一堆变成了一架梯子。
+
+177
+00:10:42,949 --> 00:10:46,137
+A car for every purse and purpose, he called it.
+他说：各种钱包，各种用途，都有一辆车。
+
+178
+00:10:46,137 --> 00:10:49,389
+Chevrolet on the bottom step, Cadillac at the top,
+最下面一级是雪佛兰，最上面是凯迪拉克。
+
+179
+00:10:49,459 --> 00:10:52,470
+and a lifetime of climbing in between.
+中间够你爬一辈子。
+
+180
+00:10:52,670 --> 00:10:54,200
+Then he sold them colour.
+然后他卖给人们颜色。
+
+181
+00:10:54,200 --> 00:10:59,663
+In 1923 a new lacquer appeared that dried in hours instead of weeks.
+1923年出了一种新漆，几个小时就干，不用等几个星期。
+
+182
+00:10:59,663 --> 00:11:02,142
+Suddenly a car could be blue.
+一夜之间，汽车可以是蓝色的了。
+
+183
+00:11:02,342 --> 00:11:03,971
+Then he sold them time.
+接着他卖给人们时间。
+
+184
+00:11:03,971 --> 00:11:07,709
+Henry Ford believed that decent people saved up first.
+亨利·福特认为，正派人应当先把钱攒够。
+
+185
+00:11:07,709 --> 00:11:10,228
+General Motors lent them the money.
+通用汽车则把钱借给他们。
+
+186
+00:11:10,298 --> 00:11:14,820
+By 1925, about three of every four cars in America
+到1925年，美国每四辆车里约有三辆
+
+187
+00:11:14,820 --> 00:11:17,035
+were bought in instalments.
+是分期付款买的。
+
+188
+00:11:17,235 --> 00:11:21,250
+And then he sold them the masterpiece: last year's model.
+最后，他卖出了得意之作：“去年的款式”。
+
+189
+00:11:21,250 --> 00:11:23,937
+Every year the car would look a little different.
+每年，车的样子都变一点。
+
+190
+00:11:23,937 --> 00:11:28,523
+The new one was not always better. But the old one was always older.
+新的不一定更好，旧的却一定更旧。
+
+191
+00:11:28,723 --> 00:11:33,285
+In 1927 the company opened a department just for looks,
+1927年，公司专门设了一个管外观的部门，
+
+192
+00:11:33,285 --> 00:11:36,235
+and put a man from Hollywood in charge of it.
+请来一个好莱坞人主管。
+
+193
+00:11:36,235 --> 00:11:40,070
+His name was Harley Earl, and we shall need him later.
+他叫哈利·厄尔，后面还会用到他。
+
+194
+00:11:40,270 --> 00:11:43,481
+Ford, meanwhile, went on building the same car.
+与此同时，福特还在造同一款车。
+
+195
+00:11:43,481 --> 00:11:46,031
+Nineteen years of the same car.
+整整十九年，同一款车。
+
+196
+00:11:46,031 --> 00:11:51,208
+In May 1927 the fifteen-millionth Model T came off the line.
+1927年5月，第1500万辆T型车下线。
+
+197
+00:11:51,278 --> 00:11:55,078
+And then Henry Ford did the one thing nobody expected.
+然后，亨利·福特做了一件谁也没想到的事。
+
+198
+00:11:55,078 --> 00:11:56,659
+He stopped the line.
+他让流水线停了下来。
+
+199
+00:11:58,059 --> 00:12:02,678
+The greatest factory system on earth stood nearly idle for months,
+世界上最了不起的工厂系统，几乎闲置了好几个月，
+
+200
+00:12:02,678 --> 00:12:05,738
+and tens of thousands of people were sent home.
+数万人被打发回家。
+
+201
+00:12:05,808 --> 00:12:08,570
+It had become so good at making one car
+它太擅长造一款车了，
+
+202
+00:12:08,570 --> 00:12:11,156
+that it did not know how to make another.
+以至于不知道怎么造另一款。
+
+203
+00:12:11,356 --> 00:12:15,577
+There was another novelty in those years, and it was not a harmless one.
+那些年还有一项新发明，而它并不无害。
+
+204
+00:12:15,577 --> 00:12:19,739
+Engines knocked. In 1921, Thomas Midgley,
+发动机会爆震。1921年，
+
+205
+00:12:19,739 --> 00:12:22,976
+who worked for Charles Kettering at General Motors,
+在通用汽车凯特林手下工作的米奇利
+
+206
+00:12:23,046 --> 00:12:26,371
+found that a little lead compound in the petrol would cure it.
+发现，在汽油里加一点含铅化合物就能解决。
+
+207
+00:12:26,371 --> 00:12:28,871
+They sold it under the name of Ethyl.
+他们用“乙基”这个名字来卖。
+
+208
+00:12:28,871 --> 00:12:31,851
+The word lead did not appear in the name.
+名字里没有出现“铅”字。
+
+209
+00:12:32,051 --> 00:12:35,024
+Everybody knew that lead was a poison.
+谁都知道铅有毒。
+
+210
+00:12:35,024 --> 00:12:39,374
+In October 1924, at a refinery in New Jersey,
+1924年10月，新泽西的一座炼油厂里，
+
+211
+00:12:39,374 --> 00:12:43,875
+workers who made the additive began to see things that were not there.
+生产这种添加剂的工人开始出现幻觉。
+
+212
+00:12:43,945 --> 00:12:46,091
+At least five of them died.
+至少五人死亡。
+
+213
+00:12:46,161 --> 00:12:51,486
+Lead stayed in petrol for most of the century, and in the air, and in children.
+此后大半个世纪，铅留在汽油里、空气里，也留在孩子的身体里。
+
+214
+00:12:51,486 --> 00:12:55,636
+The last country to stop selling it for cars was Algeria.
+最后一个停止出售含铅车用汽油的国家是阿尔及利亚。
+
+215
+00:12:55,636 --> 00:12:57,766
+That was in 2021.
+那是2021年。
+
+216
+00:13:03,366 --> 00:13:08,614
+In 1929, America built more than five million cars and trucks.
+1929年，美国造了五百多万辆汽车。
+
+217
+00:13:08,614 --> 00:13:12,877
+In 1932, it built one million three hundred thousand.
+1932年只造了一百三十万辆。
+
+218
+00:13:12,877 --> 00:13:15,932
+Nothing was broken. Nobody could buy.
+机器没坏，只是没人买得起。
+
+219
+00:13:16,132 --> 00:13:19,809
+In Detroit, about half of the workers had no work.
+在底特律，大约一半工人没有工作。
+
+220
+00:13:19,809 --> 00:13:23,709
+On the seventh of March 1932, some thousands of them
+1932年3月7日，数千人
+
+221
+00:13:23,709 --> 00:13:28,322
+marched through the cold to Ford's great plant on the River Rouge.
+顶着严寒，走向福特在胭脂河的大工厂。
+
+222
+00:13:28,392 --> 00:13:32,583
+They wanted to ask for jobs, for coal, and for medical care.
+他们想要工作，要煤，要看病的地方。
+
+223
+00:13:32,583 --> 00:13:36,450
+The Dearborn police and Ford's own guards opened fire.
+迪尔伯恩警察和福特的保安开了枪。
+
+224
+00:13:36,520 --> 00:13:40,743
+Four men died there, and a fifth died later of his wounds.
+四人当场死亡，第五人后来因伤去世。
+
+225
+00:13:41,943 --> 00:13:44,718
+Those who still had work were afraid of losing it,
+还有工作的人害怕丢掉工作，
+
+226
+00:13:44,718 --> 00:13:47,893
+so the line could be run faster, and it was.
+于是流水线可以开得更快，也真的开得更快。
+
+227
+00:13:47,893 --> 00:13:51,649
+The workers had a word for this. They called it the speed-up.
+工人管这叫“加速”。
+
+228
+00:13:51,849 --> 00:13:54,695
+A strike, in those days, was a walk.
+那时候，罢工就是走出去。
+
+229
+00:13:54,695 --> 00:13:57,695
+You left the factory and stood outside in the snow,
+你离开工厂，站在外面的雪地里，
+
+230
+00:13:57,695 --> 00:14:00,695
+while somebody else went in and took your place.
+别人走进去，顶了你的位置。
+
+231
+00:14:00,895 --> 00:14:03,887
+On the thirtieth of December 1936,
+1936年12月30日，
+
+232
+00:14:03,887 --> 00:14:09,487
+the workers at General Motors' body plants in Flint, Michigan, tried something else.
+密歇根州弗林特，通用汽车车身厂的工人换了个办法。
+
+233
+00:14:09,487 --> 00:14:12,298
+They stopped the line, and sat down.
+他们停下流水线，坐了下来。
+
+234
+00:14:13,168 --> 00:14:13,949
+Inside.
+就在厂里。
+
+235
+00:14:13,949 --> 00:14:15,546
+On the car seats.
+就坐在汽车座椅上。
+
+236
+00:14:15,746 --> 00:14:17,600
+It was beautifully simple.
+简单得漂亮。
+
+237
+00:14:17,600 --> 00:14:21,498
+Nobody could take their places, because they were sitting in them.
+没人能顶他们的位置，因为他们正坐在上面。
+
+238
+00:14:21,568 --> 00:14:25,157
+They kept the place tidy, posted guards on the machines,
+他们保持厂房整洁，派人看守机器，
+
+239
+00:14:25,157 --> 00:14:28,148
+and slept in rows on unfinished seats.
+晚上成排睡在没完工的座椅上。
+
+240
+00:14:28,348 --> 00:14:30,453
+The company turned off the heat.
+公司关掉了暖气。
+
+241
+00:14:30,453 --> 00:14:34,728
+On the eleventh of January the police tried to stop the food as well,
+1月11日，警察连食物也想拦住，
+
+242
+00:14:34,728 --> 00:14:38,136
+and came with tear gas, and then with guns.
+先用催泪瓦斯，然后用了枪。
+
+243
+00:14:38,206 --> 00:14:40,978
+Fourteen strikers were hit by bullets.
+十四名罢工者中弹。
+
+244
+00:14:40,978 --> 00:14:44,953
+The others answered with fire hoses and heavy pieces of car,
+其他人用消防水龙头和沉重的汽车零件还击，
+
+245
+00:14:44,953 --> 00:14:47,938
+and in the end it was the police who ran.
+最后逃走的是警察。
+
+246
+00:14:48,138 --> 00:14:51,783
+That night a woman of twenty-three, Genora Johnson,
+那天夜里，二十三岁的吉诺拉·约翰逊
+
+247
+00:14:51,783 --> 00:14:55,408
+took the microphone of the union's loudspeaker car,
+拿起工会广播车的话筒，
+
+248
+00:14:55,408 --> 00:14:59,463
+and called on the women of Flint to come and stand with the men.
+号召弗林特的妇女来和男人们站在一起。
+
+249
+00:14:59,533 --> 00:15:03,127
+They came. Soon there was a Women's Emergency Brigade,
+她们来了。不久就有了一支妇女应急队，
+
+250
+00:15:03,127 --> 00:15:07,026
+about three hundred and fifty strong, in red berets.
+约三百五十人，戴着红色贝雷帽。
+
+251
+00:15:07,226 --> 00:15:10,415
+On the first of February the strikers let it be known
+2月1日，罢工者放出风声，
+
+252
+00:15:10,415 --> 00:15:12,853
+that they were about to take one plant,
+说要占领某一座厂。
+
+253
+00:15:12,853 --> 00:15:16,031
+and while the guards ran there, they took another:
+等保安赶过去，他们占了另一座：
+
+254
+00:15:16,101 --> 00:15:18,892
+Chevrolet Number Four, which made the engines
+雪佛兰四号厂，
+
+255
+00:15:18,892 --> 00:15:21,323
+for every Chevrolet in the country.
+全国每辆雪佛兰的发动机都在那里生产。
+
+256
+00:15:21,523 --> 00:15:24,719
+The governor of Michigan sent the National Guard.
+密歇根州长派来了国民警卫队。
+
+257
+00:15:24,719 --> 00:15:28,194
+Then he did something governors did not usually do.
+接着他做了一件州长们通常不做的事：
+
+258
+00:15:28,194 --> 00:15:30,927
+He ordered it not to throw the workers out.
+他命令军队不许把工人赶走。
+
+259
+00:15:31,127 --> 00:15:35,593
+After forty-four days, on the eleventh of February 1937,
+四十四天后，1937年2月11日，
+
+260
+00:15:35,593 --> 00:15:38,693
+the largest car company in the world gave in,
+世界上最大的汽车公司让步了，
+
+261
+00:15:38,693 --> 00:15:42,002
+and recognised the United Auto Workers.
+承认了联合汽车工人工会。
+
+262
+00:15:42,202 --> 00:15:47,967
+Ford held out longer. In May 1937 his men beat up union organisers
+福特撑得更久。1937年5月，他的手下
+
+263
+00:15:47,967 --> 00:15:51,617
+on a footbridge at the Rouge, in front of the newspapers.
+在胭脂河工厂的天桥上，当着记者的面殴打工会组织者。
+
+264
+00:15:51,617 --> 00:15:56,079
+He signed in 1941, after a strike of ten days.
+1941年，十天罢工之后，他签了字。
+
+265
+00:15:56,279 --> 00:16:00,673
+From then on, for a generation, a job on the line was a good job.
+从那以后，整整一代人，流水线上的工作是份好工作。
+
+266
+00:16:00,673 --> 00:16:04,660
+It paid for houses, and boats, and children at college.
+它供得起房子、小船，还有上大学的孩子。
+
+267
+00:16:04,730 --> 00:16:07,660
+And it had been won by people who had discovered
+赢得这一切的人发现：
+
+268
+00:16:07,660 --> 00:16:10,722
+that the most powerful thing you can do in a factory
+在工厂里，你能做的最有力量的事，
+
+269
+00:16:10,722 --> 00:16:11,852
+is nothing.
+就是什么也不做。
+
+270
+00:16:17,652 --> 00:16:22,620
+Everybody who mattered in European car making went to look at Ford's line.
+欧洲汽车界的重要人物，都去参观过福特的流水线。
+
+271
+00:16:22,620 --> 00:16:25,951
+They came home with notebooks, and with a problem.
+他们带回了笔记本，也带回一个难题。
+
+272
+00:16:26,021 --> 00:16:28,807
+America was one enormous country.
+美国是一个巨大的国家。
+
+273
+00:16:28,807 --> 00:16:33,191
+Europe was more than two dozen, and each had a customs post.
+欧洲有二十多个国家，每个都有海关。
+
+274
+00:16:33,391 --> 00:16:38,316
+In Paris, André Citroën had made artillery shells during the First World War,
+第一次世界大战时，雪铁龙在巴黎大批量生产炮弹。
+
+275
+00:16:38,316 --> 00:16:43,466
+in enormous numbers. When peace came he used the same factory for cars.
+和平一到，他就用同一座工厂造汽车。
+
+276
+00:16:43,466 --> 00:16:49,427
+His first one, in 1919, came complete, with lights and a spare wheel.
+1919年的第一款车是成品出售，车灯和备胎齐全。
+
+277
+00:16:49,627 --> 00:16:53,046
+He sold them as nobody had ever sold anything.
+他的卖法前无古人。
+
+278
+00:16:53,046 --> 00:16:58,609
+From 1925 his name ran down the Eiffel Tower in electric lights,
+从1925年起，他的名字用电灯写在埃菲尔铁塔上，
+
+279
+00:16:58,609 --> 00:17:00,858
+in letters taller than houses.
+每个字母都比房子还高。
+
+280
+00:17:00,928 --> 00:17:04,758
+He also sold toy cars, very good ones, made of tin.
+他还卖玩具车，做得很精致，用铁皮做的。
+
+281
+00:17:04,758 --> 00:17:07,595
+He wanted children to learn three words first:
+他希望孩子先学会三个词：
+
+282
+00:17:07,595 --> 00:17:09,892
+Mama, Papa, and Citroën.
+妈妈、爸爸、雪铁龙。
+
+283
+00:17:10,092 --> 00:17:15,103
+In 1934 he bet the company on one car, the Traction Avant.
+1934年，他把整个公司押在一款前驱车上。
+
+284
+00:17:15,103 --> 00:17:21,153
+The front wheels pulled it. It had no separate chassis: the body itself was strong enough.
+前轮驱动，没有独立底盘，车身本身就足够结实。
+
+285
+00:17:21,153 --> 00:17:23,557
+It was twenty years ahead of its time,
+它领先时代二十年，
+
+286
+00:17:23,627 --> 00:17:26,363
+and about one year too expensive.
+只可惜，也贵得早了一年。
+
+287
+00:17:26,363 --> 00:17:29,838
+By the end of 1934 the firm was bankrupt,
+1934年底，公司破产，
+
+288
+00:17:29,838 --> 00:17:33,771
+and Michelin, who had sold it the tyres, now owned it.
+归了向它供应轮胎的米其林。
+
+289
+00:17:33,841 --> 00:17:36,355
+Citroën died the following summer.
+第二年夏天，雪铁龙去世。
+
+290
+00:17:36,355 --> 00:17:40,165
+The car stayed in production until 1957.
+那款车一直生产到1957年。
+
+291
+00:17:40,365 --> 00:17:44,799
+In Turin, Fiat built a factory that you read from bottom to top.
+在都灵，菲亚特建了一座要从下往上“读”的工厂。
+
+292
+00:17:44,799 --> 00:17:46,962
+Metal went in on the ground floor.
+钢铁从一楼进去，
+
+293
+00:17:46,962 --> 00:17:50,752
+The cars climbed as they were built, for five floors,
+汽车一边组装一边往上爬，爬过五层楼，
+
+294
+00:17:50,822 --> 00:17:52,499
+and came out on the roof,
+最后从屋顶出来。
+
+295
+00:17:52,499 --> 00:17:54,465
+where there was a race track.
+屋顶上是一条赛车道。
+
+296
+00:17:55,465 --> 00:17:58,926
+In Birmingham, Herbert Austin designed a car so small
+在伯明翰，奥斯汀设计了一款极小的车，
+
+297
+00:17:58,926 --> 00:18:03,089
+that people could afford it instead of a motorcycle and sidecar.
+小到原本只买得起挎斗摩托的人也买得起。
+
+298
+00:18:03,089 --> 00:18:10,449
+The Austin Seven, of 1922, had four wheels, four cylinders, and just about four seats.
+1922年的奥斯汀七号有四个轮子、四个汽缸，勉强算四个座位。
+
+299
+00:18:10,519 --> 00:18:13,437
+A German firm took out a licence to build it.
+一家德国公司买下许可证来生产它。
+
+300
+00:18:13,437 --> 00:18:18,337
+Soon that firm was bought by a maker of motorcycles and aircraft engines,
+不久，这家公司被一个造摩托车和飞机发动机的厂家买下，
+
+301
+00:18:18,337 --> 00:18:22,897
+which had never made a car before. It was called BMW.
+那厂家从没造过汽车。它叫宝马。
+
+302
+00:18:23,097 --> 00:18:26,335
+But all over the world, the same thing was happening.
+但全世界都在发生同一件事。
+
+303
+00:18:26,335 --> 00:18:32,023
+In 1908 there had been two hundred and fifty-three car makers in America.
+1908年，美国有253家汽车厂商。
+
+304
+00:18:32,023 --> 00:18:37,380
+By 1929 there were forty-four, and three of them made most of the cars.
+到1929年只剩44家，其中三家造了大部分的车。
+
+305
+00:18:37,450 --> 00:18:39,874
+That is the other rule of the line.
+这是流水线的另一条规矩：
+
+306
+00:18:39,874 --> 00:18:42,311
+It is so expensive to build one
+它造价太高，
+
+307
+00:18:42,311 --> 00:18:45,405
+that you can never again afford to stand still.
+一旦建了，你就再也停不起。
+
+308
+00:18:45,605 --> 00:18:49,920
+And in Germany, in 1933, a government came to power
+而在德国，1933年上台的一个政府，
+
+309
+00:18:49,920 --> 00:18:52,509
+that promised every family a car.
+向每个家庭许诺一辆汽车。
+
+310
+00:18:58,109 --> 00:19:01,362
+The car was to cost nine hundred and ninety marks.
+这辆车定价990马克。
+
+311
+00:19:01,362 --> 00:19:03,237
+You did not buy it in a shop.
+不在商店里卖。
+
+312
+00:19:03,237 --> 00:19:08,178
+You bought stamps, for at least five marks a week, and stuck them in a book.
+你每周至少花五马克买印花，贴在一个本子上。
+
+313
+00:19:08,248 --> 00:19:13,009
+About three hundred and thirty-six thousand people filled in their books.
+大约33.6万人攒了印花。
+
+314
+00:19:13,009 --> 00:19:15,261
+Not one of them received a car.
+没有一个人拿到车。
+
+315
+00:19:15,461 --> 00:19:18,117
+Its engineer was Ferdinand Porsche.
+设计它的工程师是费迪南德·保时捷。
+
+316
+00:19:18,117 --> 00:19:22,055
+The round shape and the engine at the back owed a good deal to others,
+圆圆的外形、后置的发动机，有不少借鉴自他人：
+
+317
+00:19:22,055 --> 00:19:24,617
+among them a Czech firm, Tatra,
+比如捷克的太脱拉公司，
+
+318
+00:19:24,617 --> 00:19:29,611
+and Josef Ganz, a Jewish engineer who had been driven out of the country.
+还有约瑟夫·甘茨，一位被逼离德国的犹太工程师。
+
+319
+00:19:29,811 --> 00:19:33,232
+The factory was finished just in time for the war.
+工厂建成时，正好赶上战争。
+
+320
+00:19:33,232 --> 00:19:37,132
+It built military vehicles, and parts of flying bombs,
+它生产军车和飞弹部件，
+
+321
+00:19:37,132 --> 00:19:40,637
+and most of the people who worked there had not chosen to.
+而在那里干活的人，大多数并非自愿。
+
+322
+00:19:40,707 --> 00:19:45,906
+In April 1944, two of every three workers were forced labourers:
+1944年4月，每三名工人里就有两名是强制劳工：
+
+323
+00:19:45,906 --> 00:19:47,356
+prisoners of war,
+有战俘，
+
+324
+00:19:47,356 --> 00:19:52,427
+and men and women taken from their homes in Poland and the Soviet Union.
+也有从波兰和苏联的家中被抓走的男男女女。
+
+325
+00:19:52,497 --> 00:19:56,610
+Concentration camp prisoners were made to work there too.
+集中营的囚犯也被迫在那里劳动。
+
+326
+00:19:56,810 --> 00:20:00,072
+Women who gave birth had their babies taken away,
+在那里生下孩子的妇女，婴儿会被带走，
+
+327
+00:20:00,072 --> 00:20:02,997
+to a home that was run by the factory.
+送进工厂办的育婴所。
+
+328
+00:20:02,997 --> 00:20:08,279
+At Rühen, it is thought that three hundred and sixty-five of those children died.
+在吕恩，据认为有365个孩子死去。
+
+329
+00:20:08,349 --> 00:20:10,669
+Volkswagen was not an exception.
+大众不是例外。
+
+330
+00:20:10,669 --> 00:20:16,307
+Daimler-Benz, BMW, and the German branches of Ford and General Motors
+戴姆勒-奔驰、宝马，以及福特和通用的德国分公司，
+
+331
+00:20:16,307 --> 00:20:18,567
+used forced labour as well.
+也都使用了强制劳工。
+
+332
+00:20:20,167 --> 00:20:23,654
+In America, the government stopped the line with a pen.
+在美国，政府用一支笔就让流水线停了下来。
+
+333
+00:20:23,654 --> 00:20:28,142
+In February 1942 the last private cars were finished,
+1942年2月，最后一批民用汽车完工，
+
+334
+00:20:28,142 --> 00:20:31,902
+and after that there were no more, for three and a half years.
+此后三年半，再也没有新车。
+
+335
+00:20:32,102 --> 00:20:36,990
+The car makers built tanks, trucks, guns and aircraft engines.
+汽车厂改造坦克、卡车、枪炮和飞机发动机。
+
+336
+00:20:36,990 --> 00:20:39,827
+Detroit had two per cent of the country's people,
+底特律的人口占全国百分之二，
+
+337
+00:20:39,827 --> 00:20:42,594
+and made ten per cent of its tools for war.
+却造出了全国百分之十的战争装备。
+
+338
+00:20:42,794 --> 00:20:47,394
+At Willow Run, west of the city, Ford tried to build a heavy bomber
+在城西的柳溪，
+
+339
+00:20:47,394 --> 00:20:49,031
+as if it were a Model T.
+福特想把重型轰炸机当成T型车来造。
+
+340
+00:20:49,031 --> 00:20:53,878
+At first it went so badly that people called the place Will It Run.
+起初太不顺利，人们把这里叫作“能跑吗”。
+
+341
+00:20:54,078 --> 00:20:56,680
+By 1944 it ran.
+到1944年，它跑起来了。
+
+342
+00:20:56,680 --> 00:20:59,955
+A bomber came out of the doors nearly every hour.
+几乎每小时就有一架轰炸机开出大门。
+
+343
+00:20:59,955 --> 00:21:03,875
+Eight thousand six hundred and eighty-five of them in all.
+总共8685架。
+
+344
+00:21:04,075 --> 00:21:06,904
+Many of the people who built them were women.
+造它们的人里有许多是妇女。
+
+345
+00:21:06,904 --> 00:21:10,342
+Black workers had to fight for a place on those lines,
+黑人工人为了能站上这些流水线，还得去争取，
+
+346
+00:21:10,342 --> 00:21:12,951
+even in the middle of a war for freedom.
+哪怕这是一场为自由而打的战争。
+
+347
+00:21:13,021 --> 00:21:15,895
+When it was over, most of the women were thanked,
+战争结束后，大多数妇女得到一声感谢，
+
+348
+00:21:15,895 --> 00:21:17,705
+and told to go home.
+然后被告知可以回家了。
+
+349
+00:21:23,305 --> 00:21:27,925
+In the summer of 1945, a bombed factory in the north of Germany
+1945年夏天，德国北部一座被炸过的工厂，
+
+350
+00:21:27,925 --> 00:21:30,412
+belonged to nobody in particular.
+说不清归谁所有。
+
+351
+00:21:30,412 --> 00:21:35,952
+The British Army sent a major to look after it. Ivan Hirst was twenty-nine.
+英国陆军派了一名少校去看管。伊万·赫斯特二十九岁。
+
+352
+00:21:36,152 --> 00:21:39,905
+He found one of the old round cars, had it painted green,
+他找到一辆那种圆圆的旧车，刷成绿色，
+
+353
+00:21:39,905 --> 00:21:41,955
+and sent it to headquarters.
+送到司令部。
+
+354
+00:21:41,955 --> 00:21:46,153
+The army was short of transport. It ordered twenty thousand.
+军队正缺车，一口气订了两万辆。
+
+355
+00:21:46,353 --> 00:21:49,448
+The original idea had been to give the factory away.
+原先的打算是把工厂送出去。
+
+356
+00:21:49,448 --> 00:21:50,786
+Nobody wanted it.
+没人要。
+
+357
+00:21:50,786 --> 00:21:55,150
+British motor manufacturers came to look, and reported that the car
+英国汽车厂商来看过，他们的报告说：
+
+358
+00:21:55,220 --> 00:21:58,628
+did not meet the basic requirements of a motor car,
+这车达不到汽车的基本技术要求，
+
+359
+00:21:58,628 --> 00:22:02,286
+and that ordinary buyers would not find it attractive.
+普通买家也不会觉得它好看。
+
+360
+00:22:02,486 --> 00:22:04,522
+Ford was offered it too.
+有人也拿它问过福特。
+
+361
+00:22:04,522 --> 00:22:07,260
+His right-hand man is said to have told him
+据说他的副手告诉他：
+
+362
+00:22:07,260 --> 00:22:10,808
+that what they were being offered was not worth a dime.
+他们给的这东西，一毛钱都不值。
+
+363
+00:22:11,808 --> 00:22:15,094
+It went on to sell twenty-one and a half million.
+它后来卖了两千一百五十万辆。
+
+364
+00:22:15,094 --> 00:22:17,994
+On the seventeenth of February 1972,
+1972年2月17日，
+
+365
+00:22:17,994 --> 00:22:23,180
+the Beetle passed the Model T, and became the most-built car in the world.
+甲壳虫超过T型车，成为世界上产量最高的汽车。
+
+366
+00:22:23,380 --> 00:22:28,143
+In America it was sold with an advertisement that was mostly empty paper.
+在美国，卖它的那张广告几乎是一张白纸。
+
+367
+00:22:28,143 --> 00:22:31,705
+A tiny car, in the corner of a large white page,
+一大张白页的角落里，一辆小小的车，
+
+368
+00:22:31,705 --> 00:22:34,119
+and two words: Think small.
+还有两个词：想想小的好。
+
+369
+00:22:34,319 --> 00:22:39,180
+All over Europe, people were buying the first car their family had ever owned.
+全欧洲的人都在买家里的第一辆车。
+
+370
+00:22:39,180 --> 00:22:42,055
+The French one was called the Deux Chevaux.
+法国人的那辆叫“双马力”。
+
+371
+00:22:42,055 --> 00:22:44,618
+The order had been given before the war:
+任务是战前就下达的：
+
+372
+00:22:44,688 --> 00:22:47,113
+four people, a sack of potatoes,
+四个人、一袋土豆，
+
+373
+00:22:47,113 --> 00:22:50,138
+and a basket of eggs, across a ploughed field,
+加一篮鸡蛋，开过刚犁好的田，
+
+374
+00:22:50,138 --> 00:22:52,003
+without breaking the eggs.
+蛋不能破。
+
+375
+00:22:52,073 --> 00:22:55,463
+When the Germans came, the firm hid the prototypes.
+德国人打来时，公司把样车藏了起来。
+
+376
+00:22:55,463 --> 00:22:58,638
+It hid them so well that three were found in a barn,
+藏得太好，以至于半个世纪后，
+
+377
+00:22:58,638 --> 00:23:00,495
+half a century later.
+还有三辆在一座谷仓里被发现。
+
+378
+00:23:00,695 --> 00:23:04,854
+The Italian one, the Fiat 500 of 1957,
+意大利人的那辆，是1957年的菲亚特500。
+
+379
+00:23:04,854 --> 00:23:08,729
+was about as long as a sofa, and nearly as comfortable.
+差不多和一张沙发一样长，也几乎一样舒服。
+
+380
+00:23:08,729 --> 00:23:12,069
+It could be parked almost anywhere, and it was.
+它几乎哪儿都能停，也确实哪儿都停了。
+
+381
+00:23:12,269 --> 00:23:14,735
+The East German one was the Trabant.
+东德人的那辆叫特拉贝特。
+
+382
+00:23:14,735 --> 00:23:17,810
+Its body was made of cotton waste and resin.
+车身是用废棉花和树脂压成的。
+
+383
+00:23:17,810 --> 00:23:22,374
+You ordered it, and then you waited, often for ten years or more.
+下了订单就等，常常要等十年以上。
+
+384
+00:23:22,574 --> 00:23:26,499
+And in 1956 came a war over the Suez Canal,
+1956年，苏伊士运河爆发战争，
+
+385
+00:23:26,499 --> 00:23:29,012
+and Britain ran short of petrol.
+英国汽油告急。
+
+386
+00:23:29,012 --> 00:23:33,804
+Alec Issigonis was asked for a proper car that hardly used any.
+伊西戈尼斯接到任务：造一辆几乎不费油的正经汽车。
+
+387
+00:23:33,874 --> 00:23:37,824
+He turned the engine sideways, put the gearbox underneath it,
+他把发动机横过来，变速箱塞到下面，
+
+388
+00:23:37,824 --> 00:23:40,349
+and pushed the wheels out to the corners.
+把车轮推到四个角。
+
+389
+00:23:40,349 --> 00:23:46,156
+The Mini, of 1959, was three metres long, and most of that was for people.
+1959年的Mini只有三米长，大部分空间都留给人。
+
+390
+00:23:46,226 --> 00:23:49,769
+Look under the bonnet of a small petrol car today.
+今天，打开一辆小型汽油车的引擎盖看看，
+
+391
+00:23:49,769 --> 00:23:53,153
+The engine is very probably still sideways.
+发动机多半还是横着的。
+
+392
+00:23:53,353 --> 00:23:56,284
+The Soviet Union bought a whole Fiat factory,
+苏联买下了整整一座菲亚特工厂，
+
+393
+00:23:56,284 --> 00:24:01,071
+built it on the Volga, and named the town after an Italian communist.
+建在伏尔加河畔，城市以一位意大利共产党人命名。
+
+394
+00:24:01,071 --> 00:24:06,915
+The car had to be made tougher, because the roads were. Abroad, it was called the Lada.
+车得造得更结实，因为路更狠。在国外，它叫拉达。
+
+395
+00:24:07,115 --> 00:24:09,759
+Is it time? asked the electric car.
+到时候了吗？电动车问。
+
+396
+00:24:09,759 --> 00:24:12,134
+It had noticed that small was in fashion.
+它注意到，现在流行小的。
+
+397
+00:24:12,134 --> 00:24:14,851
+Not yet. Petrol was cheap again.
+还没有。汽油又便宜了。
+
+398
+00:24:20,351 --> 00:24:23,623
+In Detroit, nobody was building a small car.
+底特律没人在造小车。
+
+399
+00:24:23,623 --> 00:24:24,710
+Why would they?
+何必呢？
+
+400
+00:24:24,710 --> 00:24:29,620
+Three companies sold nearly all the cars in the richest country in the world,
+在世界上最富的国家里，三家公司卖掉了几乎所有的车，
+
+401
+00:24:29,690 --> 00:24:33,489
+and one of them, General Motors, sold about half.
+其中通用汽车一家就占了大约一半。
+
+402
+00:24:33,689 --> 00:24:37,000
+When its president was made Secretary of Defense,
+通用的总裁出任国防部长时，
+
+403
+00:24:37,000 --> 00:24:40,764
+he was asked whether there might be a conflict of interest.
+有人问他，会不会有利益冲突。
+
+404
+00:24:40,834 --> 00:24:45,823
+He is famous for saying that what is good for General Motors is good for America.
+他的名言是：对通用有利的，就对美国有利。
+
+405
+00:24:45,823 --> 00:24:49,148
+He didn't, quite. He said that what was good for the country
+其实他没有完全这么说。他说的是：
+
+406
+00:24:49,148 --> 00:24:52,673
+was good for General Motors, and vice versa.
+对国家有利的，对通用也有利，反之亦然。
+
+407
+00:24:52,673 --> 00:24:55,071
+It was the vice versa that did it.
+坏就坏在“反之亦然”。
+
+408
+00:24:55,271 --> 00:24:57,427
+Now we need the man from Hollywood.
+现在该请出那位好莱坞人了。
+
+409
+00:24:57,427 --> 00:25:00,527
+During the war, Harley Earl had taken his designers
+战争期间，哈利·厄尔曾带着设计师们
+
+410
+00:25:00,527 --> 00:25:03,639
+to see a fighter plane with two tails.
+去看一架有两条尾巴的战斗机。
+
+411
+00:25:03,709 --> 00:25:08,231
+In 1948 two little bumps appeared at the back of the Cadillac.
+1948年，凯迪拉克的车尾出现了两个小鼓包。
+
+412
+00:25:08,231 --> 00:25:09,988
+They were quite harmless.
+完全无害。
+
+413
+00:25:10,188 --> 00:25:13,310
+But you remember the rule about last year's model.
+可你还记得“去年的款式”那条规矩。
+
+414
+00:25:13,310 --> 00:25:15,898
+So the next ones had to be a little higher.
+所以下一款得高一点。
+
+415
+00:25:15,898 --> 00:25:16,948
+And the next.
+再下一款，
+
+416
+00:25:16,948 --> 00:25:18,191
+And the next.
+再下一款。
+
+417
+00:25:18,261 --> 00:25:21,976
+Until, in 1959, we arrived here.
+直到1959年，我们来到了这里。
+
+418
+00:25:23,646 --> 00:25:25,607
+They were no use for anything.
+它们毫无用处。
+
+419
+00:25:25,607 --> 00:25:28,343
+That was not the same as being useless.
+但毫无用处，不等于没有作用。
+
+420
+00:25:28,543 --> 00:25:31,891
+Earl had a name for it: dynamic obsolescence.
+厄尔给它起了个名字：动态过时。
+
+421
+00:25:31,891 --> 00:25:36,016
+He was proud that Americans now kept a car for only two years.
+他很自豪：美国人现在一辆车只开两年。
+
+422
+00:25:36,016 --> 00:25:39,855
+When it is one year, he said, we will have a perfect score.
+他说：等变成一年，我们就满分了。
+
+423
+00:25:40,055 --> 00:25:46,168
+In 1956 the government began to build forty-one thousand miles of motorway.
+1956年，政府开始修建四万一千英里的高速公路。
+
+424
+00:25:46,168 --> 00:25:48,693
+People moved out to where the grass was,
+人们搬到有草地的地方住，
+
+425
+00:25:48,693 --> 00:25:51,133
+and drove back to where the work was.
+再开车回到有工作的地方。
+
+426
+00:25:51,203 --> 00:25:54,790
+Many of the new roads went straight through the middle of cities,
+许多新路直接从城市中间穿过，
+
+427
+00:25:54,790 --> 00:25:58,815
+and very often through the streets where Black families lived.
+而且常常穿过黑人家庭居住的街区。
+
+428
+00:25:59,015 --> 00:26:04,530
+And in 1957, Ford launched the most carefully researched car in history.
+1957年，福特推出了史上调研最周密的汽车。
+
+429
+00:26:04,530 --> 00:26:07,742
+It did not even have a name until late in the day.
+它的名字一直拖到最后才定。
+
+430
+00:26:07,742 --> 00:26:10,743
+More than six thousand had been considered.
+候选的有六千多个。
+
+431
+00:26:10,943 --> 00:26:14,895
+They had written to a poet, Marianne Moore, and asked for help.
+他们写信向诗人玛丽安·摩尔求助。
+
+432
+00:26:14,895 --> 00:26:17,345
+She offered them the Intelligent Whale.
+她提议叫“聪明的鲸鱼”，
+
+433
+00:26:17,345 --> 00:26:20,754
+She offered the Pastelogram, and the Mongoose Civique.
+还有“粉彩图”，以及“猫鼬市民”。
+
+434
+00:26:20,824 --> 00:26:24,011
+And finally, the Utopian Turtletop.
+最后是“乌托邦龟壳”。
+
+435
+00:26:25,081 --> 00:26:26,011
+They thanked her,
+他们谢过她，
+
+436
+00:26:26,011 --> 00:26:28,961
+and named the car after Henry Ford's son.
+用亨利·福特儿子的名字给车命名。
+
+437
+00:26:28,961 --> 00:26:33,118
+It was called the Edsel, and in about two years it was dead.
+它叫埃德塞尔，大约两年就停产了。
+
+438
+00:26:33,188 --> 00:26:34,784
+Nobody will ever know
+永远没人知道，
+
+439
+00:26:34,784 --> 00:26:37,818
+how the Utopian Turtletop would have done.
+“乌托邦龟壳”会卖得怎样。
+
+440
+00:26:43,318 --> 00:26:46,897
+There was a number that the brochures did not mention.
+有个数字，宣传册上从来不提。
+
+441
+00:26:46,897 --> 00:26:52,598
+In 1966, more than fifty thousand people died on American roads.
+1966年，美国有五万多人死在路上。
+
+442
+00:26:52,668 --> 00:26:55,622
+For years the industry had given the same answer.
+多年来，汽车业的回答始终一样：
+
+443
+00:26:55,622 --> 00:26:58,771
+Cars were not dangerous. Drivers were.
+危险的不是车，是司机。
+
+444
+00:26:58,971 --> 00:27:03,371
+But some people had begun to study crashes as an engineer would.
+但有些人开始用工程师的眼光研究车祸。
+
+445
+00:27:03,371 --> 00:27:06,933
+One of them, an Air Force doctor called John Stapp,
+其中一位是空军医生约翰·斯塔普，
+
+446
+00:27:06,933 --> 00:27:12,120
+had himself strapped to a rocket sled, to find out how much a body can take.
+他把自己绑在火箭滑车上，看人体究竟能承受多少。
+
+447
+00:27:12,320 --> 00:27:14,474
+There are two collisions, they said.
+他们说，碰撞有两次。
+
+448
+00:27:14,474 --> 00:27:17,062
+In the first one, the car hits something.
+第一次，车撞上东西。
+
+449
+00:27:17,062 --> 00:27:20,559
+In the second one, a moment later, you hit the car.
+第二次，片刻之后，你撞上车。
+
+450
+00:27:20,629 --> 00:27:23,697
+The steering column. The knobs. The glass.
+方向盘柱、旋钮、玻璃。
+
+451
+00:27:23,697 --> 00:27:26,422
+The first collision may be the driver's fault.
+第一次碰撞也许怪司机。
+
+452
+00:27:26,422 --> 00:27:28,457
+The second is a design.
+第二次，是设计出来的。
+
+453
+00:27:28,657 --> 00:27:32,993
+In 1959, in Sweden, an engineer called Nils Bohlin
+1959年，瑞典工程师尼尔斯·博林
+
+454
+00:27:32,993 --> 00:27:37,405
+gave the car a new belt. He used to design ejector seats.
+给汽车设计了一种新安全带。他以前是设计弹射座椅的。
+
+455
+00:27:37,405 --> 00:27:42,458
+One strap over the hips, one over the chest, one buckle, one hand.
+一条过胯，一条过胸，一个卡扣，一只手就能系。
+
+456
+00:27:42,528 --> 00:27:44,155
+Volvo patented it,
+沃尔沃申请了专利，
+
+457
+00:27:44,155 --> 00:27:47,300
+and then let every other car maker use it.
+然后让所有同行都可以使用。
+
+458
+00:27:47,370 --> 00:27:48,875
+Please notice that.
+请留意这一点。
+
+459
+00:27:48,875 --> 00:27:51,457
+It does not happen often in this film.
+这种事在这部片子里不多见。
+
+460
+00:27:51,657 --> 00:27:56,794
+In 1965, a young lawyer called Ralph Nader published a book.
+1965年，年轻律师拉尔夫·纳德出了一本书，
+
+461
+00:27:56,794 --> 00:27:59,719
+Its title was Unsafe at Any Speed,
+书名叫《任何速度都不安全》，
+
+462
+00:27:59,719 --> 00:28:02,730
+and its first chapter was about a Chevrolet.
+第一章讲的是一款雪佛兰。
+
+463
+00:28:02,930 --> 00:28:05,547
+General Motors could have answered the book.
+通用汽车本可以回应这本书，
+
+464
+00:28:05,547 --> 00:28:09,484
+Instead, it hired detectives to investigate the author.
+却雇了侦探去调查作者。
+
+465
+00:28:09,484 --> 00:28:15,293
+They questioned dozens of his friends and relatives. They followed him. They got caught.
+他们盘问了他的几十位亲友，跟踪他，还被人发现了。
+
+466
+00:28:15,493 --> 00:28:19,729
+In March 1966, the president of General Motors
+1966年3月，通用汽车的总裁
+
+467
+00:28:19,729 --> 00:28:22,516
+had to apologise in front of the Senate.
+不得不在参议院当众道歉。
+
+468
+00:28:22,516 --> 00:28:24,952
+The book became a best-seller.
+那本书成了畅销书。
+
+469
+00:28:25,022 --> 00:28:30,381
+Later the company also paid Nader four hundred and twenty-five thousand dollars,
+后来公司还赔了纳德42.5万美元，
+
+470
+00:28:30,381 --> 00:28:33,772
+which he spent on keeping an eye on companies.
+他拿这笔钱，继续盯着各家公司。
+
+471
+00:28:33,972 --> 00:28:36,739
+The same year, Congress passed a law.
+同年，国会通过了一项法律。
+
+472
+00:28:36,739 --> 00:28:39,277
+Cars got belts, padded dashboards,
+汽车有了安全带、软垫仪表板，
+
+473
+00:28:39,277 --> 00:28:41,682
+and steering columns that gave way.
+还有受力会溃缩的方向盘柱。
+
+474
+00:28:41,752 --> 00:28:44,869
+For every mile travelled, an American road is now
+按行驶里程算，如今美国的道路
+
+475
+00:28:44,869 --> 00:28:47,969
+more than four times safer than it was then.
+比那时安全了四倍多。
+
+476
+00:28:47,969 --> 00:28:49,651
+It is not finished.
+但事情还没完。
+
+477
+00:28:49,721 --> 00:28:55,043
+In 2021, about one million one hundred and ninety thousand people
+2021年，全世界约有119万人
+
+478
+00:28:55,043 --> 00:28:57,083
+died on the world's roads.
+死在路上。
+
+479
+00:28:58,283 --> 00:28:59,874
+And then there was the air.
+还有空气。
+
+480
+00:28:59,874 --> 00:29:03,974
+In Los Angeles, on bad days, it hurt to breathe.
+在洛杉矶，天气糟的日子，连呼吸都疼。
+
+481
+00:29:03,974 --> 00:29:09,510
+A chemist called Arie Haagen-Smit was working nearby, on the flavour of pineapples.
+化学家哈根-斯密特正在附近研究菠萝的香味。
+
+482
+00:29:09,710 --> 00:29:12,629
+He did to the smog what he did to the pineapples.
+他把对付菠萝的办法用在了雾霾上：
+
+483
+00:29:12,629 --> 00:29:15,629
+He trapped it, took it apart, and sniffed.
+收集起来，拆开成分，闻一闻。
+
+484
+00:29:15,629 --> 00:29:18,378
+It was exhaust, cooked by the sun.
+原来是汽车尾气，被太阳煮过了。
+
+485
+00:29:18,578 --> 00:29:23,066
+In 1970 a new law told the car makers to cut the worst of it
+1970年，一项新法律要求汽车厂
+
+486
+00:29:23,066 --> 00:29:26,554
+by ninety per cent, in about five years.
+在五年左右，把最有害的部分削减九成。
+
+487
+00:29:26,554 --> 00:29:29,348
+Detroit said that this was impossible.
+底特律说，这不可能。
+
+488
+00:29:29,548 --> 00:29:33,149
+A Japanese motorcycle maker, quite new to cars,
+一家刚开始造汽车的日本摩托车厂
+
+489
+00:29:33,149 --> 00:29:35,099
+said that it had already done it.
+说，它已经做到了。
+
+490
+00:29:35,099 --> 00:29:36,828
+Its name was Honda.
+它叫本田。
+
+491
+00:29:36,898 --> 00:29:40,067
+The head of General Motors, the story goes,
+据说，通用汽车的老板
+
+492
+00:29:40,067 --> 00:29:44,197
+was not impressed by what he called a toy motorcycle engine.
+不把它放在眼里，管它叫“玩具摩托发动机”。
+
+493
+00:29:44,267 --> 00:29:49,047
+So Mr Honda bought a very large Chevrolet, had it flown to Japan,
+于是本田先生买了一辆很大的雪佛兰，空运到日本，
+
+494
+00:29:49,047 --> 00:29:53,347
+gave its engine the Honda treatment, and flew it back to be tested.
+按本田的办法改了发动机，再空运回去检测。
+
+495
+00:29:53,347 --> 00:29:55,356
+It got a great deal cleaner.
+它干净了许多。
+
+496
+00:29:55,426 --> 00:29:58,146
+Never underestimate a toy.
+千万别小看玩具。
+
+497
+00:30:03,746 --> 00:30:07,484
+To understand what was coming, we have to look at a loom.
+要明白接下来会发生什么，得先看一台织布机。
+
+498
+00:30:07,484 --> 00:30:11,834
+Sakichi Toyoda was a carpenter's son who built weaving machines,
+丰田佐吉是木匠的儿子，专造织布机。
+
+499
+00:30:11,834 --> 00:30:16,346
+and the best of them, from 1924, had a wonderful habit.
+他最好的那台出自1924年，有个绝妙的习惯：
+
+500
+00:30:16,416 --> 00:30:19,736
+If a thread broke, it stopped by itself.
+线一断，它就自己停下。
+
+501
+00:30:20,186 --> 00:30:24,286
+It made no bad cloth, and nobody had to stand there and watch it.
+它不织次布，也不用人在旁边守着。
+
+502
+00:30:24,486 --> 00:30:30,173
+In 1929 a British firm agreed to pay a hundred thousand pounds for it,
+1929年，一家英国公司同意出十万英镑买它的专利，
+
+503
+00:30:30,173 --> 00:30:33,963
+and his son Kiichiro turned the family towards cars.
+他的儿子喜一郎，把家族带向了汽车。
+
+504
+00:30:34,163 --> 00:30:37,726
+By 1950 the car company was nearly dead.
+到1950年，这家汽车公司奄奄一息。
+
+505
+00:30:37,726 --> 00:30:42,914
+It dismissed workers, the workers went on strike, and Kiichiro resigned.
+公司裁员，工人罢工，喜一郎辞职。
+
+506
+00:30:42,914 --> 00:30:47,951
+Weeks later there was a war in Korea, and the American army needed trucks.
+几周后，朝鲜半岛爆发战争，美军需要卡车。
+
+507
+00:30:48,021 --> 00:30:52,014
+Toyota was saved by somebody else's catastrophe.
+丰田被别人的灾难救了。
+
+508
+00:30:52,014 --> 00:30:55,150
+People there did not pretend that it was a plan.
+公司里的人也没有假装这是什么战略。
+
+509
+00:30:55,350 --> 00:31:00,105
+That summer his cousin Eiji Toyoda spent weeks at Ford's Rouge plant.
+那年夏天，他的堂弟丰田英二在福特的胭脂河工厂待了几个星期。
+
+510
+00:31:00,105 --> 00:31:03,193
+Toyota was making about forty cars a day.
+丰田一天造四十来辆车，
+
+511
+00:31:03,193 --> 00:31:05,416
+Ford was making thousands.
+福特一天造几千辆。
+
+512
+00:31:05,616 --> 00:31:09,148
+He admired the size of it. And he saw what it cost:
+他佩服它的规模，也看到了代价：
+
+513
+00:31:09,148 --> 00:31:11,286
+mountains of parts, waiting;
+堆积如山的零件在等着；
+
+514
+00:31:11,286 --> 00:31:15,647
+and at the end, finished cars with faults, waiting to be repaired.
+流水线尽头，有毛病的成品车也在等着返修。
+
+515
+00:31:15,717 --> 00:31:17,730
+Because the faults had been seen,
+因为毛病早就有人看见了，
+
+516
+00:31:17,730 --> 00:31:19,966
+and nobody had stopped the line.
+却没有人停下流水线。
+
+517
+00:31:20,166 --> 00:31:26,036
+Back home, an engineer called Taiichi Ohno had no money and no room for mountains.
+回到国内，工程师大野耐一既没有钱，也没有地方堆山。
+
+518
+00:31:26,036 --> 00:31:28,136
+So he turned the factory round.
+于是他把工厂倒了过来：
+
+519
+00:31:28,136 --> 00:31:31,723
+Nobody makes anything until the next person needs it.
+下一道工序不需要，就谁也别造。
+
+520
+00:31:31,793 --> 00:31:35,246
+He said that he got the idea from American supermarkets,
+他说灵感来自美国的超市。
+
+521
+00:31:35,246 --> 00:31:37,746
+which he had read about, and admired,
+他先是读到，十分佩服，
+
+522
+00:31:37,746 --> 00:31:40,126
+well before he ever stood in one.
+很久以后才真正走进一家。
+
+523
+00:31:40,326 --> 00:31:43,008
+And he gave the workers the loom's good habit.
+他还把织布机的好习惯给了工人。
+
+524
+00:31:43,008 --> 00:31:45,733
+Anybody who sees a fault calls for help:
+谁发现毛病，就呼叫帮手：
+
+525
+00:31:45,733 --> 00:31:49,526
+a cord, a light, and a cheerful little tune.
+一根绳子、一盏灯，还有一段欢快的小曲。
+
+526
+00:31:49,596 --> 00:31:52,841
+If it can be put right before the car reaches the next mark,
+如果在车到达下一条标线之前能解决，
+
+527
+00:31:52,841 --> 00:31:56,706
+the line goes on. If not, the line stops.
+流水线就继续。不能，就停下来。
+
+528
+00:31:56,906 --> 00:31:59,800
+That sounds like a terrible way to run a factory.
+听起来，这样管工厂简直糟透了。
+
+529
+00:31:59,800 --> 00:32:03,575
+At first, it was. It stopped again and again.
+起初确实如此，停了又停。
+
+530
+00:32:03,575 --> 00:32:07,483
+But every time, they looked for the cause, and fixed the cause.
+但每次他们都去找原因，把原因解决掉。
+
+531
+00:32:07,553 --> 00:32:09,612
+And so the line that was allowed to stop
+于是，这条允许停下的流水线，
+
+532
+00:32:09,612 --> 00:32:12,566
+stopped less, and less, and less.
+停得越来越少，越来越少。
+
+533
+00:32:13,766 --> 00:32:15,586
+Here is a curious thing.
+有件怪事。
+
+534
+00:32:15,586 --> 00:32:19,711
+In 1931, a writer described a cord just like it,
+1931年，有位作者描写过一根一模一样的绳子，
+
+535
+00:32:19,711 --> 00:32:21,999
+at Ford's own Rouge plant.
+就在福特自己的胭脂河工厂。
+
+536
+00:32:21,999 --> 00:32:25,381
+Somewhere along the way, Detroit had lost the rope.
+不知在哪一步，底特律把绳子弄丢了。
+
+537
+00:32:25,581 --> 00:32:30,181
+By 1972, General Motors had the fastest line in the world,
+到1972年，世界上最快的流水线属于通用汽车，
+
+538
+00:32:30,181 --> 00:32:34,731
+at Lordstown, in Ohio. About a hundred cars an hour.
+在俄亥俄州的洛兹敦，每小时约一百辆。
+
+539
+00:32:34,731 --> 00:32:37,997
+Each job had to be done in thirty-six seconds.
+每道工序只有三十六秒。
+
+540
+00:32:38,067 --> 00:32:41,010
+The average worker was twenty-four years old.
+工人平均二十四岁。
+
+541
+00:32:41,010 --> 00:32:44,435
+They went on strike, and it was not mainly about money.
+他们罢工了，主要不是为了钱，
+
+542
+00:32:44,435 --> 00:32:46,218
+It was about the speed.
+而是为了速度。
+
+543
+00:32:46,418 --> 00:32:50,751
+And then, in October 1973, the Arab oil producers
+接着，1973年10月，阿拉伯产油国
+
+544
+00:32:50,751 --> 00:32:53,851
+stopped selling oil to the United States.
+停止向美国出售石油。
+
+545
+00:32:53,851 --> 00:32:57,253
+The price shot up, and the queues went round the block.
+油价飞涨，加油的队伍绕过了整条街。
+
+546
+00:32:57,453 --> 00:33:00,848
+Detroit had long cars and a long history.
+底特律有长长的车，和长长的历史。
+
+547
+00:33:00,848 --> 00:33:03,986
+Japan had small cars that used little petrol,
+日本有省油的小车，
+
+548
+00:33:03,986 --> 00:33:05,812
+and started in the morning.
+而且早上打得着火。
+
+549
+00:33:05,882 --> 00:33:11,830
+In 1970, America imported fewer than four hundred thousand Japanese cars.
+1970年，美国进口的日本车不到四十万辆。
+
+550
+00:33:11,830 --> 00:33:14,567
+In 1980, nearly two million,
+1980年接近两百万辆，
+
+551
+00:33:14,567 --> 00:33:18,095
+and Japan became the biggest car maker in the world.
+日本成了世界第一大汽车生产国。
+
+552
+00:33:18,295 --> 00:33:23,154
+In America, plants closed, and some people looked for somebody to blame.
+在美国，工厂关门，有些人想找人怪罪。
+
+553
+00:33:23,154 --> 00:33:28,104
+In June 1982, in Highland Park, where Ford had started the line,
+1982年6月，在福特流水线的诞生地海兰帕克，
+
+554
+00:33:28,104 --> 00:33:33,707
+two white men, one of them a supervisor at Chrysler, beat Vincent Chin to death.
+两名白人男子把陈果仁活活打死，其中一人是克莱斯勒的主管。
+
+555
+00:33:33,777 --> 00:33:38,294
+He was twenty-seven, a Chinese American, about to be married.
+他二十七岁，美籍华人，即将结婚。
+
+556
+00:33:38,294 --> 00:33:40,157
+A witness heard one of them say
+有目击者听见其中一人说，
+
+557
+00:33:40,157 --> 00:33:44,147
+that it was because of people like him that they were out of work.
+就是因为你们这种人，我们才丢了工作。
+
+558
+00:33:44,217 --> 00:33:46,825
+Each was fined three thousand dollars.
+每人罚款三千美元。
+
+559
+00:33:46,825 --> 00:33:48,469
+Neither went to prison.
+两人都没有坐牢。
+
+560
+00:33:50,069 --> 00:33:52,920
+Which brings us back to Fremont, California.
+这就回到了加州的弗里蒙特。
+
+561
+00:33:52,920 --> 00:33:56,870
+The General Motors plant there was famous, in the wrong way.
+那里的通用汽车工厂很有名，不过是出了名的糟。
+
+562
+00:33:56,870 --> 00:33:58,958
+Some workers drank on the job.
+有人上班喝酒，
+
+563
+00:33:58,958 --> 00:34:02,906
+Some hid bottles inside the doors, so that they would rattle.
+有人把瓶子藏进车门里，好让它哐当作响。
+
+564
+00:34:02,976 --> 00:34:06,422
+In 1982 the company closed it.
+1982年，公司把它关了。
+
+565
+00:34:06,622 --> 00:34:09,032
+Two years later it opened again,
+两年后它重新开张，
+
+566
+00:34:09,032 --> 00:34:11,282
+run together with Toyota.
+由通用和丰田合办。
+
+567
+00:34:11,282 --> 00:34:16,153
+Over eighty-five per cent of the first workers came from the old plant.
+第一批工人里，超过百分之八十五来自老厂。
+
+568
+00:34:16,223 --> 00:34:18,679
+The same building. The same union.
+同一座厂房，同一个工会，
+
+569
+00:34:18,679 --> 00:34:20,692
+Very largely, the same people.
+基本上是同一批人。
+
+570
+00:34:20,692 --> 00:34:21,826
+And a rope.
+外加一根绳子。
+
+571
+00:34:22,026 --> 00:34:25,443
+Is it really okay that I can stop the line?
+我真的可以让流水线停下来吗？
+
+572
+00:34:25,993 --> 00:34:27,404
+It was okay.
+可以。
+
+573
+00:34:27,474 --> 00:34:31,736
+Within a few years they were pulling it about a hundred times a day,
+没过几年，他们每天要拉大约一百次。
+
+574
+00:34:31,736 --> 00:34:35,846
+and the cars were nearly as good as the ones from Japan.
+造出来的车，几乎和日本造的一样好。
+
+575
+00:34:35,916 --> 00:34:38,180
+There had been nothing wrong with the people.
+人从来没有问题。
+
+576
+00:34:38,180 --> 00:34:39,838
+It had been the rule.
+有问题的是那条规矩。
+
+577
+00:34:45,838 --> 00:34:49,983
+By then, every country that wanted to be modern wanted a car industry.
+那时候，每个想现代化的国家都想要汽车工业。
+
+578
+00:34:49,983 --> 00:34:55,133
+A car needs steel, glass, rubber, roads, engineers and banks.
+造车需要钢铁、玻璃、橡胶、公路、工程师和银行。
+
+579
+00:34:55,133 --> 00:34:57,468
+Get one, and you get the rest.
+有了它，其他的就都有了。
+
+580
+00:34:57,668 --> 00:35:01,532
+Brazil told the foreign makers that if they wanted to sell there,
+巴西告诉外国厂商：想在这儿卖，
+
+581
+00:35:01,532 --> 00:35:03,382
+they would have to build there.
+就得在这儿造。
+
+582
+00:35:03,382 --> 00:35:07,620
+And when oil became expensive, it told its cars to drink.
+石油贵了以后，它又让汽车喝起了酒。
+
+583
+00:35:07,690 --> 00:35:10,683
+They ran on alcohol made from sugar cane.
+那是用甘蔗酿的酒精。
+
+584
+00:35:10,683 --> 00:35:15,288
+On cold mornings, the exhaust smelled like a very good party.
+寒冷的早晨，尾气闻起来就像昨晚有场很棒的派对。
+
+585
+00:35:15,488 --> 00:35:20,570
+In Mexico, they went on building the Beetle until July 2003.
+在墨西哥，甲壳虫一直造到2003年7月。
+
+586
+00:35:20,570 --> 00:35:23,595
+A mariachi band played for the last one.
+最后一辆下线时，有墨西哥乐队为它奏乐。
+
+587
+00:35:23,795 --> 00:35:28,678
+India closed its market, and for thirty years very little changed.
+印度关起门来，三十年几乎没什么变化。
+
+588
+00:35:28,678 --> 00:35:32,853
+You could have an Ambassador, which was an English car of the fifties,
+你可以买“大使”，那是一款五十年代的英国车，
+
+589
+00:35:32,853 --> 00:35:35,111
+and you could wait for years to get it.
+还得等上好几年。
+
+590
+00:35:35,181 --> 00:35:40,589
+Then, in December 1983, came a little car made together with Suzuki.
+1983年12月，来了一辆和铃木合造的小车。
+
+591
+00:35:40,589 --> 00:35:45,802
+The Prime Minister, Indira Gandhi, handed over the first keys herself.
+总理英迪拉·甘地亲手交出了第一把钥匙。
+
+592
+00:35:46,002 --> 00:35:49,240
+And in South Korea, a builder called Chung Ju-yung
+而在韩国，建筑商郑周永
+
+593
+00:35:49,240 --> 00:35:51,615
+decided that he would make cars.
+决定要造汽车。
+
+594
+00:35:51,615 --> 00:35:56,650
+At first his company put together Fords. Then it wanted one of its own.
+起初他的公司组装福特车，后来想要一款自己的。
+
+595
+00:35:56,850 --> 00:35:59,347
+So it hired an Italian to draw it,
+于是，请意大利人来画，
+
+596
+00:35:59,347 --> 00:36:01,097
+an Englishman to build it,
+请英国人来造，
+
+597
+00:36:01,097 --> 00:36:03,461
+and bought the engine from Japan.
+发动机从日本买。
+
+598
+00:36:03,531 --> 00:36:07,790
+The Pony went into production at the end of 1975.
+Pony在1975年底投产。
+
+599
+00:36:07,790 --> 00:36:11,352
+Americans later told jokes about Hyundai.
+后来，美国人拿现代汽车编笑话。
+
+600
+00:36:11,352 --> 00:36:15,160
+It is now part of the third-largest car group in the world.
+如今，它所在的集团是世界第三大汽车集团。
+
+601
+00:36:15,360 --> 00:36:19,448
+By the nineteen-nineties a car was not made in a place any more.
+到了九十年代，汽车不再是在某个地方造的，
+
+602
+00:36:19,448 --> 00:36:21,261
+It was made in a journey.
+而是在一趟旅程中造的。
+
+603
+00:36:21,261 --> 00:36:26,854
+About thirty thousand parts, from dozens of countries, arriving just in time.
+大约三万个零件，来自几十个国家，准时送到。
+
+604
+00:36:26,924 --> 00:36:29,971
+The line was now ten thousand kilometres long,
+这条流水线如今有一万公里长，
+
+605
+00:36:29,971 --> 00:36:31,983
+and nobody could see all of it.
+没有人能看见它的全貌。
+
+606
+00:36:31,983 --> 00:36:34,057
+Please remember that, too.
+这一点也请记住。
+
+607
+00:36:34,257 --> 00:36:39,207
+The companies bought each other. In 1998, Daimler, of Stuttgart,
+公司之间互相收购。1998年，斯图加特的戴姆勒
+
+608
+00:36:39,207 --> 00:36:43,307
+and Chrysler, of Detroit, announced a merger of equals.
+和底特律的克莱斯勒宣布“对等合并”。
+
+609
+00:36:43,307 --> 00:36:46,916
+It cost Daimler about thirty-six billion dollars.
+戴姆勒为此花了大约三百六十亿美元。
+
+610
+00:36:46,986 --> 00:36:50,412
+How do you pronounce DaimlerChrysler? people asked.
+有人问：DaimlerChrysler怎么念？
+
+611
+00:36:50,412 --> 00:36:52,321
+The Chrysler is silent.
+“克莱斯勒”不发音。
+
+612
+00:36:53,291 --> 00:36:56,976
+Nine years later, Daimler paid to get rid of it.
+九年后，戴姆勒倒贴钱把它脱了手。
+
+613
+00:36:57,176 --> 00:37:00,852
+In America, meanwhile, somebody had read the small print.
+与此同时，在美国，有人仔细读了附加条款。
+
+614
+00:37:00,852 --> 00:37:04,614
+The fuel laws were gentler on trucks than on cars.
+燃油法规对卡车比对轿车宽松。
+
+615
+00:37:04,614 --> 00:37:08,485
+So the family car was turned into a truck, with carpets.
+于是，家用车变成了铺着地毯的卡车。
+
+616
+00:37:08,555 --> 00:37:11,799
+It was tall, and thirsty, and people loved it,
+它又高又费油，人们却喜欢得很，
+
+617
+00:37:11,799 --> 00:37:13,782
+and the profits were enormous.
+利润大得惊人。
+
+618
+00:37:13,982 --> 00:37:16,449
+Is it time? asked the electric car,
+到时候了吗？电动车问。
+
+619
+00:37:16,449 --> 00:37:19,162
+and mentioned that it used no petrol at all.
+它还提了一句：自己一滴汽油都不用。
+
+620
+00:37:19,162 --> 00:37:21,982
+Nobody heard. They were very high up.
+没人听见。他们坐得太高了。
+
+621
+00:37:23,082 --> 00:37:27,821
+In 2009, in India, Tata began to sell the Nano.
+2009年，印度的塔塔开始卖Nano。
+
+622
+00:37:27,821 --> 00:37:30,971
+It was meant for families who rode four to a scooter,
+它是为一家四口挤一辆踏板车的家庭准备的，
+
+623
+00:37:30,971 --> 00:37:36,690
+and it was announced at a hundred thousand rupees: the cheapest new car in the world.
+公布的价格是十万卢比：世界上最便宜的新车。
+
+624
+00:37:36,760 --> 00:37:38,439
+That was the trouble with it.
+毛病就出在这里。
+
+625
+00:37:38,439 --> 00:37:40,702
+People who are buying their first car
+买人生第一辆车的人，
+
+626
+00:37:40,702 --> 00:37:44,495
+do not want the whole street to know that it was the cheapest one.
+并不想让整条街都知道，它是最便宜的那辆。
+
+627
+00:37:44,565 --> 00:37:47,439
+In 2018, the line stopped.
+2018年，那条线停了。
+
+628
+00:37:52,939 --> 00:37:56,832
+In September 2008, a bank failed in New York,
+2008年9月，纽约一家银行倒闭，
+
+629
+00:37:56,832 --> 00:37:59,057
+and the lines stopped in Detroit.
+底特律的流水线停了。
+
+630
+00:37:59,057 --> 00:38:02,890
+Between the two was something you have already met. Credit.
+连着这两件事的东西，你已经见过了：信贷。
+
+631
+00:38:02,960 --> 00:38:06,137
+Most new cars are bought with borrowed money.
+大多数新车是借钱买的。
+
+632
+00:38:06,137 --> 00:38:08,437
+Suddenly nobody was lending,
+忽然之间，没人放贷了，
+
+633
+00:38:08,437 --> 00:38:12,396
+and nobody was sure of still having a job to pay it back with.
+也没人敢说，自己还有工作去还钱。
+
+634
+00:38:12,596 --> 00:38:16,316
+In November, the heads of General Motors, Ford and Chrysler
+11月，通用、福特和克莱斯勒的老板
+
+635
+00:38:16,316 --> 00:38:18,566
+went to Washington to ask for help.
+去华盛顿求援。
+
+636
+00:38:18,566 --> 00:38:20,466
+They came in private jets.
+他们是坐私人飞机去的。
+
+637
+00:38:20,466 --> 00:38:21,621
+Three of them.
+三架。
+
+638
+00:38:22,591 --> 00:38:25,187
+The next time, they came by car.
+下一次，他们是开车去的。
+
+639
+00:38:25,387 --> 00:38:30,379
+On the first of June 2009, General Motors went bankrupt.
+2009年6月1日，通用汽车破产。
+
+640
+00:38:30,379 --> 00:38:32,979
+It had been the largest car maker in the world
+七十多年里，它一直是
+
+641
+00:38:32,979 --> 00:38:34,989
+for more than seventy years.
+世界上最大的汽车厂商。
+
+642
+00:38:35,059 --> 00:38:39,630
+The state became its main owner, and put in about fifty billion dollars.
+政府成了它的大股东，投入约五百亿美元，
+
+643
+00:38:39,630 --> 00:38:42,130
+It got back all but ten or so.
+除了一百亿左右，都收了回来。
+
+644
+00:38:42,130 --> 00:38:45,345
+Whether that was cheap is still being argued about.
+这算不算便宜，至今还在争论。
+
+645
+00:38:45,545 --> 00:38:48,950
+The company came back. Not every plant did.
+公司活了过来，但不是每座工厂都活了过来。
+
+646
+00:38:48,950 --> 00:38:51,375
+A town that has been built around a line
+一座围着流水线建起来的城镇，
+
+647
+00:38:51,375 --> 00:38:53,995
+does not know what to do with the silence.
+不知道该拿这份寂静怎么办。
+
+648
+00:38:54,195 --> 00:38:59,401
+On the first of April 2010, at Fremont, the last Corolla left the line.
+2010年4月1日，在弗里蒙特，最后一辆卡罗拉下线。
+
+649
+00:38:59,401 --> 00:39:02,464
+Four thousand seven hundred people lost their jobs.
+四千七百人失去工作。
+
+650
+00:39:02,464 --> 00:39:04,196
+The rope hung still.
+那根绳子一动不动地挂着。
+
+651
+00:39:05,596 --> 00:39:08,765
+A few weeks later, somebody bought the building.
+几周后，有人买下了这座厂房。
+
+652
+00:39:08,765 --> 00:39:13,290
+It was a small firm that had made about a thousand cars in its life,
+买家是一家小公司，总共才造过大约一千辆车，
+
+653
+00:39:13,290 --> 00:39:15,929
+and it paid forty-two million dollars.
+出价四千二百万美元。
+
+654
+00:39:15,999 --> 00:39:18,070
+Its cars were electric.
+它的车是电动的。
+
+655
+00:39:18,520 --> 00:39:21,792
+Beside the line, somebody switched on a headlamp.
+流水线旁边，有谁打开了一盏车灯。
+
+656
+00:39:22,992 --> 00:39:26,390
+But first, a word about a car that told lies.
+不过，先说说一辆会撒谎的车。
+
+657
+00:39:26,390 --> 00:39:29,890
+Volkswagen was selling clean diesels in America.
+大众当时在美国卖“清洁柴油车”。
+
+658
+00:39:29,890 --> 00:39:36,863
+In 2013, some researchers from West Virginia put measuring instruments into a few cars,
+2013年，西弗吉尼亚的研究人员在几辆车里装上仪器，
+
+659
+00:39:36,933 --> 00:39:39,252
+and simply went for a long drive.
+然后开出去兜了一大圈。
+
+660
+00:39:39,252 --> 00:39:42,090
+In the laboratory, the cars were clean.
+在实验室里，这些车很干净。
+
+661
+00:39:42,090 --> 00:39:48,252
+On the road, some put out up to thirty-five times the legal limit of nitrogen oxides.
+在路上，有的排出的氮氧化物高达法定上限的三十五倍。
+
+662
+00:39:48,452 --> 00:39:50,718
+The software had been written to notice
+有人写了一段软件，能察觉
+
+663
+00:39:50,718 --> 00:39:54,055
+when the car was being tested, and to behave.
+车正在接受检测，于是立刻变乖。
+
+664
+00:39:54,055 --> 00:39:56,709
+It was in up to eleven million cars.
+装了它的车多达一千一百万辆。
+
+665
+00:39:56,779 --> 00:40:00,623
+The great-grandchild of the people's car had been taught to cheat.
+国民车的曾孙辈，被教会了作弊。
+
+666
+00:40:00,623 --> 00:40:06,348
+When it was caught, in September 2015, it cost Volkswagen many billions,
+2015年9月事情败露，大众赔掉了数百亿，
+
+667
+00:40:06,348 --> 00:40:10,133
+and gave the company a sudden interest in electricity.
+也忽然对电产生了兴趣。
+
+668
+00:40:15,533 --> 00:40:17,192
+We have to go back a little.
+我们得稍微往回倒一点。
+
+669
+00:40:17,192 --> 00:40:22,554
+In 1996, General Motors had already built a modern electric car.
+1996年，通用汽车其实已经造出了现代电动车。
+
+670
+00:40:22,554 --> 00:40:28,863
+It was called the EV1. It was quick, and silent, and shaped like a drop of water.
+它叫EV1，又快又安静，形状像一滴水。
+
+671
+00:40:28,933 --> 00:40:33,650
+California had ordered the big makers to sell cars without exhaust.
+加州曾下令，大厂商必须出售没有尾气的车。
+
+672
+00:40:33,650 --> 00:40:35,450
+Then the order was softened,
+后来这道命令放松了，
+
+673
+00:40:35,450 --> 00:40:39,471
+and in 2003 the company took the cars back.
+2003年，公司把车都收了回去。
+
+674
+00:40:39,671 --> 00:40:42,417
+The drivers had only been allowed to lease them.
+司机们当初只能租，不能买。
+
+675
+00:40:42,417 --> 00:40:45,267
+They offered to buy. They held a funeral.
+他们提出要买，还给车办了一场葬礼。
+
+676
+00:40:45,267 --> 00:40:49,557
+Of one thousand one hundred and seventeen, nearly all were crushed.
+1117辆车，几乎全部被压扁。
+
+677
+00:40:49,627 --> 00:40:52,779
+That year, the electric car did not ask.
+那一年，电动车没有问。
+
+678
+00:40:54,379 --> 00:40:56,656
+What it needed was a better battery,
+它需要的是更好的电池。
+
+679
+00:40:56,656 --> 00:41:01,256
+and that was being worked on by people who did not care about cars at all.
+而研究电池的人，对汽车毫无兴趣，
+
+680
+00:41:01,256 --> 00:41:05,521
+They wanted video cameras, and telephones, and laptops.
+他们要的是摄像机、手机和笔记本电脑。
+
+681
+00:41:05,591 --> 00:41:11,634
+In 2008 a small company in California took several thousand laptop batteries,
+2008年，加州一家小公司拿来几千节笔记本电脑电池，
+
+682
+00:41:11,634 --> 00:41:13,859
+and put them into a sports car.
+装进了一辆跑车。
+
+683
+00:41:13,859 --> 00:41:18,439
+It was called Tesla, and two years later it bought our factory.
+它叫特斯拉，两年后，它买下了我们说的那座工厂。
+
+684
+00:41:18,639 --> 00:41:23,826
+It filled the building with robots, and in 2018 it nearly choked on them.
+它给厂房塞满机器人，2018年差点被机器人噎住。
+
+685
+00:41:23,826 --> 00:41:27,613
+Its boss admitted that there had been too much automation.
+老板承认，自动化搞过头了。
+
+686
+00:41:27,613 --> 00:41:30,464
+Humans, he wrote, are underrated.
+他写道：人类被低估了。
+
+687
+00:41:30,664 --> 00:41:33,292
+And now the longest run-up in this story.
+现在来讲全片最长的一段助跑。
+
+688
+00:41:33,292 --> 00:41:39,780
+In July 1956, in Changchun, the first truck built in the new China's first car factory
+1956年7月，在长春，新中国第一座汽车厂造出的第一辆卡车
+
+689
+00:41:39,780 --> 00:41:44,415
+rolled out of the gate. It was called Jiefang: Liberation.
+开出了大门。它叫“解放”。
+
+690
+00:41:44,485 --> 00:41:49,397
+In 1978 the whole country still made fewer vehicles in a year
+到1978年，全国一年造的汽车，
+
+691
+00:41:49,397 --> 00:41:52,547
+than Detroit had once made in a fortnight,
+还不如底特律当年两个星期造的多，
+
+692
+00:41:52,547 --> 00:41:55,081
+and hardly any of them were cars.
+其中几乎没有轿车。
+
+693
+00:41:55,281 --> 00:42:01,116
+In April 1983, the first Volkswagen Santana was put together in Shanghai.
+1983年4月，第一辆桑塔纳在上海组装完成。
+
+694
+00:42:01,116 --> 00:42:03,129
+The parts came from abroad.
+零件来自国外。
+
+695
+00:42:03,129 --> 00:42:05,629
+Among the few things that could be bought nearby
+能在附近买到的没几样：
+
+696
+00:42:05,629 --> 00:42:08,904
+were the tyres, the radio, and the aerial.
+轮胎、收音机和天线。
+
+697
+00:42:08,974 --> 00:42:13,236
+Foreign makers could come in, but only with a Chinese partner.
+外国厂商可以进来，但必须找一个中国伙伴。
+
+698
+00:42:13,236 --> 00:42:16,648
+China learned to build other people's cars very well.
+中国学会了把别人的车造得很好，
+
+699
+00:42:16,648 --> 00:42:20,209
+Its own engines were still a generation behind.
+自己的发动机却仍落后一代。
+
+700
+00:42:20,409 --> 00:42:24,689
+Then an engineer called Wan Gang came home from Audi, in Germany,
+后来，在德国奥迪工作的工程师万钢回国，
+
+701
+00:42:24,689 --> 00:42:26,964
+and told the government, more or less:
+他对政府说的话大意是：
+
+702
+00:42:26,964 --> 00:42:29,622
+don't try to catch up. Go round.
+别追了，绕过去。
+
+703
+00:42:29,692 --> 00:42:34,997
+In 2007 he became the minister of science and technology.
+2007年，他当上了科技部部长。
+
+704
+00:42:35,197 --> 00:42:38,721
+And in Shenzhen, a chemist called Wang Chuanfu,
+在深圳，学化学出身的王传福
+
+705
+00:42:38,721 --> 00:42:43,396
+who made batteries for mobile phones, bought a struggling car factory.
+原本造手机电池，却买下了一家不景气的汽车厂。
+
+706
+00:42:43,396 --> 00:42:45,757
+It did not look like a clever idea.
+当时看来，这可不像个聪明主意。
+
+707
+00:42:45,957 --> 00:42:49,396
+There were years of subsidies, and hundreds of new makers,
+接下来是多年的补贴、几百家新厂商、
+
+708
+00:42:49,396 --> 00:42:52,634
+and price wars, and fields full of failures.
+价格战，还有满地的失败者。
+
+709
+00:42:52,634 --> 00:42:56,557
+America had looked just like that. In 1908.
+美国也曾是这副模样，在1908年。
+
+710
+00:42:56,757 --> 00:43:01,543
+In 2009, China became the largest car market in the world.
+2009年，中国成为世界最大的汽车市场。
+
+711
+00:43:01,543 --> 00:43:04,893
+In 2023, the largest exporter.
+2023年，成为最大的出口国。
+
+712
+00:43:04,893 --> 00:43:09,556
+In 2025, it built thirty-four and a half million vehicles,
+2025年，它造了3450万辆汽车，
+
+713
+00:43:09,556 --> 00:43:11,817
+more than a third of the world's total.
+占全世界的三分之一以上。
+
+714
+00:43:11,887 --> 00:43:15,955
+And that year, the firm that had started with telephone batteries
+也是那一年，那家靠手机电池起家的公司，
+
+715
+00:43:15,955 --> 00:43:18,823
+sold more battery cars than Tesla.
+卖出的纯电动车超过了特斯拉。
+
+716
+00:43:19,023 --> 00:43:22,689
+But in between, the line had stopped everywhere at once.
+不过在这中间，全世界的流水线曾同时停下。
+
+717
+00:43:22,689 --> 00:43:29,101
+In 2020 a virus closed the factories. The car makers cancelled their computer chips,
+2020年，一场疫情让工厂关门。汽车厂取消了芯片订单，
+
+718
+00:43:29,101 --> 00:43:32,074
+and the chips went to people who were buying laptops.
+芯片就卖给了买笔记本电脑的人。
+
+719
+00:43:32,144 --> 00:43:35,275
+When the car makers came back, there were none left.
+等汽车厂回过头来，芯片已经没了。
+
+720
+00:43:35,275 --> 00:43:37,900
+Finished cars stood in fields for months,
+成品车在空地上停了好几个月，
+
+721
+00:43:37,900 --> 00:43:40,744
+waiting for a part the size of a fingernail.
+等一个指甲盖大小的零件。
+
+722
+00:43:40,814 --> 00:43:46,071
+By one estimate, nearly eight million cars were not built in 2021.
+据估计，2021年有近八百万辆车没能造出来。
+
+723
+00:43:46,071 --> 00:43:49,746
+The ten-thousand-kilometre line had a cord after all.
+原来那条一万公里长的流水线，也有一根拉绳，
+
+724
+00:43:49,746 --> 00:43:53,007
+It was just that nobody had known where it hung.
+只是没人知道它挂在哪里。
+
+725
+00:43:54,107 --> 00:43:57,326
+One company did better than most, at first.
+起初，有家公司比多数同行从容。
+
+726
+00:43:57,326 --> 00:44:02,338
+After the earthquake of 2011, it had quietly asked for stocks of chips.
+2011年大地震之后，它悄悄让供应商备下了芯片库存。
+
+727
+00:44:02,338 --> 00:44:07,621
+It was Toyota. The inventor of just in time had discovered just in case.
+那就是丰田。发明“准时制”的人，发现了“以防万一”。
+
+728
+00:44:07,821 --> 00:44:09,657
+So. Is it time?
+那么，到时候了吗？
+
+729
+00:44:10,727 --> 00:44:14,036
+In 2026, if the forecasts are right,
+2026年，如果预测没错，
+
+730
+00:44:14,036 --> 00:44:18,161
+twenty-nine of every hundred new cars in the world are electric.
+全世界每一百辆新车里，有二十九辆是电动的。
+
+731
+00:44:18,161 --> 00:44:20,454
+In China, nearly sixty.
+在中国，接近六十辆。
+
+732
+00:44:20,524 --> 00:44:24,807
+In America, in the year 1900, it was thirty-eight.
+而1900年的美国，是三十八辆。
+
+733
+00:44:26,007 --> 00:44:29,379
+After a hundred and twenty-six years of progress,
+经过一百二十六年的进步，
+
+734
+00:44:29,379 --> 00:44:33,299
+the electric car has very nearly caught up with itself.
+电动汽车差一点点，就要追上当年的自己了。
+
+735
+00:44:34,399 --> 00:44:36,229
+It is not a fairy tale.
+这不是童话。
+
+736
+00:44:36,229 --> 00:44:41,204
+Its metals are dug out of the ground by people, some of them badly treated.
+它要的金属，得靠人从地里挖出来，其中一些人受着恶劣的对待。
+
+737
+00:44:41,204 --> 00:44:45,384
+Its electricity is only as clean as the power station.
+它用的电有多干净，要看发电厂有多干净。
+
+738
+00:44:45,454 --> 00:44:49,453
+And in Europe and America, old plants are closing again.
+在欧洲和美国，又有老工厂在关门。
+
+739
+00:44:49,453 --> 00:44:53,391
+In February 2025, one of them was in Brussels.
+2025年2月关掉的一座在布鲁塞尔。
+
+740
+00:44:53,391 --> 00:44:55,903
+It had been making electric cars.
+它造的正是电动车。
+
+741
+00:44:57,103 --> 00:44:59,004
+In Beijing there is a factory
+北京有一座工厂，
+
+742
+00:44:59,004 --> 00:45:03,217
+where a new car can leave the line every seventy-six seconds.
+每七十六秒就能有一辆新车下线。
+
+743
+00:45:03,217 --> 00:45:07,745
+In some of its halls the robots could just as well work in the dark.
+在有些车间里，机器人摸黑也照样干活。
+
+744
+00:45:07,945 --> 00:45:11,369
+They have even tried two robots with arms and legs.
+他们甚至试用了两台有手有脚的机器人。
+
+745
+00:45:11,369 --> 00:45:13,232
+In a trial of three hours,
+在三个小时的测试里，
+
+746
+00:45:13,232 --> 00:45:16,342
+they managed ninety point two per cent of the work.
+它们完成了百分之九十点二的活。
+
+747
+00:45:16,412 --> 00:45:19,065
+Henry Ford would have fired them.
+换了亨利·福特，早把它们开除了。
+
+748
+00:45:20,165 --> 00:45:24,847
+And in a number of American cities, about half a million times a week,
+而在美国的一些城市里，每星期大约五十万次，
+
+749
+00:45:24,847 --> 00:45:28,045
+somebody gets into a car with nobody at the wheel.
+有人坐进一辆没人开的车。
+
+750
+00:45:28,245 --> 00:45:29,995
+So a car that nobody drives
+于是有一天，一辆没人开的车，
+
+751
+00:45:29,995 --> 00:45:33,445
+may one day come out of a factory where nobody works.
+也许会从一座没人干活的工厂里出来。
+
+752
+00:45:33,445 --> 00:45:36,995
+And then, who is there to see that something is wrong?
+那时候，谁来发现出了问题？
+
+753
+00:45:37,245 --> 00:45:38,882
+Who pulls the cord?
+谁来拉那根绳子？
+
+754
+00:45:40,682 --> 00:45:42,636
+This story is usually told
+人们讲这个故事时，
+
+755
+00:45:42,636 --> 00:45:45,974
+as the story of the people who kept the line moving.
+主角通常是让流水线动起来的人。
+
+756
+00:45:45,974 --> 00:45:47,639
+They gave us the car.
+是他们给了我们汽车。
+
+757
+00:45:47,709 --> 00:45:51,617
+But the wage you could live on came from people who sat down.
+可养得起家的工资，来自那些坐下来的人。
+
+758
+00:45:51,617 --> 00:45:55,429
+The belt came from people who asked about the second collision.
+安全带，来自追问“第二次碰撞”的人。
+
+759
+00:45:55,429 --> 00:45:58,908
+Clean air came from a man who stopped to smell it.
+干净的空气，来自一个停下来闻一闻的人。
+
+760
+00:45:58,978 --> 00:46:00,149
+And the cars got better
+而车真正变好，
+
+761
+00:46:00,149 --> 00:46:02,649
+when somebody was finally allowed to say:
+是因为终于有人可以说一句：
+
+762
+00:46:02,649 --> 00:46:05,109
+stop. Something is wrong.
+停。这里不对。
+
+763
+00:46:06,709 --> 00:46:09,255
+In Fremont, the building is still there.
+弗里蒙特的那座厂房还在。
+
+764
+00:46:09,255 --> 00:46:12,205
+It has been in the business for more than sixty years,
+它干这一行六十多年了，
+
+765
+00:46:12,205 --> 00:46:15,728
+under three names, and it is still making cars.
+换过三块招牌，至今还在造车。
+
+766
+00:46:15,798 --> 00:46:17,059
+Is it time?
+到时候了吗？
+
+767
+00:46:18,109 --> 00:46:20,607
+Yes. All right. Come on, then.
+好吧，行。上来吧。
+
+768
+00:46:26,007 --> 00:46:28,335
+We asked the horse for a comment.
+我们请那匹马发表一下看法。
+
+769
+00:46:28,785 --> 00:46:30,865
+It says it will wait and see.
+它说：再等等看。
+
+770
+00:46:33,465 --> 00:46:36,602
+This video was created by Uio and Claude.
+本片由 Uio 和 Claude 制作。
+
+771
+00:46:36,602 --> 00:46:38,125
+Thanks for watching!
+感谢观看！
