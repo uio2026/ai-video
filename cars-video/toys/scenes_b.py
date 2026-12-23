@@ -35,10 +35,10 @@ def think_small(S):
 @scene
 def eggs(S):
     hills(S); f_ = paint('soil', '#7a5636', metal=.04, worn=.1); [lathe('furrow', [(.20, -34), (.20, 34)], f_, (0, 0, .02), 'X', 12) for _ in ()]; V, F, n, m = [], [], 330, 2
-    for i in range(n + 1): x = -14 + 46 * i / n; z = .16 * math.sin(x * 4.2); V += [(x, -4.5, z), (x, 2.4, z)]
+    for i in range(n + 1): x = -14 + 46 * i / n; z = .20 + .16 * math.sin(x * 4.2); V += [(x, -4.5, z), (x, 2.4, z)]
     F = [(i * 2, i * 2 + 2, i * 2 + 3, i * 2 + 1) for i in range(n)]; obj('field', V, F, f_); c = S.car('twocv', 0, -.6, 0, ride=False); E = principled('egg', color='#e9cfa8', rough=.35, coat=.4); bk = paint('basket', '#a8783f', metal=.1); q = empty('basket', (.0, 0, 0), c['root']); lathe('basket', [(0, 0), (.30, 0), (.38, .24), (.35, .24), (.28, .03)], bk, parent=q, n=30); eg = [ball('egg', .095, E, (.17 * math.cos(a) * (a > 0), .17 * math.sin(a), .20), q, (1, 1, 1.3), 18) for a in (0, 1, 2.1, 3.2, 4.2, 5.3)]
     def f(t):
-        x = -4.4 + 1.05 * t; zz = lambda q_: .16 * math.sin(q_ * 4.2); a, b = zz(x - 1.2), zz(x + 1.3); c['root'].location = (x, -.6, (a + b) / 2 + .02); c['root'].rotation_euler[1] = -math.atan2(b - a, 2.5) * .55
+        x = -4.4 + 1.05 * t; zz = lambda q_: .20 + .16 * math.sin(q_ * 4.2); a, b = zz(x - 1.2), zz(x + 1.3); c['root'].location = (x, -.6, (a + b) / 2 + .02); c['root'].rotation_euler[1] = -math.atan2(b - a, 2.5) * .55
         for w, dx in zip(c['wheels'], (-1.2, -1.2, 1.3, 1.3)): w.rotation_euler[1] = (x + 4.4) / c['r']; w.location.z = c['r'] + (zz(x + dx) - (a + b) / 2) * .8
         q.location = (-.30, 0, 1.70 + .02 * math.sin(3 * t)); q.rotation_euler = (0, -c['root'].rotation_euler[1], 0); S.camera.location.x = x + 1.2; S.look.location.x = x + .2
     S.cam((0, -7.0, 1.9), look=(0, 0, .85), lens=44, stop=5.5); S.every(f)

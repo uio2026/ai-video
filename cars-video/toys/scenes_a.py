@@ -70,12 +70,12 @@ def hills(S, era='workshop'):
     """A printed countryside: rolling tin hills, trees, a road."""
     w, k, kc, f, fc = MOOD['crystal']; S.world = world(strength=.75, turn=1.2, back='#bfe0e2'); S.lights = [area((-6, -8, 9), (0, 0, 0), (6, 4), 1200, (1, .93, .8)), area((8, 2, 7), (0, 0, 0), (5, 4), 500, (.8, .9, 1))]
     for i, (y, h, c) in enumerate(((3.0, .6, '#7fa05a'), (6.5, 1.5, '#6b9160'), (10.5, 2.7, '#5a8570'), (15, 4.2, '#6f9d98'))):
-        V, F, n = [], [], 90
-        for j in range(n + 1): x = -34 + 68 * j / n; z = h * (.62 + .38 * math.sin(x * (.42 - .05 * i) + i * 1.9) * math.cos(x * .13 + i)); V += [(x, y, -1.5), (x, y, z), (x, y + .5, z)]
+        V, F, n = [], [], 240
+        for j in range(n + 1): x = -90 + 180 * j / n; z = h * (.62 + .38 * math.sin(x * (.42 - .05 * i) + i * 1.9) * math.cos(x * .13 + i)); V += [(x, y, -1.5), (x, y, z), (x, y + .5, z)]
         for j in range(n): a = j * 3; F += [(a, a + 3, a + 4, a + 1), (a + 1, a + 4, a + 5, a + 2)]
         obj('hill', V, F, paint('hill ' + c, c, metal=.12, worn=.35), smooth=False)
-    box('meadow', (68, 24, .1), (0, -5, -.06), paint('meadow', '#8db063', metal=.1, worn=.3), r=0); box('road', (68, 2.6, .04), (0, 0, .01), paint('road', '#d9c79c', metal=.08, worn=.5), r=0)
-    for i in range(30): x, y = S.rnd.uniform(-28, 28), S.rnd.choice((2.2, 2.5, 4.2, 5.6, 8.5)); e = empty('tree', (x, y, 0 if y < 3 else .55 if y < 6 else 1.1)); rod('trunk', (0, 0, -.6), (0, 0, .7), .07, paint('trunk', '#6b4a2a'), e); g = paint('leaf' + str(i % 3), ('#3f7a4a', '#4f8a3f', '#2f6a55')[i % 3], metal=.15); lathe('crown', [(0, 1.75), (.18, 1.3), (.42, .55), (.40, .45), (0, .45)] if i % 2 else [(0, 1.5), (.35, 1.35), (.5, 1.0), (.38, .62), (0, .5)], g, parent=e, n=20)
+    box('meadow', (190, 24, .1), (0, -5, -.06), paint('meadow', '#8db063', metal=.1, worn=.3), r=0); box('road', (190, 2.6, .04), (0, 0, .01), paint('road', '#d9c79c', metal=.08, worn=.5), r=0)
+    for i in range(64): x, y = S.rnd.uniform(-46, 58), S.rnd.choice((2.2, 2.5, 4.2, 5.6, 8.5)); e = empty('tree', (x, y, 0 if y < 3 else .55 if y < 6 else 1.1)); rod('trunk', (0, 0, -.6), (0, 0, .7), .07, paint('trunk', '#6b4a2a'), e); g = paint('leaf' + str(i % 3), ('#3f7a4a', '#4f8a3f', '#2f6a55')[i % 3], metal=.15); lathe('crown', [(0, 1.75), (.18, 1.3), (.42, .55), (.40, .45), (0, .45)] if i % 2 else [(0, 1.5), (.35, 1.35), (.5, 1.0), (.38, .62), (0, .5)], g, parent=e, n=20)
 def house(at, w=1.6, h=1.3, wall_='#ecd9b0', roof='#a8483a', label=None, rot=0.):
     e = empty('house', at, rot=rot); m = paint('house ' + wall_, wall_, metal=.1); box('walls', (w, 1.2, h), (0, 0, h / 2), m, e, r=.02); V = [(-w / 2 - .1, -.72, h), (w / 2 + .1, -.72, h), (w / 2 + .1, .72, h), (-w / 2 - .1, .72, h), (-w / 2 - .1, 0, h + .75), (w / 2 + .1, 0, h + .75)]; obj('roof', V, [(0, 1, 5, 4), (3, 4, 5, 2), (0, 4, 3), (1, 2, 5), (0, 3, 2, 1)], paint('roof ' + roof, roof, metal=.15), parent=e, smooth=False); d = paint('door', '#5a3a26'); box('door', (.36, .03, .72), (0, -.61, .36), d, e, r=.01); g = principled('pane', color='#9fc1c8', rough=.12, coat=1.)
     for x in (-w * .33, w * .33): box('frame', (.38, .03, .46), (x, -.605, h * .58), paint('frame', '#f7f1e2'), e, r=.01); box('pane', (.30, .03, .38), (x, -.615, h * .58), g, e, r=0)
@@ -97,18 +97,18 @@ def pharmacy(S):
     S.every(f); S.cam((-.6, -6.8, 2.0), (.8, -5.6, 1.8), look=(.6, .8, .95), lens=44, stop=5)
 @scene
 def push_hill(S):
-    hills(S); g = empty('slope', (0, 0, 0)); a = .22; box('ramp', (40, 2.4, .3), (0, 0, -.15), paint('road', '#d9c79c', metal=.08, worn=.5), g, r=0); box('bank', (40, 6, 9), (0, .6, -4.7), paint('meadow', '#8db063', metal=.1), g, r=0); g.rotation_euler[1] = -a; q = trike((0, 0, .02), rider='anna'); q['root'].parent = g; B = []
+    hills(S); g = empty('slope', (0, 0, 0)); a = .22; box('ramp', (40, 2.4, .3), (0, 0, -.15), paint('road', '#d9c79c', metal=.08, worn=.5), g, r=0); box('bank', (40, 6, 9), (0, .6, -4.7), paint('meadow', '#8db063', metal=.1), g, r=0); g.rotation_euler[1] = -a; g.location.z = 1.25; q = trike((0, 0, .02), rider='anna'); q['root'].parent = g; B = []
     for i, y in enumerate((-.42, .42)): c = figure((0, y, 0), 'joe', ('#c9b48a', '#8fa9bd')[i], '#4a4036', 'cap', '#5a4a3a', size=.74, rot=math.pi / 2, base=False); c['root'].parent = g; B.append(c)
     def f(t):
-        x = -2.6 + .52 * t + .09 * math.sin(5 * t); q['root'].location.x = x
-        for i, w in enumerate(q['wheels']): w.rotation_euler[1] = (x + 2.6) / (.62 if i < 2 else .42)
+        x = -2.8 + .40 * t + .07 * math.sin(5 * t); q['root'].location.x = x
+        for i, w in enumerate(q['wheels']): w.rotation_euler[1] = (x + 2.8) / (.62 if i < 2 else .42)
         for i, c in enumerate(B): c['root'].location.x = x - 1.62; c['root'].rotation_euler[1] = .0; c['body'].rotation_euler[0] = .32; c['right'].rotation_euler[0] = c['left'].rotation_euler[0] = -1.45; c['root'].location.z = .05 * abs(math.sin(6 * t + i * 1.6))
-    S.every(f); S.cam((-.6, -6.4, 1.3), (.7, -6.0, 1.7), look=(-1.2, 0, .55), look2=(.6, 0, .95), lens=44, stop=5)
+    S.every(f); S.cam((-1.6, -7.2, 2.3), (1.6, -6.8, 3.0), look=(-2.2, 0, 1.55), look2=(1.9, 0, 2.35), lens=44, stop=5)
 @scene
 def bench(S):
     S.set('workshop', 0, line=False); box('bench', (5.2, 1.5, .14), (0, .5, .72), paint('bench', '#8a5a34', metal=.1), r=.03); [box('leg', (.16, .16, 1.4), (x, y, 0), paint('bench', '#8a5a34'), r=.02) for x in (-2.4, 2.4) for y in (0, 1)]
     for i, x in enumerate((-1.4, 1.2)):
-        p = S.worker(x, 1.75, i=i, act='turn', rate=1.1); V = [(0, 0)]; e = empty('part', (x + .05, .55, .92)); w = wheel(e, (0, 0, .36), .40, .09, paint('raw wheel', '#a87a46'), 'spoke', brass(), 12); S.every(lambda t, w=w, i=i: setattr(w, 'rotation_euler', (0, .5 * t + .12 * math.sin(7 * t + i), 0)))
+        p = S.worker(x, 1.75, i=i, act='turn', rate=1.1); V = [(0, 0)]; e = empty('part', (x + .62, .45, .92)); w = wheel(e, (0, 0, .36), .40, .09, paint('raw wheel', '#a87a46'), 'spoke', brass(), 12); S.every(lambda t, w=w, i=i: setattr(w, 'rotation_euler', (0, .5 * t + .12 * math.sin(7 * t + i), 0)))
     for i in range(9): lathe('cog', [(.05, 0), (.16, 0), (.16, .06), (.05, .06)], (brass(), bare())[i % 2], (S.rnd.uniform(-2.3, 2.3), S.rnd.uniform(0, .3), .80), n=22)
     S.cam((-1.8, -4.6, 2.3), (1.0, -4.2, 2.0), look=(-.4, .8, 1.15), look2=(.4, .8, 1.15), lens=46, stop=3.5)
 @scene

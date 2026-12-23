@@ -19,7 +19,7 @@ P, JOBS, TOTAL = plan(); T0 = [p[0] for p in P]; T = json.loads(Path('build/time
 SIGNS = [s for s in T['shots'] if s['id'].endswith('.sign')]; FILMS = json.loads(Path('archive.json').read_text('utf8')); PHOTOS = json.loads(Path('photos.json').read_text('utf8')); COLOUR = {'dreaming', 'corvair', 'freeway', 'suburbs', 'styling'}
 HD = {'handsall': 'https://archive.org/download/masterhandscomplete4kh264/Master_Hands_complete_4K_h264.mov', 'freeway': 'https://archive.org/download/202248_Freeway_Driving/202248_Freeway_Driving_master.intros.mov'}      # big scans, read from where they are: only the seconds needed
 SLOW = {'market1906': .8, 'fordcars': .8, 'visit': .8, 'highland': .85, 't_line': .85}                             # filmed at 16 to 18 frames a second, transferred at 24 or 30
-ease = cards.ease
+ease = cards.ease; STRICT = False
 
 
 # ------------------------------------------------------------------ archive film
@@ -97,6 +97,7 @@ def picture(i, t):
         n = int(round((age + off) * FPS)); f = None
         for q in (n, n - 1, n + 1, n - 2):
             if f is None and os.path.exists(x := f'build/toys/{job}/{max(0, q):05d}.jpg'): f = cv2.imread(x)
+        if f is None and STRICT: raise FileNotFoundError(f'{job} {n}')
         return f if f is not None else np.full((H, W, 3), 60, 'u1')
     if p[0] == 'A': return grade(_c.get(p, int(round(age * FPS))), p[2:].split('@')[0] not in COLOUR)
     if p[0] == 'P':
@@ -135,6 +136,7 @@ def frame(i):
     return f
 X = ['-c:v', 'libx264', '-preset', 'slow', '-crf', '20', '-tune', 'film', '-profile:v', 'high', '-pix_fmt', 'yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-x264-params', 'keyint=300']
 def part(n):
+    global STRICT; STRICT = True                                                       # a minute is not drawn over a hole
     out = Path(f'build/parts/{n:03d}.mkv'); out.parent.mkdir(parents=True, exist_ok=True); tmp = out.with_suffix('.tmp.mkv'); e = sp.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', '30', '-i', '-', '-vf', 'scale=out_color_matrix=bt709:out_range=tv', '-threads', '4', *X, str(tmp)], stdin=sp.PIPE)
     for i in range(n * PART, min(N, (n + 1) * PART)): e.stdin.write(frame(i).tobytes())
     e.stdin.close(); assert e.wait() == 0; tmp.replace(out); return n
@@ -143,7 +145,7 @@ def ready(n):
     a, b = n * PART / FPS, min(TOTAL, (n + 1) * PART / FPS)
     for t0, t1, p, _, _, job, off in P:
         if t1 <= a or t0 >= b: continue
-        if p[0] == 'T' and any(not Path(f'build/toys/{job}/{int((x - t0 + off) * FPS):05d}.jpg').exists() for x in (max(a, t0), min(b, t1) - .05)): return False
+        if p[0] == 'T' and any(not Path(f'build/toys/{job}/{int((x - t0 + off) * FPS):05d}.jpg').exists() for x in np.arange(max(a, t0), min(b, t1) - .04, .2)): return False
         if p[0] == 'A' and not clip_path(p).exists() or p[0] == 'P' and not Path(f"build/photos/{p[2:].split('/')[0]}.jpg").exists(): return False
     return True
 def render(k=3):
