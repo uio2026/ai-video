@@ -80,6 +80,11 @@ Each film has its own production approach. Many educational films pair a female 
 | 70 | **The Bees Hold a Meeting** · 蜜蜂开会 | Science | How ten thousand homeless bees choose a house with nobody in charge, in stained glass cut like a honeycomb. | 3:38 | [`bees-video`](bees-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 71 | **No Vacancy** · 客满 | Mathematics | A motel with infinitely many rooms is full, and there is still room, until the lamp people come: Cantor's infinities, bent from neon tubes. | 3:42 | [`infinity-video`](infinity-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 72 | **Every Map Is Lying** · 每张地图都在撒谎 | Mathematics | Why no flat map can be right, told by a compass rose on an old engraved chart, over the objections of a sea monster. | 3:32 | [`maps-video`](maps-video/) | Claude Code | Claude Opus 5.6 | Finished |
+| 73 | **Eleven Kilometres Down** · 一万一千米 | Science | One dive without a cut, from a rubber duck to the bottom of the deepest trench and back, lit by whoever lives there. | 3:29 | [`deep-sea-video`](deep-sea-video/) | Claude Code | Claude Opus 5.6 | Finished |
+
+### Eleven Kilometres Down · 一万一千米
+
+There are eleven kilometres of water under the duck, and he doesn't know. The camera sinks past the last red and the last blue, through the largest migration on Earth, by an anglerfish whose lamp works every time, once, over the mud that most of the planet is made of, to a town on a dead whale, over an edge, to the last fish, who looks as if somebody had told him something nice, and to the bottom, where two men stayed for twenty minutes and somebody left a plastic bag. The tuning of the music falls by a semitone for every kilometre, and climbs back in eight seconds. See [the film and production notes](deep-sea-video/).
 
 ### Every Map Is Lying · 每张地图都在撒谎
 
