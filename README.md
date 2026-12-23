@@ -83,6 +83,11 @@ Each film has its own production approach. Many educational films pair a female 
 | 73 | **Eleven Kilometres Down** · 一万一千米 | Science | One dive without a cut, from a rubber duck to the bottom of the deepest trench and back, lit by whoever lives there. | 3:29 | [`deep-sea-video`](deep-sea-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 74 | **Thirty-Eight Microseconds** · 三十八微秒 | Science | How a phone finds a pizza, and why it has to ask Einstein twice, told inside a brass watch. | 2:55 | [`gps-video`](gps-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 75 | **Behind Door Three** · 三号门后 | Mathematics | The only show on television where everybody is wrong: chance, played for real by felt puppets on a set of 1974. | 2:54 | [`probability-video`](probability-video/) | Claude Code | Claude Opus 5.6 | Finished |
+| 76 | **The Wrong Don Quixote** · 冒牌堂吉诃德 | Literature & myth | Somebody else wrote the second part, so Cervantes sent Don Quixote himself to deal with it: the most modern book of 1615, in pen and ink. | 4:14 | [`quixote-video`](quixote-video/) | Claude Code | Claude Opus 5.6 | Finished |
+
+### The Wrong Don Quixote · 冒牌堂吉诃德
+
+In 1614 a stranger brings out his own second part and laughs at Cervantes for being old and having one hand. In the real one, Don Quixote hears two gentlemen reading a book about him, finds that it gets Sancho's wife's name wrong, turns his horse round to prove that he isn't that man, and has one of its characters swear before the mayor that they have never met. Then he comes to his senses and dies, so that nobody can do it again. The plain of La Mancha is made of the print of 1605, the music is La Folía, and the false Don Quixote plays it wrong. See [the film and production notes](quixote-video/).
 
 ### Behind Door Three · 三号门后
 

@@ -116,5 +116,5 @@ Narrators were picked by coin flip on 2026-12-23 and stay fixed on rebuilds.
 | 8 | Eleven Kilometres Down | all | Finished (No. 73) |
 | 9 | Thirty-Eight Microseconds | all | Finished (No. 74) |
 | 10 | Behind Door Three | all | Finished (No. 75) |
-| 11 | The Wrong Don Quixote | – | In progress |
-| 12 | The Last Case | – | Not started |
+| 11 | The Wrong Don Quixote | all | Finished (No. 76) |
+| 12 | The Last Case | – | In progress |
