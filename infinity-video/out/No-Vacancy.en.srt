@@ -1,0 +1,251 @@
+1
+00:00:01,500 --> 00:00:05,320
+I work nights at a motel with infinitely many rooms.
+
+2
+00:00:05,320 --> 00:00:07,727
+Tonight, every one of them is taken.
+
+3
+00:00:08,077 --> 00:00:10,054
+And then the bell goes.
+
+4
+00:00:16,504 --> 00:00:19,350
+One man, one suitcase, no booking.
+
+5
+00:00:19,350 --> 00:00:21,919
+Anywhere else, I'd have to send him away.
+
+6
+00:00:22,069 --> 00:00:24,006
+Here, I pick up the microphone.
+
+7
+00:00:24,006 --> 00:00:28,136
+Would every guest please move to the room next door. One up.
+
+8
+00:00:28,686 --> 00:00:31,868
+One goes to two. Two goes to three.
+
+9
+00:00:31,868 --> 00:00:35,404
+Nobody ends up in the corridor, because there is no last room.
+
+10
+00:00:35,654 --> 00:00:37,812
+Room one is free. Here's your key.
+
+11
+00:00:37,812 --> 00:00:39,694
+Full, plus one, is full.
+
+12
+00:00:40,944 --> 00:00:45,214
+At two in the morning, a bus pulls in. It's infinitely long.
+
+13
+00:00:45,214 --> 00:00:48,302
+I can't see the end of it, and neither can the driver.
+
+14
+00:00:48,552 --> 00:00:50,598
+One up won't do it this time.
+
+15
+00:00:50,598 --> 00:00:54,472
+So: would everybody please look at your room number, and double it.
+
+16
+00:00:54,922 --> 00:00:59,384
+One goes to two. Two goes to four. Three goes to six.
+
+17
+00:00:59,384 --> 00:01:03,192
+They all land in the even rooms, and every odd room is empty.
+
+18
+00:01:03,442 --> 00:01:05,802
+There are infinitely many odd numbers.
+
+19
+00:01:05,802 --> 00:01:08,960
+One for each seat on the bus. Good night.
+
+20
+00:01:10,210 --> 00:01:12,755
+At three, infinitely many buses.
+
+21
+00:01:12,755 --> 00:01:14,909
+Each of them infinitely long.
+
+22
+00:01:15,359 --> 00:01:17,100
+I had a coffee.
+
+23
+00:01:18,050 --> 00:01:22,487
+Then I drew a square. Buses down the side, seats along the top.
+
+24
+00:01:22,487 --> 00:01:24,932
+And I went through it corner by corner.
+
+25
+00:01:25,182 --> 00:01:28,206
+Everybody gets a number, sooner or later.
+
+26
+00:01:28,206 --> 00:01:29,692
+Mostly later.
+
+27
+00:01:30,042 --> 00:01:32,574
+That's the whole secret of this place.
+
+28
+00:01:32,574 --> 00:01:35,646
+If you can stand in a queue, I can find you a room.
+
+29
+00:01:36,996 --> 00:01:39,571
+I began to think there was always room.
+
+30
+00:01:39,571 --> 00:01:42,614
+Then, just before dawn, the lamp people came.
+
+31
+00:01:42,864 --> 00:01:47,902
+They don't have names. Each of them wears a string of lamps that never ends.
+
+32
+00:01:47,902 --> 00:01:52,217
+On, off, on, on, off. And for every string there could be, there's one of them.
+
+33
+00:01:52,467 --> 00:01:54,174
+I said: fine. Form a queue.
+
+34
+00:01:54,174 --> 00:01:55,672
+They said: we can't.
+
+35
+00:01:56,022 --> 00:01:58,073
+Everybody says that.
+
+36
+00:01:59,323 --> 00:02:02,654
+So let's suppose they did, and this is the list.
+
+37
+00:02:02,654 --> 00:02:06,573
+This one in room one, this one in room two, and so on, for ever.
+
+38
+00:02:06,823 --> 00:02:10,488
+Now take the first lamp of the first guest, and switch it.
+
+39
+00:02:10,488 --> 00:02:15,097
+The second lamp of the second guest. Switch it. The third of the third.
+
+40
+00:02:15,547 --> 00:02:18,229
+That makes a new string. So it's one of them.
+
+41
+00:02:18,229 --> 00:02:20,093
+Which room is this one in?
+
+42
+00:02:20,643 --> 00:02:24,579
+Not room one. The first lamp is wrong. Not room two.
+
+43
+00:02:24,579 --> 00:02:27,575
+And not room n, because the nth lamp is different.
+
+44
+00:02:27,925 --> 00:02:31,231
+There's somebody standing here who isn't on my list.
+
+45
+00:02:31,231 --> 00:02:33,176
+And my list was complete.
+
+46
+00:02:34,226 --> 00:02:36,633
+It doesn't matter which list I make.
+
+47
+00:02:36,633 --> 00:02:39,535
+There's always somebody left in the car park.
+
+48
+00:02:41,385 --> 00:02:44,896
+The man who found that out was called Georg Cantor.
+
+49
+00:02:44,896 --> 00:02:47,466
+Some infinities are bigger than others.
+
+50
+00:02:47,816 --> 00:02:52,872
+Important people told him that it was nonsense, and some of them were unkind.
+
+51
+00:02:52,872 --> 00:02:57,520
+He was ill for years, and he died in a clinic in Halle, in 1918.
+
+52
+00:02:58,070 --> 00:03:02,077
+David Hilbert, who thought up this motel, said that nobody
+
+53
+00:03:02,077 --> 00:03:05,798
+would ever drive us out of the paradise that Cantor had made.
+
+54
+00:03:07,448 --> 00:03:11,800
+Cantor had one more question. Is there anything in between?
+
+55
+00:03:11,800 --> 00:03:14,862
+More than my rooms, and fewer than the lamp people?
+
+56
+00:03:15,212 --> 00:03:18,881
+It turns out that the rules of mathematics don't say.
+
+57
+00:03:18,881 --> 00:03:20,762
+You can have it either way.
+
+58
+00:03:21,012 --> 00:03:23,648
+I've worked for managers like that.
+
+59
+00:03:25,098 --> 00:03:27,182
+It's morning. The sign is still on.
+
+60
+00:03:27,182 --> 00:03:28,677
+We're full. Come in.
+
+61
+00:03:29,527 --> 00:03:31,776
+Unless you're wearing lamps.
+
+62
+00:03:34,226 --> 00:03:37,772
+This video was created by Uio and Claude.
+
+63
+00:03:37,772 --> 00:03:39,247
+Thanks for watching!

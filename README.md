@@ -78,6 +78,11 @@ Each film has its own production approach. Many educational films pair a female 
 | 68 | **The King's Unfair Tune** · 国王的难题 | Art & music | how Bach answered a tune that a king made awkward, as a marble machine in which every marble lands on a real note: a fugue to follow voice by voice, a canon played from both ends at once and a staircase whose home keeps moving up | 6:57 | [`fugue-video`](fugue-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 69 | **Tea, or Cha?** · 茶 | History & culture | why nearly the whole world calls tea either *te* or *cha*, painted in cobalt on a turning vase: the first book on tea and its author's lost jokes, smugglers, two wars told without jokes, a gardener in a false pigtail, and the bag | 4:20 | [`tea-video`](tea-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 70 | **The Bees Hold a Meeting** · 蜜蜂开会 | Science | How ten thousand homeless bees choose a house with nobody in charge, in stained glass cut like a honeycomb. | 3:38 | [`bees-video`](bees-video/) | Claude Code | Claude Opus 5.6 | Finished |
+| 71 | **No Vacancy** · 客满 | Mathematics | A motel with infinitely many rooms is full, and there is still room, until the lamp people come: Cantor's infinities, bent from neon tubes. | 3:42 | [`infinity-video`](infinity-video/) | Claude Code | Claude Opus 5.6 | Finished |
+
+### No Vacancy · 客满
+
+The receptionist works nights, and every one of her infinitely many rooms is taken. One more guest is no trouble: everybody moves up one. Nor is an endless bus, nor endlessly many of them. If people can stand in a queue, she can find them a room. Then come guests who each wear a string of lamps that never ends, one for every string there could be. She writes a complete list, flips the lamps on its diagonal, and finds somebody at the desk who isn't on it. What the discovery cost Cantor is told without jokes, and the last question is one that the rules of mathematics leave open. A late-night trio plays, and a scale rises for ever. See [the film and production notes](infinity-video/).
 
 ### The Bees Hold a Meeting · 蜜蜂开会
 
