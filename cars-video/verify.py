@@ -37,12 +37,14 @@ def sound():
 def loudness():
     e = run('-i', M, '-vn', '-af', 'ebur128=peak=true', '-f', 'null', '-').stderr.decode(); e = e[e.rindex('Summary:'):]; q = {k: float(e.split(k + ':')[1].split()[0]) for k in ('I', 'LRA', 'Peak')}; assert -17.5 < q['I'] < -14.5 and q['Peak'] < -1, q; return f'loudness: {q}'
 def _same(f):
-    """A frame of the film against the same frame drawn again."""
-    import cv2; a = np.frombuffer(run('-ss', f'{(f - .5) / 30:.4f}', '-i', M, '-frames:v', '1', '-vf', 'scale=in_color_matrix=bt709:in_range=tv,format=gray', '-f', 'rawvideo', '-').stdout, 'u1').reshape(1080, 1920).astype('f4'); b = film.frame(f).astype('f4') @ np.array([.0722, .7152, .2126], 'f4'); g = lambda x: cv2.GaussianBlur(x, (11, 11), 1.5); ma, mb = g(a), g(b); va, vb, vc = g(a * a) - ma * ma, g(b * b) - mb * mb, g(a * b) - ma * mb; return float((((2 * ma * mb + 6.5) * (2 * vc + 58.5)) / ((ma * ma + mb * mb + 6.5) * (va + vb + 58.5))).mean())
+    """A frame of the film against the same frame drawn again: as it is, and with the grain softened, which the encoder may change freely."""
+    import cv2; a = np.frombuffer(run('-ss', f'{(f - .5) / 30:.4f}', '-i', M, '-frames:v', '1', '-vf', 'scale=in_color_matrix=bt709:in_range=tv,format=gray', '-f', 'rawvideo', '-').stdout, 'u1').reshape(1080, 1920).astype('f4'); b = film.frame(f).astype('f4') @ np.array([.0722, .7152, .2126], 'f4'); g = lambda x: cv2.GaussianBlur(x, (11, 11), 1.5); soft = lambda x: cv2.GaussianBlur(x, (0, 0), 1.2)
+    def ssim(a, b): ma, mb = g(a), g(b); va, vb, vc = g(a * a) - ma * ma, g(b * b) - mb * mb, g(a * b) - ma * mb; return float((((2 * ma * mb + 6.5) * (2 * vc + 58.5)) / ((ma * ma + mb * mb + 6.5) * (va + vb + 58.5))).mean())
+    return ssim(a, b), ssim(soft(a), soft(b))
 def fidelity():
     F = [int(x) for x in np.linspace(60, N - 80, 24)]
-    with ProcessPoolExecutor(3) as ex: q = list(ex.map(_same, F))
-    assert np.mean(q) > .95 and min(q) > .90, (np.mean(q), min(q), F[int(np.argmin(q))] / 30); return f'against frames drawn again: SSIM {np.mean(q):.4f}, lowest {min(q):.4f} at {F[int(np.argmin(q))] / 30:.1f} s'
+    with ProcessPoolExecutor(3) as ex: raw, q = zip(*ex.map(_same, F))
+    assert np.mean(q) > .98 and min(q) > .96 and min(raw) > .85, (np.mean(q), min(q), min(raw), F[int(np.argmin(q))] / 30); return f'against frames drawn again: SSIM {np.mean(q):.4f}, lowest {min(q):.4f} at {F[int(np.argmin(q))] / 30:.1f} s; with the grain {np.mean(raw):.3f}'
 def sources():
     C, Q = (json.loads(Path(p).read_text('utf8')) for p in ('build/credits.json', 'photos.json')); used = {p[2][2:].split('/')[0] for p in film.P if p[2][0] == 'P'}; assert used <= set(C), used - set(C); text = Path('CREDITS.md').read_text('utf8'); miss = [k for k in used if C[k]['title'] not in text]; assert not miss, miss; return f'sources: {len(used)} photographs, all credited'
 if __name__ == '__main__':
