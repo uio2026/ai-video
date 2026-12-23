@@ -74,10 +74,15 @@ Each film has its own production approach. Many educational films pair a female 
 | 64 | **The Applause** · 掌声 | Art & music | Beethoven's Ninth movement by movement, scratched into black film from the real notes of two 1923 recordings, and the evening when an audience clapped so that he could see it | 6:40 | [`ninth-video`](ninth-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 65 | **The Third Wish** · 第三个愿望 | AI | where AI may be going and what to do about it, as a coloured shadow play about a woodcutter, a sausage and the wish worth keeping, with a forecast that says how sure it is and a narrator who turns out to live in the lamp | 8:49 | [`third-wish-video`](third-wish-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 66 | **Lost Property** · 失物招领 | Animated short | a wordless short about a red umbrella that is left on the last train and goes home through a storm, with a cat, to arrive exactly when the rain stops | 2:13 | [`lost-property-video`](lost-property-video/) | Claude Code | Claude Opus 5.6 | Finished |
+| 67 | **Are We There Yet?** · 到了没有 | Literature & myth | *Journey to the West*, in Chinese, as a road trip with terrible colleagues, printed like New Year woodcuts: one skeleton fought three times, one fan borrowed three times, a library of blank paper, and an eighty-first ordeal that is only a forgotten question | 6:07 | [`journey-west-video`](journey-west-video/) | Claude Code | Claude Opus 5.6 | Finished |
+
+### Are We There Yet? · 到了没有
+
+A monk walks 108,000 li to fetch the scriptures, with a monkey who could do it in one somersault, a pig who proposes to go home at every obstacle, a river demon who reports what everybody can see, and a horse nobody has asked. The jokes are mostly the novel's own, checked in the original chapters, including the scriptures that turn out to be blank because nobody brought the librarians a present. Every picture is printed from one black block and five coloured ones, a little out of register. Then the Monkey feels for the band on his head. See [the film and production notes](journey-west-video/).
 
 ### Lost Property · 失物招领
 
-A red umbrella is left behind on the last train and given a shelf and a paper tag. Then a storm breaks the window open, and it sets off for home across a rain city at night. It rolls in circles, is blown inside out, stops for a cat that is wetter than it is, and arrives at the exact moment when nobody needs an umbrella. There are no words. The canopy is a small simulation of eight sprung ribs in a gusting wind, the puddles really mirror the street, and when the rain stops, so does the band.
+A red umbrella is left behind on the last train and given a shelf and a paper tag. Then a storm breaks the window open, and it sets off for home across a rain city at night. It rolls in circles, is blown inside out, stops for a cat that is wetter than it is, and arrives at the exact moment when nobody needs an umbrella. There are no words. The canopy is a small simulation of eight sprung ribs in a gusting wind, the puddles really mirror the street, and when the rain stops, so does the band. See [the film and production notes](lost-property-video/).
 
 ### The Third Wish · 第三个愿望
 

@@ -107,8 +107,8 @@ Narrators were picked by coin flip on 2026-12-23 and stay fixed on rebuilds.
 | Order | Film | Last finished step | Status |
 |---|---|---|---|
 | 1 | Lost Property | all | Finished (No. 66) |
-| 2 | Are We There Yet? | script | In progress |
-| 3 | The King's Unfair Tune | – | Not started |
+| 2 | Are We There Yet? | all | Finished (No. 67) |
+| 3 | The King's Unfair Tune | research | In progress |
 | 4 | Tea, or Cha? | – | Not started |
 | 5 | The Bees Hold a Meeting | – | Not started |
 | 6 | No Vacancy | – | Not started |
