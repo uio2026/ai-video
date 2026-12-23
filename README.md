@@ -77,6 +77,11 @@ Each film has its own production approach. Many educational films pair a female 
 | 67 | **Are We There Yet?** · 到了没有 | Literature & myth | *Journey to the West*, in Chinese, as a road trip with terrible colleagues, printed like New Year woodcuts: one skeleton fought three times, one fan borrowed three times, a library of blank paper, and an eighty-first ordeal that is only a forgotten question | 6:07 | [`journey-west-video`](journey-west-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 68 | **The King's Unfair Tune** · 国王的难题 | Art & music | how Bach answered a tune that a king made awkward, as a marble machine in which every marble lands on a real note: a fugue to follow voice by voice, a canon played from both ends at once and a staircase whose home keeps moving up | 6:57 | [`fugue-video`](fugue-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 69 | **Tea, or Cha?** · 茶 | History & culture | why nearly the whole world calls tea either *te* or *cha*, painted in cobalt on a turning vase: the first book on tea and its author's lost jokes, smugglers, two wars told without jokes, a gardener in a false pigtail, and the bag | 4:20 | [`tea-video`](tea-video/) | Claude Code | Claude Opus 5.6 | Finished |
+| 70 | **The Bees Hold a Meeting** · 蜜蜂开会 | Science | How ten thousand homeless bees choose a house with nobody in charge, in stained glass cut like a honeycomb. | 3:38 | [`bees-video`](bees-video/) | Claude Code | Claude Opus 5.6 | Finished |
+
+### The Bees Hold a Meeting · 蜜蜂开会
+
+Ten thousand sisters hang from a branch with food for about three days. Scouts measure hollows with their feet and come home to dance a map, which the viewer learns to read. Good houses get longer dances, nobody votes on hearsay, and a colleague may butt you with her head and beep. The debate is played by a simulation of the real rules: the second-best house leads for hours and loses, and over a thousand meetings the best house wins 821. Every house has its own tune, as loud as its supporters. The queen is in the middle all the time, and nobody asks her. See [the film and production notes](bees-video/).
 
 ### Tea, or Cha? · 茶
 

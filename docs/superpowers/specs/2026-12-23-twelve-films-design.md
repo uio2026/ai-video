@@ -110,8 +110,8 @@ Narrators were picked by coin flip on 2026-12-23 and stay fixed on rebuilds.
 | 2 | Are We There Yet? | all | Finished (No. 67) |
 | 3 | The King's Unfair Tune | all | Finished (No. 68) |
 | 4 | Tea, or Cha? | all | Finished (No. 69) |
-| 5 | The Bees Hold a Meeting | voice, look | In progress |
-| 6 | No Vacancy | – | Not started |
+| 5 | The Bees Hold a Meeting | all | Finished (No. 70) |
+| 6 | No Vacancy | – | In progress |
 | 7 | Every Map Is Lying | – | Not started |
 | 8 | Eleven Kilometres Down | – | Not started |
 | 9 | Thirty-Eight Microseconds | – | Not started |
