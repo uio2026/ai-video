@@ -128,7 +128,7 @@ def kanban(S):
     S.set('andon', 0); k = S.cue[2] if S.cue[2] < S.D else S.D * .5; C_ = []
     for i, x in enumerate((-3.4, 0, 3.4)):
         w = S.worker(x, 1.85, i=i, act='still', era='japan'); e = empty('tray', (x, -.1, 0)); box('tray', (1.3, .9, .08), (0, 0, .05), paint('tray', '#4f8f74'), e, r=.02); p = lathe('part', [(.08, 0), (.34, 0), (.36, .08), (.34, .16), (.08, .16)], (bare(), brass(), bare())[i], (0, 0, .10), parent=e, n=30); C_.append((w, e, p))
-    K = [S.label('kanban', (0, 0, 0), .72, rot=(-.5, 0, 0)) for _ in range(2)]
+    K = [S.label('kanban', (0, 0, 0), .86, metal=0, worn=0, rot=(-.22, 0, 0)) for _ in range(2)]
     def f(t):
         T_ = 3.2; u = max(0, t - 1.0) / T_; n = math.floor(u); w = u - n
         for i, q in enumerate(K): a, b = (3.4 - 3.4 * i, 0 - 3.4 * i); s = ramp(w, .02 + .22 * i, .20 + .22 * i); q.location = (a + (b - a) * s, -.85, .55 + .6 * math.sin(math.pi * s))
