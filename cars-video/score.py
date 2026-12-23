@@ -179,7 +179,7 @@ def line_noise(d, rate, f=1.):
     while k < d - .15: c = clack(f * rng.uniform(.94, 1.06)) * rng.uniform(.5, 1.); i = int(k * SR); x[i:i + len(c)] += .5 * c[:len(x) - i]; k += 1 / rate
     return x * np.minimum(1, np.minimum(tt(d) * 6, (d - tt(d)) * 6))
 ERA_RATE = dict(rag=2.2, hot=2.6)
-SPEED = dict(rope_hangs=.55, rope_ask=.55, cast=.78, waiting=.7, title=1.3, firstask=.8, selden=.5, clock=1.2, black=1.05, loud=3., colour=1., notebooks=1.1, asksmall=.8, heaps=.8, andon=.62, fewerstops=.95, lordstown=3.1, nummi=.6, okay=.7, pony=.55, asksuv=.8, nano=.5, credit_stops=1.1, dark=1., question=.8, humanoids=.5, fired=1.1, goodbye=1.1, pulls=.55, choke=1., stop20=1.1, handshake=.45, piglet=.55, stopped=1.4, aboard=.9)
+SPEED = dict(rope_hangs=.55, rope_ask=.55, cast=1.79, waiting=.7, title=1.3, firstask=.8, selden=.5, clock=1.2, black=1.05, loud=3., colour=1., notebooks=1.1, asksmall=.8, heaps=.8, andon=.62, fewerstops=.95, lordstown=3.1, nummi=.6, okay=.7, pony=.55, asksuv=.8, nano=.5, credit_stops=1.1, dark=1., question=.8, humanoids=.5, fired=1.1, goodbye=1.1, pulls=.55, choke=1., stop20=1.1, handshake=.45, piglet=.55, stopped=1.4, aboard=.9)
 
 
 def effects(total, H):
@@ -233,7 +233,8 @@ def effects(total, H):
             if n == 'twofaced': put(J(c[5]) - .1, rec('cadillac', 10, max(.5, t1 - J(c[5]))), .16)
             if n in ('dark', 'choke', 'question', 'humanoids'): [put(t0 + x, rec('servo', 0), .05, rng.uniform(-.6, .6)) for x in np.arange(.4, d - 1, .9)]; [put(t0 + x, hiss(.10, 2500, 12000) * np.exp(-tt(.10) * 40), .10, rng.uniform(-.5, .5)) for x in np.arange(1.1, d - .5, 1.37)]
             if n == 'cells': [put(J(c[3] + .8 + .07 * i) + .9, pop(), .10, .5) for i in range(12, 72, 2) if J(c[3] + .8 + .07 * i) + .9 < t1]
-            if n == 'justincase': [put(t0 + .7 + .07 * i, thud(), .05, -.5 + i / 36) for i in range(36)]
+            if n == 'justincase': [put(t0 + .7 + .07 * i, thud(), .05, -.5 + i / 36) for i in range(36)]; put(J(c[2]) + 1.95, clang(), .11, .3)
+            if n == 'shares': put(J(.15), ding(1568.), .13, -.2); put(J(1.05), ding(1318.5), .13, -.2); put(J(c[2]) - 2.0, rec('motor', 3, 2.5), .05, .4)
             if n == 'shares': [put(J(x + i * .024) + .3, clack(1.3), .06, q) for x, q in ((c[2], -.5), (c[3], 0), (c[4] + 1.0, .5)) for i in range(50)]
             if n == 'aboard': put(J(c[1]) + .3, rec('chain', 14, 3.2, .3), .13); put(J(c[1]) + 2.8, clang(), .13); put(J(c[1]) + 3.4, ding(1568), .10); put(J(c[1]) + 3.7, ding(2093), .10)
             if n == 'horse_end': put(t0 + .4, rec('hooves', 30, 1.6), .06); put(J(c[1]) + .1, clang(), .10, .5)
