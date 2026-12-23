@@ -189,18 +189,18 @@ def nut(S):
     [S.worker(x, 1.75, i=i, act='turn', rate=1.0) for i, x in enumerate((-2.3, 0, 2.3))]
     def f(t):
         for i, (e, b, n) in enumerate(P_):
-            q = t / step - i + 2.6; k = math.floor(q); w = q - k; x = -4.6 + 2.3 * (k + ease(min(1, w * 2.2)) - 0); e.location.x = x; u = ease((w - .5) * 2.4) if w > .5 else 0; b.location.z = 1.6 * (1 - u) if k == 0 else 0 if k > 0 else 9; n.location.z = 1.4 * (1 - u) if k == 1 else 0 if k > 1 else 9; n.rotation_euler[2] = 9 * u if k == 2 else 9 if k > 2 else 0
+            q = t / step - i + 2.6; k = math.floor(q); w = q - k; x = -4.6 + 2.3 * (k + ease(min(1, w * 2.2)) - 0); e.location.x = x; u = ease((w - .5) * 2.4) if w > .5 else 0; b.location.z = 2.9 * (1 - u) if k == 0 else 0 if k > 0 else 9; n.location.z = 2.7 * (1 - u) if k == 1 else 0 if k > 1 else 9; n.rotation_euler[2] = 9 * u if k == 2 else 9 if k > 2 else 0
             if k == 2: n.location.z = -.12 * u
             if k > 2: n.location.z = -.12
     S.every(f); S.cam((-1.8, -5.2, 2.3), (1.4, -4.8, 2.0), look=(-.8, .3, .75), look2=(.6, .3, .75), lens=42, stop=4.5)
 @scene
 def inspect(S):
-    S.set('crystal', 0, line=False, wall=False); wp = paint('wallpaper', '#d9b7a0', metal=.08); box('back', (8, .1, 5), (0, 2.2, 1.6), wp, r=0); box('side', (.1, 5, 5), (-3.6, 0, 1.6), wp, r=0); box('boards', (8, 6, .1), (0, 0, -.75), paint('boards', '#8a5a34', metal=.1), r=0); [box('stripe', (.10, .02, 5), (x * .62 - 3.4, 2.14, 1.6), paint('stripe', '#c9998a', metal=.08), r=0) for x in range(12)]
+    S.set('crystal', 0, line=False, wall=False); wp = paint('wallpaper', '#d9b7a0', metal=.08); box('back', (14, .1, 5), (3, 2.2, 1.6), wp, r=0); box('side', (.1, 5, 5), (-3.6, 0, 1.6), wp, r=0); box('boards', (14, 6, .1), (3, 0, -.75), paint('boards', '#8a5a34', metal=.1), r=0); [box('stripe', (.10, .02, 5), (x * .62 - 3.4, 2.14, 1.6), paint('stripe', '#c9998a', metal=.08), r=0) for x in range(20)]
     bd = paint('bedstead', '#e8c65a', metal=.8); box('mattress', (1.9, 1.3, .30), (-2.1, 1.1, -.15), paint('sheet', '#f3efe6', metal=.05, worn=.1), r=.08); box('blanket', (1.2, 1.36, .33), (-1.75, 1.1, -.13), paint('blanket', '#3f6f8c', metal=.05), r=.08); box('pillow', (.40, .85, .18), (-2.78, 1.1, .08), paint('sheet', '#f3efe6'), r=.08); [rod('rail', (-3.08, .45 + i * .26, -.6), (-3.08, .45 + i * .26, .75), .025, bd) for i in range(6)]
     box('table', (1.3, .8, .08), (1.9, 1.2, .15), paint('table', '#7a4a26'), r=.02); [rod('leg', (1.9 + x, 1.2 + y, -.7), (1.9 + x, 1.2 + y, .12), .04, paint('table', '#7a4a26')) for x in (-.55, .55) for y in (-.3, .3)]; G = principled('beer', color='#5a3a1c', rough=.08, coat=1.); bt = [lathe('bottle', [(0, .46), (.045, .46), (.05, .30), (.11, .22), (.11, 0), (0, 0)], G, (1.65 + i * .28, 1.15, .19), n=20) for i in range(3)]
-    i_ = figure((.3, -.3, -.7), 'boss', '#3a3f46', '#2b2f36', 'bowler', '#1f1d1c', tie='#2f5f4a', rot=.5); h = figure((2.9, .4, -.7), 'joe', '#dfe3dc', '#33506e', 'cap', '#5b5146', rot=-.9); w = figure((3.5, -.35, -.7), 'rosa', '#d9cdb4', '#7a3f3a', None, skirt=True, bib=False, rot=-1.0); note = S.label('saved', (0, 0, 0), .52, rot=(-1.2, 0, 0), parent=i_['lhand']); note.location = (0, -.36, .06)
+    i_ = figure((.3, -.3, -.7), 'boss', '#3a3f46', '#2b2f36', 'bowler', '#1f1d1c', tie='#2f5f4a', rot=.5); h = figure((2.72, .4, -.7), 'joe', '#dfe3dc', '#33506e', 'cap', '#5b5146', rot=-.9); w = figure((3.08, -.45, -.7), 'rosa', '#d9cdb4', '#7a3f3a', None, skirt=True, bib=False, rot=-1.0); note = S.label('saved', (0, 0, 0), .52, rot=(-1.2, 0, 0), parent=i_['lhand']); note.location = (0, -.36, .06)
     def f(t): i_['left'].rotation_euler[0] = -.95; i_['right'].rotation_euler = (-1.05, 0, .35 + .06 * math.sin(16 * t)); k = S.cue[2] if S.cue[2] < S.D else 2; i_['root'].rotation_euler[2] = .5 + 1.6 * ramp(t, k, k + .6) - 2.6 * ramp(t, k + 1.5, k + 2.1); i_['head'].rotation_euler = (.35, 0, .1 * math.sin(3 * t)); h['head'].rotation_euler[2] = .3 * math.sin(2 * t); [setattr(b.location, 'z', .19 - .9 * ramp(t, k + .2, k + .6)) for b in bt]
-    S.every(f); S.cam((1.0, -6.4, 1.7), (.4, -5.7, 1.5), look=(.1, .5, .65), lens=42, stop=6)
+    S.every(f); S.cam((1.0, -6.6, 1.7), (.5, -6.0, 1.5), look=(.35, .5, .65), lens=38, stop=6)
 @scene
 def black(S):
     cs = ['#a8322a', '#3f6f4a', '#33578a', '#7d8488']; S.set('crystal', 1.05); k = S.cue[2] if S.cue[2] < S.D else S.D * .55
