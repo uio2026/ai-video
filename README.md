@@ -82,6 +82,11 @@ Each film has its own production approach. Many educational films pair a female 
 | 72 | **Every Map Is Lying** · 每张地图都在撒谎 | Mathematics | Why no flat map can be right, told by a compass rose on an old engraved chart, over the objections of a sea monster. | 3:32 | [`maps-video`](maps-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 73 | **Eleven Kilometres Down** · 一万一千米 | Science | One dive without a cut, from a rubber duck to the bottom of the deepest trench and back, lit by whoever lives there. | 3:29 | [`deep-sea-video`](deep-sea-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 74 | **Thirty-Eight Microseconds** · 三十八微秒 | Science | How a phone finds a pizza, and why it has to ask Einstein twice, told inside a brass watch. | 2:55 | [`gps-video`](gps-video/) | Claude Code | Claude Opus 5.6 | Finished |
+| 75 | **Behind Door Three** · 三号门后 | Mathematics | The only show on television where everybody is wrong: chance, played for real by felt puppets on a set of 1974. | 2:54 | [`probability-video`](probability-video/) | Claude Code | Claude Opus 5.6 | Finished |
+
+### Behind Door Three · 三号门后
+
+Three doors, a car and two goats, and ten thousand letters to a woman who was right. A thousand games are played, and switching wins 681 of them. Twenty-three people at a party make 253 pairs, so a shared birthday is no surprise. A positive test is less frightening once you count people and not percent, and a roulette wheel doesn't know that you are there. Nobody wins anything, except the goat. The studio band has a wah pedal, the tape drops out now and then, and in the round about the disease there are no jokes. See [the film and production notes](probability-video/).
 
 ### Thirty-Eight Microseconds · 三十八微秒
 
