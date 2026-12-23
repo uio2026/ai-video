@@ -75,6 +75,11 @@ Each film has its own production approach. Many educational films pair a female 
 | 65 | **The Third Wish** · 第三个愿望 | AI | where AI may be going and what to do about it, as a coloured shadow play about a woodcutter, a sausage and the wish worth keeping, with a forecast that says how sure it is and a narrator who turns out to live in the lamp | 8:49 | [`third-wish-video`](third-wish-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 66 | **Lost Property** · 失物招领 | Animated short | a wordless short about a red umbrella that is left on the last train and goes home through a storm, with a cat, to arrive exactly when the rain stops | 2:13 | [`lost-property-video`](lost-property-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 67 | **Are We There Yet?** · 到了没有 | Literature & myth | *Journey to the West*, in Chinese, as a road trip with terrible colleagues, printed like New Year woodcuts: one skeleton fought three times, one fan borrowed three times, a library of blank paper, and an eighty-first ordeal that is only a forgotten question | 6:07 | [`journey-west-video`](journey-west-video/) | Claude Code | Claude Opus 5.6 | Finished |
+| 68 | **The King's Unfair Tune** · 国王的难题 | Art & music | how Bach answered a tune that a king made awkward, as a marble machine in which every marble lands on a real note: a fugue to follow voice by voice, a canon played from both ends at once and a staircase whose home keeps moving up | 6:57 | [`fugue-video`](fugue-video/) | Claude Code | Claude Opus 5.6 | Finished |
+
+### The King's Unfair Tune · 国王的难题
+
+In May 1747 the King of Prussia handed Johann Sebastian Bach a tune that sets out politely, falls down a hole and creeps back out one half-step at a time. The film shows what he made of it. Every voice is a marble, every bar on its track is a note, and the marble arrives exactly when it sounds, so you can follow the red one or the blue one through a fugue, watch two marbles run along one line from opposite ends, and climb a spiral staircase that comes home a step higher each time. The notes are Bach's own, checked against a public-domain score. The king never answered, as far as anybody knows. But he remembered the tune. See [the film and production notes](fugue-video/).
 
 ### Are We There Yet? · 到了没有
 
