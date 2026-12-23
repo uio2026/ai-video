@@ -32,12 +32,12 @@ def rope_ask(S):
     S.every(f); S.cam((-.6, -5.2, 1.9), (.1, -4.3, 1.95), look=(.2, 1, 1.35), look2=(.4, 1, 1.45), lens=52, stop=3.2)
 @scene
 def cast(S):
-    S.set('deco', .78); W = [dict(face='tom', shirt='#8fa9bd', trousers='#33506e', hat='cap'), dict(face='rosa', shirt='#d9cdb4', trousers='#5a4634', hat='beret', hat_color='#b8322a', skirt=True), dict(face='boss', shirt='#2b2d33', trousers='#2b2d33', hat='top', hat_color='#191a1d', tie='#b8322a'), dict(face='clerk', shirt='#5a6b7a', trousers='#3a4654', hat=None, tie='#2b2622'), dict(face='anna', shirt='#6d4a72', trousers='#4a3350', hat='fedora', hat_color='#e9d9b4', skirt=True, bib=False), dict(face='joe', shirt='#7a7a52', trousers='#6b6b48', hat='officer', hat_color='#5b5c3c', tie='#4a4b32')]
+    v = 7.9 / (S.cue[3] + 2.0 - S.cue[2] - 1.3); X0 = 3.1 - v * (S.cue[2] + 1.3); S.set('deco', v); [S.car(n, X0 + 3.4 + 4.5 * i, 0) for i, n in enumerate(('sedan20', 'beetle', 'civic', 'model_t'))]; W = [dict(face='tom', shirt='#8fa9bd', trousers='#33506e', hat='cap'), dict(face='rosa', shirt='#d9cdb4', trousers='#5a4634', hat='beret', hat_color='#b8322a', skirt=True), dict(face='boss', shirt='#2b2d33', trousers='#2b2d33', hat='top', hat_color='#191a1d', tie='#b8322a'), dict(face='clerk', shirt='#5a6b7a', trousers='#3a4654', hat=None, tie='#2b2622'), dict(face='anna', shirt='#6d4a72', trousers='#4a3350', hat='fedora', hat_color='#e9d9b4', skirt=True, bib=False), dict(face='joe', shirt='#7a7a52', trousers='#6b6b48', hat='officer', hat_color='#5b5c3c', tie='#4a4b32')]
     x = -4.6
     def ride(o, x0, a=0.): S.every(lambda t: (setattr(o['root'].location, 'x', x0 + S.pos(t)), setattr(o['root'].rotation_euler, 'x', .03 * math.sin(6 * t + x0))))
-    for i, k in enumerate(W): p = figure((0, 0, 0), size=1., **k); p['root'].rotation_euler[2] = .1; ride(p, 3.4 - i * 1.55); S.every(lambda t, p=p, i=i: (setattr(p['head'], 'rotation_euler', (0, 0, .3 * math.sin(1.1 * t + i))), setattr(p['right'], 'rotation_euler', (-.3 - .5 * (i == 0), 0, 0))))
-    for i in range(2): r = tin_robot((0, 0, .02), rot=.1, color=('#7f96a3', '#b8705a')[i]); ride(r, 3.4 - (6 + i) * 1.55); S.every(lambda t, r=r, i=i: (setattr(r['left'], 'rotation_euler', (.6 * math.sin(4 * t + i), 0, 0)), setattr(r['right'], 'rotation_euler', (-.6 * math.sin(4 * t + i), 0, 0))))
-    h = horse((0, 0, 0), rot=0); ride(h, 3.4 - 8 * 1.55 - .8); S.every(lambda t: setattr(h['neck'], 'rotation_euler', (0, .08 * math.sin(2 * t), 0)))
+    for i, k in enumerate(W): p = figure((0, 0, 0), size=1., **k); p['root'].rotation_euler[2] = .1; ride(p, X0 - i * 1.55); S.every(lambda t, p=p, i=i: (setattr(p['head'], 'rotation_euler', (0, 0, .3 * math.sin(1.1 * t + i))), setattr(p['right'], 'rotation_euler', (-.3 - .5 * (i == 0), 0, 0))))
+    for i in range(2): r = tin_robot((0, 0, .02), rot=.1, color=('#7f96a3', '#b8705a')[i]); ride(r, X0 - (6 + i) * 1.55); S.every(lambda t, r=r, i=i: (setattr(r['left'], 'rotation_euler', (.6 * math.sin(4 * t + i), 0, 0)), setattr(r['right'], 'rotation_euler', (-.6 * math.sin(4 * t + i), 0, 0))))
+    h = horse((0, 0, 0), rot=0); ride(h, X0 - 8 * 1.55 - .8); S.every(lambda t: setattr(h['neck'], 'rotation_euler', (0, .08 * math.sin(2 * t), 0)))
     S.cam((-1.6, -6.6, 2.1), (-.6, -6.2, 2.0), look=(-1.2, 0, 1.05), look2=(-.2, 0, 1.05), lens=44, stop=5)
 @scene
 def waiting(S):

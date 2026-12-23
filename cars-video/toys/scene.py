@@ -88,7 +88,7 @@ class Scene:
         s.every(f); return c
 
 
-def render(fn, name, dur, cue, still=None, scale=100, samples=14, fps=30, part=(0, 1)):
+def render(fn, name, dur, cue, still=None, use=None, scale=100, samples=10, fps=30, part=(0, 1)):
     """still: times to draw into build/look; otherwise all frames of part i of n go to build/toys/<name>."""
     clear(); st = settings(samples, scale, fps); s = Scene(name, dur, cue); fn(s); d = ROOT / f'build/toys/{name}'
     def at(t, path):
@@ -97,7 +97,13 @@ def render(fn, name, dur, cue, still=None, scale=100, samples=14, fps=30, part=(
     if still is not None:
         for t in still: at(t, ROOT / f'build/look/{name}_{t:05.1f}.jpg')
         return
-    d.mkdir(parents=True, exist_ok=True); n = math.ceil(dur * fps) + 1; i, k = part
+    d.mkdir(parents=True, exist_ok=True); n = math.ceil(dur * fps) + 1; i, k = part; want = []
     for f in range(n * i // k, n * (i + 1) // k):
+        if use and not any(a <= f / fps <= b + .04 for a, b in use): continue          # the film is looking at something else
         p = d / f'{f:05d}.jpg'
-        if not p.exists() or p.stat().st_size < 2000: at(f / fps, p)
+        if not p.exists() or p.stat().st_size < 2000: want.append(f)
+    bpy.app.handlers.frame_change_pre.clear(); bpy.app.handlers.frame_change_pre.append(lambda sc, *_: [f(sc.frame_current / fps) for f in s.fns])
+    while want:                                                                        # frames in a row are drawn as one animation, which spares Blender a new start for each
+        j = 1
+        while j < len(want) and want[j] == want[j - 1] + 1: j += 1
+        st.frame_start, st.frame_end = want[0], want[j - 1]; st.render.filepath = str(d / '#####'); bpy.ops.render.render(animation=True); want = want[j:]

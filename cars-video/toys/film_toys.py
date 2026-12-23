@@ -2,12 +2,12 @@
 
 A few Blender processes share the work, six scenes to a process, in the order of the film. Progress goes to build/toys.log.
 """
-import json, os, subprocess as sp, sys, threading, time
+import json, math, os, subprocess as sp, sys, threading, time
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]; os.chdir(ROOT); BL = os.environ.get('BLENDER', 'blender')
 J = json.loads(Path('build/jobs.json').read_text('utf8')); n = int(sys.argv[1]) if sys.argv[1:] else 3; only = sys.argv[2:]
 def count(k): d = Path('build/toys', k); return len(list(d.glob('*.jpg'))) if d.is_dir() else 0
-def need(k): import math; return math.ceil(J[k]['dur'] * 30) + 1
+def need(k): return sum(any(a <= f / 30 <= b + .04 for a, b in J[k]['use']) for f in range(math.ceil(J[k]['dur'] * 30) + 1))
 todo = [k for k in J if count(k) < need(k) and (not only or k[:2] in only)]; batches = [todo[i:i + 6] for i in range(0, len(todo), 6)]; lock = threading.Lock(); log = open('build/toys.log', 'a', encoding='utf8'); t0 = time.time()
 def work():
     while True:

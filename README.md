@@ -85,6 +85,11 @@ Each film has its own production approach. Many educational films pair a female 
 | 75 | **Behind Door Three** · 三号门后 | Mathematics | the only show on television where everybody is wrong: chance, played for real by felt puppets on a set of 1974 | 2:54 | [`probability-video`](probability-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 76 | **The Wrong Don Quixote** · 冒牌堂吉诃德 | Literature & myth | somebody else wrote the second part, so Cervantes sent Don Quixote himself to deal with it: the most modern book of 1615, in pen and ink | 4:14 | [`quixote-video`](quixote-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 77 | **The Last Case** · 最后一例 | History & culture | how people ended smallpox, in black woodcuts, with one red thread that goes from arm to arm and stops | 4:46 | [`smallpox-video`](smallpox-video/) | Claude Code | Claude Opus 5.6 | Finished |
+| 78 | **Don't Stop the Line** · 别停线 | History & culture | the history of the car industry, from Benz to the robotaxi, told by tin toys and archive film through everyone who ever stopped the assembly line, with an electric car that has been asking since 1900 whether it is time | 46:41 | [`cars-video`](cars-video/) | Claude Code | Claude Opus 5.6 | In progress |
+
+### Don't Stop the Line · 别停线
+
+In 1984 some experienced car workers in California were shown a rope and asked the same thing again and again: is it really okay that I can stop the line? The film goes back to a horse in New York to explain why that was a strange question, and forward to a factory where the robots could work in the dark to ask who is left to pull. Thirty wind-up tin cars, printed flat and then bent like the real toys, ride one conveyor through fourteen chapters, between Ford's own reels, *Master Hands* and the photographs of Flint. Forced labour, the Hunger March and Vincent Chin are told without toys and without jokes. The music has the same rule as the line: when somebody stops it, the band stops too. See [the film and production notes](cars-video/).
 
 ### The Last Case · 最后一例
 

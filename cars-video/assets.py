@@ -24,7 +24,7 @@ def get(url, path, tries=10):
             if size and n != size: raise OSError('short read')
             part.replace(path); return
         except Exception as e:
-            wait = min(300, int((getattr(e, 'headers', None) or {}).get('Retry-After') or 6 * (t + 1))); print('waiting', wait, path.name, str(e)[:60], flush=True); time.sleep(wait)
+            wait = max(45 if '429' in str(e) else 0, min(300, int((getattr(e, 'headers', None) or {}).get('Retry-After') or 6 * (t + 1))))      # knocking again at once only makes Commons stricter; print('waiting', wait, path.name, str(e)[:60], flush=True); time.sleep(wait)
     print('MISSING', path.name, flush=True)
 
 
@@ -49,7 +49,11 @@ def photos():
         if not i: print('NO SUCH PICTURE', k, title, flush=True); continue
         i = i[0]; m = i['extmetadata']; g = lambda n: html.unescape(re.sub('<[^>]+>', '', str(m.get(n, {}).get('value', '')))).strip(); w = next((x for x in (3840, 1920, 1280, 960, 500) if x < i['width']), None)
         u = i['url'].split('?')[0]; f = u.rsplit('/', 1)[1]; url = u if not w else u.replace('/commons/', '/commons/thumb/') + f'/{w}px-{f}' + ('.jpg' if f.lower().endswith(('.tif', '.tiff')) else '.png' if f.lower().endswith('.svg') else '')
-        out.unlink(missing_ok=True); get(url, out); C[k] = dict(title=title, note=note, author=' '.join(g('Artist').split())[:120], licence=g('LicenseShortName'), date=g('DateTimeOriginal')[:40], page=i['descriptionurl'], width=w or i['width']); Path('build/credits.json').write_text(json.dumps(C, ensure_ascii=False, indent=1), 'utf8'); print('ok', k, w or i['width'], C[k]['licence'], flush=True); time.sleep(1.5)
+        out.unlink(missing_ok=True); get(url, out, 4)
+        for x in (1920, 1280, 960):                                  # some sizes are refused whatever one does; a smaller one is usually served
+            if not out.exists() and w and x < w: w = x; get(u.replace('/commons/', '/commons/thumb/') + f'/{w}px-{f}', out, 4)
+        if not out.exists(): continue
+        C[k] = dict(title=title, note=note, author=' '.join(g('Artist').split())[:120], licence=g('LicenseShortName'), date=g('DateTimeOriginal')[:40], page=i['descriptionurl'], width=w or i['width']); Path('build/credits.json').write_text(json.dumps(C, ensure_ascii=False, indent=1), 'utf8'); print('ok', k, w or i['width'], C[k]['licence'], flush=True); time.sleep(4)
 def misc():
     with ThreadPoolExecutor(4) as ex: list(ex.map(lambda k: get(MISC[k], 'build/' + k), MISC))
     from sounds import fetch; fetch(get)

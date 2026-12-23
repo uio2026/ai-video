@@ -12,6 +12,6 @@ for n in names:
     n, _, at = n.partition('@'); j = jobs.get(n) or dict(dur=12., cue=[0., 3., 6., 9.]); f = SC[j.get('scene', n)]; t = time.time()
     try:
         if mode == 'still': render(f, n, j['dur'], j['cue'], still=[float(x) for x in at.split(',')] if at else [j['dur'] * .55], scale=50, samples=12)
-        else: a, b = map(int, os.environ.get('PART', '0/1').split('/')); render(f, n, j['dur'], j['cue'], part=(a, b))
+        else: a, b = map(int, os.environ.get('PART', '0/1').split('/')); render(f, n, j['dur'], j['cue'], use=j.get('use'), part=(a, b))
         print('OK', n, round(time.time() - t, 1), flush=True)
     except Exception: print('BAD', n, traceback.format_exc()[-700:], flush=True)

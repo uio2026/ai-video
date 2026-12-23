@@ -1,0 +1,10 @@
+skia-python>=138
+numpy>=1.26
+scipy>=1.10
+soundfile>=0.12
+opencv-python>=4.8
+Pillow>=10.1
+tinysoundfont>=0.3.6
+torch>=2.2
+kokoro==0.9.4
+faster-whisper>=1.0

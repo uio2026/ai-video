@@ -636,8 +636,8 @@ And in South Korea, a builder called Chung Ju-yung | decided that he would make 
 @ pony
 So it hired an Italian to draw it, | an Englishman to build it, | and bought the engine from Japan.
 于是，请意大利人来画， | 请英国人来造， | 发动机从日本买。
-The Pony went on sale at the end of 1975. | Americans later told jokes about Hyundai. | It is now part of the third-largest car group in the world.
-Pony在1975年底上市。 | 后来，美国人拿现代汽车编笑话。 | 如今，它所在的集团是世界第三大汽车集团。
+The Pony went into production at the end of 1975. | Americans later told jokes about Hyundai. | It is now part of the third-largest car group in the world.
+Pony在1975年底投产。 | 后来，美国人拿现代汽车编笑话。 | 如今，它所在的集团是世界第三大汽车集团。
 @ parts
 By the nineteen-nineties a car was not made in a place any more. | It was made in a journey. | About thirty thousand parts, from dozens of countries, arriving just in time.
 到了九十年代，汽车不再是在某个地方造的， | 而是在一趟旅程中造的。 | 大约三万个零件，来自几十个国家，准时送到。
@@ -756,8 +756,8 @@ But in between, the line had stopped everywhere at once. | In 2020 a virus close
 不过在这中间，全世界的流水线曾同时停下。 | 2020年，一场疫情让工厂关门。汽车厂取消了芯片订单， | 芯片就卖给了买笔记本电脑的人。
 When the car makers came back, there were none left. | Finished cars stood in fields for months, | waiting for a part the size of a fingernail.
 等汽车厂回过头来，芯片已经没了。 | 成品车在空地上停了好几个月， | 等一个指甲盖大小的零件。
-By one estimate, about seven and a half million cars were not built in 2021. | The ten-thousand-kilometre line had a cord after all. | It was just that nobody had known where it hung. (0.9)
-据估计，2021年约有七百五十万辆车没能造出来。 | 原来那条一万公里长的流水线，也有一根拉绳， | 只是没人知道它挂在哪里。
+By one estimate, nearly eight million cars were not built in 2021. | The ten-thousand-kilometre line had a cord after all. | It was just that nobody had known where it hung. (0.9)
+据估计，2021年有近八百万辆车没能造出来。 | 原来那条一万公里长的流水线，也有一根拉绳， | 只是没人知道它挂在哪里。
 @ justincase
 One company did better than most, at first. | After the earthquake of 2011, it had quietly asked for stocks of chips. | It was Toyota. The inventor of just in time had discovered just in case.
 起初，有家公司比多数同行从容。 | 2011年大地震之后，它悄悄让供应商备下了芯片库存。 | 那就是丰田。发明“准时制”的人，发现了“以防万一”。
