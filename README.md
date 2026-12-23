@@ -76,6 +76,11 @@ Each film has its own production approach. Many educational films pair a female 
 | 66 | **Lost Property** · 失物招领 | Animated short | a wordless short about a red umbrella that is left on the last train and goes home through a storm, with a cat, to arrive exactly when the rain stops | 2:13 | [`lost-property-video`](lost-property-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 67 | **Are We There Yet?** · 到了没有 | Literature & myth | *Journey to the West*, in Chinese, as a road trip with terrible colleagues, printed like New Year woodcuts: one skeleton fought three times, one fan borrowed three times, a library of blank paper, and an eighty-first ordeal that is only a forgotten question | 6:07 | [`journey-west-video`](journey-west-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 68 | **The King's Unfair Tune** · 国王的难题 | Art & music | how Bach answered a tune that a king made awkward, as a marble machine in which every marble lands on a real note: a fugue to follow voice by voice, a canon played from both ends at once and a staircase whose home keeps moving up | 6:57 | [`fugue-video`](fugue-video/) | Claude Code | Claude Opus 5.6 | Finished |
+| 69 | **Tea, or Cha?** · 茶 | History & culture | why nearly the whole world calls tea either *te* or *cha*, painted in cobalt on a turning vase: the first book on tea and its author's lost jokes, smugglers, two wars told without jokes, a gardener in a false pigtail, and the bag | 4:20 | [`tea-video`](tea-video/) | Claude Code | Claude Opus 5.6 | Finished |
+
+### Tea, or Cha? · 茶
+
+Nearly everybody in the world calls it something like *te* or something like *cha*. It is the same leaf and the same Chinese character, and the word you use shows how the tea first reached you: by sea from Fujian, or by land with the caravans. The film is painted in cobalt on one vase that turns from picture to picture, with a plate for the map, and has two musics, one for the road and one for the sea. It meets Lu Yu, who ran away with some actors and wrote them jokes before he wrote the first book on tea, and a clergyman who noted his smuggler in his diary. For the opium wars the teapot leaves the table and the jokes stop. See [the film and production notes](tea-video/).
 
 ### The King's Unfair Tune · 国王的难题
 

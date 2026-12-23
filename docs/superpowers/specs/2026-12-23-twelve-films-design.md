@@ -109,8 +109,8 @@ Narrators were picked by coin flip on 2026-12-23 and stay fixed on rebuilds.
 | 1 | Lost Property | all | Finished (No. 66) |
 | 2 | Are We There Yet? | all | Finished (No. 67) |
 | 3 | The King's Unfair Tune | all | Finished (No. 68) |
-| 4 | Tea, or Cha? | voice, look | In progress |
-| 5 | The Bees Hold a Meeting | – | Not started |
+| 4 | Tea, or Cha? | all | Finished (No. 69) |
+| 5 | The Bees Hold a Meeting | voice, look | In progress |
 | 6 | No Vacancy | – | Not started |
 | 7 | Every Map Is Lying | – | Not started |
 | 8 | Eleven Kilometres Down | – | Not started |
