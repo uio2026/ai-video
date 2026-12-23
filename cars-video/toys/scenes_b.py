@@ -225,6 +225,8 @@ def jets(S):
     def f(t):
         for i, j in enumerate(J): u = t - (S.cue[1] if S.cue[1] < S.D else 1) - .8 * i; x = -10.5 + 2.7 * max(0, u); g = ramp(x, -2.5, 2.2); j.location = (min(x, -10.5 + 2.7 * max(0, u) ) - 0, -.4 - .75 * i, 3.4 - 2.75 * g + .05 * math.sin(3 * t + i)); j.rotation_euler = (.05 * math.sin(2 * t + i), .14 * (0 < g < 1), 0)
     S.every(f); S.cam((-.6, -11, 1.7), (.6, -10.4, 1.7), look=(.2, 0, 1.65), look2=(.8, 0, 1.4), lens=42, stop=9)
+    def pull(t): u = ease(min(1, t / (S.cue[1] + 1.9 if S.cue[1] < S.D else 5))); v = t / S.D; S.camera.location = lerp((3.9, -5.6, 1.35), (.0 + .6 * v, -10.9 + .4 * v, 1.7), u); S.look.location = lerp((4.4, 3.2, 1.75), (.3 + .5 * v, 0, 1.65 - .25 * v), u)
+    S.every(pull)                                                                     # from the Capitol back to the sky the jets come out of
 @scene
 def rope_still(S):
     S.set('grey', 0, light=.95); S.car('corolla', -1.6, .15, 0, ride=False); r = rope((1.5, -.3, 4.9), 2.35); r.rotation_euler[2] = .2; [S.worker(x, 2.05, i=i, act='still', rot=.0) for i, x in enumerate(())]
