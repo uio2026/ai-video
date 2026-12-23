@@ -240,7 +240,7 @@ def headlamp(S):
 @scene
 def twofaced(S):
     """On the rollers a halo; on the road, smoke."""
-    S.set('grey', 0, light=1.35); c = S.car('diesel', 0, 0, 0, ride=False, z=.16); [lathe('roller', [(0, -1.0), (.13, -1.0), (.13, 1.0), (0, 1.0)], bare(), (x, 0, .06), 'Y', 24) for x in (-1.36, -1.04, 1.10, 1.42)]; h = empty('halo', (0, 0, 1.95)); tube('halo', [(.55 * math.cos(a), .34 * math.sin(a), 0) for a in [i * TAU / 16 for i in range(16)]], .035, principled('halo', color='#ffe38a', emit='#ffd75a', glow=3.), h, closed=True); k = S.cue[5] - .1 if S.cue[5] < S.D else S.D * .5; T1 = S.hang('test', (-2.7, 1.2, 2.5), 1.6, drop=.1); T2 = S.hang('road', (2.7, 1.2, 2.5), 1.6, drop=k); P_ = [ball('puff', .20, principled(f'smoke{i % 3}', color=('#2b2a29', '#3a3836', '#4a4744')[i % 3], rough=.95), n=14) for i in range(46)]
+    S.set('grey', 0, light=1.35); c = S.car('diesel', 0, 0, 0, ride=False, z=.16); [lathe('roller', [(0, -1.0), (.13, -1.0), (.13, 1.0), (0, 1.0)], bare(), (x, 0, .06), 'Y', 24) for x in (-1.36, -1.04, 1.10, 1.42)]; h = empty('halo', (0, 0, 1.95)); tube('halo', [(.55 * math.cos(a), .34 * math.sin(a), 0) for a in [i * TAU / 16 for i in range(16)]], .035, principled('halo', color='#ffe38a', emit='#ffd75a', glow=3.), h, closed=True); h.rotation_euler = (.62, 0, 0); k = S.cue[5] - .1 if S.cue[5] < S.D else S.D * .5; T1 = S.hang('test', (-2.7, 1.2, 2.5), 1.6, drop=.1); T2 = S.hang('road', (2.7, 1.2, 2.5), 1.6, drop=k); P_ = [ball('puff', .20, principled(f'smoke{i % 3}', color=('#2b2a29', '#3a3836', '#4a4744')[i % 3], rough=.95), n=14) for i in range(46)]
     def f(t):
         r = ramp(t, k, k + .3); h.location.z = 1.95 + .04 * math.sin(3 * t) + 4 * ramp(t, k - .1, k + .3); c['root'].location.z = .16 - .15 * r; [setattr(w.rotation_euler, 'y', 8 * t) for w in c['wheels']]; c['root'].location.x = .02 * math.sin(20 * t)
         for i, o in enumerate(P_): q = (t * .55 + i / 46) % 1; b = t - q / .55; o.hide_render = b < k; an = i * 2.4; o.location = (-2.0 - 2.6 * q, .3 + .5 * q * math.sin(an), .35 + 1.5 * q ** 1.3 + .3 * q * math.cos(an)); o.scale = (.5 + 2.2 * q,) * 3
@@ -291,6 +291,8 @@ def shares(S):
         for i in range(100):
             e = empty('mini', (x - 1.35 + (i % 10) * .30, .3, 0)); box('b', (.24, .30, .13), (0, 0, .10), m if i < n else g, e, r=.03); box('c', (.14, .27, .11), (-.01, 0, .21), m if i < n else g, e, r=.03); z = -.68 + (i // 10) * .33
             S.every(lambda t, e=e, z=z, a=t0 + i * .012: setattr(e.location, 'z', z + 6 * (1 - out((t - a) / .4)) if t > a else 40))
+    q = S.cue[2] if S.cue[2] < S.D else 5.; car = S.electric(-.2, -1.6, -.35, blink=(.15, 1.05))                  # it asks once more, and makes room for the answer
+    S.roll(car, lambda t: (-.2 + 11 * ease(ramp(t, q - 2.0, q + .7)) ** 1.4, -1.6, -.35 * (1 - ramp(t, q - 2.3, q - 1.5))))
     S.cam((-.8, -11.4, 2.3), (.5, -10.6, 2.2), look=(0, 0, 1.0), lens=44, stop=9)
 @scene
 def nearly(S):
