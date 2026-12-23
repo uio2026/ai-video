@@ -29,7 +29,7 @@ def han(s): return any('\u4e00' <= c <= '\u9fff' for c in s)
 def plate(key, style, size, lines, face='Oswald', wght=600):
     bg, ink = INK[style]; w, h = size; s = skia.Surface(w, h); cv = s.getCanvas(); cv.clear(col(bg)); cv.drawPaint(skia.Paint(Shader=skia.GradientShader.MakeLinear([P(0, 0), P(0, h)], [col(shade(bg, 1.08)), col(shade(bg, .92))])))
     b = min(w, h) * .055; cv.drawRoundRect(R.MakeXYWH(b, b, w - 2 * b, h - 2 * b), b, b, line(ink, b * .28)); [cv.drawCircle(x, y, b * .34, fill(shade(ink, .8))) for x in (b * 2.1, w - b * 2.1) for y in (b * 2.1, h - b * 2.1)]
-    L = [(float(l.split('|')[0]), l.split('|')[1]) if '|' in l else (40., l) for l in lines]; gap = 1.24; total = sum(z * gap for z, _ in L); y = (h - total) / 2
+    L = [(float(l.split('|')[0]), l.split('|')[1]) if '|' in l else (40., l) for l in lines]; gap = 1.24; k = min(1, (h - 4 * b) / sum(z * gap for z, _ in L)); L = [(z * k, t) for z, t in L]; total = sum(z * gap for z, _ in L); y = (h - total) / 2
     for z, t in L:
         f = font('NotoSansSC', z, 700) if han(t) else font('LibreFranklin' if '₹' in t or '¢' in t else face, z, wght); m = f.measureText(t); lim = w - 4 * b
         if m > lim: f = skia.Font(f.getTypeface(), z * lim / m)

@@ -128,7 +128,7 @@ def census(S):
         for i in range(n):
             e = empty('mini', (x + (-.55, .55)[i % 2], .4, 0)); box('body', (.86, .52, .22), (0, 0, .20), m, e, r=.05); box('cab', (.40, .48, .24), (-.04, 0, .42), L if k != 'steam' else m, e, r=.05); [lathe('w', [(0, -.05), (.12, -.05), (.12, .05), (0, .05)], M, (a, b, .11), 'Y', 18, e) for a in (-.27, .27) for b in (-.27, .27)]; z = -.55 + (i // 2) * .47
             S.every(lambda t, e=e, z=z, a=t0 + i * .055: setattr(e.location, 'z', z + 5.5 * (1 - out((t - a) / .5)) if t > a else 30))
-    S.cam((-1.4, -10.2, 2.4), (.6, -9.6, 2.2), look=(0, 0, 1.25), lens=46, stop=8)
+    S.cam((-1.4, -10.4, 2.3), (.6, -10.0, 2.1), look=(0, 0, .92), lens=40, stop=8)
 def ask(S, era, cars, reply=1, light=1., speed=.8, shake=False, gap=5., plate_x=2.5):
     """The electric car asks; the sign answers. reply: the caption on which NOT YET comes down."""
     S.set(era, speed, light=light); S.electric(-1.0, -2.5, -.5, blink=(.15, 1.05)); [S.car(cars[i % len(cars)], 9 - i * gap, .1) for i in range(8)]
@@ -255,7 +255,7 @@ def slump(S):
         for i in range(n):
             e = empty('mini', (x0 + (-1.05, 0, 1.05)[i % 3], .4, 0)); box('body', (.86, .52, .22), (0, 0, .20), mm, e, r=.05); box('cab', (.44, .46, .22), (-.06, 0, .41), mm, e, r=.07); [lathe('w', [(0, -.05), (.12, -.05), (.12, .05), (0, .05)], M, (p, q, .11), 'Y', 18, e) for p in (-.27, .27) for q in (-.27, .27)]; z = -.68 + (i // 3) * .46
             S.every(lambda t, e=e, z=z, a=t0 + i * .05: setattr(e.location, 'z', z + 6 * (1 - out((t - a) / .5)) if t > a else 30))
-    S.cam((-1.2, -10, 2.3), (.8, -9.2, 2.1), look=(0, 0, 1.15), lens=45, stop=8)
+    S.cam((-1.2, -10, 2.3), (.8, -9.2, 2.1), look=(0, 0, .92), lens=41, stop=8)
 def sitters(S, xs, y=.0, rot=0.):
     P_ = []
     for i, x in enumerate(xs): se = paint('car seat', '#5a4a3c', metal=.08); box('seat', (.95, .85, .28), (x, y + .06, .14), se, r=.08); box('back', (.95, .24, .80), (x, y + .48, .56), se, r=.09); k = WORK['dark'][i % 3]; p = figure((x, y, -.0), sit=True, base=False, size=.98, rot=rot, **k); p['root'].location.z = -.20; P_.append(p); S.every(lambda t, p=p, i=i: (setattr(p['head'], 'rotation_euler', (.06, 0, .45 * math.sin(.55 * t + i * 1.7))), setattr(p['left'], 'rotation_euler', (-.55, 0, .35)), setattr(p['right'], 'rotation_euler', (-.55, 0, -.35))))
