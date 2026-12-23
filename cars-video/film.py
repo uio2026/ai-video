@@ -137,7 +137,8 @@ def frame(i):
 X = ['-c:v', 'libx264', '-preset', 'slow', '-crf', '20', '-tune', 'film', '-profile:v', 'high', '-pix_fmt', 'yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-x264-params', 'keyint=300']
 def part(n):
     global STRICT; STRICT = True                                                       # a minute is not drawn over a hole
-    out = Path(f'build/parts/{n:03d}.mkv'); out.parent.mkdir(parents=True, exist_ok=True); tmp = out.with_suffix('.tmp.mkv'); e = sp.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', '30', '-i', '-', '-vf', 'scale=out_color_matrix=bt709:out_range=tv', '-threads', '4', *X, str(tmp)], stdin=sp.PIPE)
+    out = Path(f'build/parts/{n:03d}.mkv'); out.parent.mkdir(parents=True, exist_ok=True); tmp = out.with_suffix('.tmp.mkv'); e = sp.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', '30', '-i', '-', '-vf', 'scale=out_color_matrix=bt709:out_range=tv:flags=bicubic+accurate_rnd', '-threads', '4', *X, str(tmp)], stdin=sp.PIPE)
+    # accurate_rnd: without it red and blue come out two levels too low, a green tint in the greys
     for i in range(n * PART, min(N, (n + 1) * PART)): e.stdin.write(frame(i).tobytes())
     e.stdin.close(); assert e.wait() == 0; tmp.replace(out); return n
 def ready(n):
