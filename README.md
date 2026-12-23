@@ -73,6 +73,11 @@ Each film has its own production approach. Many educational films pair a female 
 | 63 | **Nobody Asked the Cat** · 没人问过那只猫 | Science | what is strange about quantum mechanics and what is only badly explained, in wet watercolour whose waves are solved from the Schrödinger equation, with a cat that has an opinion | 4:27 | [`quantum-video`](quantum-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 64 | **The Applause** · 掌声 | Art & music | Beethoven's Ninth movement by movement, scratched into black film from the real notes of two 1923 recordings, and the evening when an audience clapped so that he could see it | 6:40 | [`ninth-video`](ninth-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 65 | **The Third Wish** · 第三个愿望 | AI | where AI may be going and what to do about it, as a coloured shadow play about a woodcutter, a sausage and the wish worth keeping, with a forecast that says how sure it is and a narrator who turns out to live in the lamp | 8:49 | [`third-wish-video`](third-wish-video/) | Claude Code | Claude Opus 5.6 | Finished |
+| 66 | **Lost Property** · 失物招领 | Animated short | a wordless short about a red umbrella that is left on the last train and goes home through a storm, with a cat, to arrive exactly when the rain stops | 2:13 | [`lost-property-video`](lost-property-video/) | Claude Code | Claude Opus 5.6 | Finished |
+
+### Lost Property · 失物招领
+
+A red umbrella is left behind on the last train and given a shelf and a paper tag. Then a storm breaks the window open, and it sets off for home across a rain city at night. It rolls in circles, is blown inside out, stops for a cat that is wetter than it is, and arrives at the exact moment when nobody needs an umbrella. There are no words. The canopy is a small simulation of eight sprung ribs in a gusting wind, the puddles really mirror the street, and when the rain stops, so does the band.
 
 ### The Third Wish · 第三个愿望
 

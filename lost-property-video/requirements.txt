@@ -1,0 +1,6 @@
+moderngl>=5.8
+numpy>=1.26
+scipy>=1.10
+soundfile>=0.12
+opencv-python>=4.8
+Pillow>=10.1
