@@ -86,6 +86,11 @@ Each film has its own production approach. Many educational films pair a female 
 | 76 | **The Wrong Don Quixote** · 冒牌堂吉诃德 | Literature & myth | somebody else wrote the second part, so Cervantes sent Don Quixote himself to deal with it: the most modern book of 1615, in pen and ink | 4:14 | [`quixote-video`](quixote-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 77 | **The Last Case** · 最后一例 | History & culture | how people ended smallpox, in black woodcuts, with one red thread that goes from arm to arm and stops | 4:46 | [`smallpox-video`](smallpox-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 78 | **Don't Stop the Line** · 别停线 | History & culture | the history of the car industry, from Benz to the robotaxi, told by tin toys and archive film through everyone who ever stopped the assembly line, with an electric car that has been asking since 1900 whether it is time | 46:41 | [`cars-video`](cars-video/) | Claude Code | Claude Opus 5.6 | Finished |
+| 79 | **You Have Arrived** · 您已到达 | Animated short | a teleporter sends a father to the Moon for his daughter's birthday, and the one who is left behind finds out that he is the receipt: a moving comic book with a lobster, a tall cake and a small act of sabotage | 7:04 | [`you-have-arrived-video`](you-have-arrived-video/) | Claude Code | Claude Opus 5.6 | Finished |
+
+### You Have Arrived · 您已到达
+
+The booth says "You have arrived!", Otis leaps out with his arms wide open, and it is the same hall with the same potted plant. On the monitor he can see himself arrive. "Then who am I?" The clerk looks it up: "You're the receipt." What follows is an office comedy about the people a teleporter forgets to tidy away, a woman who has been on her way to the seaside for thirty-one years, and a girl of eight who reads the terms. Everything is modelled and lit, then drawn with ink lines, flat colour and hatching, and the actors' voices were invented from written descriptions. The chime of the booths has four notes and never comes to rest, until somebody arrives. See [the film and production notes](you-have-arrived-video/).
 
 ### Don't Stop the Line · 别停线
 

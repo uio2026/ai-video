@@ -1,0 +1,14 @@
+numpy>=1.26
+scipy>=1.11
+moderngl>=5.10
+skia-python>=138
+scikit-image>=0.22
+Pillow>=10.1
+soundfile>=0.12
+tinysoundfont>=0.3.6
+pyloudnorm>=0.1.1
+librosa>=0.10
+faster-whisper>=1.0
+qwen-tts==0.1.1
+torch>=2.4
+torchaudio>=2.4

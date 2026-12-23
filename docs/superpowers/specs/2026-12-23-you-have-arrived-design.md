@@ -53,3 +53,7 @@ Otis is going to the Moon for his daughter's eighth birthday. The booth says "Yo
 ## Left to the builder
 
 Exact length, shot list, faces, music, and any line that plays badly once it is spoken.
+
+## As built
+
+7:04, 65 shots. The voices were recorded on the processor in full precision, which was six times faster than half precision here. The surprise that breaks off ("Surpri...") was spoken in full by every take, so the line became "Surprise!".

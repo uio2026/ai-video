@@ -2,7 +2,7 @@
 
 **Goal:** a sci-fi animated short of six to seven minutes about the man a teleporter leaves behind.
 **Design:** [you-have-arrived-design](../specs/2026-12-23-you-have-arrived-design.md). Folder `you-have-arrived-video`. Made in one session, without subagents.
-**Order:** `cars-video` is still rendering. Until its row reads `Finished`: only writing, downloads and single test frames here. No edits outside this folder and these two files.
+**Order:** `cars-video` came first. Until its row read `Finished`, only writing, downloads and single test frames happened here.
 
 ## Architecture
 
@@ -23,17 +23,17 @@
 
 ## Tasks
 
-- [ ] 1 Script in both languages, equal phrases
-- [ ] 2 Renderer: one solid with ink, shadow and hatching looks drawn, not computed
-- [ ] 3 Otis: model sheet with front, side and six expressions. Done when he is likeable in all of them
-- [ ] 4 Maud, Mina, the lobster and the rest of the staff
-- [ ] 5 Sets, each with an establishing frame
-- [ ] 6 Voices: every line read back correctly by a recogniser, one speaker sounds like one person
-- [ ] 7 All shots as stills at their real times, then as a rough film with sound; fix timing there
-- [ ] 8 Music, effects, mix at -16 LUFS, true peak under -1 dB, every word clear
-- [ ] 9 Render, join without a second encode, subtitles, covers
-- [ ] 10 `verify.py`: frame count, no black or frozen stretch that isn't meant, sound where the picture says, glyphs, SSIM at least 0.98, covers 4:4:4. Then watch all of it in frames and read a transcript of the mix against the script
-- [ ] 11 README, CREDITS, translation, root row 79 once row 78 is finished, `npm run check`, commit
+- [x] 1 Script in both languages, equal phrases
+- [x] 2 Renderer: one solid with ink, shadow and hatching looks drawn, not computed
+- [x] 3 Otis: model sheet with front, side and six expressions. Done when he is likeable in all of them
+- [x] 4 Maud, Mina, the lobster and the rest of the staff
+- [x] 5 Sets, each with an establishing frame
+- [x] 6 Voices: every line read back correctly by a recogniser, one speaker sounds like one person
+- [x] 7 All shots as stills at their real times, then as a rough film with sound; fix timing there
+- [x] 8 Music, effects, mix at -16 LUFS, true peak under -1 dB, every word clear
+- [x] 9 Render, join without a second encode, subtitles, covers
+- [x] 10 `verify.py`: frame count, no black or frozen stretch that isn't meant, sound where the picture says, glyphs, SSIM at least 0.98, covers 4:4:4. Then watch all of it in frames and read a transcript of the mix against the script
+- [x] 11 README, CREDITS, translation, root row 79 once row 78 is finished, `npm run check`, commit
 
 ## What could go wrong for a viewer
 
