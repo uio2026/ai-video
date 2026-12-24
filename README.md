@@ -90,6 +90,11 @@ Each film has its own production approach. Many educational films pair a female 
 | 80 | **The Goat Is Late** · 羊来晚了 | Animated short | wordless, for the Year of the Goat: eleven red paper-cuts on a frosted window, a gap in the shape of a goat, and a goat who eats the decorations until midnight, when the light goes through the holes | 2:36 | [`goat-is-late-video`](goat-is-late-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 81 | **One Light-Day** · 一光日 | Science | a hello to Voyager 1, which is a whole light-day away, and what happened to the spacecraft in the autumn of 2026, struck into the groove of a golden record that carries the film's own sound | 3:57 | [`light-day-video`](light-day-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 82 | **Not Available in Blue** · 蓝色缺货 | Art & music | the history of pigments, told by the keeper of a paint shop to a customer who has asked for blue since the caves, painted only with colours that existed in each year | 4:11 | [`pigments-video`](pigments-video/) | Claude Code | Claude Opus 5.6 | Finished |
+| 83 | **The Man Who Did Nothing** · 什么都没做的人 | History & culture | 26 September 1983: a computer reports five missiles, very sure of itself, and Lieutenant Colonel Petrov has to decide whether to believe it, drawn by one green beam on a dark tube | 4:06 | [`petrov-video`](petrov-video/) | Claude Code | Claude Opus 5.6 | Finished |
+
+### The Man Who Did Nothing · 什么都没做的人
+
+Just after midnight the screen says LAUNCH, and the computer has never been so sure. Stanislav Petrov is filling in for somebody else. He has no button; he has a telephone, and whoever picks it up will ring somebody else. Then there are five missiles, and he thinks: who sends five? The film stays in his chair while he decides without knowing, and then waits with him for a quarter of an hour. Everything is drawn by a single beam that runs along the lines at a fixed speed, and what it doesn't redraw goes dark. When there is too much to draw the picture flickers, by arithmetic and not as an effect; when he has decided there is one line, and it stands still. It is a serious film, with one dry line in it, which is Petrov's own: he had no third hand for the logbook. See [the film and production notes](petrov-video/).
 
 ### Not Available in Blue · 蓝色缺货
 

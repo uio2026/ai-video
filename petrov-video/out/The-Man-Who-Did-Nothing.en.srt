@@ -1,0 +1,259 @@
+1
+00:00:04,500 --> 00:00:09,155
+Just after midnight, on the twenty-sixth of September 1983.
+
+2
+00:00:09,155 --> 00:00:11,512
+A bunker outside Moscow.
+
+3
+00:00:12,162 --> 00:00:13,903
+One man has the chair tonight.
+
+4
+00:00:13,903 --> 00:00:16,323
+It isn't his shift. He's filling in.
+
+5
+00:00:16,873 --> 00:00:20,619
+Lieutenant Colonel Stanislav Petrov is forty-four.
+
+6
+00:00:20,619 --> 00:00:23,269
+His job is to watch for the end of the world,
+
+7
+00:00:23,269 --> 00:00:25,276
+and to ring up if he sees it.
+
+8
+00:00:32,826 --> 00:00:35,678
+Nobody trusts anybody that autumn.
+
+9
+00:00:35,678 --> 00:00:40,403
+Three and a half weeks earlier, a Soviet fighter shot down a Korean airliner
+
+10
+00:00:40,403 --> 00:00:42,060
+that had lost its way.
+
+11
+00:00:42,610 --> 00:00:45,873
+There were two hundred and sixty-nine people on board.
+
+12
+00:00:47,123 --> 00:00:51,303
+Now there are satellites, that look down on the American missile fields,
+
+13
+00:00:51,303 --> 00:00:54,028
+and a new computer that looks at what they see.
+
+14
+00:00:54,028 --> 00:00:56,616
+It was put into service in a hurry.
+
+15
+00:01:00,866 --> 00:01:02,315
+The word is LAUNCH.
+
+16
+00:01:04,565 --> 00:01:06,178
+One missile, from America.
+
+17
+00:01:06,178 --> 00:01:08,666
+The computer also says how sure it is.
+
+18
+00:01:08,666 --> 00:01:09,717
+Highest.
+
+19
+00:01:10,967 --> 00:01:13,191
+It would be here in about half an hour.
+
+20
+00:01:15,041 --> 00:01:18,046
+He doesn't have a button. He has a telephone.
+
+21
+00:01:18,046 --> 00:01:20,559
+Whoever picks it up will ring somebody else,
+
+22
+00:01:20,559 --> 00:01:23,478
+and that one will wake the people who can decide.
+
+23
+00:01:24,128 --> 00:01:25,842
+They would have a few minutes.
+
+24
+00:01:26,693 --> 00:01:29,380
+For a while, he said later, he couldn't move.
+
+25
+00:01:32,431 --> 00:01:33,720
+A second one.
+
+26
+00:01:35,770 --> 00:01:36,863
+A third.
+
+27
+00:01:38,513 --> 00:01:39,078
+A fourth.
+
+28
+00:01:39,078 --> 00:01:40,080
+A fifth.
+
+29
+00:01:41,730 --> 00:01:44,103
+Now the screen says: MISSILE ATTACK.
+
+30
+00:01:47,053 --> 00:01:48,204
+He thinks.
+
+31
+00:01:49,454 --> 00:01:51,573
+Nobody starts a war like this.
+
+32
+00:01:51,573 --> 00:01:53,623
+If they come, they come by the hundred.
+
+33
+00:01:53,623 --> 00:01:55,137
+Who sends five?
+
+34
+00:01:55,987 --> 00:01:58,910
+The machine is new, and he knows how it was finished.
+
+35
+00:01:58,910 --> 00:01:59,901
+Quickly.
+
+36
+00:02:00,651 --> 00:02:03,289
+And the radars on the ground see nothing.
+
+37
+00:02:03,289 --> 00:02:06,608
+But it's early. They can't see over the horizon.
+
+38
+00:02:07,458 --> 00:02:08,591
+He isn't sure.
+
+39
+00:02:08,591 --> 00:02:11,754
+For the rest of his life, he'll say that he wasn't sure.
+
+40
+00:02:14,704 --> 00:02:16,501
+He picks up the telephone, and says:
+
+41
+00:02:16,501 --> 00:02:17,953
+a false alarm.
+
+42
+00:02:22,803 --> 00:02:25,681
+If he's wrong, they'll know in a quarter of an hour.
+
+43
+00:02:38,331 --> 00:02:39,662
+Nothing comes.
+
+44
+00:02:43,912 --> 00:02:46,568
+What the satellite had seen was the Sun.
+
+45
+00:02:46,568 --> 00:02:50,281
+It stood just at the edge of the Earth, where the satellite was looking,
+
+46
+00:02:50,281 --> 00:02:53,188
+and it lit the tops of some high clouds.
+
+47
+00:02:54,238 --> 00:02:56,295
+Clouds. Above the missile fields,
+
+48
+00:02:56,295 --> 00:02:59,272
+at the one place and in the one minute that mattered.
+
+49
+00:03:01,522 --> 00:03:03,162
+At first he was praised.
+
+50
+00:03:03,162 --> 00:03:07,025
+Then somebody opened the logbook for that night. It was empty.
+
+51
+00:03:07,875 --> 00:03:09,346
+They asked him why.
+
+52
+00:03:09,346 --> 00:03:13,858
+He said that he'd had the telephone in one hand, and the intercom in the other,
+
+53
+00:03:13,858 --> 00:03:16,348
+and that he didn't have a third hand.
+
+54
+00:03:17,598 --> 00:03:19,624
+For this, he was reprimanded.
+
+55
+00:03:21,574 --> 00:03:24,306
+That's how he told it. The accounts differ,
+
+56
+00:03:24,306 --> 00:03:27,481
+about how many missiles there were, and whom he told.
+
+57
+00:03:27,481 --> 00:03:30,589
+And he didn't hold the world in his hand alone.
+
+58
+00:03:31,139 --> 00:03:33,878
+There were others above him, who could have doubted too.
+
+59
+00:03:33,878 --> 00:03:35,486
+They never had to.
+
+60
+00:03:37,836 --> 00:03:42,508
+He died in 2017, in a small flat outside Moscow.
+
+61
+00:03:42,508 --> 00:03:45,410
+It took the newspapers four months to notice.
+
+62
+00:03:46,360 --> 00:03:50,086
+For ten years, his wife had known nothing about that night.
+
+63
+00:03:50,086 --> 00:03:53,418
+When she did hear of it, she asked him what he had done.
+
+64
+00:03:54,068 --> 00:03:54,883
+Nothing, he said.
+
+65
+00:03:54,883 --> 00:03:56,136
+I did nothing.
