@@ -1,6 +1,6 @@
 # Design: twelve more films
 
-Date: 2026-12-23. Status: **proposed, waiting for the user's approval**. The user asked for "some new video plan", was shown a numbered list of twelve ideas, and answered "Plan all twelve". Titles, stories, looks and order below are proposals that the user can change at any time.
+Date: 2026-12-23. Status: **approved by the user on 2026-12-24** ("Approve, start the Goat"). The user asked for "some new video plan", was shown a numbered list of twelve ideas, and answered "Plan all twelve". Titles, stories, looks and order below are proposals that the user can change at any time.
 
 This is the single plan for the batch. Any session can continue from the [progress table](#progress). The working method, constraints and rules for continuing after a limit are those of the [ten films](2026-12-22-ten-films-design.md#how-each-film-is-made). Only what differs is written here.
 
@@ -193,6 +193,7 @@ Some of these come near films that exist. The first test shot of each has to set
 ## Decided by the user
 
 - To plan all twelve ideas from the list.
+- The design as written, and to start with *The Goat Is Late* (2026-12-24).
 
 ## My calls, open to correction
 
@@ -221,7 +222,7 @@ Checked on 2026-12-23. Unless noted, from search summaries, so each is checked a
 
 | Order | Film | Last finished step | Status |
 |---|---|---|---|
-| 1 | The Goat Is Late | none | Not started |
+| 1 | The Goat Is Late | [plan](../plans/2026-12-24-goat-is-late.md) | In progress |
 | 2 | One Light-Day | none | Not started |
 | 3 | Not Available in Blue | none | Not started |
 | 4 | The Man Who Did Nothing | none | Not started |
