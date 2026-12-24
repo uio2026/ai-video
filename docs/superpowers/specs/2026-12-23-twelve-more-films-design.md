@@ -246,7 +246,7 @@ Checked on 2026-12-23. Unless noted, from search summaries, so each is checked a
 | 6 | The Dinosaur in the Fridge | all | Finished (No. 85) |
 | 7 | How to Boil an Egg | all | Finished (No. 86) |
 | 8 | Once Upon a Correction | all | Finished (No. 87) |
-| 9 | While You Were Out | none | Not started |
+| 9 | While You Were Out | all | Finished (No. 90) |
 | 10 | Everything Is Circles | all | Finished (No. 88) |
 | 11 | Why Is That Funny? | all | Finished (No. 89) |
 | 12 | The Back of the Embroidery | none | Not started |

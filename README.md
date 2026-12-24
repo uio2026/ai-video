@@ -97,6 +97,11 @@ Each film has its own production approach. Many educational films pair a female 
 | 87 | **Once Upon a Correction** · 从前（修订版） | Literature & myth | the Brothers Grimm go on editing their fairy tales while these are being performed in a toy theatre, in German: a red pen comes down from above, mothers come back as stepmothers in a new hat, and at the end it corrects the narrator | 3:38 | [`grimm-video`](grimm-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 88 | **Everything Is Circles** · 一切都是圆 | Mathematics | How a sum of plain circles can draw a cat | 3:03 | [`fourier-video`](fourier-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 89 | **Why Is That Funny?** · 有什么好笑的 | Science | The science of laughter, told by a scientist whose joke nobody laughs at | 3:43 | [`laughter-video`](laughter-video/) | Claude Code | Claude Opus 5.6 | Finished |
+| 90 | **While You Were Out** · 您不在的时候 | Science | A night's sleep as the night shift of a department store | 3:52 | [`sleep-video`](sleep-video/) | Claude Code | Claude Opus 5.6 | Finished |
+
+### While You Were Out · 您不在的时候
+
+The customer goes home, the lights go out, and the staff arrive. A night's sleep, told as the night shift of a department store in a doll's house: the lift that goes to the deepest floor and back, the records of the day played over again, a window dresser who won't explain, two cleaners who disagree, a boy who kept the shop open for eleven days, and the dolphins next door. In the morning there is a message, and it makes no sense. See [the film and production notes](sleep-video/).
 
 ### Why Is That Funny? · 有什么好笑的
 
