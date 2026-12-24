@@ -93,6 +93,11 @@ Each film has its own production approach. Many educational films pair a female 
 | 83 | **The Man Who Did Nothing** · 什么都没做的人 | History & culture | 26 September 1983: a computer reports five missiles, very sure of itself, and Lieutenant Colonel Petrov has to decide whether to believe it, drawn by one green beam on a dark tube | 4:06 | [`petrov-video`](petrov-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 84 | **Five Winners** · 五个赢家 | Mathematics | five animals want to ring the village bell, and honest counting of the same fifty-five ballots makes each of them win, in ink and gold leaf on a page of vellum, with a knight who fights the Snail throughout | 3:01 | [`voting-video`](voting-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 85 | **The Dinosaur in the Fridge** · 冰箱里的恐龙 | Science | a pompous cockerel in front of an open fridge shows two centuries of family portraits of dinosaurs, each in the picture-making of its own time, and each unveiled with the words "This time we've got it right" | 3:09 | [`dinosaur-video`](dinosaur-video/) | Claude Code | Claude Opus 5.6 | Finished |
+| 86 | **How to Boil an Egg** · 如何煮一个鸡蛋 | Guide | what heat does to an egg and which moment to choose, painted as a Dutch still life in which every cut egg takes its colours from a real calculation, while a hungry cook eats the props | 3:37 | [`egg-video`](egg-video/) | Claude Code | Claude Opus 5.6 | Finished |
+
+### How to Boil an Egg · 如何煮一个鸡蛋
+
+The simplest recipe in the world asks for two temperatures at once, in the same shell, and a pot has only one setting. A patient guide explains why heat always arrives late in an egg, what six, eight and twelve minutes do, why a bigger egg, a warm one or a mountain changes the time, and how two pots in Naples do what can't be done. All of it is a still life in the light of a window, calculated and then painted, with a fly. A hungry cook keeps interrupting, and each time she speaks something more has gone from the table. Lower an egg into boiling water when he says "Now", and the clock on the table is yours. See [the film and production notes](egg-video/).
 
 ### The Dinosaur in the Fridge · 冰箱里的恐龙
 
