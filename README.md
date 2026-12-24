@@ -95,6 +95,11 @@ Each film has its own production approach. Many educational films pair a female 
 | 85 | **The Dinosaur in the Fridge** · 冰箱里的恐龙 | Science | a pompous cockerel in front of an open fridge shows two centuries of family portraits of dinosaurs, each in the picture-making of its own time, and each unveiled with the words "This time we've got it right" | 3:09 | [`dinosaur-video`](dinosaur-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 86 | **How to Boil an Egg** · 如何煮一个鸡蛋 | Guide | what heat does to an egg and which moment to choose, painted as a Dutch still life in which every cut egg takes its colours from a real calculation, while a hungry cook eats the props | 3:37 | [`egg-video`](egg-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 87 | **Once Upon a Correction** · 从前（修订版） | Literature & myth | the Brothers Grimm go on editing their fairy tales while these are being performed in a toy theatre, in German: a red pen comes down from above, mothers come back as stepmothers in a new hat, and at the end it corrects the narrator | 3:38 | [`grimm-video`](grimm-video/) | Claude Code | Claude Opus 5.6 | Finished |
+| 88 | **Everything Is Circles** · 一切都是圆 | Mathematics | How a sum of plain circles can draw a cat | 3:03 | [`fourier-video`](fourier-video/) | Claude Code | Claude Opus 5.6 | Finished |
+
+### Everything Is Circles · 一切都是圆
+
+A lamp on a merry-go-round can only draw a circle. Put another merry-go-round on its edge, and another on that, and forty of them draw a cat. An evening at a fair about the sums of Joseph Fourier, who never got warm again after Egypt: the sky, an ear, a photograph and a hospital scanner, all in long-exposure light. Every line in the picture is the trail of a lamp on turning arms that were really worked out. The whiskers are the hard part. See [the film and production notes](fourier-video/).
 
 ### Once Upon a Correction · 从前（修订版）
 

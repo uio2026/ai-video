@@ -1,0 +1,235 @@
+1
+00:00:02,300 --> 00:00:03,865
+A lamp on a merry-go-round.
+
+2
+00:00:03,865 --> 00:00:06,452
+Leave the shutter open, and it draws a circle.
+
+3
+00:00:06,452 --> 00:00:08,202
+It can't do anything else.
+
+4
+00:00:08,753 --> 00:00:11,022
+Now put a small merry-go-round on its edge.
+
+5
+00:00:11,022 --> 00:00:13,100
+And another on that. And another.
+
+6
+00:00:14,950 --> 00:00:15,919
+There.
+
+7
+00:00:24,369 --> 00:00:28,406
+There is no trick. Every arm just goes round, each at its own steady pace:
+
+8
+00:00:28,406 --> 00:00:31,794
+once, twice, three times while the big one goes round once.
+
+9
+00:00:31,794 --> 00:00:34,073
+All we choose is how long the arms are.
+
+10
+00:00:34,423 --> 00:00:36,420
+Three circles make an egg.
+
+11
+00:00:36,770 --> 00:00:38,410
+Ten make a boot.
+
+12
+00:00:38,760 --> 00:00:40,395
+Forty make a cat.
+
+13
+00:00:40,945 --> 00:00:42,208
+No whiskers yet.
+
+14
+00:00:42,208 --> 00:00:43,890
+We'll come to the whiskers.
+
+15
+00:00:45,740 --> 00:00:48,972
+The idea is old. Some lights in the sky go forward, stop,
+
+16
+00:00:48,972 --> 00:00:50,772
+go back a little, and go on.
+
+17
+00:00:51,022 --> 00:00:54,627
+So the astronomers of antiquity put circles on circles.
+
+18
+00:00:54,627 --> 00:00:57,142
+It worked for well over a thousand years.
+
+19
+00:00:57,392 --> 00:00:58,984
+People smile at them now.
+
+20
+00:00:58,984 --> 00:01:01,811
+Then they take out their telephones, which do the same.
+
+21
+00:01:03,661 --> 00:01:06,080
+Joseph Fourier went to Egypt with Napoleon,
+
+22
+00:01:06,080 --> 00:01:08,405
+and they say he could never get warm again.
+
+23
+00:01:08,405 --> 00:01:10,500
+He wore several coats in the sauna.
+
+24
+00:01:10,750 --> 00:01:12,287
+He wrote a theory of heat.
+
+25
+00:01:12,287 --> 00:01:15,162
+And in 1807 he told the scholars in Paris:
+
+26
+00:01:15,162 --> 00:01:18,482
+any curve you like, however crooked, is a sum of waves.
+
+27
+00:01:18,632 --> 00:01:21,805
+And a wave is only a circle, seen from the side.
+
+28
+00:01:23,056 --> 00:01:27,393
+Lagrange and Laplace, the best mathematicians in France, said no.
+
+29
+00:01:29,243 --> 00:01:31,165
+They had a point. What about a corner?
+
+30
+00:01:31,165 --> 00:01:33,736
+A corner is sharp, and circles are round.
+
+31
+00:01:33,986 --> 00:01:35,099
+One wave: a hill.
+
+32
+00:01:35,099 --> 00:01:37,673
+Three. Ten. A hundred: nearly a cliff.
+
+33
+00:01:38,023 --> 00:01:39,564
+And at the edge, a little horn.
+
+34
+00:01:39,564 --> 00:01:42,464
+More waves make it thinner. They never make it shorter.
+
+35
+00:01:42,814 --> 00:01:44,880
+So he was right, and they were right.
+
+36
+00:01:44,880 --> 00:01:47,979
+It took the rest of the century to say exactly how.
+
+37
+00:01:49,829 --> 00:01:52,468
+Your ear does this all day without being asked.
+
+38
+00:01:52,468 --> 00:01:55,268
+Inside is a ribbon, rolled up like a snail.
+
+39
+00:01:55,268 --> 00:01:58,012
+High notes shake one end of it, low notes the other.
+
+40
+00:01:58,262 --> 00:02:00,097
+This is one tone.
+
+41
+00:02:01,047 --> 00:02:02,806
+Two. Three. Four.
+
+42
+00:02:04,056 --> 00:02:05,794
+And that's an organ.
+
+43
+00:02:08,044 --> 00:02:11,155
+A photograph is ripples too, of light and dark.
+
+44
+00:02:11,155 --> 00:02:14,480
+Your telephone cuts it into little squares, adds up ripples in each,
+
+45
+00:02:14,480 --> 00:02:16,530
+and throws away the finest ones.
+
+46
+00:02:16,680 --> 00:02:18,566
+Nobody misses them.
+
+47
+00:02:19,216 --> 00:02:22,214
+And a hospital scanner never takes a picture at all.
+
+48
+00:02:22,214 --> 00:02:24,439
+It measures the ripples, one after another,
+
+49
+00:02:24,439 --> 00:02:26,061
+and adds them up into you.
+
+50
+00:02:28,111 --> 00:02:29,785
+Right. The whiskers.
+
+51
+00:02:30,235 --> 00:02:33,188
+A whisker is straight and thin, and it ends in a point.
+
+52
+00:02:33,188 --> 00:02:35,126
+It's everything a circle isn't.
+
+53
+00:02:35,376 --> 00:02:37,978
+With forty circles, it's a moustache.
+
+54
+00:02:38,628 --> 00:02:41,119
+With two hundred, they begin to behave.
+
+55
+00:02:41,769 --> 00:02:43,298
+And the tips are still round.
+
+56
+00:02:43,298 --> 00:02:44,806
+They always will be.
+
+57
+00:02:46,956 --> 00:02:48,215
+So this isn't a cat.
+
+58
+00:02:48,215 --> 00:02:50,783
+It's one lamp, on two hundred circles.
+
+59
+00:02:52,033 --> 00:02:53,463
+Don't tell it.
