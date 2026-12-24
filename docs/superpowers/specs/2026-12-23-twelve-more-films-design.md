@@ -26,6 +26,7 @@ Narrators were picked by coin flip on 2026-12-23 and stay fixed on rebuilds. Len
 | 10 | **Everything Is Circles** · 一切都是圆 | Fourier | `fourier-video` | Mathematics | ~5 min | female |
 | 11 | **Why Is That Funny?** · 有什么好笑的 | laughter | `laughter-video` | Science | ~5 min | male |
 | 12 | **The Back of the Embroidery** · 绣品的背面 | *Dream of the Red Chamber* | `red-chamber-video` | Literature & myth | ~8 min | female, Mandarin |
+| 13 | **What Did You Say?** · 你说什么？ | language, added by the user on 2026-12-24 | `language-video` | Science | ~9 min | Mandarin, voice by coin flip |
 
 About 63 minutes in total. The Goat goes first because it must be ready before 6 February 2027, and Voyager second because it is news. The most demanding picture goes last.
 
@@ -153,6 +154,19 @@ Films 2–12 have two-line subtitles, burned in and as `.srt` files: English and
 - **Language:** Mandarin narration; the novel is quoted exactly, with chapter numbers in `translation.md`.
 - **Care:** deaths, above all those of servants, are told plainly. What belongs to the first eighty chapters and what to the continuation is kept apart.
 
+### 13 · What Did You Say?
+
+Added by the user on 2026-12-24, in Chinese: how languages are used in the world now, language families, some history, what biology and brain science know about our ability to speak, and important things about language that the user may not have met. It is made after film 12.
+
+- **Goal:** the viewer hears an ordinary sentence and is astonished that it works.
+- **Hook:** two people on opposite sides of a ravine hold a long conversation, and neither says a word. They whistle it.
+- **Story:** how many languages there are, and how unevenly: a couple of dozen are the mother tongue of half of mankind, and about four in ten languages are in danger. Families as rivers: one judge in Calcutta in 1786 hears that Sanskrit, Greek and Latin have one spring; Sino-Tibetan, Austronesian from Taiwan to Easter Island and Madagascar, languages without any known relative. What is needed to speak: a throat, breath, FOXP2 and what it is not; Broca's patient who could say only "tan"; tones that a Chinese brain treats as language; a baby who can hear every language's sounds until about ten months, and has listened before birth. Then the things few people know: children in Nicaragua who made a language because nobody had given them one; people who say "there is an ant on your south leg" and always know where south is; languages that oblige you to say how you know what you say; "huh?", which sounds nearly the same everywhere; that languages carry about the same amount of information a second, however fast they sound. Last, a language with one speaker left.
+- **Running joke:** "Huh?" (啊？) The narrator is asked it at the most solemn moments, and it turns out to be the most widely understood word there is.
+- **Look:** a sand table under a low sun. The dunes are real speech: spectrograms of the narrator and of other sounds become ridges, tones become slopes, a whistle is a single thin crest. Families are rivers that run through the sand, divide and sometimes meet again. Signing has no dunes; there, hands write in the sand.
+- **Sound:** voices, whistles and breath as instruments, and as little else as possible.
+- **Language:** Mandarin narration, Chinese and English subtitles.
+- **Care:** counts of languages differ by source and depend on what is called a language, and the film says so. No language is called primitive, exotic or beautiful as a verdict. "How language began" is not known. Strong claims that language decides thought are not made. People whose language is dying are not scenery.
+
 ## Approaches considered
 
 | Approach | Trade-off | Choice |
@@ -194,6 +208,7 @@ Some of these come near films that exist. The first test shot of each has to set
 
 - To plan all twelve ideas from the list.
 - The design as written, and to start with *The Goat Is Late* (2026-12-24).
+- To add a film about language, narrated in Chinese (2026-12-24). Its subjects are the user's; title, story and look are mine.
 
 ## My calls, open to correction
 
@@ -217,6 +232,7 @@ Checked on 2026-12-23. Unless noted, from search summaries, so each is checked a
 - **10:** the memoir of 1807 and the objections: [MacTutor](https://mathshistory.st-andrews.ac.uk/Biographies/Fourier/); the overcoats: [The Conversation](https://theconversation.com/on-his-250th-birthday-joseph-fouriers-math-still-makes-a-difference-90906)
 - **11:** laughter without jokes: [Provine in Psychology Today](https://www.psychologytoday.com/us/articles/200011/the-science-of-laughter), who gives 10 to 20 percent; rats: [Panksepp and Burgdorf, 2003](https://pubmed.ncbi.nlm.nih.gov/12954448/)
 - **12:** the mirror is in chapter 12; the continuation is now credited to an unknown author: [China Writers Association](https://www.chinawriter.com.cn/n1/2018/0710/c404063-30136971.html)
+- **13:** the 2026 count of 7,170 languages and the share in danger are from secondary sites and need the original; Nicaraguan Sign Language: [Scientific American](https://www.scientificamerican.com/article/in-nicaragua-a-language-i/), [Atlas Obscura](https://www.atlasobscura.com/articles/what-is-nicaraguan-sign-language). Everything else is to be checked first
 
 ## Progress
 
@@ -227,10 +243,11 @@ Checked on 2026-12-23. Unless noted, from search summaries, so each is checked a
 | 3 | Not Available in Blue | all | Finished (No. 82) |
 | 4 | The Man Who Did Nothing | all | Finished (No. 83) |
 | 5 | Five Winners | all | Finished (No. 84) |
-| 6 | The Dinosaur in the Fridge | none | Not started |
+| 6 | The Dinosaur in the Fridge | all | Finished (No. 85) |
 | 7 | How to Boil an Egg | none | Not started |
 | 8 | Once Upon a Correction | none | Not started |
 | 9 | While You Were Out | none | Not started |
 | 10 | Everything Is Circles | none | Not started |
 | 11 | Why Is That Funny? | none | Not started |
 | 12 | The Back of the Embroidery | none | Not started |
+| 13 | What Did You Say? | none | Not started |

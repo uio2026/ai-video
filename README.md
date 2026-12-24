@@ -92,6 +92,11 @@ Each film has its own production approach. Many educational films pair a female 
 | 82 | **Not Available in Blue** · 蓝色缺货 | Art & music | the history of pigments, told by the keeper of a paint shop to a customer who has asked for blue since the caves, painted only with colours that existed in each year | 4:11 | [`pigments-video`](pigments-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 83 | **The Man Who Did Nothing** · 什么都没做的人 | History & culture | 26 September 1983: a computer reports five missiles, very sure of itself, and Lieutenant Colonel Petrov has to decide whether to believe it, drawn by one green beam on a dark tube | 4:06 | [`petrov-video`](petrov-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 84 | **Five Winners** · 五个赢家 | Mathematics | five animals want to ring the village bell, and honest counting of the same fifty-five ballots makes each of them win, in ink and gold leaf on a page of vellum, with a knight who fights the Snail throughout | 3:01 | [`voting-video`](voting-video/) | Claude Code | Claude Opus 5.6 | Finished |
+| 85 | **The Dinosaur in the Fridge** · 冰箱里的恐龙 | Science | a pompous cockerel in front of an open fridge shows two centuries of family portraits of dinosaurs, each in the picture-making of its own time, and each unveiled with the words "This time we've got it right" | 3:09 | [`dinosaur-video`](dinosaur-video/) | Claude Code | Claude Opus 5.6 | Finished |
+
+### The Dinosaur in the Fridge · 冰箱里的恐龙
+
+At night, in front of an open fridge, a cockerel introduces his cousin, who lies on a plate with parsley, and asks us not to make a scene. Both of them are dinosaurs. He goes through the family portraits: a thumb on the nose in a lithograph, gentlemen dining inside the same animal on New Year's Eve 1853, a kangaroo of plaster, a swamp, a runner in a magazine, a monster that opens doors in early computer graphics, and a small stone from Liaoning with fuzz down its back. Today's picture is wrong too, somewhere, and that means that somebody is still looking. The cockerel's voice was invented from a description, one march is played by the band of every age, and the whole family finally has to pose together, each still in its own style. See [the film and production notes](dinosaur-video/).
 
 ### Five Winners · 五个赢家
 
