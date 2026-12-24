@@ -205,7 +205,7 @@ Some of these come near films that exist. The first test shot of each has to set
 
 Checked on 2026-12-23. Unless noted, from search summaries, so each is checked again at its source in step 1 of its film. Everything not listed here comes from general knowledge and is checked then too; the story changes if a fact doesn't hold up.
 
-- **1:** the Year of the Goat begins on 6 February 2027: [Royal Museums Greenwich](https://www.rmg.co.uk/stories/time/lunar-new-year-dates-animals-zodiac)
+- **1:** the Year of the Goat begins on 6 February 2027: [Hong Kong Observatory](https://www.hko.gov.hk/en/gts/time/calendar/pdf/files/2027e.pdf), read on 2026-12-24
 - **2:** one light-day on 18 November 2026: [NASA](https://science.nasa.gov/svs/how-far-away-is-voyager-1-one-light-day-explained/). Data stopped on 14 November, the carrier went on, engineering data returned on 8 December and science data on 19 December, helped by documents from 45 years ago: [NASA, 22 December 2026](https://science.nasa.gov/blogs/voyager/2026/12/22/nasas-voyager-1-returns-science-data-to-earth-again). Both pages were read. Rights in the record's contents: [NASA](https://science.nasa.gov/mission/voyager/golden-record-contents/images/)
 - **3:** Egyptian and Prussian blue: [Wikipedia](https://en.wikipedia.org/wiki/Blue_pigments); YInMn blue, 2009: [Big Think](https://bigthink.com/surprising-science/yinmn-blue); ultramarine and gold: [Scientific American](https://www.scientificamerican.com/blog/symbiartic/pinch-of-pigment-the-richness-of-ultramarine/). Sources differ on the price, so find a contract or a price list
 - **4:** the alarm, the clouds and the differing accounts: [Wikipedia](https://en.wikipedia.org/wiki/Stanislav_Petrov), [APS News](https://www.aps.org/apsnews/2026/09/1983-averting-potential-nuclear-war); the logbook, by his own account: [RFE/RL](https://www.rferl.org/a/soviet-colonel-averted-nuclear-war/25118749.html) is a place to start
@@ -222,7 +222,7 @@ Checked on 2026-12-23. Unless noted, from search summaries, so each is checked a
 
 | Order | Film | Last finished step | Status |
 |---|---|---|---|
-| 1 | The Goat Is Late | [plan](../plans/2026-12-24-goat-is-late.md) | In progress |
+| 1 | The Goat Is Late | all ([plan](../plans/2026-12-24-goat-is-late.md)) | Finished (No. 80) |
 | 2 | One Light-Day | none | Not started |
 | 3 | Not Available in Blue | none | Not started |
 | 4 | The Man Who Did Nothing | none | Not started |

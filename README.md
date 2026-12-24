@@ -87,6 +87,11 @@ Each film has its own production approach. Many educational films pair a female 
 | 77 | **The Last Case** · 最后一例 | History & culture | how people ended smallpox, in black woodcuts, with one red thread that goes from arm to arm and stops | 4:46 | [`smallpox-video`](smallpox-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 78 | **Don't Stop the Line** · 别停线 | History & culture | the history of the car industry, from Benz to the robotaxi, told by tin toys and archive film through everyone who ever stopped the assembly line, with an electric car that has been asking since 1900 whether it is time | 46:41 | [`cars-video`](cars-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 79 | **You Have Arrived** · 您已到达 | Animated short | a teleporter sends a father to the Moon for his daughter's birthday, and the one who is left behind finds out that he is the receipt: a moving comic book with a lobster, a tall cake and a small act of sabotage | 7:04 | [`you-have-arrived-video`](you-have-arrived-video/) | Claude Code | Claude Opus 5.6 | Finished |
+| 80 | **The Goat Is Late** · 羊来晚了 | Animated short | wordless, for the Year of the Goat: eleven red paper-cuts on a frosted window, a gap in the shape of a goat, and a goat who eats the decorations until midnight, when the light goes through the holes | 2:36 | [`goat-is-late-video`](goat-is-late-video/) | Claude Code | Claude Opus 5.6 | Finished |
+
+### The Goat Is Late · 羊来晚了
+
+It is New Year's Eve, and the Horse has a lantern to hand over at midnight. The place next to it is empty: there is only a patch in the frost, in the shape of a goat. An ox, a very long dragon and a pig with a beard on a string apply for the job. The Goat is three windows further along and hungry, and everything it swallows becomes a hole of the same shape in its side. It also eats part of the title, and it eats the band: with every picture one instrument falls silent. At the twelfth stroke light goes through the holes, and what the Goat ate falls on the snowy hill outside, larger than before. The frost was grown by a simulation of ice crystals, and every sheet of paper curls, folds and throws a shadow. See [the film and production notes](goat-is-late-video/).
 
 ### You Have Arrived · 您已到达
 

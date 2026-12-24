@@ -1,0 +1,8 @@
+moderngl>=5.8
+skia-python>=138
+numpy>=1.26
+scipy>=1.10
+soundfile>=0.12
+tinysoundfont>=0.3.6
+opencv-python>=4.8
+Pillow>=10.1
