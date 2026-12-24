@@ -1,0 +1,269 @@
+1
+00:00:02,500 --> 00:00:05,038
+Nobody cheats. Nobody changes a vote.
+没有人作弊，没有人改票。
+
+2
+00:00:05,038 --> 00:00:06,679
+And all five of them win.
+可他们五个全都赢了。
+
+3
+00:00:13,629 --> 00:00:16,098
+The village needs somebody to ring the bell.
+村里要选一个敲钟的。
+
+4
+00:00:16,098 --> 00:00:20,698
+Five would like to: the Snail, the Rabbit, the Cat, the Goose, and the Fox.
+有五位愿意：蜗牛，兔子，猫，鹅，还有狐狸。
+
+5
+00:00:21,048 --> 00:00:23,324
+Fifty-five animals come to vote.
+五十五只动物来投票。
+
+6
+00:00:23,324 --> 00:00:26,789
+Each of them writes down all five, from the best to the worst.
+每一只都把五位从最好排到最差。
+
+7
+00:00:27,239 --> 00:00:29,442
+These are the ballots. They won't change.
+这就是选票。它们不会再变。
+
+8
+00:00:29,442 --> 00:00:30,979
+Only the counting will.
+会变的，只是数法。
+
+9
+00:00:32,429 --> 00:00:35,468
+Please don't mind the knight. He's fighting the Snail.
+别理那个骑士，他在跟蜗牛打仗。
+
+10
+00:00:35,468 --> 00:00:36,780
+Old books are full of this,
+古书的页边上到处是这个，
+
+11
+00:00:36,780 --> 00:00:38,459
+and nobody is certain why.
+谁也说不准是为什么。
+
+12
+00:00:40,009 --> 00:00:43,325
+The first way: whoever is put first most often, wins.
+第一种数法：谁得第一的次数最多，谁赢。
+
+13
+00:00:43,325 --> 00:00:46,326
+That's the Snail, with eighteen. The bell is his.
+蜗牛，十八票。钟归它了。
+
+14
+00:00:46,876 --> 00:00:48,901
+All the others had put him last.
+其余的动物，全都把它排在最后。
+
+15
+00:00:49,451 --> 00:00:51,242
+He sets off for the tower.
+它动身去钟楼了。
+
+16
+00:00:52,892 --> 00:00:55,140
+The second way: let the best two meet again.
+第二种数法：让前两名再比一次。
+
+17
+00:00:55,140 --> 00:00:56,877
+The Snail against the Rabbit.
+蜗牛对兔子。
+
+18
+00:00:56,877 --> 00:00:59,746
+Eighteen to thirty-seven. The Rabbit wins.
+十八比三十七，兔子赢。
+
+19
+00:01:01,496 --> 00:01:03,132
+The third way: why only two?
+第三种数法：为什么只比两个？
+
+20
+00:01:03,132 --> 00:01:05,819
+Send the weakest home, and count again, and again.
+让票最少的回家，再数，再数。
+
+21
+00:01:05,819 --> 00:01:09,232
+The Fox goes. The Goose goes. The Rabbit goes.
+狐狸走了，鹅走了，兔子走了。
+
+22
+00:01:09,582 --> 00:01:11,698
+The Cat is still there. The Cat wins.
+猫还在。猫赢了。
+
+23
+00:01:11,698 --> 00:01:13,205
+Cats expect this.
+猫觉得理应如此。
+
+24
+00:01:14,955 --> 00:01:18,545
+The fourth way: a ballot has five places, so use them all.
+第四种数法：选票上有五个名次，那就都用上。
+
+25
+00:01:18,545 --> 00:01:21,993
+Four points for the best, then three, two, one, and nothing.
+第一名四分，然后是三分、两分、一分、零分。
+
+26
+00:01:22,343 --> 00:01:24,641
+The Fox has a hundred and thirty-four.
+狐狸，一百三十四分。
+
+27
+00:01:24,641 --> 00:01:27,016
+The Goose has a hundred and thirty-six.
+鹅，一百三十六分。
+
+28
+00:01:27,016 --> 00:01:29,217
+The Goose is unbearable about it.
+鹅得意得让人受不了。
+
+29
+00:01:30,867 --> 00:01:34,591
+The fifth way: let everybody meet everybody, one against one.
+第五种数法：让每一个跟每一个，一对一地比。
+
+30
+00:01:34,591 --> 00:01:38,291
+The Fox beats the Snail. And the Rabbit. And the Cat.
+狐狸胜了蜗牛，胜了兔子，胜了猫。
+
+31
+00:01:38,291 --> 00:01:40,899
+And the Goose, by twenty-eight to twenty-seven.
+也胜了鹅，二十八比二十七。
+
+32
+00:01:41,449 --> 00:01:43,672
+The Fox beats every one of them.
+狐狸把它们全赢了。
+
+33
+00:01:43,672 --> 00:01:46,904
+And only six out of fifty-five had put the Fox first.
+而五十五只动物里，只有六只把狐狸排第一。
+
+34
+00:01:48,654 --> 00:01:50,202
+It's an old quarrel.
+这场争论很老了。
+
+35
+00:01:50,202 --> 00:01:55,564
+In 1299 Ramon Llull wrote down how to elect somebody by matching every two,
+1299年，拉蒙·柳利写下了两两相比的选举办法，
+
+36
+00:01:55,564 --> 00:01:59,063
+and told a story in which nuns choose their abbess that way.
+还讲过一个修女们这样选院长的故事。
+
+37
+00:01:59,413 --> 00:02:03,532
+A hundred and thirty years later, Nicholas of Cusa preferred points.
+一百三十年后，库萨的尼古拉更喜欢打分。
+
+38
+00:02:03,532 --> 00:02:04,973
+They are still arguing.
+到现在还在争。
+
+39
+00:02:06,523 --> 00:02:07,987
+So who really won?
+那么，到底是谁赢了？
+
+40
+00:02:07,987 --> 00:02:11,927
+In 1951 Kenneth Arrow asked for three small things.
+1951年，肯尼斯·阿罗只提了三个小小的要求。
+
+41
+00:02:12,177 --> 00:02:15,955
+If everybody likes one better than another, so should the result.
+如果大家都更喜欢这个，结果也该如此。
+
+42
+00:02:15,955 --> 00:02:19,643
+Between two, it shouldn't matter what anybody thinks of a third.
+两个之间谁胜，不该取决于对第三个的看法。
+
+43
+00:02:19,643 --> 00:02:21,596
+And nobody decides alone.
+而且，不能由一个人说了算。
+
+44
+00:02:22,046 --> 00:02:25,022
+Then he proved it. With three candidates or more,
+然后他证明了：只要有三个以上的候选人，
+
+45
+00:02:25,022 --> 00:02:28,363
+no way of counting such ballots can always keep all three.
+对这样的选票，没有哪种数法总能三条都守住。
+
+46
+00:02:30,113 --> 00:02:32,286
+That doesn't make voting useless.
+这不是说投票没有用。
+
+47
+00:02:32,286 --> 00:02:34,868
+It means that the counting is part of the vote.
+这是说，怎么数，也是投票的一部分。
+
+48
+00:02:35,318 --> 00:02:36,560
+So choose how you'll count
+所以，先选好怎么数，
+
+49
+00:02:36,560 --> 00:02:38,605
+before you know what is in the box.
+再打开票箱。
+
+50
+00:02:40,355 --> 00:02:43,112
+The village did choose. They took the first way.
+村里后来选定了，用第一种。
+
+51
+00:02:43,112 --> 00:02:44,513
+It was the shortest.
+因为它最省事。
+
+52
+00:02:45,163 --> 00:02:46,508
+The Snail reached the tower
+蜗牛爬到钟楼的时候，
+
+53
+00:02:46,508 --> 00:02:48,389
+on the last evening of his term.
+正是它任期的最后一个傍晚。
+
+54
+00:02:49,239 --> 00:02:50,751
+He rang it once.
+它敲了一下。

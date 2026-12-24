@@ -91,6 +91,11 @@ Each film has its own production approach. Many educational films pair a female 
 | 81 | **One Light-Day** · 一光日 | Science | a hello to Voyager 1, which is a whole light-day away, and what happened to the spacecraft in the autumn of 2026, struck into the groove of a golden record that carries the film's own sound | 3:57 | [`light-day-video`](light-day-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 82 | **Not Available in Blue** · 蓝色缺货 | Art & music | the history of pigments, told by the keeper of a paint shop to a customer who has asked for blue since the caves, painted only with colours that existed in each year | 4:11 | [`pigments-video`](pigments-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 83 | **The Man Who Did Nothing** · 什么都没做的人 | History & culture | 26 September 1983: a computer reports five missiles, very sure of itself, and Lieutenant Colonel Petrov has to decide whether to believe it, drawn by one green beam on a dark tube | 4:06 | [`petrov-video`](petrov-video/) | Claude Code | Claude Opus 5.6 | Finished |
+| 84 | **Five Winners** · 五个赢家 | Mathematics | five animals want to ring the village bell, and honest counting of the same fifty-five ballots makes each of them win, in ink and gold leaf on a page of vellum, with a knight who fights the Snail throughout | 3:01 | [`voting-video`](voting-video/) | Claude Code | Claude Opus 5.6 | Finished |
+
+### Five Winners · 五个赢家
+
+Nobody cheats, nobody changes a vote, and all five candidates win. Counted by most first places the bell goes to the Snail, whom everybody else had put last; the best two again, and it is the Rabbit; send the weakest home, and it is the Cat, who expected this; points for every place, and it is the Goose; everybody against everybody, and it is the Fox, by one ballot. A philosopher of 1299 and his story about nuns come into it, and Kenneth Arrow, who asked for three small things in 1951 and proved that no way of counting can always keep them. Every seal on the page is one real ballot that knows its own list, the gold leaf answers to a moving candle, and the village, after all that, takes the shortest way. The Snail reaches the tower on the last evening of his term. See [the film and production notes](voting-video/).
 
 ### The Man Who Did Nothing · 什么都没做的人
 
