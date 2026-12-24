@@ -98,6 +98,11 @@ Each film has its own production approach. Many educational films pair a female 
 | 88 | **Everything Is Circles** · 一切都是圆 | Mathematics | How a sum of plain circles can draw a cat | 3:03 | [`fourier-video`](fourier-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 89 | **Why Is That Funny?** · 有什么好笑的 | Science | The science of laughter, told by a scientist whose joke nobody laughs at | 3:43 | [`laughter-video`](laughter-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 90 | **While You Were Out** · 您不在的时候 | Science | A night's sleep as the night shift of a department store | 3:52 | [`sleep-video`](sleep-video/) | Claude Code | Claude Opus 5.6 | Finished |
+| 91 | **The Back of the Embroidery** · 绣品的背面 | Literature & myth | *Dream of the Red Chamber*, sewn in silk and turned over again and again | 5:02 | [`red-chamber-video`](red-chamber-video/) | Claude Code | Claude Opus 5.6 | Finished |
+
+### The Back of the Embroidery · 绣品的背面
+
+The great Chinese novel 红楼梦 as a piece of embroidery with two sides, told in Mandarin. On the front are a garden, crabs and three young people who can't all be happy. On the back are debts and servants. Granny Liu, a farmer, reckons that one crab dinner would feed her family for a year, and is laughed at. At chapter eighty the needle stops, and somebody whose name nobody knows goes on with other thread. Every stitch is laid by a shader, and every quotation is the novel's own. See [the film and production notes](red-chamber-video/).
 
 ### While You Were Out · 您不在的时候
 

@@ -249,5 +249,5 @@ Checked on 2026-12-23. Unless noted, from search summaries, so each is checked a
 | 9 | While You Were Out | all | Finished (No. 90) |
 | 10 | Everything Is Circles | all | Finished (No. 88) |
 | 11 | Why Is That Funny? | all | Finished (No. 89) |
-| 12 | The Back of the Embroidery | none | Not started |
+| 12 | The Back of the Embroidery | all | Finished (No. 91) |
 | 13 | What Did You Say? | none | Not started |
