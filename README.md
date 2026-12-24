@@ -89,6 +89,11 @@ Each film has its own production approach. Many educational films pair a female 
 | 79 | **You Have Arrived** · 您已到达 | Animated short | a teleporter sends a father to the Moon for his daughter's birthday, and the one who is left behind finds out that he is the receipt: a moving comic book with a lobster, a tall cake and a small act of sabotage | 7:04 | [`you-have-arrived-video`](you-have-arrived-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 80 | **The Goat Is Late** · 羊来晚了 | Animated short | wordless, for the Year of the Goat: eleven red paper-cuts on a frosted window, a gap in the shape of a goat, and a goat who eats the decorations until midnight, when the light goes through the holes | 2:36 | [`goat-is-late-video`](goat-is-late-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 81 | **One Light-Day** · 一光日 | Science | a hello to Voyager 1, which is a whole light-day away, and what happened to the spacecraft in the autumn of 2026, struck into the groove of a golden record that carries the film's own sound | 3:57 | [`light-day-video`](light-day-video/) | Claude Code | Claude Opus 5.6 | Finished |
+| 82 | **Not Available in Blue** · 蓝色缺货 | Art & music | the history of pigments, told by the keeper of a paint shop to a customer who has asked for blue since the caves, painted only with colours that existed in each year | 4:11 | [`pigments-video`](pigments-video/) | Claude Code | Claude Opus 5.6 | Finished |
+
+### Not Available in Blue · 蓝色缺货
+
+"Do you have it in blue?" asks the first customer of the oldest paint shop in the world, in front of a bison. They have soot, chalk and three kinds of mud. She comes back in every age: when Egypt bakes the first blue, and when it costs as much as gold and the small one is a dot; when a red made of insects makes an empire rich, and not the people who brush them off; when an accident in Berlin fills the shop with nothing but blue, and she would now like green. Nothing here is painted in colours: every shape is made of measured pigments that mix as real paint does, and a pigment that nobody had yet stops the build, so the film begins almost without colour and has to earn its blue. The music's scale grows by the same rule. See [the film and production notes](pigments-video/).
 
 ### One Light-Day · 一光日
 

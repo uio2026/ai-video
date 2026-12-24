@@ -8,8 +8,8 @@ os.chdir(Path(__file__).resolve().parent)
 from cues import timeline, FPS, CAPTIONS
 from film import total
 from script import NAME, SHOTS, LANG
-try: from checks import EXTRA, CUTS                        # what only this film can check, and cuts inside its shots
-except ImportError: EXTRA, CUTS = {}, []
+import checks                                              # what only this film can check, and the cuts inside its shots
+EXTRA, CUTS, HOLD = checks.EXTRA, checks.CUTS, getattr(checks, 'HOLD', 1)      # HOLD: for how many frames a drawing stands
 M = f'out/{NAME}.mp4'; T = timeline(); CAPS = [q for s in T['shots'] for l in s['lines'] for q in l['caps']]; N = total(); run = lambda *a: sp.run(['ffmpeg', '-hide_banner', '-threads', '3', *a], capture_output=True, check=True)
 def pick(frames, w=1920, h=1080, pix='gray'):
     """Frames of the film by number; seeking by time can be a frame out."""
@@ -38,7 +38,8 @@ def flashes(m, big=20.):
     return max(((sum(a <= x < a + FPS for x in turn) / 2, round(a / FPS, 1)) for a in turn), default=(0, 0))
 def motion():
     g = np.frombuffer(run('-i', M, '-an', '-vf', 'scale=160:90:flags=area,format=gray', '-f', 'rawvideo', '-').stdout, 'u1').reshape(-1, 14400).astype('f4'); assert len(g) == N; d = np.abs(np.diff(g, axis=0)).mean(1); known = {round(c * FPS) + k for c in [s['start'] for s in T['shots']] + [q[x] for q in CAPS for x in ('start', 'end')] + [t for t in CUTS] for k in range(-2, 5)}
-    still = [round(i / 30, 1) for i in range(15, len(d) - 90, 15) if d[i:i + 45].max() < .02 and g[i].mean() > 6]; jump = [(round((i + 1) / 30, 2), round(float(d[i]), 1)) for i in range(2, len(d) - 2) if i + 1 not in known and d[i] > 4 and d[i] > 4 * np.median(d[max(i - 6, 0):i + 7])]
+    still = [round(i / 30, 1) for i in range(15, len(d) - 90, 15) if d[i:i + 45].max() < .02 and g[i].mean() > 6 and not any(a <= i / 30 <= b for a, b in getattr(checks, 'STILL', []))]      # STILL: where a picture is meant to stand
+    K = np.arange(len(g)) if HOLD == 1 else np.r_[0, np.where(d > .12)[0] + 1]; e = np.abs(np.diff(g[K], axis=0)).mean(1); jump = [(round(K[i + 1] / 30, 2), round(float(e[i]), 1)) for i in range(2, len(e) - 2) if not {int(K[i + 1]) - q for q in range(HOLD)} & known and e[i] > 4 * HOLD ** .5 and e[i] > 4 * np.median(e[max(i - 6, 0):i + 7])]
     fl = flashes(g.mean(1)); assert not still, f'still: {still}'; assert not jump, f'jumps: {jump}'; assert fl[0] <= 3, f'{fl[0]} flashes in the second after {fl[1]}'; return f'motion: no frozen stretch, no jump inside a shot, at most {fl[0]:.1f} flashes in any second'
 def sound():
     pcm = lambda p: np.frombuffer(run('-i', p, '-vn', '-ac', '1', '-ar', '8000', '-f', 'f32le', '-').stdout, 'f4'); a, b = pcm(M), pcm('build/mix.wav'); c = [np.corrcoef(a[i:i + 40000], b[i:i + 40000])[0, 1] for i in range(0, min(len(a), len(b)) - 40000, 40000) if b[i:i + 40000].std() > 1e-4]; assert min(c) > .95, min(c); return f'sound: lines up with the mix (lowest correlation {min(c):.3f})'
