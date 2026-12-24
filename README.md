@@ -94,6 +94,11 @@ Each film has its own production approach. Many educational films pair a female 
 | 84 | **Five Winners** · 五个赢家 | Mathematics | five animals want to ring the village bell, and honest counting of the same fifty-five ballots makes each of them win, in ink and gold leaf on a page of vellum, with a knight who fights the Snail throughout | 3:01 | [`voting-video`](voting-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 85 | **The Dinosaur in the Fridge** · 冰箱里的恐龙 | Science | a pompous cockerel in front of an open fridge shows two centuries of family portraits of dinosaurs, each in the picture-making of its own time, and each unveiled with the words "This time we've got it right" | 3:09 | [`dinosaur-video`](dinosaur-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 86 | **How to Boil an Egg** · 如何煮一个鸡蛋 | Guide | what heat does to an egg and which moment to choose, painted as a Dutch still life in which every cut egg takes its colours from a real calculation, while a hungry cook eats the props | 3:37 | [`egg-video`](egg-video/) | Claude Code | Claude Opus 5.6 | Finished |
+| 87 | **Once Upon a Correction** · 从前（修订版） | Literature & myth | the Brothers Grimm go on editing their fairy tales while these are being performed in a toy theatre, in German: a red pen comes down from above, mothers come back as stepmothers in a new hat, and at the end it corrects the narrator | 3:38 | [`grimm-video`](grimm-video/) | Claude Code | Claude Opus 5.6 | Finished |
+
+### Once Upon a Correction · 从前（修订版）
+
+Snow White's mother orders lungs and liver, as she does in the edition of 1812. A red pen crosses her out, and she returns as the stepmother of 1819, in a new hat. The film is a toy theatre of printed cardboard, spoken in German by four invented voices, in which Wilhelm Grimm's corrections happen during the performance: Rapunzel no longer mentions her tight clothes, the frog (never kissed in any edition) is thrown at the wall without the word "bratsch!", and Hansel and Gretel's mother has to fetch the hat as well. Every quotation is word for word from its edition. It also names what the pen left standing, and for that the band stops playing. German and Chinese subtitles, with an English file beside them. See [the film and production notes](grimm-video/).
 
 ### How to Boil an Egg · 如何煮一个鸡蛋
 

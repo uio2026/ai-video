@@ -245,7 +245,7 @@ Checked on 2026-12-23. Unless noted, from search summaries, so each is checked a
 | 5 | Five Winners | all | Finished (No. 84) |
 | 6 | The Dinosaur in the Fridge | all | Finished (No. 85) |
 | 7 | How to Boil an Egg | all | Finished (No. 86) |
-| 8 | Once Upon a Correction | none | Not started |
+| 8 | Once Upon a Correction | all | Finished (No. 87) |
 | 9 | While You Were Out | none | Not started |
 | 10 | Everything Is Circles | none | Not started |
 | 11 | Why Is That Funny? | none | Not started |
