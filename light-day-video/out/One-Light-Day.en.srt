@@ -1,0 +1,283 @@
+1
+00:00:02,500 --> 00:00:03,864
+Hello, Voyager.
+
+2
+00:00:05,064 --> 00:00:06,393
+That was the Moon.
+
+3
+00:00:07,043 --> 00:00:09,258
+Nothing goes faster than our hello.
+
+4
+00:00:09,258 --> 00:00:12,004
+It should be there tomorrow, at about this time.
+
+5
+00:00:12,554 --> 00:00:14,235
+So we have a few minutes.
+
+6
+00:00:20,985 --> 00:00:24,685
+I should say that the big dish we sent it from is imaginary.
+
+7
+00:00:24,685 --> 00:00:26,451
+The real ones are busy.
+
+8
+00:00:27,101 --> 00:00:30,309
+Voyager 1 left in September 1977,
+
+9
+00:00:30,309 --> 00:00:32,948
+for two planets, and about five years.
+
+10
+00:00:33,398 --> 00:00:37,193
+All its computers together have seventy kilobytes of memory.
+
+11
+00:00:37,193 --> 00:00:40,184
+A photo of your lunch needs fifty times that.
+
+12
+00:00:40,834 --> 00:00:42,990
+It also carries a golden record,
+
+13
+00:00:42,990 --> 00:00:46,184
+for anybody out there who still has a record player.
+
+14
+00:00:46,534 --> 00:00:48,592
+The instructions are on the cover.
+
+15
+00:00:49,741 --> 00:00:52,319
+In 1979 it reached Jupiter,
+
+16
+00:00:52,319 --> 00:00:55,581
+and saw a volcano going off on one of the moons.
+
+17
+00:00:55,581 --> 00:00:58,490
+Nobody had ever seen that anywhere but here.
+
+18
+00:00:59,040 --> 00:01:01,117
+In 1980, Saturn.
+
+19
+00:01:01,117 --> 00:01:03,292
+It went in close to look at the moon Titan,
+
+20
+00:01:03,292 --> 00:01:06,748
+and that threw it up, and out, and away from all the others.
+
+21
+00:01:07,198 --> 00:01:08,951
+That was the job. It was done.
+
+22
+00:01:08,951 --> 00:01:10,667
+Nobody told it to stop.
+
+23
+00:01:12,117 --> 00:01:16,335
+In February 1990 it turned round, and took a picture of home.
+
+24
+00:01:16,335 --> 00:01:20,260
+We're in it. All of us. In about a tenth of a pixel.
+
+25
+00:01:21,210 --> 00:01:24,105
+Then its cameras were switched off, to save power.
+
+26
+00:01:24,105 --> 00:01:26,116
+It hasn't seen anything since.
+
+27
+00:01:27,666 --> 00:01:31,736
+The Sun blows a bubble around itself, far beyond the planets.
+
+28
+00:01:31,736 --> 00:01:35,058
+In 2012, Voyager came out on the other side.
+
+29
+00:01:35,508 --> 00:01:38,636
+The gas out there is thinner than any vacuum we can make,
+
+30
+00:01:38,636 --> 00:01:41,786
+but it rings, like a glass. Inside, low.
+
+31
+00:01:41,786 --> 00:01:44,756
+Outside, high. That's how we found out.
+
+32
+00:01:46,406 --> 00:01:50,125
+Every day, it went another million and a half kilometres.
+
+33
+00:01:50,125 --> 00:01:54,013
+And on the eighteenth of November 2026, it crossed a line:
+
+34
+00:01:54,013 --> 00:01:55,834
+one light-day from home.
+
+35
+00:01:56,384 --> 00:01:58,803
+If the Moon were one step from your door,
+
+36
+00:01:58,803 --> 00:02:01,264
+Voyager would be further than a marathon.
+
+37
+00:02:01,914 --> 00:02:04,796
+The line isn't marked. Voyager didn't notice.
+
+38
+00:02:04,796 --> 00:02:06,358
+And it couldn't have told us.
+
+39
+00:02:06,358 --> 00:02:09,277
+Four days before, it had stopped making sense.
+
+40
+00:02:10,127 --> 00:02:11,737
+This was all that came.
+
+41
+00:02:14,387 --> 00:02:17,373
+It's called the carrier: the note that the news is written on.
+
+42
+00:02:17,373 --> 00:02:18,822
+There was no news.
+
+43
+00:02:20,072 --> 00:02:21,682
+It's as if somebody rings you up,
+
+44
+00:02:21,682 --> 00:02:23,956
+and is there, and doesn't say a word.
+
+45
+00:02:24,806 --> 00:02:25,638
+But it was there.
+
+46
+00:02:25,638 --> 00:02:27,833
+And it was still pointing straight at us.
+
+47
+00:02:29,983 --> 00:02:32,412
+So how do you mend something that far away?
+
+48
+00:02:32,412 --> 00:02:36,324
+A question takes a day to get there. The answer takes another.
+
+49
+00:02:36,324 --> 00:02:38,960
+Then you find out whether it was a good question.
+
+50
+00:02:39,610 --> 00:02:42,213
+Somebody went through the old papers.
+
+51
+00:02:42,213 --> 00:02:46,001
+In 1981, the same ship had done much the same thing,
+
+52
+00:02:46,001 --> 00:02:48,819
+and the people who mended it had written down how.
+
+53
+00:02:49,369 --> 00:02:51,513
+A list of settings had got muddled.
+
+54
+00:02:51,513 --> 00:02:53,626
+So they sent the right ones, and went home,
+
+55
+00:02:53,626 --> 00:02:55,983
+and waited, and came back, and waited.
+
+56
+00:02:57,733 --> 00:03:00,726
+On the eighth of December, the note began to talk.
+
+57
+00:03:03,576 --> 00:03:06,799
+Temperatures. Voltages. How it was feeling.
+
+58
+00:03:06,799 --> 00:03:09,399
+And by the nineteenth, it was doing science again,
+
+59
+00:03:09,399 --> 00:03:12,745
+in a place where only it and its twin have ever been.
+
+60
+00:03:14,295 --> 00:03:16,726
+It loses about four watts a year.
+
+61
+00:03:16,726 --> 00:03:20,464
+So the engineers go round and switch things off, one by one,
+
+62
+00:03:20,464 --> 00:03:22,840
+in an order they agreed on years ago.
+
+63
+00:03:23,390 --> 00:03:26,785
+Its voice is about as strong as the bulb in a fridge.
+
+64
+00:03:26,785 --> 00:03:28,522
+One day we won't hear it any more.
+
+65
+00:03:28,522 --> 00:03:30,151
+It'll still be going.
+
+66
+00:03:32,101 --> 00:03:33,003
+And our hello?
+
+67
+00:03:33,003 --> 00:03:36,578
+It's been going at the speed of light, without a break, since we said it.
+
+68
+00:03:36,578 --> 00:03:39,150
+It isn't even as far away as the Sun.
+
+69
+00:03:40,100 --> 00:03:41,860
+Voyager gets it tomorrow.
+
+70
+00:03:41,860 --> 00:03:45,910
+If there's an answer, it'll be here the day after, at about this time.
+
+71
+00:03:46,660 --> 00:03:48,166
+We'll leave the light on.

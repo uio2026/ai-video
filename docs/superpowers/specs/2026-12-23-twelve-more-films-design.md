@@ -223,7 +223,7 @@ Checked on 2026-12-23. Unless noted, from search summaries, so each is checked a
 | Order | Film | Last finished step | Status |
 |---|---|---|---|
 | 1 | The Goat Is Late | all ([plan](../plans/2026-12-24-goat-is-late.md)) | Finished (No. 80) |
-| 2 | One Light-Day | none | Not started |
+| 2 | One Light-Day | all | Finished (No. 81) |
 | 3 | Not Available in Blue | none | Not started |
 | 4 | The Man Who Did Nothing | none | Not started |
 | 5 | Five Winners | none | Not started |
