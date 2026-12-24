@@ -54,8 +54,8 @@ def speak():
         todo = sorted({file(L): said(L[0]) for L in lines() if who(L) == k and not file(L).exists()}.items(), key=lambda t: len(t[1]))
         if not todo: continue
         m = model('Base'); p = m.create_voice_clone_prompt(ref_audio=str(V / f'ref-{k}.wav'), ref_text=CAST[k][1])[0]
-        for i in range(0, len(todo), 5):
-            c = todo[i:i + 5]; torch.manual_seed(100 + i); w, sr = m.generate_voice_clone(text=[t for _, t in c], language=[LANGUAGE] * len(c), voice_clone_prompt=[p] * len(c), max_new_tokens=int(50 + max(len(t) for _, t in c) * 2.4)); [sf.write(f, np.asarray(x, 'f4'), sr) for (f, _), x in zip(c, w)]; print(k, i + len(c), 'of', len(todo), flush=True)
+        for i in range(0, len(todo), 4):
+            c = todo[i:i + 4]; torch.manual_seed(100 + i); w, sr = m.generate_voice_clone(text=[t for _, t in c], language=[LANGUAGE] * len(c), voice_clone_prompt=[p] * len(c), max_new_tokens=int(50 + max(len(t) for _, t in c) * 2.4)); [sf.write(f, np.asarray(x, 'f4'), sr) for (f, _), x in zip(c, w)]; print(k, i + len(c), 'of', len(todo), flush=True)
 def times(L):
     """Trims a take and finds when each word is said."""
     f = file(L); j = f.with_suffix('.json'); x, sr = sf.read(f); loud = np.convolve(np.abs(x), np.ones(240) / 240, 'same') > .012; a = max(int(np.argmax(loud)) - int(.03 * sr), 0); b = len(x) - max(int(np.argmax(loud[::-1])) - int(.10 * sr), 0); x = x[a:b]
@@ -64,7 +64,7 @@ def times(L):
         for op, i0, i1, j0, j1 in m.get_opcodes():
             if op in ('equal', 'replace') and j1 > j0:
                 for n in range(i0, i1): h = H[min(j0 + (n - i0) * (j1 - j0) // (i1 - i0), j1 - 1)]; i = flat[n][0]; t[i][0] = h[1] if t[i][0] is None else t[i][0]; t[i][1] = h[2]
-        t[0][0] = 0. if t[0][0] is None else min(t[0][0], .15); known = [(i, *v) for i, v in enumerate(t) if v[0] is not None]
+        t[0][0] = 0. if t[0][0] is None else min(t[0][0], .15); t[0][1] = t[0][1] or t[0][0] + .2; known = [(i, *v) for i, v in enumerate(t) if v[0] is not None]
         for i, v in enumerate(t):
             if v[0] is None: lo = max([k for k in known if k[0] < i], default=(0, 0., 0.)); hi = min([k for k in known if k[0] > i], default=(len(t), len(x) / sr, 0)); v[0] = lo[2] + (hi[1] - lo[2]) * (i - lo[0] - 1 + .001) / max(hi[0] - lo[0] - 1, 1); v[1] = v[0] + .2
         j.write_text(json.dumps(dict(words=[(w, float(p), float(q)) for w, (p, q) in zip(W_, t)], heard=round(m.ratio(), 3))), 'utf8')

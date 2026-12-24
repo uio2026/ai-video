@@ -96,6 +96,11 @@ Each film has its own production approach. Many educational films pair a female 
 | 86 | **How to Boil an Egg** · 如何煮一个鸡蛋 | Guide | what heat does to an egg and which moment to choose, painted as a Dutch still life in which every cut egg takes its colours from a real calculation, while a hungry cook eats the props | 3:37 | [`egg-video`](egg-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 87 | **Once Upon a Correction** · 从前（修订版） | Literature & myth | the Brothers Grimm go on editing their fairy tales while these are being performed in a toy theatre, in German: a red pen comes down from above, mothers come back as stepmothers in a new hat, and at the end it corrects the narrator | 3:38 | [`grimm-video`](grimm-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 88 | **Everything Is Circles** · 一切都是圆 | Mathematics | How a sum of plain circles can draw a cat | 3:03 | [`fourier-video`](fourier-video/) | Claude Code | Claude Opus 5.6 | Finished |
+| 89 | **Why Is That Funny?** · 有什么好笑的 | Science | The science of laughter, told by a scientist whose joke nobody laughs at | 3:43 | [`laughter-video`](laughter-video/) | Claude Code | Claude Opus 5.6 | Finished |
+
+### Why Is That Funny? · 有什么好笑的
+
+A shy scientist tells a joke, nobody laughs, and he explains it. An evening of comedy in ballpoint on paper napkins, about 1,200 laughs written down in cafés, a rat that comes back to be tickled, four theories of humour and forty bad jokes that a tape made better. The joke is told three times and never improves. An audience of twenty invented voices finishes it for him. See [the film and production notes](laughter-video/).
 
 ### Everything Is Circles · 一切都是圆
 
