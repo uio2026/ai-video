@@ -232,7 +232,7 @@ Checked on 2026-12-23. Unless noted, from search summaries, so each is checked a
 - **10:** the memoir of 1807 and the objections: [MacTutor](https://mathshistory.st-andrews.ac.uk/Biographies/Fourier/); the overcoats: [The Conversation](https://theconversation.com/on-his-250th-birthday-joseph-fouriers-math-still-makes-a-difference-90906)
 - **11:** laughter without jokes: [Provine in Psychology Today](https://www.psychologytoday.com/us/articles/200011/the-science-of-laughter), who gives 10 to 20 percent; rats: [Panksepp and Burgdorf, 2003](https://pubmed.ncbi.nlm.nih.gov/12954448/)
 - **12:** the mirror is in chapter 12; the continuation is now credited to an unknown author: [China Writers Association](https://www.chinawriter.com.cn/n1/2018/0710/c404063-30136971.html)
-- **13:** the 2026 count of 7,170 languages and the share in danger are from secondary sites and need the original; Nicaraguan Sign Language: [Scientific American](https://www.scientificamerican.com/article/in-nicaragua-a-language-i/), [Atlas Obscura](https://www.atlasobscura.com/articles/what-is-nicaraguan-sign-language). Everything else is to be checked first
+- **13:** checked on 2026-12-24 and listed with their sources in the film's `CREDITS.md`. The 2026 count of 7,170 languages and the share in danger are from secondary sites, because the original refuses automated reading; Nicaraguan Sign Language: [Scientific American](https://www.scientificamerican.com/article/in-nicaragua-a-language-i/), [Atlas Obscura](https://www.atlasobscura.com/articles/what-is-nicaraguan-sign-language).
 
 ## Progress
 
@@ -250,4 +250,4 @@ Checked on 2026-12-23. Unless noted, from search summaries, so each is checked a
 | 10 | Everything Is Circles | all | Finished (No. 88) |
 | 11 | Why Is That Funny? | all | Finished (No. 89) |
 | 12 | The Back of the Embroidery | all | Finished (No. 91) |
-| 13 | What Did You Say? | none | Not started |
+| 13 | What Did You Say? | all | Finished (No. 92) |

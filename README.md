@@ -99,6 +99,11 @@ Each film has its own production approach. Many educational films pair a female 
 | 89 | **Why Is That Funny?** · 有什么好笑的 | Science | The science of laughter, told by a scientist whose joke nobody laughs at | 3:43 | [`laughter-video`](laughter-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 90 | **While You Were Out** · 您不在的时候 | Science | A night's sleep as the night shift of a department store | 3:52 | [`sleep-video`](sleep-video/) | Claude Code | Claude Opus 5.6 | Finished |
 | 91 | **The Back of the Embroidery** · 绣品的背面 | Literature & myth | *Dream of the Red Chamber*, sewn in silk and turned over again and again | 5:02 | [`red-chamber-video`](red-chamber-video/) | Claude Code | Claude Opus 5.6 | Finished |
+| 92 | **What Did You Say?** · 你说什么？ | Science | Language, from whistles and babies to the word people share most widely | 8:37 | [`language-video`](language-video/) | Claude Code | Claude Opus 5.6 | Finished |
+
+### What Did You Say? · 你说什么？
+
+Two people whistle across a ravine: come and eat. Huh? A film in Mandarin about how some seven thousand languages are shared out, how families of languages run like rivers, where language lives in the brain, what babies hear before they speak, and how deaf children in Nicaragua made a language of their own. Everything happens on a table of sand under a low sun, and the dunes are the narrator's own voice. See [the film and production notes](language-video/).
 
 ### The Back of the Embroidery · 绣品的背面
 
