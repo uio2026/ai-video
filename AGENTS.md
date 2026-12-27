@@ -4,6 +4,14 @@ These rules apply to all coding agents working in this repository. Follow the us
 
 The [root README](README.md#the-films) lists every film. Before rebuilding or editing one, read the `## Goal` section of its `README.md`, and keep the film true to that goal, narration and subtitle language.
 
+## Purpose
+
+This project explores how well AI models can make videos. Each film is one answer, so use the full ability of your model and tools, and say honestly what the film was made from.
+
+A film may be made with code alone, but doesn't have to be. Any input is welcome, including pictures, archive film, rare film material, recordings and images or video from AI models. Follow the brief when it asks for code only or names a source.
+
+The collection is a showcase and not a ranking. Don't score the films or claim that one model is better than another.
+
 ## Creative direction
 
 Choose the narrative structure and visual language that best serve each film. Prioritize storytelling, originality, natural movement, sound and emotional impact.
@@ -22,7 +30,7 @@ The open-source tools below are options for new films, not requirements. Choose 
 - **Subtitle alignment:** WhisperX, stable-ts
 - **Frame interpolation and upscaling:** RIFE, Real-ESRGAN
 
-Fetch any resource that improves the film: footage, photographs, artwork, music, sound effects, 3D models, maps, datasets, fonts, references and research. Search widely, choose the strongest material and download the highest quality available. Sources are not limited to public-domain or Creative Commons collections. Record the source and terms of each item, and tell the user before delivery about any whose terms may limit publishing the film.
+Fetch any resource that improves the film: footage, photographs, artwork, music, sound effects, 3D models, maps, datasets, fonts, references and research. Search widely, choose the strongest material and download the highest quality available. Sources are not limited to public-domain or Creative Commons collections. Record the source and terms of each item, and tell the user before delivery about any whose terms may limit publishing the film. Rare or old film is not automatically free to use, so check who holds the rights to it.
 
 ## Public repository
 
@@ -38,9 +46,9 @@ Fetch any resource that improves the film: footage, photographs, artwork, music,
 - Deliver high-quality 4:4:4 JPEGs named `cover.jpg` (1920×1080) and `cover-vertical.jpg` (1080×1920). For cover encoding and inspection, see [export and cover guidance](docs/production/export-and-covers.md).
 - Verify the final export for visual defects, motion, sound, synchronization and technical correctness as applicable. Use direct video or audio review where appropriate. Inspect individual frames or use technical probes when precise checks help.
 - Deliver one compressed video, `<film>.mp4`, ready for sharing and uploading. Encode it directly at delivery quality and check it as described in the [export guidance](docs/production/export-and-covers.md#the-video-file). Do not render or keep a separate full-quality master unless the user asks for one. Finished films keep the files they have.
-- Provide reproducible build and cleanup scripts for Windows (`.ps1`) and macOS/Linux (`.sh`) where supported. Protect original assets during cleanup. In the film README introduce the film, state its purpose in a `## Goal` section with `- **Narration:**` and `- **Subtitles:**` lines (language, voice and how the voice was chosen), list prerequisites and supported platforms, and explain how to reproduce the export, including manual steps and a one-command build where practical.
-- Add the film to the table in the root README with the next sequence number and a category, reusing an existing category where one fits, and add a short summary there. For its status use `Not started` for planned work, `In progress` during production and `Finished` after building and checking the rendered film.
-- Run `npm run check` (or `node tools/check-repo.mjs`) before committing. It checks the film table, that each film has its README with a goal, credits, build and cleanup scripts and summary, the npm workspaces, the local covers' size and 4:4:4 chroma, and that no media, local paths or e-mail addresses are tracked. Add `--covers` to fail on missing covers.
+- Provide reproducible build and cleanup scripts for Windows (`.ps1`) and macOS/Linux (`.sh`) where supported. Protect original assets during cleanup. In the film README introduce the film, state its purpose in a `## Goal` section with `- **Narration:**` and `- **Subtitles:**` lines (language, voice and how the voice was chosen) and an `- **Input:**` line, list prerequisites and supported platforms, and explain how to reproduce the export, including manual steps and a one-command build where practical.
+- Add the film to the table in the root README with the next sequence number and a category, reusing an existing category where one fits, and add a short summary there. Fill in its Input with the words explained under [By model](README.md#by-model): `Code only`, or `Code + ` and what else was used. The Input line in the film README starts with the same words and may add details in brackets. When the film is finished, update the By model table; the check prints the right row. For its status use `Not started` for planned work, `In progress` during production and `Finished` after building and checking the rendered film.
+- Run `npm run check` (or `node tools/check-repo.mjs`) before committing. It checks the film table, the inputs and the By model table, that each film has its README with a goal, credits, build and cleanup scripts and summary, the npm workspaces, the local covers' size and 4:4:4 chroma, and that no media, local paths or e-mail addresses are tracked. Add `--covers` to fail on missing covers.
 
 ## Language, narration and credits
 

@@ -17,6 +17,15 @@ const exists = f => fs.existsSync(path.join(root, f));
 
 // ---------- the film table ----------
 const STATUSES = ['Not started', 'In progress', 'Finished'];
+// What a film was made from: "Code only", or "Code + " some of these in this order. The README explains them.
+const INPUTS = ['pictures', 'footage', 'recordings', 'sampled instruments', 'generated images'];
+const INPUT_LINE_FROM = 93;   // films from this number on also state their input in their own README
+const inputsOf = text => text === 'Code only' ? [] : text?.startsWith('Code + ') ? text.slice(7).split(' + ') : null;
+const validInput = text => {
+  const used = inputsOf(text);
+  return !!used && used.join() === INPUTS.filter(i => used.includes(i)).join();
+};
+// The rows of the first table under a heading, each as { column name in lower case: cell }.
 function table(file, heading) {
   const lines = read(file).split('\n');
   const start = lines.findIndex(l => l.trim() === heading);
@@ -29,21 +38,40 @@ function table(file, heading) {
     const cells = line.split('|').slice(1, -1).map(c => c.trim());
     if (!header) { header = cells.map(c => c.toLowerCase()); continue; }
     if (/^-+$/.test(cells[0].replace(/:/g, ''))) continue;
-    const get = name => cells[header.indexOf(name)];
-    const folder = (get('folder') || '').match(/`([^`]+)`/)?.[1];
-    const title = (get('film') || '').match(/\*\*(.+?)\*\*/)?.[1];
-    rows.push({ no: Number(get('no.')), folder, title, category: get('category'), status: get('status') });
+    rows.push(Object.fromEntries(header.map((name, i) => [name, cells[i]])));
   }
   return rows;
 }
-const films = table('README.md', '## The films');
+const films = table('README.md', '## The films').map(r => ({
+  no: Number(r['no.']), category: r.category, input: r.input, status: r.status,
+  folder: (r.folder || '').match(/`([^`]+)`/)?.[1], title: (r.film || '').match(/\*\*(.+?)\*\*/)?.[1],
+  tool: r['coding tool'], model: r['model and version'],
+}));
 if (!films.length) err('README.md: the film table is empty');
 films.forEach((r, i) => {
   if (r.no !== i + 1) err(`README.md: row ${i + 1} is numbered ${r.no}; numbers must run 1, 2, 3 ... without gaps`);
   if (!r.folder) err(`README.md: row ${r.no} has no \`folder\` in its Folder column`);
   if (!r.category) err(`README.md: row ${r.no} has no category`);
+  if (!validInput(r.input)) err(`README.md: row ${r.no} has input "${r.input ?? ''}" (use "Code only", or "Code + " with any of ${INPUTS.join(', ')}, in this order and joined by " + ")`);
   if (!STATUSES.includes(r.status)) err(`README.md: row ${r.no} has status "${r.status}" (use ${STATUSES.join(', ')})`);
 });
+
+// ---------- the "By model" table: counted again from the film table ----------
+const COUNTED = ['films', 'code only', ...INPUTS];
+const models = new Map();
+for (const r of films) {
+  if (r.status !== 'Finished' || !validInput(r.input)) continue;
+  if (!models.has(r.model)) models.set(r.model, { model: r.model, 'coding tool': r.tool, ...Object.fromEntries(COUNTED.map(c => [c, 0])) });
+  const m = models.get(r.model), used = inputsOf(r.input);
+  for (const c of ['films', ...(used.length ? used : ['code only'])]) m[c]++;
+}
+const asRow = m => `| ${['model', 'coding tool', ...COUNTED].map(c => m[c]).join(' | ')} |`;
+const byModel = table('README.md', '## By model');
+if (films.every(r => validInput(r.input))) for (const m of models.values()) {   // a wrong label is reported above and would spoil the counts
+  const row = byModel.find(b => b.model === m.model);
+  if (!row || asRow(row) !== asRow(m)) err(`README.md: the "By model" row for ${m.model} should be: ${asRow(m)}`);
+}
+for (const b of byModel) if (!models.has(b.model)) err(`README.md: "By model" lists ${b.model}, which has no finished film in the film table`);
 
 // ---------- film folders ----------
 const listed = new Set(films.map(r => r.folder));
@@ -60,7 +88,7 @@ for (const r of films) {
   if (r.status === 'Not started') continue;
   if (!/-video$/.test(r.folder) && r.no >= 16) warn(`${r.folder}/: new film folders are named <topic>-video`);
   for (const f of REQUIRED) if (!exists(`${r.folder}/${f}`)) err(`${r.folder}/${f} is missing`);
-  if (exists(`${r.folder}/README.md`)) checkGoal(`${r.folder}/README.md`);
+  if (exists(`${r.folder}/README.md`)) checkGoal(`${r.folder}/README.md`, r);
   // The root README has the table row and a short summary under a heading with the film's title.
   if (!r.title) err(`README.md: row ${r.no} has no **title** in its Film column`);
   else if (!readmeText.split('\n').some(l => l.startsWith('### ') && l.slice(4).split(' · ')[0].trim() === r.title))
@@ -69,7 +97,7 @@ for (const r of films) {
 }
 
 // Each film README says what the film is for, so that a rebuild keeps its purpose, voice and languages.
-function checkGoal(file) {
+function checkGoal(file, film) {
   const lines = read(file).split(/\r?\n/);
   const start = lines.findIndex(l => /^## Goal\s*$/.test(l));
   if (start < 0) { err(`${file}: no "## Goal" section`); return; }
@@ -79,6 +107,10 @@ function checkGoal(file) {
   if (!body.some(l => /^[^\s\-#]/.test(l))) err(`${file}: the Goal section does not state a goal`);
   for (const name of ['Narration', 'Subtitles'])
     if (!body.some(l => l.startsWith(`- **${name}:** `) && l.trim().length > name.length + 8)) err(`${file}: the Goal section has no "- **${name}:**" line`);
+  if (film.no < INPUT_LINE_FROM) return;
+  const input = body.find(l => l.startsWith('- **Input:** '))?.slice(13).trim();
+  if (!input) err(`${file}: the Goal section has no "- **Input:**" line`);
+  else if (input !== film.input && !input.startsWith(`${film.input} (`)) err(`${file}: the Input line says "${input}", the film table says "${film.input}"`);
 }
 
 // ---------- npm workspaces ----------

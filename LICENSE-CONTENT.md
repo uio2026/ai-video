@@ -32,12 +32,10 @@ For commercial use, ask the copyright holder first.
 
 Some material in the films belongs to others and keeps its own license:
 
-* **Artworks, photographs and data** in *Forty Thousand Years of Looking* (`art-video`) and *The Long Fire*
-  (`civilization-video`) are downloaded at build time from public sources. Most are in the public domain, CC0
-  or from NASA. A few are under other Creative Commons licenses (CC BY or CC BY-SA). Every item, with its author,
-  license and source page, is listed in [art-video/CREDITS.md](art-video/CREDITS.md) and
-  [civilization-video/CREDITS.md](civilization-video/CREDITS.md), and credited on screen while it is shown.
-  Reusing one of those items means following its own license.
+* **Artworks, photographs, footage, recordings, sampled instruments and data** by others appear in many films. The
+  Input column of the film table in [README.md](README.md#the-films) shows which films use them, and each film's
+  `CREDITS.md` lists the items with their sources and terms. Reusing one of those items means following its own
+  license.
 * **Fonts** are used under their own licenses: Cormorant Garamond, Inter, Cinzel, Noto Serif SC, LXGW WenKai,
   LXGW WenKai GB and Zhi Mang Xing under the SIL Open Font License (via npm), and the Chinese system fonts under
   their vendors' terms.
