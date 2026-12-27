@@ -47,9 +47,8 @@ def crossing(top, turn=0., spread=1.):
     """Two ropes, one over the other; top = 1: the one from the left lies above."""
     u = np.linspace(-1, 1, 90); z = 1.25 * np.exp(-(u * 9) ** 2) * top; a, b = math.cos(.62 + turn), math.sin(.62 + turn); return [(np.stack([u * 62 * a, u * 62 * b, z], 1), CORAL), (np.stack([-u * 62 * a, u * 62 * b, -z], 1), NAVY)]
 def title(s, t):
-    b = s.c(0, 0) - .2; q = s.c(0, 1) - .1; u = ss(q, q + 1.1, t); top = math.cos(math.pi * u); R = crossing(top if abs(top) > .02 else .02)
-    if 0 < u < 1: R[0][0][:, 2] += 3.4 * math.sin(math.pi * u) * np.exp(-(np.linspace(-1, 1, 90) * 4) ** 2) * (1 if u > 0 else 0); R[1][0][:, 2] -= 0
-    im, _ = pic(t, s, R, eye=(-15 + .3 * t, -30, 46 - .3 * t), look=(-15, -1, 0), fov=40, ground=-2.4); p = Page(im); a = ss(.5, 1.2, t); p.text('Left', 130, 420, 170, CORAL, a, wght=750); p.text('Over', 130, 590, 170, INK, ss(.8, 1.5, t), wght=750); p.text('Right', 130, 760, 170, NAVY, ss(1.1, 1.8, t), wght=750); p.text('左压右', 640, 420, 76, INK, ss(1.6, 2.3, t) * .8, zh=True, wght=600); return p.done()
+    q = s.c(0, 1) - .1; V = dict(eye=(-15 + .3 * t, -30, 46 - .3 * t), look=(-15, -1, 0), fov=40, ground=-2.4); im = fades(t, (0, lambda: pic(t, s, crossing(1.), **V)[0]), (q, lambda: pic(t, s, crossing(-1.), **V)[0])); p = Page(im); a = ss(.5, 1.2, t)
+    p.text('Left', 130, 420, 170, CORAL, a, wght=750); p.text('Over', 130, 590, 170, INK, ss(.8, 1.5, t), wght=750); p.text('Right', 130, 760, 170, NAVY, ss(1.1, 1.8, t), wght=750); p.text('左压右', 640, 420, 76, INK, ss(1.6, 2.3, t) * .8, zh=True, wght=600); return p.done()
 def look_(s, t):
     b, c = s.c(1) - .3, s.c(2) - .3; w = lambda t0: shoeview(.10 + .05 * ss(t0, t0 + 9, t))
     def wait(): return pic(t, s, laced(ropes('badbow', 349, RED)) + crosses(), eye=(0, -70 + 1.0 * t, 128 - 2 * t), look=(0, 6, -4), fov=38, shoe=True)[0]
@@ -68,7 +67,7 @@ def fix(s, t):
             return p.done()
         return f
     m = s.w(1, 'start', 1) - .3; m2 = s.w(1, 'do') - .3
-    def tie(): return pic(t, s, laced(ropes('goodbow', keys(t, (c, 0.), (c + 5.0, 200.), (s.dur - .6, 349.)), (NAVY, CORAL), mirror=True)) + crosses(CORAL, NAVY), **shoeview(.28 - .012 * (t - c)))[0]
+    def tie(): return pic(t, s, laced(ropes('goodbow', keys(t, (c, 0.), (c + 2.9, 200.), (c + 4.4, 349.)), (NAVY, CORAL), mirror=True)) + crosses(CORAL, NAVY), **shoeview(.28 - .012 * (t - c)))[0]
     return fades(t, (0, bow), (q, begin('left', q, None, '')), (a, begin('left', a - 1.2, ('Left', 'right'), '左压右')), (m, begin('right', m, ('Right', 'left'), '右压左')), (b, begin('right', b - 1.2, ('Right', 'left'), '右压左')), (m2, begin('left', m2, ('Left', 'right'), '左压右')), (c, tie))
 def pair(f, dx=34.): return ropes('granny', f, at_=(-dx, -4, 0)) + ropes('reef', f, at_=(dx, -4, 0))
 def cut(R, x0, x1): return [(x[(x[:, 0] > x0) & (x[:, 0] < x1)], *o) for x, *o in R]
@@ -76,7 +75,7 @@ def two_(s, t):
     a, b, c, d, e = s.c(1) - .3, s.c(2) - .2, s.c(3) - .3, s.c(4) - .3, s.c(5) - .3; pull = s.w(2, 'pull') - .1
     def loose():
         im, M = pic(t, s, ropes('reef', 0), eye=(-6 + .3 * t, -20, 40), look=(-4, 5.2, 0), fov=38, ground=-4); p = Page(im)
-        for i, (y, w) in enumerate(((0, 'two'), (9, 'top'))): x, yy = project(M, (-1, y, 0)); u = s.w(0, w) - .2; p.text(str(i + 1), 300, yy + 28, 76, INK, ss(u, u + .4, t), wght=700); p.line(370, yy, x - 330, yy, 4, INK, .5 * ss(u, u + .4, t))
+        for i, (y, w) in enumerate(((0, 'two'), (9, 'top'))): x, yy = project(M, (-1, y, 0)); u = s.w(0, w) - .2; yy -= 46; p.text(str(i + 1), 300, yy + 28, 76, INK, ss(u, u + .4, t), wght=700); p.line(370, yy, x - 330, yy, 4, INK, .5 * ss(u, u + .4, t))
         return p.done()
     def both(v):
         def g():
@@ -154,7 +153,7 @@ def truck_(s, t):
     for i, (px_, py_) in enumerate(((22, -8.2), (22, 6.6), (17, -17))): u = s.c(2) + .3 + .35 * i; X_, Y_ = project(M, (px_, py_, 1)); r = bump(t, u, d, .3); p.cv.drawCircle(X_, Y_, 30, skia.Paint(AntiAlias=True, Color=colour(GROUND[1], r))); p.text(str(i + 1), X_, Y_ + 14, 40, INK, r, .5, 700)
     return p.done()
 def care(s, t):
-    b = s.c(0, 1) - .2; k = s.w(0, 'roll') - .5; f = keys(t, (k, 0.), (k + 4.2, 189.)) if t > k else 0; im, _ = pic(t, s, ropes('slip', f), eye=(-4 + .3 * t, -28, 42), look=(-3, 5, 0), fov=46, ground=-5); p = Page(im); head(p, 'Not for joining ropes', '不要用来接绳子', ss(b + .2, b + .8, t)); return p.done()
+    b = s.c(0, 1) - .2; k = s.w(0, 'roll') - .5; f = keys(t, (k, 0.), (k + 4.2, 189.)) if t > k else 0; im, _ = pic(t, s, ropes('slip', f), eye=(-4 + .3 * t, -28, 42), look=(-3, 8, 0), fov=47, ground=-5); p = Page(im); head(p, 'Not for joining ropes', '不要用来接绳子', ss(b + .2, b + .8, t)); return p.done()
 def tiny(R, c, k):
     return [(np.stack([c[0] - x[:, 0] * k, c[1] - x[:, 1] * k, -16 + (x[:, 2] + 16) * k], 1), col, 0., k) for x, col, *_ in R]
 def end(s, t):

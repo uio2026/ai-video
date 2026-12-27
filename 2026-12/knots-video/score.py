@@ -61,7 +61,7 @@ def noises():
     def add_(x, t, g, p=0.): i = max(int(t * SR), 0); x = np.asarray(x) / max(np.abs(x).max(), 1e-9); o[:, i:i + len(x)] += pan(x * g, p)[:, :o.shape[1] - i]
     e = T['cold'].e(0); add_(slide(R, 1.6), .5, .07, -.2); add_(slide(R, 1.4), 1.9, .06, .2); add_(creak(R, 1.2), 3.0, .07); a, b = c('cold', 1) - .2, c('cold', 2) - .4; [add_(step(R), a + (b - a) * (k * 26 + 1) / 234, .26 if k < 7 else .2) for k in range(9)]; add_(slide(R, 1.3), a + (b - a) * .72, .09)
     add_(slide(R, .5), c('title', 0, 1), .06, .3); add_(tap(R), c('title', 0, 1) + 1., .07, .3)
-    f = lambda i, k: T[i].start + k; [add_(creak(R, .9), q, .05) for q in (w('fix', 0, 'Change') + 1.6, w('fix', 1, 'start', 1) + 1.7, w('fix', 1, 'do') + 1.7)]; q = c('fix', 2) - .2; add_(slide(R, 1.4), q + .4, .05); add_(creak(R, 1.1), q + 2.3, .06)
+    f = lambda i, k: T[i].start + k; [add_(creak(R, .9), q, .05) for q in (w('fix', 0, 'Change') + 1.6, w('fix', 1, 'start', 1) + 1.7, w('fix', 1, 'do') + 1.7)]; q = c('fix', 2) - .2; add_(slide(R, 1.4), q + .3, .05); add_(creak(R, 1.1), q + 1.9, .06)
     q = w('two', 2, 'pull'); add_(slide(R, 1.0), q, .08); add_(creak(R, 2.0, 70), q + .7, .12)
     W = T['walk']; b = W.c(1) - .2; [add_(step(R), W.start + b * (k * 26 + 1) / 104, .24) for k in range(4)]; add_(step(R), W.start + b + .3, .16); [add_(step(R), W.start + W.c(1, 2) + x, .24) for x in (.1, 1.0, 1.95)]; add_(slide(R, 1.7), W.start + W.c(1, 2) + .5, .10)
     G = T['grip']; [add_(creak(R, 1.1, 60 + 12 * i), G.start + x, .08) for i, x in enumerate((G.c(1, 1) - .5, G.w(1, 'two') - .2, G.c(1, 2) - .3))]
@@ -83,5 +83,5 @@ def master(x, lufs=-16.):
 if __name__ == '__main__':
     music(); v, _ = sf.read(HERE / 'build/voice.wav'); v = np.pad(v, (0, max(L - len(v), 0)))[:L]; v = flt(v, 70, 'high'); v = v / rms(v[np.abs(v) > .01]) * db(-19); hall = room(np.stack([v, v]), .35, 250, 5000, 11)
     with ProcessPoolExecutor(3) as ex: m = sum(ex.map(layer, N.items()))
-    m = m * .92 + room(m, 1.1, 200, 6000, 5) * .20; n = noises(); d = duck(v); x = m * d * db(-1.5) + n * (.5 + .5 * d) + np.stack([v, v]) * 1. + hall * .05
-    said = np.abs(v) > .01; q = lambda y: round(20 * np.log10(rms(y)), 1); print('voice', q(v[said]), '| music under it', q((m * d * db(-1.5))[:, said]), '| noises', q(n)); master(x)
+    m = m * .92 + room(m, 1.1, 200, 6000, 5) * .20; n = noises(); d = duck(v); x = m * d * db(.6) + n * (.5 + .5 * d) + np.stack([v, v]) * 1. + hall * .05
+    said = np.abs(v) > .01; q = lambda y: round(20 * np.log10(rms(y)), 1); print('voice', q(v[said]), '| music under it', q((m * d * db(.6))[:, said]), '| noises', q(n)); master(x)
