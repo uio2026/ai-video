@@ -35,7 +35,7 @@ def title(s, t):
     u = t - b; return dict(eye=(TX - 9 + .25 * u, -1.6, 1.0 + .10 * u), look=(TX + 1, -.2, .9), fov=50, light=(TX + .1, .25 - .12 * u), beam=.8)
 
 @lru_cache(2)
-def _noon(n): I = Inlay(MARK - 1.6, MARK + 1.8, -2.6, .8); u = n / 20; I.text('NOON', MARK - .16, -.62, .52, IVORY, 1, 0., 700, .05, u); return I
+def _noon(n): I = Inlay(MARK - 1.6, MARK + 1.8, -2.6, .8); u = n / 20; I.text('NOON', MARK - .13, -.58, .40, IVORY, 1, 0., 700, .05, u); return I
 def line(s, t):
     a, b = s.c(1) - .3, s.c(2) - .3
     if t < a:

@@ -13,7 +13,7 @@ This is a showcase and not a ranking. Every film has its own subject, length and
 | Model | Coding tool | Films | Code only | Pictures | Footage | Recordings | Sampled instruments | Generated images |
 |---|---|---|---|---|---|---|---|---|
 | Claude Opus 5.5 | Claude Code | 27 | 8 | 19 | 4 | 2 | 3 | 0 |
-| Claude Opus 5.6 | Claude Code | 49 | 24 | 4 | 1 | 5 | 24 | 0 |
+| Claude Opus 5.6 | Claude Code | 50 | 24 | 4 | 1 | 5 | 25 | 0 |
 | `gpt-6-luna` | Codex | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
 | `gpt-6.2-astra` | Codex | 3 | 3 | 0 | 0 | 0 | 0 | 0 |
 | `gpt-6.3-astra` | Codex | 12 | 2 | 6 | 1 | 0 | 7 | 6 |
@@ -133,7 +133,7 @@ Origin says whose idea a film was:
 | 91 | **The Back of the Embroidery** · 绣品的背面 | Literature & myth | *Dream of the Red Chamber*, sewn in silk and turned over again and again | 5:02 | [`2026-12/red-chamber-video`](2026-12/red-chamber-video/) | Code + sampled instruments | Recommended | Claude Code | Claude Opus 5.6 | Finished |
 | 92 | **What Did You Say?** · 你说什么？ | Science | Language, from whistles and babies to the word people share most widely | 8:37 | [`2026-12/language-video`](2026-12/language-video/) | Code only | Requested | Claude Code | Claude Opus 5.6 | Finished |
 | 93 | **Testing, One, Two** · 试音，一、二 | Science | what sound is, how it becomes numbers, and the history of audio from the phonograph to headphones, cinema sound and today's software, told as a record with two sides and a dog that listens | 22:18 | [`2026-12/sound-video`](2026-12/sound-video/) | Code + pictures + recordings + sampled instruments | Requested | Claude Code | Claude Opus 5.6 | Finished |
-| 94 | **The Sun Would Like a Word** · 太阳有话要说 | Science | why the calendar needs leap days and once lost ten days, told by the patch of sunlight that crosses the floor of a church in Bologna every noon and is offended at having been called wrong | 6:17 | [`2026-12/noon-video`](2026-12/noon-video/) | Code + sampled instruments | Recommended | Claude Code | Claude Opus 5.6 | In progress |
+| 94 | **The Sun Would Like a Word** · 太阳有话要说 | Science | why the calendar needs leap days and once lost ten days, told by the patch of sunlight that crosses the floor of a church in Bologna every noon and is offended at having been called wrong | 6:17 | [`2026-12/noon-video`](2026-12/noon-video/) | Code + sampled instruments | Recommended | Claude Code | Claude Opus 5.6 | Finished |
 | 95 | **Left Over Right** · 左压右 | Guide | why shoelaces come undone, what holds a knot together, and three knots worth knowing, shown by one simulated rope | ~4 min | [`2026-12/knots-video`](2026-12/knots-video/) | Code + sampled instruments | Recommended | Claude Code | Claude Opus 5.6 | In progress |
 | 96 | **A Hundred and Ten** · 一百一十 | Guide | how to keep somebody alive with your hands until help comes, in a film that beats at the right pace from beginning to end, in glass, water and one red dye | ~5 min | [`2026-12/cpr-video`](2026-12/cpr-video/) | Code + sampled instruments | Recommended | Claude Code | Claude Opus 5.6 | Not started |
 | 97 | **The Most Boring Box in the World** · 世界上最无聊的箱子 | History & culture | the shipping container, and what its eight corners did to ports, work and shops, with every scene set inside the same box | ~6 min | [`2026-12/container-video`](2026-12/container-video/) | Code + sampled instruments | Recommended | Claude Code | Claude Opus 5.6 | Not started |

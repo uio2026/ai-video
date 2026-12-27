@@ -1,0 +1,347 @@
+1
+00:00:03,300 --> 00:00:06,520
+This is a church in Bologna. There’s a hole in the roof.
+
+2
+00:00:06,520 --> 00:00:08,103
+They put it there on purpose.
+
+3
+00:00:08,653 --> 00:00:13,199
+Every day, around noon, weather permitting, I come in.
+
+4
+00:00:13,849 --> 00:00:16,189
+Good afternoon. I’m the Sun.
+
+5
+00:00:16,189 --> 00:00:18,004
+Well. This much of me.
+
+6
+00:00:18,554 --> 00:00:21,254
+I’d like to say a few words about the calendar.
+
+7
+00:00:21,254 --> 00:00:24,149
+Nobody has asked me to. It’s a complaint.
+
+8
+00:00:28,499 --> 00:00:32,659
+In 1582, people looked at their calendars, and then at me,
+
+9
+00:00:32,659 --> 00:00:36,180
+and decided that one of us was ten days wrong.
+
+10
+00:00:36,630 --> 00:00:38,810
+I’d like to show you how that happened.
+
+11
+00:00:38,810 --> 00:00:40,465
+All you need is a floor.
+
+12
+00:00:42,015 --> 00:00:45,695
+The hole is as wide as a coin, and twenty-seven metres up.
+
+13
+00:00:45,695 --> 00:00:48,972
+On the floor there’s a strip of brass that runs due north.
+
+14
+00:00:49,222 --> 00:00:52,902
+Once a day I cross it. That takes about two minutes,
+
+15
+00:00:52,902 --> 00:00:57,324
+and in the middle of it, it’s noon. Not by the clock. Really noon.
+
+16
+00:00:57,774 --> 00:01:00,774
+The man who looks after the church likes a warm chair.
+
+17
+00:01:00,774 --> 00:01:04,789
+He moves it a little every day. He’s the best astronomer in the building.
+
+18
+00:01:06,339 --> 00:01:08,999
+In June I stand high, and I land here,
+
+19
+00:01:08,999 --> 00:01:11,206
+ten metres from the point below the hole.
+
+20
+00:01:11,456 --> 00:01:16,196
+In December I’m low, and I land all the way down there, by the door.
+
+21
+00:01:16,196 --> 00:01:17,672
+Sixty-seven metres.
+
+22
+00:01:18,022 --> 00:01:20,702
+Down the church, and back up the church.
+
+23
+00:01:20,702 --> 00:01:23,449
+That’s a year. The rest is paperwork.
+
+24
+00:01:24,999 --> 00:01:26,959
+But how long is it, exactly?
+
+25
+00:01:26,959 --> 00:01:33,284
+In spring there’s a day when light and dark are equal. On that day, I land on this mark.
+
+26
+00:01:33,534 --> 00:01:36,234
+Now count the noons until I’m back.
+
+27
+00:01:36,234 --> 00:01:40,074
+Three hundred and sixty-three. Sixty-four. Sixty-five.
+
+28
+00:01:40,074 --> 00:01:43,644
+And I’m not there yet. I’m nine centimetres short.
+
+29
+00:01:43,994 --> 00:01:51,214
+A year later, eighteen. Then twenty-seven. After four years I’m thirty-five centimetres short,
+
+30
+00:01:51,214 --> 00:01:55,114
+and that is one day’s walk. So put in one extra day.
+
+31
+00:01:55,464 --> 00:02:00,484
+Julius Caesar did exactly that. Every fourth year, a day more.
+
+32
+00:02:00,484 --> 00:02:03,809
+It was a very good idea. It was very nearly right.
+
+33
+00:02:05,159 --> 00:02:06,079
+Come closer.
+
+34
+00:02:06,079 --> 00:02:12,219
+Even with the extra day, I’m not quite on my mark. I’m past it. On average, by three millimetres a year.
+
+35
+00:02:12,569 --> 00:02:18,049
+A year isn’t three hundred and sixty-five days and six hours. It’s eleven minutes less.
+
+36
+00:02:18,049 --> 00:02:20,955
+And eleven minutes, on this floor, is three millimetres.
+
+37
+00:02:21,305 --> 00:02:23,991
+Who would make a fuss about three millimetres?
+
+38
+00:02:24,641 --> 00:02:27,101
+After a hundred years, it’s the length of a shoe.
+
+39
+00:02:27,101 --> 00:02:29,601
+After four hundred, a good long step.
+
+40
+00:02:29,601 --> 00:02:33,490
+After twelve and a half centuries, three and a half metres.
+
+41
+00:02:35,140 --> 00:02:38,100
+It would have been nobody’s business, except for Easter.
+
+42
+00:02:38,100 --> 00:02:43,087
+Easter hangs on the beginning of spring, and the Church had written that down as the twenty-first of March.
+
+43
+00:02:43,337 --> 00:02:47,277
+But by 1582, I was on my mark on the eleventh.
+
+44
+00:02:47,277 --> 00:02:50,904
+On the twenty-first, I was already ten steps up the church.
+
+45
+00:02:51,254 --> 00:02:56,714
+The repair was the work of a doctor from the south of Italy, Luigi Lilio.
+
+46
+00:02:56,714 --> 00:03:00,569
+He died before anybody could thank him. It has two parts.
+
+47
+00:03:00,819 --> 00:03:03,309
+Part one: throw away ten days.
+
+48
+00:03:03,309 --> 00:03:08,793
+In Rome, people went to bed on Thursday the fourth of October, and got up on Friday the fifteenth.
+
+49
+00:03:09,343 --> 00:03:12,603
+That night, in Spain, Teresa of Ávila died.
+
+50
+00:03:12,603 --> 00:03:16,936
+On the fourth, or on the fifteenth. It was the same night.
+
+51
+00:03:18,786 --> 00:03:24,386
+Part two: in every four hundred years, leave out three of the extra days.
+
+52
+00:03:24,386 --> 00:03:33,043
+1700, 1800 and 1900 had no twenty-ninth of February. 2000 had one. 2100 won’t.
+
+53
+00:03:33,393 --> 00:03:40,093
+That leaves you twenty-seven seconds out, every year. On this floor, a tenth of a millimetre.
+
+54
+00:03:40,093 --> 00:03:44,835
+It’ll be a whole day in about three thousand years. I can live with that.
+
+55
+00:03:46,185 --> 00:03:49,105
+But the idea came with the name of a pope on it.
+
+56
+00:03:49,105 --> 00:03:53,792
+So for a long time, half of Europe would rather disagree with me than agree with him.
+
+57
+00:03:54,142 --> 00:03:59,142
+Sweden wanted to do it slowly, lost count during a war, and gave up.
+
+58
+00:03:59,142 --> 00:04:05,717
+To get back in step, it had a thirtieth of February, in 1712. I was there. It was a Friday.
+
+59
+00:04:06,167 --> 00:04:11,007
+Britain held out until 1752, and Russia until 1918,
+
+60
+00:04:11,007 --> 00:04:15,111
+which is why the October Revolution has its birthday in November.
+
+61
+00:04:16,661 --> 00:04:22,481
+And was the repair right? In 1655 a young astronomer called Cassini offered to check.
+
+62
+00:04:22,481 --> 00:04:26,003
+This line is his. He’s the reason for the hole in the roof.
+
+63
+00:04:26,153 --> 00:04:29,973
+He told the city that it was for the calendar. And the calendar passed.
+
+64
+00:04:29,973 --> 00:04:36,899
+But he had another question, and Galileo’s trial was only twenty-two years ago. So he asked it quietly.
+
+65
+00:04:37,249 --> 00:04:41,249
+In winter I seem to hurry. In summer I take my time.
+
+66
+00:04:41,249 --> 00:04:46,197
+Do I really? Or does it only look like that, because in winter I’m nearer?
+
+67
+00:04:46,447 --> 00:04:52,147
+If it’s only a trick of distance, then I have to look larger by as much as I look faster.
+
+68
+00:04:52,147 --> 00:04:55,847
+So he measured my light on this floor, summer and winter.
+
+69
+00:04:56,197 --> 00:05:00,377
+Faster: seven percent. Larger: only three.
+
+70
+00:05:00,377 --> 00:05:06,037
+So it wasn’t a trick. Something really does speed up, just as Kepler had said.
+
+71
+00:05:06,687 --> 00:05:08,258
+Not me, by the way.
+
+72
+00:05:10,008 --> 00:05:11,928
+I should have mentioned it earlier.
+
+73
+00:05:11,928 --> 00:05:14,714
+I haven’t been walking up and down this church.
+
+74
+00:05:15,364 --> 00:05:18,549
+I stay where I am. It’s the floor that moves.
+
+75
+00:05:19,799 --> 00:05:22,959
+You lean towards me, and you lean away, and you go round,
+
+76
+00:05:22,959 --> 00:05:24,892
+and you bring the church with you.
+
+77
+00:05:25,442 --> 00:05:28,682
+I have never been early. I have never been late.
+
+78
+00:05:28,682 --> 00:05:30,470
+I have never been anywhere.
+
+79
+00:05:33,020 --> 00:05:36,360
+On the first of January, at about a quarter past twelve,
+
+80
+00:05:36,360 --> 00:05:42,681
+you’ll carry this floor under my light again, and I’ll be here. Sixty-five metres down.
+
+81
+00:05:43,131 --> 00:05:47,971
+It isn’t the beginning of anything, as far as I can tell. It’s a floor tile.
+
+82
+00:05:47,971 --> 00:05:51,587
+But if you’ve decided that it’s a new year, then it is one.
+
+83
+00:05:52,037 --> 00:05:57,557
+And in 2100, there’s no twenty-ninth of February. Please tell somebody.
+
+84
+00:05:57,557 --> 00:06:00,276
+Somebody young. They’ll have to remember.
+
+85
+00:06:00,826 --> 00:06:03,292
+Happy New Year. The chair is warm.
+
+86
+00:06:04,542 --> 00:06:08,482
+This video was created by Uio and Claude Code.
+
+87
+00:06:08,482 --> 00:06:12,003
+Thanks for watching. Weather permitting, I’ll be back at noon.
