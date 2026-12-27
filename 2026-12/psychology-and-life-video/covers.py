@@ -37,7 +37,22 @@ def cover(tall):
     im = kit.G.render(cam, dict(LIGHT), over=s.toarray(colorType=skia.kRGBA_8888_ColorType).tobytes(), expo=1.2); Image.fromarray(im.copy()).save(HERE / ('cover-vertical.jpg' if tall else 'cover.jpg'), quality=95, subsampling=0)
 
 
+def cover_new(shape):
+    """4:3 and 3:4, each with its own staging."""
+    w, h = (1440, 1080) if shape == '4x3' else (1080, 1440); G = kit.G = Stage(160, w, h); s = skia.Surface.MakeRasterN32Premul(w, h); c = s.getCanvas()
+    G.begin(); desk(dict(mug=0, plant=0, duck=1, pencil=1, wood=0.), 0); book(art('#8fc9c4', seed=4))
+    if shape == '4x3':
+        house(up(5.0, -2.4, 1.), [1] * 16, 9, .94); person(up(6.6, 3.6, 1.), 'you', eyes='l', brow=.5, mouth='wry', arms=((14, 6), (150, 14)), scale=.60)
+        letters(G, c, 424, 420, 306); strip(c, 'in Sixteen Chapters', 426, 548, 72, 'slab', CREAM, INK); strip(c, '十六章里的你', 426, 670, 84, 'zh', NAVY, '#ffe3a0', 1.2); strip(c, 'PSYCHOLOGY AND LIFE', 426, 790, 47, 'big', RED, CREAM, -1)
+        cam = dict(eye=(0, 11.8, 25.5), target=(0, 4.7, -1), fov=31.5, lens=.16)
+    else:
+        house(up(.6, -2.6, 1.), [1] * 16, 9, 1.0); person(up(-5.0, 3.0, 1.), 'you', eyes='r', brow=.5, mouth='wry', arms=((14, 6), (150, 14)), scale=.84)
+        letters(G, c, 540, 330, 330); strip(c, 'in Sixteen Chapters', 540, 446, 70, 'slab', CREAM, INK); strip(c, '十六章里的你', 540, 558, 80, 'zh', NAVY, '#ffe3a0', 1.2); strip(c, 'PSYCHOLOGY AND LIFE', 540, 1308, 60, 'big', RED, CREAM, -1); strip(c, '《心理学与生活》', 540, 1404, 54, 'zh', CREAM, INK, .8)
+        cam = dict(eye=(0, 15, 38), target=(0, 9.0, -.6), fov=35., lens=.16)
+    im = G.render(cam, dict(LIGHT), over=s.toarray(colorType=skia.kRGBA_8888_ColorType).tobytes(), expo=1.2); Image.fromarray(im.copy()).save(HERE / f'cover-{shape}.jpg', quality=95, subsampling=0)
+
+
 if __name__ == '__main__':                               # each in its own process: one graphics context at a time
     import subprocess, sys
-    if len(sys.argv) > 1: cover(sys.argv[1] == 'tall')
-    else: [subprocess.run([sys.executable, __file__, k], check=True) for k in ('wide', 'tall')]
+    if len(sys.argv) == 2: cover_new(sys.argv[1]) if 'x' in sys.argv[1] else cover(sys.argv[1] == 'tall')
+    else: [subprocess.run([sys.executable, __file__, k], check=True) for k in sys.argv[1:] or ('wide', 'tall', '4x3', '3x4')]

@@ -32,6 +32,6 @@ Place all four covers in the film folder. Compose each shape separately, from th
 | `cover-4x3.jpg` | 4:3 | 1440×1080 |
 | `cover-3x4.jpg` | 3:4 | 1080×1440 |
 
-Films 1 to 82 have the first two only. Films 83 to 92 got the other two later: `python covers.py 4x3 3x4` in their folders draws just those.
+Films 1 to 44 and 78 have the first two only, apart from *Meridian* (22) and *Euphoria* (23). The other finished films got the 4:3 and 3:4 covers later: `python covers.py 4x3 3x4` in a film's folder draws just those.
 
 Use high-quality 4:4:4 JPEG. Pillow's `quality=92, subsampling=0` or FFmpeg's `-pix_fmt yuvj444p -q:v 2` are examples. Verify dimensions and chroma sampling on the saved files. Check the title and coloured text for clipping, compression artifacts and legibility.

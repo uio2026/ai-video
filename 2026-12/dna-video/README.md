@@ -30,7 +30,7 @@ A small string band plays: guitar, mandolin, fiddle and bass, with knitting need
 
 ## Watch
 
-After a build, `out/Two-Metres-of-Wool.mp4` is the film (1920 × 1080, 30 fps, stereo, open captions, 4:16). Caption files lie beside it in English, Chinese and both. The covers are `cover.jpg` and `cover-vertical.jpg`. [CREDITS.md](CREDITS.md) lists the sources and what the film simplifies.
+After a build, `out/Two-Metres-of-Wool.mp4` is the film (1920 × 1080, 30 fps, stereo, open captions, 4:16). Caption files lie beside it in English, Chinese and both. The covers are `cover.jpg`, `cover-vertical.jpg`, `cover-4x3.jpg` and `cover-3x4.jpg`. [CREDITS.md](CREDITS.md) lists the sources and what the film simplifies.
 
 ## Rebuild
 

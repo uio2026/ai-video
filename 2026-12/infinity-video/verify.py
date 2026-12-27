@@ -12,7 +12,7 @@ run = lambda *a: sp.run(['ffmpeg', '-hide_banner', '-threads', '3', *a], capture
 
 
 def covers():
-    for n, size in (('cover.jpg', (1920, 1080)), ('cover-vertical.jpg', (1080, 1920))):
+    for n, size in (('cover.jpg', (1920, 1080)), ('cover-vertical.jpg', (1080, 1920)), ('cover-4x3.jpg', (1440, 1080)), ('cover-3x4.jpg', (1080, 1440))):
         with Image.open(n) as im: im.load(); assert im.size == size and JpegImagePlugin.get_sampling(im) == 0, n
     return 'covers: sizes right, 4:4:4'
 def captions():

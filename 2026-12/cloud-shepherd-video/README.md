@@ -27,7 +27,7 @@ Each cloud wears a bell with a note of its own. When the herder counts the flock
 
 ## Watch
 
-After a build, `out/The-Cloud-Shepherd.mp4` is the film (1920 × 1080, 30 fps, stereo, 2:15). The covers are `cover.jpg` and `cover-vertical.jpg`. [CREDITS.md](CREDITS.md) lists what the film was made with.
+After a build, `out/The-Cloud-Shepherd.mp4` is the film (1920 × 1080, 30 fps, stereo, 2:15). The covers are `cover.jpg`, `cover-vertical.jpg`, `cover-4x3.jpg` and `cover-3x4.jpg`. [CREDITS.md](CREDITS.md) lists what the film was made with.
 
 ## Rebuild
 

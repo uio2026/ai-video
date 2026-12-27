@@ -9,14 +9,13 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build import info
 from film import FPS, Film
 from look import face_for
-from steps import COVERS, LATER
+from steps import COVERS
 E = Path(sys.argv[1] if len(sys.argv) > 1 else '.').resolve(); N = E / 'out' / info(E)['FILE']; M = f'{N}.mp4'; F = Film(E); TL = json.loads((E / 'build/timeline.json').read_text('utf8')); CAPS = [q for s in TL['shots'] for l in s['lines'] for q in l['caps']]
 run = lambda *a: sp.run(['ffmpeg', '-hide_banner', '-threads', '3', *map(str, a)], capture_output=True, check=True)
 
 
 def covers():
     for n, size, _ in COVERS:
-        if n in LATER and not (E / n).exists(): continue
         with Image.open(E / n) as im: im.load(); assert im.size == size and JpegImagePlugin.get_sampling(im) == 0, n
     return 'covers: sizes right, 4:4:4'
 def captions():

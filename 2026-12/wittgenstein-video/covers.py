@@ -40,5 +40,20 @@ def tall():
     text('Ludwig Wittgenstein', 540, 1822, 62, 'text', f='ital'); text('维特根斯坦 · 1889–1951', 540, 1886, 40, 'text', f='zh')
 
 
-def main(): make(1920, 1080, wide, 'cover.jpg'); make(1080, 1920, tall, 'cover-vertical.jpg')
-if __name__ == '__main__': main()
+def wide_4x3():
+    b = lambda *q: [(1062 + .9 * x, 1012 + .9 * y) for x, y in q]
+    scene(1062, 1012, 1.31, 712, 236, 2.7, [*b((0, -280), (0, -160), (-10, -25), (-150, 20), (-350, -50), (-390, -250), (-310, -410), (-352, -570)), (772, 280)], (1062, 600, 440, 440))
+    for i, s in enumerate(('The Fly', 'in the', 'Bottle')): text(s, 74, 270 + i * 142, 152, 'text', al='l')
+    text('瓶中之蝇', 78, 676, 88, 'accent', f='zh', al='l'); text('Ludwig Wittgenstein', 78, 766, 47, 'text', f='ital', al='l'); text('维特根斯坦 · 1889–1951', 78, 824, 33, 'text', f='zh', al='l')
+def tall_3x4():
+    b = lambda *q: [(600 + .7 * x, 1262 + .7 * y) for x, y in q]
+    scene(600, 1262, 1.09, 222, 620, 2.7, [*b((0, -300), (0, -170), (-10, -25), (-160, 60), (-390, -10), (-470, -280), (-400, -520), (-470, -700)), (198, 680)], (600, 935, 345, 345))
+    text('The Fly', 540, 175, 164, 'text'); text('in the Bottle', 540, 318, 144, 'text'); text('瓶中之蝇', 540, 438, 96, 'accent', f='zh')
+    text('Ludwig Wittgenstein', 540, 1366, 50, 'text', f='ital'); text('维特根斯坦 · 1889–1951', 540, 1416, 32, 'text', f='zh')
+def make_4x3(): make(1440, 1080, wide_4x3, 'cover-4x3.jpg')
+def make_3x4(): make(1080, 1440, tall_3x4, 'cover-3x4.jpg')
+
+
+if __name__ == '__main__':      # python covers.py 4x3 3x4 draws only those
+    import sys
+    ALL = {'16x9': lambda: make(1920, 1080, wide, 'cover.jpg'), '9x16': lambda: make(1080, 1920, tall, 'cover-vertical.jpg'), '4x3': make_4x3, '3x4': make_3x4}; [ALL[k]() for k in sys.argv[1:] or ALL]

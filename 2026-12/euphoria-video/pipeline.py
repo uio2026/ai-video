@@ -17,6 +17,8 @@ if __name__ == "__main__":
         files = [
             "cover.jpg",
             "cover-vertical.jpg",
+            "cover-4x3.jpg",
+            "cover-3x4.jpg",
             "build/progress.log",
             "build/performance.json",
             "build/test.jpg",

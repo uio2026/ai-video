@@ -15,7 +15,7 @@ def pick(frames, w=1920, h=1080, pix='gray'):
     """Frames of the film by number; seeking by time can be a frame out."""
     f = sorted(set(frames)); r = run('-i', M, '-an', '-vf', 'select=' + '+'.join(f'eq(n\\,{i})' for i in f) + f',scale={w}:{h}:flags=area:in_color_matrix=bt709:in_range=tv,format={pix}', '-fps_mode', 'passthrough', '-f', 'rawvideo', '-').stdout; a = np.frombuffer(r, 'u1').reshape(len(f), h, w, -1); return dict(zip(f, a.squeeze(-1) if pix == 'gray' else a))
 def covers():
-    for n, size in (('cover.jpg', (1920, 1080)), ('cover-vertical.jpg', (1080, 1920))):
+    for n, size in (('cover.jpg', (1920, 1080)), ('cover-vertical.jpg', (1080, 1920)), ('cover-4x3.jpg', (1440, 1080)), ('cover-3x4.jpg', (1080, 1440))):
         with Image.open(n) as im: im.load(); assert im.size == size and JpegImagePlugin.get_sampling(im) == 0, n
     return 'covers: sizes right, 4:4:4'
 def captions():

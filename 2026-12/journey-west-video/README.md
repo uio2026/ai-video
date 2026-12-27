@@ -31,7 +31,7 @@ A flute, a two-stringed fiddle and plucked strings play a walking tune that is a
 
 ## Watch
 
-After a build, `out/Are-We-There-Yet.mp4` is the film (1920 × 1080, 30 fps, stereo, open captions, 6:07). Caption files lie beside it in Chinese, English and both. The covers are `cover.jpg` and `cover-vertical.jpg`. [translation.md](translation.md) has the whole script side by side, and [CREDITS.md](CREDITS.md) lists the sources and where the film departs from the novel.
+After a build, `out/Are-We-There-Yet.mp4` is the film (1920 × 1080, 30 fps, stereo, open captions, 6:07). Caption files lie beside it in Chinese, English and both. The covers are `cover.jpg`, `cover-vertical.jpg`, `cover-4x3.jpg` and `cover-3x4.jpg`. [translation.md](translation.md) has the whole script side by side, and [CREDITS.md](CREDITS.md) lists the sources and where the film departs from the novel.
 
 ## Rebuild
 

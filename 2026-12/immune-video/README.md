@@ -26,7 +26,7 @@ One march, written for this film, runs through it. A small brass band plays it w
 
 ## Watch
 
-After a build, `out/A-Very-Small-Cut.mp4` is the film (1920 × 1080, 30 fps, stereo, open captions, 7:33). Caption files lie beside it in English, Chinese and both. The covers are `cover.jpg` and `cover-vertical.jpg`. [CREDITS.md](CREDITS.md) lists the sources of the facts and what the film simplifies.
+After a build, `out/A-Very-Small-Cut.mp4` is the film (1920 × 1080, 30 fps, stereo, open captions, 7:33). Caption files lie beside it in English, Chinese and both. The covers are `cover.jpg`, `cover-vertical.jpg`, `cover-4x3.jpg` and `cover-3x4.jpg`. [CREDITS.md](CREDITS.md) lists the sources of the facts and what the film simplifies.
 
 ## Rebuild
 

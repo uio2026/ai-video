@@ -29,7 +29,7 @@ The music sinks. The whole tuning falls by a semitone for every kilometre, eleve
 
 ## Watch
 
-After a build, `out/Eleven-Kilometres-Down.mp4` is the film (1920 × 1080, 30 fps, stereo, open captions, 3:29). Caption files lie beside it in English, Chinese and both. The covers are `cover.jpg` and `cover-vertical.jpg`. Watch it in a dark room. [CREDITS.md](CREDITS.md) lists the sources and what the film simplifies.
+After a build, `out/Eleven-Kilometres-Down.mp4` is the film (1920 × 1080, 30 fps, stereo, open captions, 3:29). Caption files lie beside it in English, Chinese and both. The covers are `cover.jpg`, `cover-vertical.jpg`, `cover-4x3.jpg` and `cover-3x4.jpg`. Watch it in a dark room. [CREDITS.md](CREDITS.md) lists the sources and what the film simplifies.
 
 ## Rebuild
 

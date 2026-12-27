@@ -34,7 +34,7 @@ The same performance drives the physical movement of all played keys. Pitch dete
 
 - `out/Euphoria.mp4` is the master. `out/Euphoria-compact.mp4` retains 1080p60 and the same stereo audio.
 - `out/Euphoria.wav` is the 44.1 kHz stereo recording. `out/Euphoria.mid` contains notes, pedal data and section markers.
-- `cover.jpg` and `cover-vertical.jpg` are the landscape and portrait covers.
+- `cover.jpg` (16:9), `cover-vertical.jpg` (9:16), `cover-4x3.jpg` and `cover-3x4.jpg` are the covers.
 - `out/Euphoria-artwork.zip` is a separately preserved local copy of the four original backgrounds and prompts.
 
 ## Rebuild
