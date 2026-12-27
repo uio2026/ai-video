@@ -4,6 +4,8 @@
 
 The first films were made with nothing but code. That was a starting point and not a rule. Later films also use paintings, photographs, archive film, recordings and AI-generated images, and future ones may start from anything, including rare film. The [film table](#the-films) says what went into each one.
 
+From now on the focus is on two kinds of film: those that expand what viewers know and deepen their understanding, and those that help them improve themselves.
+
 This is a showcase and not a ranking. Every film has its own subject, length and brief, so two of them can't show which model is better.
 
 ## By model

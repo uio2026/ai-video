@@ -14,7 +14,12 @@ The collection is a showcase and not a ranking. Don't score the films or claim t
 
 ## What to make
 
-The focus is on knowledge and self-improvement: films that help people understand something worth knowing, or get better at something. Practical subjects from daily life are welcome when they are hard to do well. Don't recommend subjects that are too simple to need a film, such as how to boil an egg. This guides the ideas you recommend. Uio can ask for any other film.
+The films have two purposes:
+
+- **Knowledge:** expand what viewers know and deepen their understanding of it.
+- **Self-improvement:** help viewers get better at something that matters in their lives.
+
+Practical subjects from daily life are welcome when they are hard to do well. Don't recommend subjects that are too simple to need a film, such as how to boil an egg. This guides the ideas you recommend. Uio can ask for any other film.
 
 Judge every film by three standards:
 
