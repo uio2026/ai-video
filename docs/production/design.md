@@ -2,7 +2,10 @@
 
 A film should look as if somebody decided every part of it. This page says how to get there. It is for new films; finished ones stay as they are.
 
-Uio's reference for clarity is Apple's product pages: a quiet stage, one subject, colour that lies in the subject. Borrow that discipline and not the look. Each film still needs an idea of its own, and no two films should look like relatives.
+Uio has named two references. Borrow their discipline and not their look: each film still needs an idea of its own, and no two films should look like relatives.
+
+- **Apple's product pages**, for clarity: a quiet stage, one subject, colour that lies in the subject.
+- **[Introducing OpenAI Voyager](https://www.youtube.com/watch?v=k6k-l4MAPCg)** (78 seconds, December 2026), for motion: one visual device carries the whole film. Every subject begins as a coloured line drawing on white and turns into the real thing, which is also what the film says: ideas become real.
 
 ## What the first 93 films show
 
@@ -24,7 +27,7 @@ The films that look designed, such as *One Light-Day*, *How to Boil an Egg*, *Wh
 
 Write a design brief of half a page before any scene code, and keep it in the film's `README.md` or design document.
 
-1. **The idea in one sentence,** as something one can see. "The falling apple and the Moon are lit by the same Sun", not "gravity explained elegantly".
+1. **The idea in one sentence,** as something one can see. "The falling apple and the Moon are lit by the same Sun", not "gravity explained elegantly". Say also which device carries it through the film: something that happens again and again, a little differently each time, and shows the message without words.
 2. **The material and the light.** What is this world made of, and where does its light come from? A film without a material needs an equally strong rule, such as one green beam on a dark tube.
 3. **The palette,** taken from that material and light, from a painting, or from a photograph of the subject. Not from a list of pleasant colours.
 4. **The type,** and why it belongs to this subject.
@@ -37,9 +40,9 @@ Send the six stills to Uio with one line on the idea, and carry on without waiti
 
 ## Colour
 
-- **Quiet stage, strong subject.** One hue for the stage, one ink for type, one accent. The accent means something: whatever has it belongs together. On the reference page strong colour covers 1 to 17 percent of a card.
+- **Quiet stage, strong subject.** One hue for the stage, one ink for type, one accent. The accent means something: whatever has it belongs together. Strong colour covers 1 to 17 percent of a card on Apple's page and never more than 12 percent of a frame in the Voyager film.
 - **Dark is a choice.** Use it for night, space, the deep sea, a cinema or grief, and not because things glow nicely on it. The same goes for beige paper.
-- **Plan colour over time.** Put one still of every scene in a row. The row should have a shape: calm stretches, one or two moments of full colour, and a reason for each change.
+- **Plan colour over time.** One hue for each chapter on the same quiet ground is a simple way: the change of colour announces the change of subject. Put one still of every scene in a row. The row should have a shape: calm stretches, one or two moments of full colour, and a reason for each change.
 - Shadows and greys take a little of the stage's hue. Pure black, pure white and pure grey look unlit.
 - Plan about twelve colours, named in one place in the code. Natural colours such as skin and wood come on top.
 
@@ -59,11 +62,20 @@ Starting points for a plain stage, to be tinted for the film:
 - Make depth: something near, the subject, something far, with different sharpness, size or light.
 - Show one step at a time instead of a row of steps with one lit up. Leave out frames round frames, imitation windows, progress lines and badges that repeat what is known.
 
+## Motion and transitions
+
+- **A transition says something.** Carry a shape, a line or a position across the change. In the Voyager film the camera flies through the hole of a ring and is in a canyon, and the edge of a road becomes the edge of a chip. Use a plain cut or fade for the rest, and no wipes or slides for decoration.
+- **Change one thing at a time.** While a drawing becomes real, the object keeps its place and pose, and the change sweeps across it.
+- **Jump in scale:** the whole object, then so close that it is almost abstract, then whole again.
+- **Let calm and movement take turns.** Begin with something simple, and end on a still, nearly empty picture. A film that teaches needs longer calm stretches than an advertisement: nothing should move beside an explanation unless it explains.
+- **Something is always alive,** even in the calm: light, a slow approach of the camera, breath.
+
 ## Type and on-screen elements
 
 - One family for everything that is read, and at most one display face. [Inter](https://fonts.google.com/specimen/Inter) with Noto Sans SC is a good plain choice. Apple's San Francisco is licensed for work on Apple's own platforms only.
 - Four sizes at 1080p: about 170 px for the one number or word that matters, 76 for a heading, 40 for text and captions, 28 for labels. Nothing that should be read is smaller.
 - Make differences with size and weight before colour. Secondary text is the same ink at 70 to 80 percent.
+- Few words at once, about ten at most besides the captions, and always in the same one or two places. They arrive with the voice.
 - Where possible let words live in the world of the film: pressed into the sand, painted on the vase, engraved in the metal.
 - Three line widths and two corner sizes. One soft shadow, on the subject.
 - Choose caption colours from the film's palette. See the [subtitle guidance](subtitles.md).
@@ -81,6 +93,7 @@ Look at a sheet with a still of every scene, small, and answer honestly:
 - Next to the last ten films, does it look like none of them?
 - In grey, does the subject still stand out?
 - Is there one still that somebody would hang on a wall?
+- Could a viewer say what the film's one device is, and what it means?
 - Which still is the weakest? Improve or cut it, then ask again.
 
 Then measure:
