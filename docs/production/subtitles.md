@@ -4,7 +4,7 @@ Adapt the type and transitions to the film while keeping captions synchronized, 
 
 ## Bilingual defaults
 
-Use compact, centered lower thirds. Set English above Chinese in medium weight, with warm white English, soft gold Chinese and clear line spacing. A subtle dark shadow over the picture usually provides enough contrast without a panel, border, separator or decorative bar.
+Use compact, centered lower thirds. Set English above Chinese in medium weight, with warm white English, soft gold Chinese and clear line spacing. A subtle dark shadow over the picture usually provides enough contrast without a panel, border, separator or decorative bar. On a plain designed background, use one ink for both languages instead, as in the [design guidance](design.md#layout-and-captions).
 
 At 1080p, start around 34 px for English and 31 px for Chinese. Keep the block within about 1640 px and leave at least 40 px below the last line. Scale for other formats. Keep each language on one line where possible. Split long sentences at natural phrase boundaries and reduce the type size slightly only as needed. Use restrained fades.
 
