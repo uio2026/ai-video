@@ -3,6 +3,6 @@ import os, shutil
 from pathlib import Path
 os.chdir(Path(__file__).resolve().parent)
 from script import NAME
-for f in ['cover.jpg', 'cover-vertical.jpg', *Path('out').glob(f'{NAME}.*'), *(f'build/{x}' for x in ('picture.mkv', 'picture.mp4', 'mix.wav', 'premix.wav'))]: Path(f).unlink(missing_ok=True)
+for f in ['cover.jpg', 'cover-vertical.jpg', 'cover-4x3.jpg', 'cover-3x4.jpg', *Path('out').glob(f'{NAME}.*'), *(f'build/{x}' for x in ('picture.mkv', 'picture.mp4', 'mix.wav', 'premix.wav'))]: Path(f).unlink(missing_ok=True)
 for d in ('build/parts', 'build/check'):
     if Path(d).is_dir() and not Path(d).is_symlink(): shutil.rmtree(d)

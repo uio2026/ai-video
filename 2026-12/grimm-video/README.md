@@ -33,7 +33,7 @@ A band of six sits in the pit and has one waltz. When the pen starts to write, e
 
 ## Watch
 
-After a build, `out/Once-Upon-a-Correction.mp4` is the film (1920 × 1080, 30 fps, stereo, open captions, 3:38). Caption files lie beside it in German, Chinese, both, and English. The covers are `cover.jpg` and `cover-vertical.jpg`. [CREDITS.md](CREDITS.md) lists the sources and what the film simplifies.
+After a build, `out/Once-Upon-a-Correction.mp4` is the film (1920 × 1080, 30 fps, stereo, open captions, 3:38). Caption files lie beside it in German, Chinese, both, and English. The covers are `cover.jpg`, `cover-vertical.jpg`, `cover-4x3.jpg` and `cover-3x4.jpg`. [CREDITS.md](CREDITS.md) lists the sources and what the film simplifies.
 
 ## Rebuild
 

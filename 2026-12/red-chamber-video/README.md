@@ -21,7 +21,7 @@ The needle keeps the time. It goes through the cloth every 0.42 seconds and the 
 
 ## Watch
 
-After a build, `out/The-Back-of-the-Embroidery.mp4` is the film (1920 × 1080, 30 fps, stereo, open captions, 5:02). Caption files lie beside it in Chinese, English and both. The covers are `cover.jpg` and `cover-vertical.jpg`. [CREDITS.md](CREDITS.md) lists the sources and what the film simplifies, and [translation.md](translation.md) has the script side by side, with the chapter of every quotation.
+After a build, `out/The-Back-of-the-Embroidery.mp4` is the film (1920 × 1080, 30 fps, stereo, open captions, 5:02). Caption files lie beside it in Chinese, English and both. The covers are `cover.jpg`, `cover-vertical.jpg`, `cover-4x3.jpg` and `cover-3x4.jpg`. [CREDITS.md](CREDITS.md) lists the sources and what the film simplifies, and [translation.md](translation.md) has the script side by side, with the chapter of every quotation.
 
 ## Rebuild
 

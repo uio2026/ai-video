@@ -36,7 +36,7 @@ This is the serious film of its batch. The only thing in it that comes near a jo
 
 ## Watch
 
-After a build, `out/The-Man-Who-Did-Nothing.mp4` is the film (1920 × 1080, 30 fps, stereo, open captions, 4:06). Caption files lie beside it in English, Chinese and both. The covers are `cover.jpg` and `cover-vertical.jpg`. [CREDITS.md](CREDITS.md) lists the sources and what is contested.
+After a build, `out/The-Man-Who-Did-Nothing.mp4` is the film (1920 × 1080, 30 fps, stereo, open captions, 4:06). Caption files lie beside it in English, Chinese and both. The covers are `cover.jpg`, `cover-vertical.jpg`, `cover-4x3.jpg` and `cover-3x4.jpg`. [CREDITS.md](CREDITS.md) lists the sources and what is contested.
 
 ## Rebuild
 

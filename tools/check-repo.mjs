@@ -20,7 +20,8 @@ const STATUSES = ['Not started', 'In progress', 'Finished'];
 // What a film was made from: "Code only", or "Code + " some of these in this order. The README explains them.
 const INPUTS = ['pictures', 'footage', 'recordings', 'sampled instruments', 'generated images'];
 const ORIGINS = ['Requested', 'Recommended'];   // Uio asked for the film, or an AI model had the idea
-const NEW_RULES_FROM = 93;    // films from this number on also state their input and origin in their own README and have all four covers
+const NEW_RULES_FROM = 93;    // films from this number on also state their input and origin in their own README
+const FOUR_COVERS_FROM = 83;  // films from this number on have all four covers, earlier ones the first two
 const MONTH = /^20\d\d-(0[1-9]|1[0-2])$/;
 const COVERS = [['cover.jpg', 1920, 1080], ['cover-vertical.jpg', 1080, 1920], ['cover-4x3.jpg', 1440, 1080], ['cover-3x4.jpg', 1080, 1440]];
 const inputsOf = text => text === 'Code only' ? [] : text?.startsWith('Code + ') ? text.slice(7).split(' + ') : null;
@@ -131,7 +132,7 @@ const ws = new Set(pkg.workspaces || []);
 for (const w of ws) if (!exists(`${w}/package.json`)) err(`package.json: workspace ${w} has no package.json`);
 for (const d of dirs) if (exists(`${d}/package.json`) && !ws.has(d)) err(`package.json: ${d} has a package.json but is not in "workspaces"`);
 
-// ---------- covers: 16:9 and 9:16, and from film 93 on also 4:3 and 3:4, baseline/progressive JPEG with 4:4:4 chroma ----------
+// ---------- covers: 16:9 and 9:16, and from film 83 on also 4:3 and 3:4, baseline/progressive JPEG with 4:4:4 chroma ----------
 function jpegInfo(file) {
   const b = fs.readFileSync(file);
   if (b[0] !== 0xff || b[1] !== 0xd8) return null;
@@ -153,7 +154,7 @@ function jpegInfo(file) {
 function checkCovers(folder, no) {
   for (const [i, [name, w, h]] of COVERS.entries()) {
     const f = path.join(root, folder, name);
-    if (!fs.existsSync(f)) { if (i < 2 || no >= NEW_RULES_FROM) (requireCovers ? err : warn)(`${folder}/${name} is missing (covers are built locally)`); continue; }
+    if (!fs.existsSync(f)) { if (i < 2 || no >= FOUR_COVERS_FROM) (requireCovers ? err : warn)(`${folder}/${name} is missing (covers are built locally)`); continue; }
     const info = jpegInfo(f);
     if (!info) { err(`${folder}/${name} is not a readable JPEG`); continue; }
     if (info.w !== w || info.h !== h) err(`${folder}/${name} is ${info.w}x${info.h}, expected ${w}x${h}`);
