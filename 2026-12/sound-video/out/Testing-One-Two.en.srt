@@ -1,0 +1,999 @@
+1
+00:00:02,500 --> 00:00:04,616
+Testing. One, two.
+
+2
+00:00:05,766 --> 00:00:07,929
+This is a man in Paris, singing.
+
+3
+00:00:18,279 --> 00:00:24,399
+It is the ninth of April, 1860. His is the oldest voice we can still recognise.
+
+4
+00:00:24,399 --> 00:00:26,890
+And he has no idea that you can hear him.
+
+5
+00:00:27,240 --> 00:00:31,780
+He couldn’t hear it himself. He had built a machine that wrote sound down on paper,
+
+6
+00:00:31,780 --> 00:00:34,584
+and it had no way of playing it back.
+
+7
+00:00:34,734 --> 00:00:38,925
+Not that he had tried and failed. It had never crossed his mind.
+
+8
+00:00:39,375 --> 00:00:43,595
+So the song lay there in silence, for a hundred and forty-eight years.
+
+9
+00:00:43,595 --> 00:00:47,256
+We’ll get to who finally played it. It wasn’t a person.
+
+10
+00:00:52,706 --> 00:00:55,966
+This film is a record. It has two sides.
+
+11
+00:00:55,966 --> 00:01:01,579
+On side one, sound is a shape. On side two, it’s a number.
+
+12
+00:01:01,729 --> 00:01:04,922
+It is also in mono. I’ll tell you when that changes.
+
+13
+00:01:08,572 --> 00:01:11,132
+Sound is a push, passed on.
+
+14
+00:01:11,132 --> 00:01:15,706
+Something moves, it shoves the air beside it, and that air shoves the next.
+
+15
+00:01:15,856 --> 00:01:21,096
+The air itself goes nowhere. One step forward, one step back.
+
+16
+00:01:21,096 --> 00:01:24,961
+Only the push travels, at three hundred and forty metres a second.
+
+17
+00:01:25,311 --> 00:01:29,931
+Push often, and it’s a high note. Push seldom, and it’s a low one.
+
+18
+00:01:29,931 --> 00:01:32,829
+Push hard, and it’s also the neighbours’ note.
+
+19
+00:01:33,279 --> 00:01:36,559
+And it’s absurdly small. When somebody talks to you,
+
+20
+00:01:36,559 --> 00:01:40,285
+the pressure of the air changes by two parts in ten million.
+
+21
+00:01:40,335 --> 00:01:45,804
+In the quietest sound you can hear, your eardrum moves by less than the width of an atom.
+
+22
+00:01:46,354 --> 00:01:51,894
+We hear from about twenty pushes a second to about twenty thousand. A dog goes on to forty-five thousand.
+
+23
+00:01:51,894 --> 00:01:56,167
+Here is a note that climbs. Raise your hand when it stops.
+
+24
+00:02:05,417 --> 00:02:08,734
+The dog would like to know why everybody has put their hand up.
+
+25
+00:02:10,184 --> 00:02:12,895
+Now for the important part. Here is a bass.
+
+26
+00:02:15,045 --> 00:02:16,219
+A piano.
+
+27
+00:02:18,669 --> 00:02:21,475
+A drummer, and somebody with a clarinet.
+
+28
+00:02:26,725 --> 00:02:34,085
+Each of them shakes the air in a different way. But your eardrum is one small skin, in one place.
+
+29
+00:02:34,085 --> 00:02:36,232
+It can only go in, and out.
+
+30
+00:02:36,382 --> 00:02:40,166
+So everybody arrives together, as a single line.
+
+31
+00:02:40,716 --> 00:02:46,856
+That’s the secret behind this whole record. An orchestra fits into one wiggly line.
+
+32
+00:02:46,856 --> 00:02:49,599
+Copy the line, and you’ve copied the orchestra.
+
+33
+00:02:50,049 --> 00:02:56,024
+Taking it apart again is the job of your inner ear: a keyboard, rolled up in a snail shell.
+
+34
+00:02:59,874 --> 00:03:04,054
+The man in Paris was Édouard-Léon Scott, a typesetter.
+
+35
+00:03:04,054 --> 00:03:09,014
+One day he was working on a book about the human body, and came to a drawing of the ear.
+
+36
+00:03:09,014 --> 00:03:11,465
+And he thought: I’ll build one.
+
+37
+00:03:11,715 --> 00:03:15,515
+A barrel, for the ear. A skin, for the eardrum.
+
+38
+00:03:15,515 --> 00:03:19,097
+A bristle, to write with. And paper, black with soot.
+
+39
+00:03:19,247 --> 00:03:22,547
+He hoped that people would learn to read these lines, like handwriting.
+
+40
+00:03:22,547 --> 00:03:23,693
+Nobody ever did.
+
+41
+00:03:24,243 --> 00:03:29,223
+In 1877, in New Jersey, Thomas Edison ran the idea backwards.
+
+42
+00:03:29,223 --> 00:03:31,703
+He let the needle press a groove into tinfoil.
+
+43
+00:03:31,703 --> 00:03:35,187
+Then he put it back at the start, and let the groove shake the needle.
+
+44
+00:03:35,337 --> 00:03:39,387
+Mary had a little lamb, its fleece was white as snow.
+
+45
+00:03:39,537 --> 00:03:43,017
+“I was never so taken aback in my life”, he said.
+
+46
+00:03:43,017 --> 00:03:46,312
+The first thing he had thought of saying was a nursery rhyme.
+
+47
+00:03:46,562 --> 00:03:51,542
+In Paris, a member of the Academy of Sciences didn’t believe a word of it.
+
+48
+00:03:51,542 --> 00:03:56,830
+He inspected the demonstrator’s mouth. Then he searched the next room for a ventriloquist.
+
+49
+00:03:57,280 --> 00:04:00,280
+Edison made a list of what it would be good for.
+
+50
+00:04:00,280 --> 00:04:05,900
+Dictating letters came first. The last words of the dying were on it, and talking clocks.
+
+51
+00:04:05,900 --> 00:04:07,218
+Music came fifth.
+
+52
+00:04:11,068 --> 00:04:14,902
+Here is one of them introducing itself, in 1906.
+
+53
+00:04:14,902 --> 00:04:19,042
+I am the Edison phonograph, created by the great wizard of the New World,
+
+54
+00:04:19,042 --> 00:04:23,452
+to delight those who would have melody or be amused.
+
+55
+00:04:23,602 --> 00:04:29,502
+My voice is the clearest, smoothest and most natural of any talking machine.
+
+56
+00:04:29,552 --> 00:04:31,549
+It was not a shy machine.
+
+57
+00:04:31,999 --> 00:04:37,459
+There was no electricity in any of this. The singer moved the needle with breath alone.
+
+58
+00:04:37,459 --> 00:04:42,574
+So you stood close to a horn, and shouted, beautifully. The tuba stood at the back.
+
+59
+00:04:43,024 --> 00:04:46,884
+And at first, there was no good way to copy a recording.
+
+60
+00:04:46,884 --> 00:04:50,790
+If the shop wanted fifty, you sang it fifty times.
+
+61
+00:04:51,040 --> 00:04:55,880
+George W. Johnson was born into slavery, and became the first Black recording star,
+
+62
+00:04:55,880 --> 00:05:00,847
+with a song that was mostly laughing. He had to find it funny all day long.
+
+63
+00:05:07,597 --> 00:05:13,697
+Then Emile Berliner laid the groove out flat. A flat record can be stamped, like a waffle.
+
+64
+00:05:13,697 --> 00:05:16,392
+One performance, a thousand copies.
+
+65
+00:05:16,642 --> 00:05:21,902
+In 1902 a tenor sang ten arias in a hotel room in Milan.
+
+66
+00:05:21,902 --> 00:05:26,132
+His name was Caruso, and after that it wasn’t a toy any more.
+
+67
+00:05:33,582 --> 00:05:37,642
+The most famous listener of all was a dog. His name was Nipper.
+
+68
+00:05:37,642 --> 00:05:43,122
+A painter showed him with a phonograph, and offered the picture to the company that made them.
+
+69
+00:05:43,122 --> 00:05:45,563
+“Dogs don’t listen to phonographs”, they said.
+
+70
+00:05:45,713 --> 00:05:51,171
+So he painted the machine out, painted a rival machine in, and sold it to the rival.
+
+71
+00:05:55,121 --> 00:05:59,261
+Then came electricity. A microphone turns the line into a current.
+
+72
+00:05:59,261 --> 00:06:02,556
+A current can be made stronger, and a shout can’t.
+
+73
+00:06:02,706 --> 00:06:04,300
+This is the horn.
+
+74
+00:06:09,250 --> 00:06:11,053
+And this is the microphone.
+
+75
+00:06:16,303 --> 00:06:20,243
+Suddenly you could whisper to a million people. It was called crooning,
+
+76
+00:06:20,243 --> 00:06:23,045
+and a cardinal in Boston called it degenerate.
+
+77
+00:06:23,595 --> 00:06:27,355
+At the far end, the current has to become air again.
+
+78
+00:06:27,355 --> 00:06:33,555
+In 1925 Chester Rice and Edward Kellogg, at General Electric, settled on this:
+
+79
+00:06:33,555 --> 00:06:36,678
+a coil, a magnet and a paper cone.
+
+80
+00:06:36,728 --> 00:06:43,162
+The current pulls the coil in and out. The cone goes with it. And the air hears about it.
+
+81
+00:06:43,312 --> 00:06:47,560
+Whatever is talking to you now is very probably one of its grandchildren.
+
+82
+00:06:48,110 --> 00:06:53,070
+It has one weakness. When it pushes the air in front, it sucks at the air behind.
+
+83
+00:06:53,070 --> 00:06:57,015
+The two meet round the edge, and cancel. The bass goes first.
+
+84
+00:07:02,365 --> 00:07:04,359
+Now put it in a box.
+
+85
+00:07:09,809 --> 00:07:14,214
+So the box isn’t furniture. It keeps the back of the sound away from the front.
+
+86
+00:07:14,564 --> 00:07:20,544
+Size matters too. The lowest note you can hear is a wave seventeen metres long.
+
+87
+00:07:20,544 --> 00:07:23,144
+The highest, seventeen millimetres.
+
+88
+00:07:23,144 --> 00:07:26,964
+So there’s a big cone for thunder, a small one for cymbals,
+
+89
+00:07:26,964 --> 00:07:30,292
+and a little circuit at the door that says who goes where.
+
+90
+00:07:30,742 --> 00:07:33,582
+Deep bass used to need a box like a wardrobe.
+
+91
+00:07:33,582 --> 00:07:39,142
+In 1954 Edgar Villchur sealed the box, and used the air inside it as a spring.
+
+92
+00:07:39,142 --> 00:07:41,398
+And hi-fi moved onto the bookshelf.
+
+93
+00:07:45,248 --> 00:07:52,248
+The next idea came from cigarettes. In Dresden, Fritz Pfleumer knew how to glue a strip of metal on the paper.
+
+94
+00:07:52,248 --> 00:07:57,338
+In 1928 he glued on iron powder instead, and had a ribbon that could remember.
+
+95
+00:07:57,588 --> 00:08:02,628
+In the war, an American engineer in England listened to German radio at night.
+
+96
+00:08:02,628 --> 00:08:06,648
+Jack Mullin wondered how they got a whole orchestra to play at two in the morning.
+
+97
+00:08:06,798 --> 00:08:12,042
+They didn’t. It was tape. He sent two of the machines home, in pieces.
+
+98
+00:08:12,392 --> 00:08:16,372
+Bing Crosby hated doing his show live, and he loved golf.
+
+99
+00:08:16,372 --> 00:08:20,412
+He put fifty thousand dollars into a tiny company called Ampex.
+
+100
+00:08:20,412 --> 00:08:26,001
+From 1947 on, he could be on the air and on the golf course at the same time.
+
+101
+00:08:26,451 --> 00:08:30,606
+And tape could do something that no groove could. You could cut it.
+
+102
+00:08:30,606 --> 00:08:33,001
+Mary had a little lamb.
+
+103
+00:08:33,001 --> 00:08:35,136
+A little lamb had Mary.
+
+104
+00:08:35,186 --> 00:08:38,333
+Time had become something you could edit with a razor blade.
+
+105
+00:08:38,783 --> 00:08:42,563
+But tape hisses, and every copy of a copy hisses more.
+
+106
+00:08:42,563 --> 00:08:44,274
+Here is the first copy.
+
+107
+00:08:46,029 --> 00:08:46,833
+The eighth.
+
+108
+00:08:48,588 --> 00:08:49,858
+And the twentieth.
+
+109
+00:08:51,913 --> 00:08:55,570
+Remember that. It’s the reason why there is a side two.
+
+110
+00:08:59,420 --> 00:09:07,020
+1931, a cinema in London. The actor walks across the screen. His voice stays where it was.
+
+111
+00:09:07,020 --> 00:09:12,052
+This annoys a young engineer called Alan Blumlein so much that he invents stereo.
+
+112
+00:09:12,302 --> 00:09:16,382
+Up to now, this film has been in mono. The same in both ears.
+
+113
+00:09:16,382 --> 00:09:17,701
+And this is two.
+
+114
+00:09:22,951 --> 00:09:28,731
+A sound from the right reaches your right ear first, by less than a thousandth of a second,
+
+115
+00:09:28,731 --> 00:09:33,745
+and your left ear sits in the shadow of your head. That’s all your brain needs.
+
+116
+00:09:33,895 --> 00:09:36,475
+If you have headphones, put them on.
+
+117
+00:09:36,475 --> 00:09:39,023
+This is a dog, walking round your chair.
+
+118
+00:09:52,773 --> 00:09:56,213
+The first good headphones were made in a kitchen in Utah.
+
+119
+00:09:56,213 --> 00:10:02,171
+In 1910 Nathaniel Baldwin wrote to the US Navy, in violet ink, on blue and pink paper.
+
+120
+00:10:02,221 --> 00:10:08,622
+The Navy wanted a hundred pairs. He could make ten at a time. It was a small kitchen.
+
+121
+00:10:08,972 --> 00:10:13,012
+For half a century they were for sailors and telephone operators.
+
+122
+00:10:13,012 --> 00:10:17,952
+Then, in 1958, John Koss plugged a pair into a record player.
+
+123
+00:10:18,102 --> 00:10:23,042
+In 1979 the Walkman took them outside. The first one had two sockets,
+
+124
+00:10:23,042 --> 00:10:27,062
+because the chairman of Sony thought that listening alone would look rude.
+
+125
+00:10:27,062 --> 00:10:28,228
+We got over it.
+
+126
+00:10:28,678 --> 00:10:34,438
+And in 1978, on a flight home, Amar Bose couldn’t hear his music for the engines.
+
+127
+00:10:34,438 --> 00:10:36,578
+He did the sums before landing.
+
+128
+00:10:36,578 --> 00:10:40,922
+Measure the noise. Make its exact opposite. Add the two.
+
+129
+00:10:49,272 --> 00:10:55,775
+It’s the very thing that ruins a loudspeaker without a box. Here, it works for a living.
+
+130
+00:10:57,425 --> 00:10:59,425
+That is the end of side one.
+
+131
+00:10:59,425 --> 00:11:01,314
+Please turn the film over.
+
+132
+00:11:05,564 --> 00:11:10,534
+Thank you. Until 1948, you would have had to do that every four minutes.
+
+133
+00:11:14,284 --> 00:11:20,464
+1937. An Englishman in Paris, Alec Reeves, is fighting noise on the telephone.
+
+134
+00:11:20,464 --> 00:11:23,544
+Each time you pass a wave along, it picks up dirt.
+
+135
+00:11:23,544 --> 00:11:27,099
+And you can’t wash it, because you can’t tell the dirt from the wave.
+
+136
+00:11:27,249 --> 00:11:34,929
+So he stops sending the wave. Measure how high the line is, thousands of times a second, and send the numbers.
+
+137
+00:11:34,929 --> 00:11:37,477
+A smudged seven is still a seven.
+
+138
+00:11:37,927 --> 00:11:42,747
+It needed so many valves that nobody would pay for it. Except in a war.
+
+139
+00:11:42,747 --> 00:11:49,299
+In 1943 the Allies had a telephone that nobody could tap. It weighed fifty-five tons.
+
+140
+00:11:49,749 --> 00:11:54,669
+But surely something gets lost between the dots? This is the strange part.
+
+141
+00:11:54,669 --> 00:12:00,669
+Take more than two dots for every wiggle, and there is exactly one smooth line that fits them.
+
+142
+00:12:00,669 --> 00:12:02,615
+Not roughly. Exactly.
+
+143
+00:12:03,065 --> 00:12:08,180
+Take too few, and the dots begin to lie. This note only ever climbs.
+
+144
+00:12:14,230 --> 00:12:20,083
+It never came down. The dots did. It’s what makes wagon wheels turn backwards in films.
+
+145
+00:12:20,533 --> 00:12:27,377
+And how fine is your ruler? Sixteen bits: 65,536 steps.
+
+146
+00:12:29,173 --> 00:12:31,664
+Four bits: sixteen steps.
+
+147
+00:12:33,460 --> 00:12:35,197
+One bit: up, or down.
+
+148
+00:12:37,093 --> 00:12:40,991
+And you still understood me, which is a little alarming.
+
+149
+00:12:41,441 --> 00:12:46,724
+When a note fades away below the smallest step, it breaks up, and drops out.
+
+150
+00:12:51,674 --> 00:12:55,104
+Now the same, but with a little noise added first.
+
+151
+00:13:00,254 --> 00:13:05,854
+The noise jostles the note over the edge of the step, just often enough. It’s called dither.
+
+152
+00:13:05,854 --> 00:13:08,800
+Sometimes the way to hear more is to add some hiss.
+
+153
+00:13:12,650 --> 00:13:19,039
+Compact discs take 44,100 numbers a second. Why such a silly figure?
+
+154
+00:13:19,189 --> 00:13:24,589
+Because in the 1970s, the only thing that could swallow so many numbers was a video recorder.
+
+155
+00:13:24,589 --> 00:13:28,086
+So they hid the sound in a television picture, as dots.
+
+156
+00:13:28,236 --> 00:13:34,376
+Three numbers on a line. 245 lines. Sixty times a second.
+
+157
+00:13:34,376 --> 00:13:35,810
+Do multiply it.
+
+158
+00:13:36,860 --> 00:13:42,548
+And in Europe, where televisions were different: three, 294, fifty.
+
+159
+00:13:43,798 --> 00:13:46,915
+So your music still has the shape of an old television.
+
+160
+00:13:47,365 --> 00:13:51,965
+On the disc, the numbers are pits, thinner than a hundredth of a hair,
+
+161
+00:13:51,965 --> 00:13:57,440
+on a spiral more than five kilometres long. A laser reads it from the inside out.
+
+162
+00:13:57,690 --> 00:14:01,190
+You may have heard that it was made to hold Beethoven’s Ninth.
+
+163
+00:14:01,190 --> 00:14:04,950
+One of its engineers doubted that, and told a colleague at Sony.
+
+164
+00:14:04,950 --> 00:14:09,006
+“Of course you’re right”, he said. “But it was a good story, wasn’t it?”
+
+165
+00:14:09,456 --> 00:14:14,156
+Scratch it, and up to two millimetres of music can go missing.
+
+166
+00:14:14,156 --> 00:14:17,809
+The missing numbers are worked out from the others, before you notice.
+
+167
+00:14:18,159 --> 00:14:22,319
+And above 22,050 hertz there is nothing at all.
+
+168
+00:14:22,319 --> 00:14:24,186
+The dog was not consulted.
+
+169
+00:14:28,136 --> 00:14:33,619
+Now, once sound is numbers, you don’t need a sound any more. You can begin with the numbers.
+
+170
+00:14:33,969 --> 00:14:38,268
+In 1951 a computer in Manchester played for the BBC.
+
+171
+00:14:43,218 --> 00:14:46,018
+In the middle of “In the Mood”, it broke down.
+
+172
+00:14:46,018 --> 00:14:49,243
+“The machine’s obviously not in the mood”, somebody said.
+
+173
+00:14:49,793 --> 00:14:57,630
+In 1961, at Bell Labs, a computer learned to sing. This is our own version: a throat, made of arithmetic.
+
+174
+00:14:57,630 --> 00:15:07,180
+Daisy, Daisy, give me your answer, do.
+
+175
+00:15:07,230 --> 00:15:12,338
+A writer called Arthur C. Clarke heard it on a visit. You may know what he did with it.
+
+176
+00:15:12,888 --> 00:15:16,808
+And I should tell you something. I’m not a person either.
+
+177
+00:15:16,808 --> 00:15:21,117
+Somebody typed these words, and a computer worked out what they would sound like.
+
+178
+00:15:21,467 --> 00:15:24,447
+The dog has known since the first minute.
+
+179
+00:15:24,447 --> 00:15:27,940
+There’s nothing in my voice above twelve thousand hertz.
+
+180
+00:15:28,590 --> 00:15:36,069
+In 1967, at Stanford, John Chowning was playing with vibrato. He made it faster. And faster.
+
+181
+00:15:43,119 --> 00:15:50,185
+It stopped being a wobble, and became a colour. Yamaha took a licence, and it became the 1980s.
+
+182
+00:15:54,935 --> 00:15:58,895
+And Andy Hildebrand, who had looked for oil by listening to echoes,
+
+183
+00:15:58,895 --> 00:16:03,535
+used the same mathematics to find the pitch of a voice, and put it right.
+
+184
+00:16:03,535 --> 00:16:06,100
+If you put it right too fast, you get this.
+
+185
+00:16:06,100 --> 00:16:14,050
+Mary had a little lamb, its fleece was white as snow.
+
+186
+00:16:14,100 --> 00:16:15,506
+I rather like it.
+
+187
+00:16:19,356 --> 00:16:26,291
+It was a great many numbers, though. In the 1990s, a modem took most of an hour to fetch one minute of a CD.
+
+188
+00:16:26,341 --> 00:16:31,653
+A group in Erlangen, in Germany, had been asking: what does nobody hear?
+
+189
+00:16:31,903 --> 00:16:34,067
+Here is a quiet little tune.
+
+190
+00:16:38,017 --> 00:16:40,778
+And here it is again, with a loud neighbour.
+
+191
+00:16:44,828 --> 00:16:49,641
+It was still there. Your ear had stopped listening. So why send it?
+
+192
+00:16:49,991 --> 00:16:51,730
+This is some music.
+
+193
+00:16:56,180 --> 00:16:58,505
+This is a small MP3 of it.
+
+194
+00:17:02,955 --> 00:17:05,090
+And this is what was thrown away.
+
+195
+00:17:09,940 --> 00:17:12,560
+It’s the part of the music that you never noticed.
+
+196
+00:17:12,560 --> 00:17:14,124
+You’re noticing it now.
+
+197
+00:17:14,674 --> 00:17:19,874
+They tuned it on a woman singing by herself: Suzanne Vega, in “Tom’s Diner”.
+
+198
+00:17:19,874 --> 00:17:22,454
+Her bare voice showed up every mistake.
+
+199
+00:17:22,454 --> 00:17:27,135
+They call her the mother of the MP3. Nobody had asked her, either.
+
+200
+00:17:27,485 --> 00:17:34,326
+If you can’t bear to lose anything, there is FLAC. It throws nothing away. It just folds more neatly.
+
+201
+00:17:34,676 --> 00:17:39,816
+And then the music left its objects. First, a thousand songs in your pocket.
+
+202
+00:17:39,816 --> 00:17:42,973
+Then all of them, in nobody’s pocket at all.
+
+203
+00:17:43,423 --> 00:17:49,643
+Its descendants carry nearly everything you hear: films, calls, the little white earphones.
+
+204
+00:17:49,643 --> 00:17:51,807
+They have been through this film as well.
+
+205
+00:17:55,657 --> 00:18:02,197
+In 1927 the films learned to talk, from a gramophone record. The projector and the record started together.
+
+206
+00:18:02,197 --> 00:18:07,487
+If the film had been torn and mended, everybody spoke a little too late, until the end of the reel.
+
+207
+00:18:07,837 --> 00:18:12,337
+In the 1930s, in Hollywood, they played back a tap dance by Eleanor Powell,
+
+208
+00:18:12,337 --> 00:18:14,861
+and heard every step twice.
+
+209
+00:18:18,411 --> 00:18:24,171
+The high notes and the low notes came from different horns, and one stood further back.
+
+210
+00:18:24,171 --> 00:18:27,428
+They moved it, until there was only one dancer.
+
+211
+00:18:31,278 --> 00:18:34,778
+Walt Disney wanted a bee to fly around the audience.
+
+212
+00:18:34,778 --> 00:18:39,418
+So in 1940, for Fantasia, he had loudspeakers all round the hall,
+
+213
+00:18:39,418 --> 00:18:44,017
+and eight test instruments from two young men called Hewlett and Packard.
+
+214
+00:18:44,367 --> 00:18:48,927
+In 1974, Earthquake came with loudspeakers so deep
+
+215
+00:18:48,927 --> 00:18:53,047
+that a cinema in Hollywood hung up a net, to catch the ceiling.
+
+216
+00:18:58,297 --> 00:19:04,557
+And in 1993 the dinosaurs of Jurassic Park roared from a compact disc, beside the projector.
+
+217
+00:19:04,557 --> 00:19:07,900
+After sixty-six years, the cinema was playing records again.
+
+218
+00:19:08,350 --> 00:19:12,970
+At home it is called five point one: five loudspeakers for the people,
+
+219
+00:19:12,970 --> 00:19:15,711
+and the point one for the dinosaurs.
+
+220
+00:19:16,061 --> 00:19:23,221
+Today you don’t send a sound to a loudspeaker. You send it to a place. A bee: up there, on the left.
+
+221
+00:19:23,221 --> 00:19:26,950
+And the room works out which of its loudspeakers will have to be the bee.
+
+222
+00:19:36,700 --> 00:19:40,360
+All of this is software now. So let’s mend something.
+
+223
+00:19:40,360 --> 00:19:44,337
+This is a bad recording of me, in a cheap room, beside a fridge.
+
+224
+00:19:44,387 --> 00:19:49,267
+First, look at it. Audacity will draw it for you, and it’s free.
+
+225
+00:19:49,267 --> 00:19:53,184
+That straight line is the fridge. It never stops for breath.
+
+226
+00:19:53,234 --> 00:19:55,034
+So cut that note out.
+
+227
+00:19:55,034 --> 00:19:59,819
+Then show the computer what the room sounds like when I’m quiet, and subtract the room.
+
+228
+00:19:59,969 --> 00:20:03,569
+Hold the loud words down, so that the soft ones can come up.
+
+229
+00:20:03,569 --> 00:20:08,309
+Then set the loudness, so that nobody has to reach for the remote. Better?
+
+230
+00:20:08,759 --> 00:20:14,519
+Musicians do this in a studio on a screen: Pro Tools, Logic, Ableton Live.
+
+231
+00:20:14,519 --> 00:20:21,312
+Programmers do it in one line: SoX, or FFmpeg. That line is the one that mended me.
+
+232
+00:20:21,562 --> 00:20:29,542
+On a call, WebRTC takes out your echo and your keyboard, and a codec called Opus packs up what is left.
+
+233
+00:20:29,542 --> 00:20:33,984
+Shazam makes a star map out of a song, and looks up the constellation.
+
+234
+00:20:34,134 --> 00:20:38,448
+And Whisper writes down what I say. It timed the captions you are reading.
+
+235
+00:20:38,798 --> 00:20:42,496
+This, by the way, is this film. And that line is now.
+
+236
+00:20:45,746 --> 00:20:47,958
+Which leaves the man in Paris.
+
+237
+00:20:48,308 --> 00:20:52,508
+In 2008, in California, his sheet of soot was scanned,
+
+238
+00:20:52,508 --> 00:20:55,823
+and a program followed the line, as if it were a needle.
+
+239
+00:21:02,573 --> 00:21:04,514
+Everybody said: it’s a girl.
+
+240
+00:21:04,664 --> 00:21:09,154
+It was running at twice the speed. They put that right a year later.
+
+241
+00:21:21,604 --> 00:21:26,133
+It’s a man, taking his time. Almost certainly it is Scott himself.
+
+242
+00:21:26,783 --> 00:21:29,963
+And look at what was on their screen. A picture of a sound.
+
+243
+00:21:29,963 --> 00:21:36,301
+That was all he had ever wanted. Every sound program in the world opens with his drawing.
+
+244
+00:21:37,151 --> 00:21:39,191
+He left us a sound that nobody could play.
+
+245
+00:21:39,191 --> 00:21:45,742
+With me, it’s the other way round. You’ve been playing me all this time, and I was never a sound.
+
+246
+00:21:45,992 --> 00:21:50,492
+No breath. No mouth. No room. Only numbers,
+
+247
+00:21:50,492 --> 00:21:55,696
+until a small coil of wire, near you, moved, and pushed the air.
+
+248
+00:21:56,146 --> 00:21:58,654
+That was the first air I ever touched.
+
+249
+00:22:03,704 --> 00:22:05,820
+Testing. One, two.
+
+250
+00:22:08,170 --> 00:22:12,917
+This video was created by Uio and Claude. Thanks for listening.

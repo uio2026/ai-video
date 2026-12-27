@@ -13,7 +13,7 @@ This is a showcase and not a ranking. Every film has its own subject, length and
 | Model | Coding tool | Films | Code only | Pictures | Footage | Recordings | Sampled instruments | Generated images |
 |---|---|---|---|---|---|---|---|---|
 | Claude Opus 5.5 | Claude Code | 27 | 8 | 19 | 4 | 2 | 3 | 0 |
-| Claude Opus 5.6 | Claude Code | 48 | 24 | 3 | 1 | 4 | 23 | 0 |
+| Claude Opus 5.6 | Claude Code | 49 | 24 | 4 | 1 | 5 | 24 | 0 |
 | `gpt-6-luna` | Codex | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
 | `gpt-6.2-astra` | Codex | 3 | 3 | 0 | 0 | 0 | 0 | 0 |
 | `gpt-6.3-astra` | Codex | 12 | 2 | 6 | 1 | 0 | 7 | 6 |
@@ -132,6 +132,11 @@ Origin says whose idea a film was:
 | 90 | **While You Were Out** · 您不在的时候 | Science | A night's sleep as the night shift of a department store | 3:52 | [`2026-12/sleep-video`](2026-12/sleep-video/) | Code + sampled instruments | Recommended | Claude Code | Claude Opus 5.6 | Finished |
 | 91 | **The Back of the Embroidery** · 绣品的背面 | Literature & myth | *Dream of the Red Chamber*, sewn in silk and turned over again and again | 5:02 | [`2026-12/red-chamber-video`](2026-12/red-chamber-video/) | Code + sampled instruments | Recommended | Claude Code | Claude Opus 5.6 | Finished |
 | 92 | **What Did You Say?** · 你说什么？ | Science | Language, from whistles and babies to the word people share most widely | 8:37 | [`2026-12/language-video`](2026-12/language-video/) | Code only | Requested | Claude Code | Claude Opus 5.6 | Finished |
+| 93 | **Testing, One, Two** · 试音，一、二 | Science | what sound is, how it becomes numbers, and the history of audio from the phonograph to headphones, cinema sound and today's software, told as a record with two sides and a dog that listens | 22:18 | [`2026-12/sound-video`](2026-12/sound-video/) | Code + pictures + recordings + sampled instruments | Requested | Claude Code | Claude Opus 5.6 | Finished |
+
+### Testing, One, Two · 试音，一、二
+
+In 1860 a man in Paris wrote his singing down in soot, and nobody could hear it for a hundred and forty-eight years. A film that is a record: on side one sound is a shape, from a push in the air to tinfoil, horns, loudspeakers, tape and stereo; on side two it is a number, from sampling and the compact disc to computers that sing, the MP3, the cinema and the tools that programmers use. One nursery rhyme goes through every machine, the film stays in mono until stereo is invented, and a dog shows with its ears how good the sound is. See [the film and production notes](2026-12/sound-video/).
 
 ### What Did You Say? · 你说什么？
 
