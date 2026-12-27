@@ -31,7 +31,9 @@ Write a design brief of half a page before any scene code, and keep it in the fi
 5. **The rule of composition,** for example "always seen from table height" or "the horizon never moves".
 6. **Two things this film will not do.** Look at the last ten films first, and rule out their backgrounds, palettes and media.
 
-Then make three stills that differ in idea and not only in colour. Keep the best, and draw five more scenes of the film in it: the opening, the busiest, the quietest, one with a diagram and the ending. Send these to Uio before building the rest. Changing six stills is cheap, and changing a finished film isn't.
+Then make three stills that differ in idea and not only in colour. Keep the best, and draw five more scenes of the film in it: the opening, the busiest, the quietest, one with a diagram and the ending. Changing six stills is cheap, and changing a finished film isn't.
+
+Send the six stills to Uio with one line on the idea, and carry on without waiting for an answer. Do the script, the voice and the sound first, because they don't depend on the look. If Uio replies, adapt the design before going further, and look for a reply once more before the long render.
 
 ## Colour
 
