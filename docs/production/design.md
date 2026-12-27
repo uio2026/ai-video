@@ -1,52 +1,88 @@
 # Design
 
-How a film's colours, type and on-screen elements work together. Uio's reference for this is Apple's product pages. Borrow their discipline, not their look: a film keeps its own idea, medium and period, and nothing here should make two films resemble each other.
+A film should look as if somebody decided every part of it. This page says how to get there. It is for new films; finished ones stay as they are.
 
-A film whose medium has its own rules, such as a woodcut, embroidery or a comic, follows those rules. The limits on the number of colours, sizes and typefaces still help it.
+Uio's reference for clarity is Apple's product pages: a quiet stage, one subject, colour that lies in the subject. Borrow that discipline and not the look. Each film still needs an idea of its own, and no two films should look like relatives.
 
-## One subject
+## What the first 93 films show
 
-- Give each picture one subject, large, with room around it. Make everything else smaller, paler or absent.
-- Show one step at a time instead of a row of steps with one lit up.
-- Remove whatever a viewer wouldn't miss: frames round frames, imitation window buttons, badges that repeat what is known.
+Six stills from each of them, side by side and measured, show the same few habits:
+
+| Habit | How common |
+| --- | --- |
+| A dark, empty background, whatever the subject | 61 films, and 39 of the first 48 |
+| Its replacement, beige paper | 11 films, most of them later ones |
+| The subject fills less than a third of the picture | 39 films |
+| Its weight lies within 5 percent of the middle | 40 of the 67 films with a clear background |
+| White English over gold Chinese | at least 48 films, because the subtitle guidance asked for it |
+
+None of these is wrong in itself. They look ordinary because nobody chose them: they are what comes out when the design is left to habit.
+
+The films that look designed, such as *One Light-Day*, *How to Boil an Egg*, *What Did You Say?*, *Eleven Kilometres Down*, *The Goat Is Late*, *Tea, or Cha?* and *Lost Property*, have something else in common. Each is **one material under one light**, and the subject is large and often cut off by the edge. The colours come from the material and the light, so they belong together without effort.
+
+## Decide before building
+
+Write a design brief of half a page before any scene code, and keep it in the film's `README.md` or design document.
+
+1. **The idea in one sentence,** as something one can see. "The falling apple and the Moon are lit by the same Sun", not "gravity explained elegantly".
+2. **The material and the light.** What is this world made of, and where does its light come from? A film without a material needs an equally strong rule, such as one green beam on a dark tube.
+3. **The palette,** taken from that material and light, from a painting, or from a photograph of the subject. Not from a list of pleasant colours.
+4. **The type,** and why it belongs to this subject.
+5. **The rule of composition,** for example "always seen from table height" or "the horizon never moves".
+6. **Two things this film will not do.** Look at the last ten films first, and rule out their backgrounds, palettes and media.
+
+Then make three stills that differ in idea and not only in colour. Keep the best, and draw five more scenes of the film in it: the opening, the busiest, the quietest, one with a diagram and the ending. Send these to Uio before building the rest. Changing six stills is cheap, and changing a finished film isn't.
 
 ## Colour
 
-**The stage is quiet and the subject carries the colour.** On the reference page strong colour covers 1 to 17 percent of a card and always lies inside the product.
+- **Quiet stage, strong subject.** One hue for the stage, one ink for type, one accent. The accent means something: whatever has it belongs together. On the reference page strong colour covers 1 to 17 percent of a card.
+- **Dark is a choice.** Use it for night, space, the deep sea, a cinema or grief, and not because things glow nicely on it. The same goes for beige paper.
+- **Plan colour over time.** Put one still of every scene in a row. The row should have a shape: calm stretches, one or two moments of full colour, and a reason for each change.
+- Shadows and greys take a little of the stage's hue. Pure black, pure white and pure grey look unlit.
+- Plan about twelve colours, named in one place in the code. Natural colours such as skin and wood come on top.
 
-- Use one hue for the stage, one ink for type, and one accent. The accent means something: whatever has it belongs together.
-- Let the stage get a little lighter towards the bottom. These are starting points; tint them to suit the film.
+Starting points for a plain stage, to be tinted for the film:
 
 | Stage | Top | Bottom | Ink |
 | --- | --- | --- | --- |
 | Pale | `#e1e0e5` | `#f3f3f6` | `#1d1d1f` |
-| Tinted, here sky | `#b7dfef` | `#e6f3f7` | `#1d1d1f` |
-| Night | `#010101` | `#333335` | `#f5f5f7` |
+| Sky | `#b7dfef` | `#e6f3f7` | `#1d1d1f` |
+| Night | `#08080a` | `#333335` | `#f5f5f7` |
 
-- Keep a picture full of strong colour for a moment that earns it, such as a title or a turning point. It works because the pictures round it are calm.
-- Plan about twelve colours for a film, and name them in one place in the code. Skin, wood, metal and other natural colours come on top.
+## Composition
 
-## Type
+- Give each picture one subject. Let it fill at least a third of the frame, or make the emptiness round it the point.
+- Vary the distance as a film does: wide, middle, close, and very close. Let things run out of the frame. A row of whole objects seen straight on looks like a diagram of a scene.
+- Put weight off the centre and balance it with space or type. Keep the exact middle for moments that are about symmetry.
+- Make depth: something near, the subject, something far, with different sharpness, size or light.
+- Show one step at a time instead of a row of steps with one lit up. Leave out frames round frames, imitation windows, progress lines and badges that repeat what is known.
 
-- Use one family for everything that is read, with at most one display face for titles. [Inter](https://fonts.google.com/specimen/Inter) and Noto Sans SC are free and go well together. Apple's San Francisco is licensed for work on Apple's own platforms only.
-- Use four sizes at 1080p: about 170 px for the one number or word that matters, 76 for a heading, 40 for text and captions, 28 for labels. Nothing that should be read is smaller than 28.
+## Type and on-screen elements
+
+- One family for everything that is read, and at most one display face. [Inter](https://fonts.google.com/specimen/Inter) with Noto Sans SC is a good plain choice. Apple's San Francisco is licensed for work on Apple's own platforms only.
+- Four sizes at 1080p: about 170 px for the one number or word that matters, 76 for a heading, 40 for text and captions, 28 for labels. Nothing that should be read is smaller.
 - Make differences with size and weight before colour. Secondary text is the same ink at 70 to 80 percent.
+- Where possible let words live in the world of the film: pressed into the sand, painted on the vase, engraved in the metal.
+- Three line widths and two corner sizes. One soft shadow, on the subject.
+- Choose caption colours from the film's palette. See the [subtitle guidance](subtitles.md).
 
-## Shape and depth
+## People and animals
 
-- Three line widths (4, 6 and 10 px) and two corner sizes (24 and 46 px, or half the height for a pill).
-- Depth comes from a soft gradient and one soft shadow, on the subject only.
-- Draw people with as much care as everything else. Head and shoulders are better than a crude full figure.
-
-## Layout and captions
-
-- Keep a margin of 120 px at the sides, and line up text with it.
-- Keep a chapter name small and in one corner. Show a status such as mono or stereo when it changes, then let it go.
-- On a designed stage, set Chinese captions in the same ink as the English, a little lighter. On strong backgrounds such as orange, leave them at full strength. See the [subtitle guidance](subtitles.md).
+Draw them as carefully as the rest, or leave them out. A peg with a round head and dot eyes, seen from the front, is the most common weak spot in these films. A shadow, a hand, a silhouette in profile, an empty chair or a voice often says more. If a character is needed, design one well and spend the time there: posture, weight, profile and one feature that carries the feeling.
 
 ## Before the long render
 
-- Put a still of every scene on one sheet and look at it small. The subject of each should be obvious at once, and the row should look like one film.
-- Look for lines that run through type, cables and arrows that miss their ends, and labels on busy ground.
-- Measure the contrast of type against its background: at least 4.5 to 1, or 3 to 1 for type of 40 px and more.
-- Count the colours, typefaces, text sizes, line widths and corner sizes in the code. *Testing, One, Two* had 183, 14, 10, 26 and 20, and looked busier than its scenes were.
+Look at a sheet with a still of every scene, small, and answer honestly:
+
+- Can you name the subject of each still at once?
+- With the captions covered, could this only be a film about this subject?
+- Next to the last ten films, does it look like none of them?
+- In grey, does the subject still stand out?
+- Is there one still that somebody would hang on a wall?
+- Which still is the weakest? Improve or cut it, then ask again.
+
+Then measure:
+
+- Contrast of type against its background: at least 4.5 to 1, or 3 to 1 for type of 40 px and more.
+- Lines that run through type, cables and arrows that miss their ends, labels on busy ground.
+- Colours, typefaces, text sizes, line widths and corner sizes in the code. *Testing, One, Two* had 183, 14, 10, 26 and 20, and looked busier than its scenes were.

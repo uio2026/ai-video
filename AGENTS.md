@@ -31,7 +31,7 @@ Judge every film by three standards:
 
 Choose the narrative structure and visual language that best serve each film. Prioritize storytelling, originality, natural movement, sound and emotional impact.
 
-For new films follow the [design guidance](docs/production/design.md) on colour, type and on-screen elements: one subject in each picture, a quiet stage, and colour that means something.
+Design is decided before the scenes are built. For every new film follow the [design guidance](docs/production/design.md): write a short design brief with the material, the light, the palette and what the film will not do, look at the last ten films so as not to repeat them, and draw six stills to send to Uio before building the rest.
 
 Make films engaging and give them a sense of humor. Open with a hook, such as a question, a surprise or a problem, and keep the viewer curious with changes of pace, concrete examples and payoffs. Let the humor grow out of the subject: wry narration, a visual gag, comic timing or a running joke that returns at the end. Keep facts accurate and explanations clear, and never joke at the expense of victims or of people's cultures and beliefs. In grave or solemn films, use humor sparingly or leave it out. When a film has captions in two languages, adapt a joke so that it works in both instead of translating it word for word.
 
