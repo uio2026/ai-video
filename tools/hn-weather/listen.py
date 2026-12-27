@@ -1,4 +1,4 @@
-"""How many of the script's words a listener hears: python tools/hn-weather/listen.py hn-2026-11-video [build/voice.wav]
+"""How many of the script's words a listener hears: python tools/hn-weather/listen.py 2026-12/hn-2026-11-video [build/voice.wav]
 
 faster-whisper transcribes the film in parts side by side; numbers and names are compared as they are spoken.
 """

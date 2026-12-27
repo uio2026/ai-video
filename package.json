@@ -8,21 +8,21 @@
     "check": "node tools/check-repo.mjs"
   },
   "workspaces": [
-    "algebra-video",
-    "art-video",
-    "civilization-video",
-    "math-video",
-    "stardust-video",
-    "puzzle-video",
-    "galois-video",
-    "norse-video",
-    "attention-video",
-    "adeline-video",
-    "ren-an-video",
-    "li-sao-video",
-    "ai-video-tools-video",
-    "ai-history-video",
-    "ielts-video",
-    "toefl-video"
+    "2026-12/algebra-video",
+    "2026-12/art-video",
+    "2026-12/civilization-video",
+    "2026-12/math-video",
+    "2026-12/stardust-video",
+    "2026-12/puzzle-video",
+    "2026-12/galois-video",
+    "2026-12/norse-video",
+    "2026-12/attention-video",
+    "2026-12/adeline-video",
+    "2026-12/ren-an-video",
+    "2026-12/li-sao-video",
+    "2026-12/ai-video-tools-video",
+    "2026-12/ai-history-video",
+    "2026-12/ielts-video",
+    "2026-12/toefl-video"
   ]
 }

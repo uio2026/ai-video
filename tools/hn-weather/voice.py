@@ -1,4 +1,4 @@
-"""Speak every line with Kokoro and lay the film out in time: python tools/hn-weather/voice.py hn-2026-11-video
+"""Speak every line with Kokoro and lay the film out in time: python tools/hn-weather/voice.py 2026-12/hn-2026-11-video
 
 Writes build/voice.wav (48 kHz mono) and build/timeline.json in the edition: shots, lines, words and captions in
 seconds. Lines are cached in build/voice by text, so only changed lines are spoken again.

@@ -17,6 +17,8 @@ class StepsTest(unittest.TestCase):
         with self.assertRaisesRegex(SystemExit, r'stories\.json.*fetch\.py 2026-12'): need(self.folder, 'stories.json')
         with self.assertRaisesRegex(SystemExit, r'timeline\.json.*voice'): need(self.folder, 'build/timeline.json')
         need(self.folder, 'script.py')
+        month = self.folder.parent / '2027-01'; month.mkdir(); inside = self.folder.rename(month / self.folder.name)
+        with self.assertRaisesRegex(SystemExit, 'fetch.py 2026-12 2027-01/hn-2026-12-video'): need(inside, 'stories.json')
 
     def test_an_empty_script_says_so(self):
         with self.assertRaisesRegex(SystemExit, 'SHOTS'): script(self.folder)

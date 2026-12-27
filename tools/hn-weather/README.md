@@ -1,6 +1,6 @@
 # The Hacker News Weather · 黑客新闻天气预报
 
-The engine of a monthly film about [Hacker News](https://news.ycombinator.com/). It turns a month of stories into a weather map: every story with 200 points or more is a mountain, its height is its votes, and the weather over it is the number of comments per vote. Each month is a film folder of its own, `hn-YYYY-MM-video`. The first is [November 2026](../../hn-2026-11-video/).
+The engine of a monthly film about [Hacker News](https://news.ycombinator.com/). It turns a month of stories into a weather map: every story with 200 points or more is a mountain, its height is its votes, and the weather over it is the number of comments per vote. Each month is a film folder of its own, `hn-YYYY-MM-video`, in the folder of the month in which it is made: December 2026 is made in January, so it is `2027-01/hn-2026-12-video`. The first is [November 2026](../../2026-12/hn-2026-11-video/).
 
 A running joke holds the series together: the forecaster is always wrong. Each film ends with a forecast for the next month, and the next film opens by checking it.
 
@@ -8,12 +8,12 @@ A running joke holds the series together: the forecaster is always wrong. Each f
 
 1. **Wait** until the votes have settled, three days after the month has ended. `fetch.py` refuses earlier and names the first possible day.
 2. **Begin:** `python tools/hn-weather/new_edition.py 2026-12` makes the folder with a starter for each file. Fill in the names in `edition.py`. In the new folder, `./build.ps1 assets` (or `./build.sh assets`) downloads the typefaces and the sound font once. A step that needs something not made yet stops with one line that names the next thing to do.
-3. **Fetch:** `python tools/hn-weather/fetch.py 2026-12 hn-2026-12-video` saves every story with 50 points or more as `stories.json`. The file is frozen: the film is made from it, whatever happens to the votes later.
-4. **Regions:** give every story with 200 points or more one of the ten regions in `regions.json`. `python tools/hn-weather/weather.py hn-2026-12-video` writes the totals to `summary.json`.
+3. **Fetch:** `python tools/hn-weather/fetch.py 2026-12 2027-01/hn-2026-12-video` saves every story with 50 points or more as `stories.json`. The file is frozen: the film is made from it, whatever happens to the votes later.
+4. **Regions:** give every story with 200 points or more one of the ten regions in `regions.json`. `python tools/hn-weather/weather.py 2027-01/hn-2026-12-video` writes the totals to `summary.json`.
 5. **Facts:** read the stories behind the month's big subjects, not only their headlines. Record every claim in `facts.json` with its source, the day it was read and its status (`confirmed`, `alleged` or `open`).
-6. **Script:** open by checking the last film's forecast and compare the month with the last `summary.json`; close with a new forecast. `python tools/hn-weather/check_script.py hn-2026-12-video` checks that both languages break into the same captions, that no caption is too long, that every shot appears once, and that every number has a fact with a source. It cannot judge the wording: read the script once more against the rules below and against every fact.
-7. **Voice:** `./build.ps1 voice`, then `python tools/hn-weather/listen.py hn-2026-12-video` to hear whether the words can be understood.
-8. **Scenes and sound:** `scenes.py`, `sound.py` and `covers.py`; the starters describe what each one must contain, and [November](../../hn-2026-11-video/scenes.py) is a full example. `stage.py` has the helpers: headlines, dates, lightning and the cues that tie a card to a spoken line. `python tools/hn-weather/film.py hn-2026-12-video sheet` puts nine frames of each shot on a contact sheet.
+6. **Script:** open by checking the last film's forecast and compare the month with the last `summary.json`; close with a new forecast. `python tools/hn-weather/check_script.py 2027-01/hn-2026-12-video` checks that both languages break into the same captions, that no caption is too long, that every shot appears once, and that every number has a fact with a source. It cannot judge the wording: read the script once more against the rules below and against every fact.
+7. **Voice:** `./build.ps1 voice`, then `python tools/hn-weather/listen.py 2027-01/hn-2026-12-video` to hear whether the words can be understood.
+8. **Scenes and sound:** `scenes.py`, `sound.py` and `covers.py`; the starters describe what each one must contain, and [November](../../2026-12/hn-2026-11-video/scenes.py) is a full example. `stage.py` has the helpers: headlines, dates, lightning and the cues that tie a card to a spoken line. `python tools/hn-weather/film.py 2027-01/hn-2026-12-video sheet` puts nine frames of each shot on a contact sheet.
 9. **Build:** `./build.ps1` in the month's folder. Then watch the film from start to end, and write its `README.md` and `CREDITS.md`.
 
 ## Rules

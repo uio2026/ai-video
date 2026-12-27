@@ -1,4 +1,4 @@
-"""The sound of an edition: python tools/hn-weather/score.py hn-2026-11-video writes build/mix.wav (48 kHz stereo).
+"""The sound of an edition: python tools/hn-weather/score.py 2026-12/hn-2026-11-video writes build/mix.wav (48 kHz stereo).
 
 A small bossa nova band plays the weather. A storm blows it off course: time and tuning sway, wind and thunder take
 over, and afterwards the band finds its place again. The edition's sound.py says which mood each shot has (MUSIC) and

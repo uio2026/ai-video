@@ -19,7 +19,9 @@ const exists = f => fs.existsSync(path.join(root, f));
 const STATUSES = ['Not started', 'In progress', 'Finished'];
 // What a film was made from: "Code only", or "Code + " some of these in this order. The README explains them.
 const INPUTS = ['pictures', 'footage', 'recordings', 'sampled instruments', 'generated images'];
-const INPUT_LINE_FROM = 93;   // films from this number on also state their input in their own README
+const NEW_RULES_FROM = 93;    // films from this number on also state their input in their own README and have all four covers
+const MONTH = /^20\d\d-(0[1-9]|1[0-2])$/;
+const COVERS = [['cover.jpg', 1920, 1080], ['cover-vertical.jpg', 1080, 1920], ['cover-4x3.jpg', 1440, 1080], ['cover-3x4.jpg', 1080, 1440]];
 const inputsOf = text => text === 'Code only' ? [] : text?.startsWith('Code + ') ? text.slice(7).split(' + ') : null;
 const validInput = text => {
   const used = inputsOf(text);
@@ -51,6 +53,7 @@ if (!films.length) err('README.md: the film table is empty');
 films.forEach((r, i) => {
   if (r.no !== i + 1) err(`README.md: row ${i + 1} is numbered ${r.no}; numbers must run 1, 2, 3 ... without gaps`);
   if (!r.folder) err(`README.md: row ${r.no} has no \`folder\` in its Folder column`);
+  else if (!MONTH.test(r.folder.split('/')[0]) || r.folder.split('/').length !== 2) err(`README.md: row ${r.no} has folder ${r.folder}; write it with its month, such as 2026-12/<topic>-video`);
   if (!r.category) err(`README.md: row ${r.no} has no category`);
   if (!validInput(r.input)) err(`README.md: row ${r.no} has input "${r.input ?? ''}" (use "Code only", or "Code + " with any of ${INPUTS.join(', ')}, in this order and joined by " + ")`);
   if (!STATUSES.includes(r.status)) err(`README.md: row ${r.no} has status "${r.status}" (use ${STATUSES.join(', ')})`);
@@ -76,9 +79,14 @@ for (const b of byModel) if (!models.has(b.model)) err(`README.md: "By model" li
 // ---------- film folders ----------
 const listed = new Set(films.map(r => r.folder));
 const IGNORE = new Set(['node_modules', 'docs', 'tools', 'music', 'papers', 'test']);
-const dirs = fs.readdirSync(root, { withFileTypes: true })
+const subfolders = dir => fs.readdirSync(path.join(root, dir), { withFileTypes: true })
   .filter(d => d.isDirectory() && !d.name.startsWith('.') && !IGNORE.has(d.name)).map(d => d.name);
-for (const d of dirs) if (!listed.has(d)) err(`${d}/ is not in the film table (or add it to IGNORE in tools/check-repo.mjs)`);
+const dirs = [];                                             // every film folder, as month/film
+for (const d of subfolders('.')) {
+  if (MONTH.test(d)) dirs.push(...subfolders(d).map(f => `${d}/${f}`));
+  else err(`${d}/ belongs in the folder of its month, such as 2026-12/${d}/ (or add it to IGNORE in tools/check-repo.mjs)`);
+}
+for (const d of dirs) if (!listed.has(d)) err(`${d}/ is not in the film table`);
 
 const readmeText = read('README.md');
 const REQUIRED = ['README.md', 'CREDITS.md', 'build.ps1', 'build.sh', 'clean.ps1', 'clean.sh'];
@@ -93,7 +101,7 @@ for (const r of films) {
   if (!r.title) err(`README.md: row ${r.no} has no **title** in its Film column`);
   else if (!readmeText.split('\n').some(l => l.startsWith('### ') && l.slice(4).split(' · ')[0].trim() === r.title))
     err(`README.md: no "### ${r.title}" summary for ${r.folder}`);
-  if (r.status === 'Finished') checkCovers(r.folder);
+  if (r.status === 'Finished') checkCovers(r.folder, r.no);
 }
 
 // Each film README says what the film is for, so that a rebuild keeps its purpose, voice and languages.
@@ -107,7 +115,7 @@ function checkGoal(file, film) {
   if (!body.some(l => /^[^\s\-#]/.test(l))) err(`${file}: the Goal section does not state a goal`);
   for (const name of ['Narration', 'Subtitles'])
     if (!body.some(l => l.startsWith(`- **${name}:** `) && l.trim().length > name.length + 8)) err(`${file}: the Goal section has no "- **${name}:**" line`);
-  if (film.no < INPUT_LINE_FROM) return;
+  if (film.no < NEW_RULES_FROM) return;
   const input = body.find(l => l.startsWith('- **Input:** '))?.slice(13).trim();
   if (!input) err(`${file}: the Goal section has no "- **Input:**" line`);
   else if (input !== film.input && !input.startsWith(`${film.input} (`)) err(`${file}: the Input line says "${input}", the film table says "${film.input}"`);
@@ -119,7 +127,7 @@ const ws = new Set(pkg.workspaces || []);
 for (const w of ws) if (!exists(`${w}/package.json`)) err(`package.json: workspace ${w} has no package.json`);
 for (const d of dirs) if (exists(`${d}/package.json`) && !ws.has(d)) err(`package.json: ${d} has a package.json but is not in "workspaces"`);
 
-// ---------- covers: 1920x1080 and 1080x1920, baseline/progressive JPEG with 4:4:4 chroma ----------
+// ---------- covers: 16:9 and 9:16, and from film 93 on also 4:3 and 3:4, baseline/progressive JPEG with 4:4:4 chroma ----------
 function jpegInfo(file) {
   const b = fs.readFileSync(file);
   if (b[0] !== 0xff || b[1] !== 0xd8) return null;
@@ -138,10 +146,10 @@ function jpegInfo(file) {
   }
   return null;
 }
-function checkCovers(folder) {
-  for (const [name, w, h] of [['cover.jpg', 1920, 1080], ['cover-vertical.jpg', 1080, 1920]]) {
+function checkCovers(folder, no) {
+  for (const [i, [name, w, h]] of COVERS.entries()) {
     const f = path.join(root, folder, name);
-    if (!fs.existsSync(f)) { (requireCovers ? err : warn)(`${folder}/${name} is missing (covers are built locally)`); continue; }
+    if (!fs.existsSync(f)) { if (i < 2 || no >= NEW_RULES_FROM) (requireCovers ? err : warn)(`${folder}/${name} is missing (covers are built locally)`); continue; }
     const info = jpegInfo(f);
     if (!info) { err(`${folder}/${name} is not a readable JPEG`); continue; }
     if (info.w !== w || info.h !== h) err(`${folder}/${name} is ${info.w}x${info.h}, expected ${w}x${h}`);

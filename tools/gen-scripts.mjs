@@ -1,11 +1,20 @@
 // Writes build.ps1 / build.sh / clean.ps1 / clean.sh for each video from its entry in VIDEOS below.
 // Scripts stay ASCII-only so Windows PowerShell 5.1 reads them correctly without a BOM.
 // Usage (from the repository root): node tools/gen-scripts.mjs . [video ...]   (no video names = every video)
-// A new film: add its entry to VIDEOS (title, film file, steps, what clean keeps), then run this for it.
+// A new film: make its folder in the month's folder (2027-01/<name>-video), add its entry to VIDEOS by its own name
+// (title, film file, steps, what clean keeps, covers: FOUR_COVERS), then run this for it.
 import fs from 'node:fs';
 import path from 'node:path';
 
 const repo = process.argv[2];
+const FOUR_COVERS = ['cover.jpg', 'cover-vertical.jpg', 'cover-4x3.jpg', 'cover-3x4.jpg'];
+// Films live in a folder for each month: math-video is found as 2026-12/math-video.
+const months = fs.readdirSync(repo).filter(d => /^20\d\d-\d\d$/.test(d));
+function folderOf(video) {
+  const month = months.find(m => fs.existsSync(path.join(repo, m, video)));
+  if (!month) throw new Error(`no folder ${video} in any month folder of ${path.resolve(repo)}`);
+  return path.join(repo, month, video);
+}
 const PY_PS = "$py = if ($env:OS -eq 'Windows_NT' -or -not (Get-Command python3 -ErrorAction SilentlyContinue)) { 'python' } else { 'python3' }";
 
 const VIDEOS = {
@@ -86,7 +95,7 @@ const VIDEOS = {
     title: 'Attention Is All You Need, Explained', what: 'the paper, checked numbers, narration, score, mix, picture, final film', film: 'attention_is_all_you_need.mp4', workers: 6, keep: ['tts', 'paper'],
     keepNote: 'build/paper (the downloaded paper and its figures) and build/tts (narration, cached by text)',
     steps: [
-      ['fetch', 'py', 'tools/fetch_paper.py', 'the paper from arXiv (or ../papers), checked, its figures and tables -> build/paper, web/paper.js'],
+      ['fetch', 'py', 'tools/fetch_paper.py', 'the paper from arXiv (or ../../papers), checked, its figures and tables -> build/paper, web/paper.js'],
       ['verify', 'py', 'tools/verify.py', 'every number the film shows, checked against the paper or recomputed (stops the build on a failure)'],
       ['tts', 'py', 'tools/tts.py', 'script check (male narrator pinned), narration, timeline, subtitles -> build/narration.wav, web/timeline.js, out/*.srt'],
       ['music', 'py', 'tools/music.py', 'the score, following the timeline -> build/music.wav'],
@@ -234,8 +243,8 @@ ${body}
 foreach ($tool in $py, 'node', 'ffmpeg') {
   if (-not (Get-Command $tool -ErrorAction SilentlyContinue)) { throw "$tool is not on the PATH (see README.md, 'Requirements')" }
 }
-# Packages are shared by all videos in ../node_modules; npm install here fills that shared folder.
-if (-not (Test-Path ../node_modules)) { Write-Host '== npm install' -ForegroundColor Cyan; npm install; if ($LASTEXITCODE) { throw 'npm install failed' } }
+# Packages are shared by all videos in ../../node_modules; npm install here fills that shared folder.
+if (-not (Test-Path ../../node_modules)) { Write-Host '== npm install' -ForegroundColor Cyan; npm install; if ($LASTEXITCODE) { throw 'npm install failed' } }
 
 $names = @($steps.Keys)
 if ($Step) { $run = @($Step) }
@@ -292,8 +301,8 @@ ${cases}
 
 [ -n "$PY" ] || { echo "python3 is not on the PATH (see README.md)"; exit 1; }
 for tool in node ffmpeg; do command -v "$tool" >/dev/null 2>&1 || { echo "$tool is not on the PATH (see README.md)"; exit 1; }; done
-# Packages are shared by all videos in ../node_modules; npm install here fills that shared folder.
-[ -d ../node_modules ] || npm install
+# Packages are shared by all videos in ../../node_modules; npm install here fills that shared folder.
+[ -d ../../node_modules ] || npm install
 
 if [ "$1" = "--from" ]; then
   on=0
@@ -370,7 +379,7 @@ function wrapPs(text) {
 const only = process.argv.slice(3);
 for (const [v, c] of Object.entries(VIDEOS)) {
   if (only.length && !only.includes(v)) continue;
-  const dir = path.join(repo, v);
+  const dir = folderOf(v);
   for (const [f, text] of [['build.ps1', wrapPs(buildPs1(c))], ['build.sh', buildSh(c)], ['clean.ps1', wrapPs(cleanPs1(c))], ['clean.sh', cleanSh(c)]]) {
     if (/[^\x00-\x7f]/.test(text)) throw new Error(`${v}/${f} has non-ASCII text`);
     fs.writeFileSync(path.join(dir, f), text);

@@ -23,11 +23,15 @@ If the user asks for a master too, name the compressed copy `<film>_compressed.m
 
 ## JPEG delivery
 
-Place both covers in the film folder. Compose each orientation separately so important text and artwork fit.
+Place all four covers in the film folder. Compose each shape separately, from the film's own artwork, so that important text and artwork fit. Don't crop, stretch or pad one cover to make another.
 
-| File | Dimensions |
-| --- | --- |
-| `cover.jpg` | 1920×1080 |
-| `cover-vertical.jpg` | 1080×1920 |
+| File | Shape | Dimensions |
+| --- | --- | --- |
+| `cover.jpg` | 16:9 | 1920×1080 |
+| `cover-vertical.jpg` | 9:16 | 1080×1920 |
+| `cover-4x3.jpg` | 4:3 | 1440×1080 |
+| `cover-3x4.jpg` | 3:4 | 1080×1440 |
+
+Films 1 to 92 were finished with the first two only.
 
 Use high-quality 4:4:4 JPEG. Pillow's `quality=92, subsampling=0` or FFmpeg's `-pix_fmt yuvj444p -q:v 2` are examples. Verify dimensions and chroma sampling on the saved files. Check the title and coloured text for clipping, compression artifacts and legibility.

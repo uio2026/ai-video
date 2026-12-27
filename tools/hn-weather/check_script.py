@@ -1,6 +1,6 @@
 """Check an edition's script: caption breaks, facts behind every number, unique shots.
 
-python tools/hn-weather/check_script.py hn-2026-11-video
+python tools/hn-weather/check_script.py 2026-12/hn-2026-11-video
 """
 import json, re, sys
 from pathlib import Path

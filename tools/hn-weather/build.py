@@ -1,4 +1,4 @@
-"""Build an edition: python tools/hn-weather/build.py hn-2026-11-video [assets voice sound picture covers export verify | clean]
+"""Build an edition: python tools/hn-weather/build.py 2026-12/hn-2026-11-video [assets voice sound picture covers export verify | clean]
 
 Without steps it runs all of them (not clean). Finished downloads and speech are used again. The stories are frozen in
 the edition's folder, so fetching them is not a build step.
@@ -24,8 +24,9 @@ def export(edition):
             '-metadata', 'title=' + q['TITLE'], '-metadata', 'artist=Uio and Claude', '-metadata:s:a:0', 'language=eng', '-shortest', '-movflags', '+faststart', f'{N}.mp4'], check=True); tmp.unlink()
 def clean(edition, name=None):
     """Remove rendered output. The stories, the script, downloads and recorded speech stay."""
+    from steps import COVERS
     e = Path(edition); name = name or info(edition)['FILE']
-    for f in ['cover.jpg', 'cover-vertical.jpg', f'out/{name}.mp4', *(f'out/{name}.{x}.srt' for x in ('en', 'zh', 'en-zh')), 'build/picture.mkv', 'build/picture.mp4', 'build/mix.wav', 'build/premix.wav', *(str(p.relative_to(e)) for p in (e / 'build').glob('light-*.npy'))]: (e / f).unlink(missing_ok=True)
+    for f in [*(c[0] for c in COVERS), f'out/{name}.mp4', *(f'out/{name}.{x}.srt' for x in ('en', 'zh', 'en-zh')), 'build/picture.mkv', 'build/picture.mp4', 'build/mix.wav', 'build/premix.wav', *(str(p.relative_to(e)) for p in (e / 'build').glob('light-*.npy'))]: (e / f).unlink(missing_ok=True)
     for d in ('build/parts', 'build/check'):
         if (e / d).is_dir() and not (e / d).is_symlink(): shutil.rmtree(e / d)
 

@@ -1,4 +1,4 @@
-"""Put an edition together: python tools/hn-weather/film.py hn-2026-11-video still SECONDS|SHOT:SECONDS... | sheet [SHOT...] | render [SHOT...]
+"""Put an edition together: python tools/hn-weather/film.py 2026-12/hn-2026-11-video still SECONDS|SHOT:SECONDS... | sheet [SHOT...] | render [SHOT...]
 
 An edition's scenes.py gives every shot a look (LOOKS: camera, weather, light) and a function that lays cards and
 labels over the map (SCENES). The camera and the weather always continue from the shot before, so the whole film is
