@@ -12,6 +12,16 @@ A film may be made with code alone, but doesn't have to be. Any input is welcome
 
 The collection is a showcase and not a ranking. Don't score the films or claim that one model is better than another.
 
+## What to make
+
+The focus is on knowledge and self-improvement: films that help people understand something worth knowing, or get better at something. Practical subjects from daily life are welcome when they are hard to do well. Don't recommend subjects that are too simple to need a film, such as how to boil an egg. This guides the ideas you recommend. Uio can ask for any other film.
+
+Judge every film by three standards:
+
+- **Content** comes first. It is accurate, goes deep enough to teach something, and is worth the viewer's time.
+- **Design** makes the content clear and beautiful, in picture, type, motion and sound.
+- **Creativity** gives the film an idea of its own, which helps the viewer to understand and remember.
+
 ## Creative direction
 
 Choose the narrative structure and visual language that best serve each film. Prioritize storytelling, originality, natural movement, sound and emotional impact.
@@ -46,9 +56,9 @@ Fetch any resource that improves the film: footage, photographs, artwork, music,
 - Deliver four covers as high-quality 4:4:4 JPEGs: `cover.jpg` (16:9, 1920×1080), `cover-vertical.jpg` (9:16, 1080×1920), `cover-4x3.jpg` (4:3, 1440×1080) and `cover-3x4.jpg` (3:4, 1080×1440). Compose each one for its shape. For cover encoding and inspection, see [export and cover guidance](docs/production/export-and-covers.md).
 - Verify the final export for visual defects, motion, sound, synchronization and technical correctness as applicable. Use direct video or audio review where appropriate. Inspect individual frames or use technical probes when precise checks help.
 - Deliver one compressed video, `<film>.mp4`, ready for sharing and uploading. Encode it directly at delivery quality and check it as described in the [export guidance](docs/production/export-and-covers.md#the-video-file). Do not render or keep a separate full-quality master unless the user asks for one. Finished films keep the files they have.
-- Provide reproducible build and cleanup scripts for Windows (`.ps1`) and macOS/Linux (`.sh`) where supported. Protect original assets during cleanup. In the film README introduce the film, state its purpose in a `## Goal` section with `- **Narration:**` and `- **Subtitles:**` lines (language, voice and how the voice was chosen) and an `- **Input:**` line, list prerequisites and supported platforms, and explain how to reproduce the export, including manual steps and a one-command build where practical.
-- Add the film to the table in the root README with the next sequence number and a category, reusing an existing category where one fits, and add a short summary there. Fill in its Input with the words explained under [By model](README.md#by-model): `Code only`, or `Code + ` and what else was used. The Input line in the film README starts with the same words and may add details in brackets. When the film is finished, update the By model table; the check prints the right row. For its status use `Not started` for planned work, `In progress` during production and `Finished` after building and checking the rendered film.
-- Run `npm run check` (or `node tools/check-repo.mjs`) before committing. It checks the film table, the month folders, the inputs and the By model table, that each film has its README with a goal, credits, build and cleanup scripts and summary, the npm workspaces, the local covers' size and 4:4:4 chroma, and that no media, local paths or e-mail addresses are tracked. Add `--covers` to fail on missing covers.
+- Provide reproducible build and cleanup scripts for Windows (`.ps1`) and macOS/Linux (`.sh`) where supported. Protect original assets during cleanup. In the film README introduce the film, state its purpose in a `## Goal` section with `- **Narration:**` and `- **Subtitles:**` lines (language, voice and how the voice was chosen), an `- **Input:**` line and an `- **Origin:**` line, list prerequisites and supported platforms, and explain how to reproduce the export, including manual steps and a one-command build where practical.
+- Add the film to the table in the root README with the next sequence number and a category, reusing an existing category where one fits, and add a short summary there. Fill in its Input with the words explained under [By model](README.md#by-model): `Code only`, or `Code + ` and what else was used. For its Origin write `Requested` when Uio asked for the film and named its subject, theme or kind, or `Recommended` when an AI model came up with the idea and Uio chose or approved it. The Input and Origin lines in the film README start with the same words and may add details in brackets. When the film is finished, update the By model table; the check prints the right row. For its status use `Not started` for planned work, `In progress` during production and `Finished` after building and checking the rendered film.
+- Run `npm run check` (or `node tools/check-repo.mjs`) before committing. It checks the film table, the month folders, the inputs and origins, the By model table, that each film has its README with a goal, credits, build and cleanup scripts and summary, the npm workspaces, the local covers' size and 4:4:4 chroma, and that no media, local paths or e-mail addresses are tracked. Add `--covers` to fail on missing covers.
 
 ## Language, narration and credits
 

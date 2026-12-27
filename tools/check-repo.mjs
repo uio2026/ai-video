@@ -19,7 +19,8 @@ const exists = f => fs.existsSync(path.join(root, f));
 const STATUSES = ['Not started', 'In progress', 'Finished'];
 // What a film was made from: "Code only", or "Code + " some of these in this order. The README explains them.
 const INPUTS = ['pictures', 'footage', 'recordings', 'sampled instruments', 'generated images'];
-const NEW_RULES_FROM = 93;    // films from this number on also state their input in their own README and have all four covers
+const ORIGINS = ['Requested', 'Recommended'];   // Uio asked for the film, or an AI model had the idea
+const NEW_RULES_FROM = 93;    // films from this number on also state their input and origin in their own README and have all four covers
 const MONTH = /^20\d\d-(0[1-9]|1[0-2])$/;
 const COVERS = [['cover.jpg', 1920, 1080], ['cover-vertical.jpg', 1080, 1920], ['cover-4x3.jpg', 1440, 1080], ['cover-3x4.jpg', 1080, 1440]];
 const inputsOf = text => text === 'Code only' ? [] : text?.startsWith('Code + ') ? text.slice(7).split(' + ') : null;
@@ -45,7 +46,7 @@ function table(file, heading) {
   return rows;
 }
 const films = table('README.md', '## The films').map(r => ({
-  no: Number(r['no.']), category: r.category, input: r.input, status: r.status,
+  no: Number(r['no.']), category: r.category, input: r.input, origin: r.origin, status: r.status,
   folder: (r.folder || '').match(/`([^`]+)`/)?.[1], title: (r.film || '').match(/\*\*(.+?)\*\*/)?.[1],
   tool: r['coding tool'], model: r['model and version'],
 }));
@@ -56,6 +57,7 @@ films.forEach((r, i) => {
   else if (!MONTH.test(r.folder.split('/')[0]) || r.folder.split('/').length !== 2) err(`README.md: row ${r.no} has folder ${r.folder}; write it with its month, such as 2026-12/<topic>-video`);
   if (!r.category) err(`README.md: row ${r.no} has no category`);
   if (!validInput(r.input)) err(`README.md: row ${r.no} has input "${r.input ?? ''}" (use "Code only", or "Code + " with any of ${INPUTS.join(', ')}, in this order and joined by " + ")`);
+  if (!ORIGINS.includes(r.origin)) err(`README.md: row ${r.no} has origin "${r.origin ?? ''}" (use ${ORIGINS.join(' or ')})`);
   if (!STATUSES.includes(r.status)) err(`README.md: row ${r.no} has status "${r.status}" (use ${STATUSES.join(', ')})`);
 });
 
@@ -116,9 +118,11 @@ function checkGoal(file, film) {
   for (const name of ['Narration', 'Subtitles'])
     if (!body.some(l => l.startsWith(`- **${name}:** `) && l.trim().length > name.length + 8)) err(`${file}: the Goal section has no "- **${name}:**" line`);
   if (film.no < NEW_RULES_FROM) return;
-  const input = body.find(l => l.startsWith('- **Input:** '))?.slice(13).trim();
-  if (!input) err(`${file}: the Goal section has no "- **Input:**" line`);
-  else if (input !== film.input && !input.startsWith(`${film.input} (`)) err(`${file}: the Input line says "${input}", the film table says "${film.input}"`);
+  for (const [name, value] of [['Input', film.input], ['Origin', film.origin]]) {
+    const start = `- **${name}:** `, said = body.find(l => l.startsWith(start))?.slice(start.length).trim();
+    if (!said) err(`${file}: the Goal section has no "- **${name}:**" line`);
+    else if (said !== value && !said.startsWith(`${value} (`)) err(`${file}: the ${name} line says "${said}", the film table says "${value}"`);
+  }
 }
 
 // ---------- npm workspaces ----------

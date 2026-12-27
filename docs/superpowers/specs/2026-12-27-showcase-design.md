@@ -49,6 +49,12 @@ Each film was labelled from its `CREDITS.md` and its code. Calls made on the way
 - *What Did You Say?* carries code for a sound font but never plays it, so it counts as code only.
 - A picture taken from another film in this repository that was itself drawn by code is still code.
 
+## Whose idea a film was
+
+Added on 2026-12-27 at the user's request. The Origin column says `Requested` when the user asked for the film and named its subject, theme or kind, and `Recommended` when an AI model came up with the idea and the user chose or approved it.
+
+The labels follow the user's own messages and the design notes. Recommended are the films chosen from lists that the AI proposed (47 to 51, 53, 55 to 64, 66 to 77 and 80 to 91) and *Daybreak* (24), for which the user told the AI to choose the theme. Films whose theme or kind the user named count as requested even where the AI wrote the story, such as *The Other Sky* ("exploration"), *Are You Awake?* ("discovery") and *You Have Arrived* (a science-fiction short).
+
 ## The check
 
-`tools/check-repo.mjs` fails when a film's input is missing or not written as above, when the "By model" table doesn't match the film table, and when a film from number 93 on has no `- **Input:**` line in its Goal section or the line differs from the film table.
+`tools/check-repo.mjs` fails when a film's input is missing or not written as above, when the "By model" table doesn't match the film table, and when a film's origin is missing, and when a film from number 93 on has no `- **Input:**` or `- **Origin:**` line in its Goal section or the line differs from the film table.
