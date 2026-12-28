@@ -1,53 +1,61 @@
 # Three Minutes, Tops · 最多三分钟
 
-The film promises to be over in three minutes. A counter in the corner agrees. At three minutes the narrator is on top of a hill, sees the next hill, and says that it can't be far now. The film is about why everything takes longer than we think, and it does.
+The film promises to be over in three minutes, and a counter in the corner agrees. At three minutes the narrator is on top of the hill, sees the flag on the next one, and says that it can't be far now. The film is about why everything takes longer than we think, and it does.
 
 ## Goal
 
 Let a viewer give better answers to "How long will it take?": understand why the honest first guess is too short, and use one question that makes it better the same day.
 
-- **Narration:** English, voice by coin flip when production starts
+- **Narration:** English, female voice (coin flip), invented for this film with Qwen3-TTS from a written description: an incurable optimist on a country walk, a little out of breath, and very good at not noticing bad news
 - **Subtitles:** English-Chinese
 - **Input:** Code + sampled instruments
 - **Origin:** Recommended
 
-## The plan
+## How it looks and sounds
 
-**Hook.** "This will take three minutes, tops." A walker sets off towards a red flag on a hill. The counter starts at 3:00.
+**The idea.** Every top is a false top. There is always another hill behind it, and from in front one can't tell. The camera looks ahead along the path until the one time when it turns round.
 
-**Story.**
+**The counter is real.** It starts at the end of each promise and is right to the frame. The first two run out in the middle of the story. The third one is made with the question that the film recommends, and it reaches zero together with the last chord. `verify.py` checks all three.
 
-1. *The walk.* The plan is perfect: up the hill, flag, tea. The narrator lists what could go wrong and finds nothing.
-2. *Students.* Psychology students are asked when their theses will be ready, and are wrong by three weeks. The path on the hill is drawn twice, as planned and as it was.
-3. *The flag.* The counter reaches zero. The walker is at the flag, and the flag is on the next hill. "Nearly there." The counter starts again, a little embarrassed.
-4. *Why.* A plan is a story, and in the story it doesn't rain. We look at this job from the inside and forget all the others. Remembering them doesn't help by itself, because each had its own excuse.
-5. *Two big ones.* A committee of experts on judgement plans a schoolbook in two years and needs eight, although one of them knew better and had said so. An opera house in Sydney.
-6. *The question.* Not "How long will it take?" but "How long did it take last time?" Then the walker turns round and sees all the hills that are already behind.
+**Material and light.** Hills quilted from patches of felt, with seams, a chalk path and one red flag. It is noon when the walk begins, and the sun goes down a little with every minute. Nobody mentions it.
 
-**Payoff.** For the last stretch the narrator asks the question and gives a new time. The film ends on that second exactly.
+**Numbers are needlework.** On the students' hill one stitch is one day: 33.9 planned, 55.5 real, between the same start and the same flag. In the schoolbook story one hill is one year.
 
-**Running joke.** "Nearly there", in every tone from cheerful to very small. At the end it is true.
+**The sheep.** It is the only thing that went wrong on the first hill. It then comes along, and is at the tea first.
 
-**The idea, as something one can see.** Every top is a false top. There is always another hill behind it, and from the front one can't tell.
+**What it doesn't do.** No melting clocks, no sticky notes, no office, and no promise that the question cures lateness.
 
-**Material and light.** A landscape of stacked felt and wool, needle-felted, in clear noon light: soft greens, a chalk path, one red flag. The walker is seen from behind and small.
+**Sound.** A walking tune for concertina and plucked bass that is always about to come to its last chord. The steps are taken from the walker's own feet.
 
-**Composition.** The camera always looks ahead along the path, until the one time when it turns round.
+[CREDITS.md](CREDITS.md) lists the sources and what the film simplifies.
 
-**What it won't do.** No clocks that melt, no sticky notes, no office. It should look like neither a kitchen table, nor a tray of water, nor a white house.
+## Watch
 
-**Sound.** A walking tune on concertina and plucked bass that is always about to come to its last chord. Wind, a sheep with opinions.
+After a build, `out/Three-Minutes-Tops.mp4` is the film (1920 × 1080, 30 fps, stereo, open captions, 6:55). Caption files lie beside it in English, Chinese and both. The covers are `cover.jpg`, `cover-vertical.jpg`, `cover-4x3.jpg` and `cover-3x4.jpg`.
 
-## Main facts and sources
+## Rebuild
 
-- 37 students expected to finish their theses in 33.9 days on average and needed 55.5. About 30 percent were ready when they had said: R. Buehler, D. Griffin and M. Ross, 1994, [*Journal of Personality and Social Psychology* 67](https://bear.warrington.ufl.edu/brenner/mar7588/Papers/buehler-et-al-1994.pdf).
-- The schoolbook, about two years planned and eight needed, and the member who knew that no such group had finished in under seven: D. Kahneman, *Thinking, Fast and Slow*, chapter 23, [excerpt](https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/daniel-kahneman-beware-the-inside-view).
-- Sydney Opera House, 7 million Australian dollars planned and 102 million spent, about ten years late: [National Museum of Australia](https://www.nma.gov.au/defining-moments/resources/sydney-opera-house).
+Needs Python 3.10 or later, FFmpeg with libx264 on PATH, a graphics card with OpenGL 4.3, and about 16 GB of memory for the voice. Tested on Windows 11; Linux should work with the same packages but was not tested, and macOS has no OpenGL 4.3. Nothing is paid for.
 
-## Care
+The narrator comes from [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS), which lives in its own Python environment. `voice.py` uses the environment and the models that [You Have Arrived](../you-have-arrived-video/README.md#rebuild) sets up, so follow that film's steps for the voice first.
 
-- Read the paper of 1994 before the script is written: what the students said about the worst case, and whether asking about the past helped by itself.
-- Not everything is late because of bad guesses. The opera house was begun before the design was finished, for political reasons. Say so.
-- The counter has to be true to the frame, and the new time at the end must be met exactly. `verify.py` should check both.
-- Look for evidence that asking about last time works, and say how strong it is. Don't promise that it cures lateness.
-- "Nearly there" and "three minutes, tops" have to be phrases that people really say in Chinese: 快到了, 最多三分钟.
+```powershell
+python -m pip install -r requirements.txt
+./build.ps1
+```
+
+On Linux run `./build.sh`. The first run downloads the typefaces and the sound font. `./clean.ps1` and `./clean.sh` remove rendered output, and keep the downloads and the recorded speech.
+
+Run one step with its name, for example `./build.ps1 sound export`. While working on a scene, `python film.py sheet NAME shot,shot` puts a frame for each caption on `build/check/NAME.jpg`, and `python film.py render shot` renders only that shot again and joins the film.
+
+| File | Purpose |
+|---|---|
+| `script.py` | the narration in English and Chinese, the promises on the counter, the description of the voice, and the film's settings |
+| `land.py` | the hills: heights, patches, seams, the path and the trees |
+| `felt.glsl` | wool under the sun, the walker, the sheep, and the things that got in the way |
+| `look.py` | the walker's steps, the time of day, needlework, the counter, the renderer, type and captions |
+| `scenes.py` | one function for each shot |
+| `voice.py` | the narrator, the time of every word, and the timeline, which keeps the counter's promises |
+| `score.py`, `band.py` | music, noises and the mix; filters and the sound-font player |
+| `film.py`, `covers.py` | rendering; the covers |
+| `verify.py` | the checks on the finished file, and on the facts |
