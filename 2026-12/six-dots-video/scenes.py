@@ -41,7 +41,7 @@ def slip(p):
     p.add(0, lambda c, line, fill: c.drawRoundRect(skia.Rect.MakeXYWH(-75, -10, 150, 60), 1, 1, fill), .34, .8)
     def scratch(c, line, fill): q = skia.Path(); q.moveTo(-6, -5.0); q.cubicTo(-1, -6.8, 4, -9, 11.4, -14.6); c.drawPath(q, line(1.1))
     p.add(1, scratch, -.42, .5); p.add(2, lambda c, line, fill: c.drawCircle(12.2, -15.3, 1.25, fill), -1.6, .8); p.add(3, lambda c, line, fill: [c.drawCircle(x, 2.6, .95, fill) for x in (-34, -27, -20, -13)], -.75, .5)
-TAPS = [(-66 + 4.9 * i, -13.5 + 5.5 * math.sin(i * .38) + (1.1 if i % 2 else -1.1)) for i in range(28)]
+TAPS = [(-66 + 4.9 * i, -8.0 + 3.6 * math.sin(i * .38) + (1.1 if i % 2 else -1.1)) for i in range(28)]
 def village(p):
     def house(c, line, x, y, w, h, r, win=1):
         q = skia.Path(); q.moveTo(x, -y); q.lineTo(x, -y - h); q.lineTo(x + w / 2, -y - h - r); q.lineTo(x + w, -y - h); q.lineTo(x + w, -y); q.close(); c.drawPath(q, line(.9)); c.drawLine(x - 1.4, -y - h + 1.0, x + w / 2, -y - h - r - .2, line(.9)); c.drawLine(x + w + 1.4, -y - h + 1.0, x + w / 2, -y - h - r - .2, line(.9)); c.drawRect(skia.Rect.MakeXYWH(x + w * .16, -y - 7.2, 4., 7.2), line(.7)); [c.drawRect(skia.Rect.MakeXYWH(x + w * .58, -y - h * .78 + 7 * j, 3.6, 4.2), line(.7)) for j in range(win)]
@@ -51,9 +51,9 @@ def village(p):
     p.add(0, d, .46, .36); p.text(0, 'Coupvray', -52, 36, 6.4, .30, .3, name='Garamond', wght=600)
 def awl(s, t):
     b = s.c(2) - .35; c_ = s.c(3) - .4
-    if t < b: u = ss(0, b, t); return dict(rect=(0, 0, 160), **view(lerp(-22, 15, u), lerp(-9, -5, u), lerp(120, 96, u), t, 22), art=art('shop', (0, 0, 160), workshop), el=lerp(14, 11, u), az=lerp(152, 118, u), aper=4)
+    if t < b: u = ss(0, b, t); return dict(rect=(0, 0, 160), **view(lerp(-22, 15, u), lerp(-13, -11, u), lerp(120, 98, u), t, 22), art=art('shop', (0, 0, 160), workshop), el=lerp(14, 11, u), az=lerp(152, 118, u), aper=4)
     if t < c_: g = s.w(2, 'slips') + .16; k = float(t > g); u = ss(g, g + .10, t); return dict(rect=(0, 8, 90), **view(4, 7, lerp(66, 58, ss(b, c_, t)), t, 28), art=art('slip', (0, 8, 90), slip), amp=(1, u, u, 1), el=11, az=150, aper=6, dim=1 - .34 * k * math.exp(-(t - g) * 1.1))
-    a = s.c(3, 1) + .5; u = ss(c_, s.dur, t); return dict(rect=(0, 6, 160), **view(lerp(-18, 6, u), 6, lerp(118, 138, u), t, 18), art=art('village', (0, 6, 160), village), dots=grow(TAPS, t, [a + .165 * i for i in range(28)]), el=12, az=lerp(168, 130, u))
+    a = s.c(3, 1) + .5; u = ss(c_, s.dur, t); return dict(rect=(0, 6, 160), **view(lerp(-14, 4, u), 3.5, lerp(126, 142, u), t, 18), art=art('village', (0, 6, 160), village), dots=grow(TAPS, t, [a + .165 * i for i in range(28)]), el=12, az=lerp(168, 130, u))
 
 HAUY = 'l’histoire'
 def _outline(ch, size, x, y):
@@ -97,7 +97,7 @@ def cell(cx, cy, k): return [(cx + (PITCH * k) * (i // 3 - .5), cy + PITCH * k *
 def six(s, t):
     a = s.c(1, 1) - .15; u = ss(0, a, t); z = barbier_at('z', -1.2, 5.4)
     if t < a: n = ss(s.c(1), a, t); return dict(rect=(0, 0, 60), **view(0, -.8, lerp(34, 27, u), t, 20), dots=[(x, lerp(y, y, n), HIGH * (1 - n if y < -.9 or False else 1), R) for x, y in z], el=lerp(14, 10, u), az=lerp(140, 165, u), aper=5, pool=(0, .7, lerp(20, 4.3, n), lerp(20, 4.6, n)), poolk=(.3, .3, n))
-    on = [a + .25 + .24 * i for i in range(6)]; v = ss(a, s.dur, t); return dict(rect=(0, 0, 100), **view(0, -4, lerp(88, 74, v), t, 24), dots=grow(cell(0, 0, BIG), t, on, BIG * .62), el=lerp(9, 16, v), az=lerp(178, 122, v), aper=6)
+    on = [a + .25 + .24 * i for i in range(6)]; v = ss(a, s.dur, t); return dict(rect=(0, 0, 100), **view(0, -9.5, lerp(98, 88, v), t, 22), dots=grow(cell(0, 0, BIG), t, on, BIG * .62), el=lerp(9, 16, v), az=lerp(178, 122, v), aper=6)
 
 # ---- the alphabet
 KX = [-56 + 12.4 * i for i in range(10)]; KY = (26., 5., -16.); KK = 1.55
@@ -175,7 +175,7 @@ def fault(s, t):
     u = ss(a, a + 5.5, t); return dict(whole(0), **view(0, lerp(LY + 4, -9.5, u), lerp(104, 212, u), t, lerp(20, 9, u)), el=lerp(10, 13, u), az=lerp(162, 142, u), aper=3)
 OUT = 28.6                                                           # the lamp goes out so many seconds into the last shot
 def last(s, t):
-    r0, r1 = 3.5, 21.0; u = clamp((t - r0) / (r1 - r0)); x = lerp(X0 - 3, -X0 + 3, u); v = ss(1.4, 3.2, t) * (1 - ss(r1 + .4, r1 + 2.2, t)); near = ss(.4, 4., t) * (1 - ss(r1, r1 + 2.6, t)); gone = ss(OUT, OUT + .10, t); return dict(whole(0), **view(0, lerp(-9.5, -4.0, near), lerp(212, 180, near), t, 9), el=lerp(13, 11, near), az=142, pool=(x, LY - 2, 15, 11), poolk=(.8, .60, v), dim=max(1 - gone, .0), aper=3)
+    r0, r1 = 3.5, 21.0; u = clamp((t - r0) / (r1 - r0)); x = lerp(X0 - 3, -X0 + 3, u); v = ss(1.4, 3.2, t) * (1 - ss(r1 + .4, r1 + 2.2, t)); near = ss(.4, 4., t) * (1 - ss(r1, r1 + 2.6, t)); gone = ss(OUT, OUT + .10, t); h = ss(0, 4., t); return dict(whole(0), hours=tuple(mixv(a, b, h) for a, b in zip(NOON, LAMP)), **view(0, lerp(-9.5, -4.0, near), lerp(212, 180, near), t, 9), el=lerp(13, 11, near), az=142, pool=(x, LY - 2, 15, 11), poolk=(.8, .60, v), dim=max(1 - gone, .0), aper=3)
 SCENES = dict(cold=cold, title=title, awl=awl, letters=letters, twelve=twelve, six=six, learn=learn, no=no, now=now, fault=fault, last=last); SCENES['try'] = attempt
 HOURS = dict(cold=NOON, title=NOON, awl=LAMP, letters=SCHOOL, twelve=SCHOOL, six=EVENING, learn=OFFICE, no=SCHOOL, now=MODERN, fault=NOON, last=LAMP); HOURS['try'] = OFFICE
 def picture(t):

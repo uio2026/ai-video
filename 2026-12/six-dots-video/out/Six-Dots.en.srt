@@ -1,0 +1,323 @@
+1
+00:00:01,500 --> 00:00:04,360
+This is a sheet of paper. There’s nothing on it.
+
+2
+00:00:04,360 --> 00:00:07,371
+At least, that’s how it looks from up here.
+
+3
+00:00:10,421 --> 00:00:12,775
+Now the light comes from the side.
+
+4
+00:00:15,825 --> 00:00:17,805
+You’ve been looking at a sentence.
+
+5
+00:00:17,805 --> 00:00:19,263
+You can’t read it yet.
+
+6
+00:00:20,113 --> 00:00:22,733
+Fingers would have had it long ago.
+
+7
+00:00:22,733 --> 00:00:25,275
+Sighted people need a light on for everything.
+
+8
+00:00:33,025 --> 00:00:39,305
+Coupvray, near Paris, around 1812. A harness maker’s workshop.
+
+9
+00:00:39,305 --> 00:00:42,346
+Leather, thread, and a point for making holes.
+
+10
+00:00:42,896 --> 00:00:46,868
+His youngest is three, and wants to do what his father does.
+
+11
+00:00:47,718 --> 00:00:49,055
+The point slips.
+
+12
+00:00:52,105 --> 00:00:55,565
+When he’s five, Louis Braille can’t see any more.
+
+13
+00:00:55,565 --> 00:00:59,340
+His father cuts him a cane, and he learns the village on foot.
+
+14
+00:01:01,290 --> 00:01:07,830
+At ten, he goes to a school in Paris, the first in the world for blind children.
+
+15
+00:01:07,830 --> 00:01:11,334
+It has books for the fingers. They look like this.
+
+16
+00:01:12,584 --> 00:01:17,864
+It’s ordinary print, pressed into the paper from behind, and made very big.
+
+17
+00:01:17,864 --> 00:01:23,098
+You follow every letter round all its corners, and then you try to remember the word.
+
+18
+00:01:23,948 --> 00:01:26,848
+Whoever invented this was kind, and clever,
+
+19
+00:01:26,848 --> 00:01:29,376
+and thinking with his eyes.
+
+20
+00:01:30,226 --> 00:01:32,146
+And you can’t write with it.
+
+21
+00:01:32,146 --> 00:01:34,638
+You can be written to, but you can’t answer.
+
+22
+00:01:36,788 --> 00:01:40,628
+Then, in 1821, the school tries something else.
+
+23
+00:01:40,628 --> 00:01:45,209
+It comes from a man called Charles Barbier, and it’s made of dots.
+
+24
+00:01:45,759 --> 00:01:49,739
+You’ll often hear that he made it for soldiers, to read in the dark.
+
+25
+00:01:49,739 --> 00:01:54,190
+His own book of 1815 says that he made it for people who can’t see.
+
+26
+00:01:55,040 --> 00:02:00,080
+The letters stand in rows of five. One column of dots is the row,
+
+27
+00:02:00,080 --> 00:02:06,163
+and the other is the place. Fourth row, second place. That’s a q.
+
+28
+00:02:07,213 --> 00:02:11,733
+Now they can write, all by themselves, and read it again.
+
+29
+00:02:11,733 --> 00:02:14,687
+Nobody at that school had been able to do that before.
+
+30
+00:02:15,337 --> 00:02:18,497
+But this is a z. It takes ten dots.
+
+31
+00:02:18,497 --> 00:02:21,383
+And this is how much of it a fingertip can feel.
+
+32
+00:02:24,533 --> 00:02:27,153
+One of the pupils is twelve, and he thinks
+
+33
+00:02:27,153 --> 00:02:29,627
+that a letter should fit under one finger.
+
+34
+00:02:30,277 --> 00:02:32,337
+He needs three years.
+
+35
+00:02:32,337 --> 00:02:34,756
+Then he has it. Six dots.
+
+36
+00:02:38,006 --> 00:02:41,274
+Now pay attention, please. There’ll be a test.
+
+37
+00:02:42,924 --> 00:02:43,964
+One dot is a.
+
+38
+00:02:43,964 --> 00:02:47,244
+Two, one under the other, b.
+
+39
+00:02:47,244 --> 00:02:49,531
+Two side by side, c.
+
+40
+00:02:50,581 --> 00:02:53,781
+And d, e, f, g, h, i, j.
+
+41
+00:02:53,781 --> 00:02:58,323
+Ten letters, and they only use the upper four places.
+
+42
+00:02:59,573 --> 00:03:05,273
+Now the trick. Take the same ten again, and add one dot at the bottom left.
+
+43
+00:03:05,273 --> 00:03:10,752
+The letter a becomes k. b becomes l. And so on, as far as t.
+
+44
+00:03:12,002 --> 00:03:17,722
+Add the other one as well, and the letter a becomes u, b becomes v.
+
+45
+00:03:17,722 --> 00:03:21,571
+You learn ten letters, and you get the rest almost for nothing.
+
+46
+00:03:22,621 --> 00:03:26,241
+Where’s the w? In French, hardly anybody used it.
+
+47
+00:03:26,241 --> 00:03:28,895
+It was added later, and it doesn’t obey.
+
+48
+00:03:31,245 --> 00:03:32,385
+Let’s try.
+
+49
+00:03:32,385 --> 00:03:36,300
+This one is a j, with one more dot. So it’s a t.
+
+50
+00:03:37,550 --> 00:03:39,903
+Then h. Then e.
+
+51
+00:03:41,153 --> 00:03:41,927
+The.
+
+52
+00:03:43,577 --> 00:03:46,622
+And now a longer one. I’ll wait.
+
+53
+00:03:55,772 --> 00:03:56,652
+Light.
+
+54
+00:03:56,652 --> 00:03:59,528
+You’ve just read a word that you can’t see at noon.
+
+55
+00:04:02,078 --> 00:04:04,258
+The pupils don’t need to be persuaded.
+
+56
+00:04:04,258 --> 00:04:08,382
+They take notes. They keep secrets. They write down music.
+
+57
+00:04:09,032 --> 00:04:11,352
+The people who can see have their doubts.
+
+58
+00:04:11,352 --> 00:04:13,840
+You see, they can’t read it.
+
+59
+00:04:14,690 --> 00:04:19,330
+In 1840 there’s a new director, and he forbids the dots.
+
+60
+00:04:19,330 --> 00:04:23,682
+I haven’t found the order itself. But it would’ve been written in ink.
+
+61
+00:04:24,932 --> 00:04:27,866
+And for a finger, ink is an empty page.
+
+62
+00:04:29,716 --> 00:04:32,165
+So the pupils carried on in secret.
+
+63
+00:04:33,215 --> 00:04:36,775
+In 1844, they were allowed to show it to guests.
+
+64
+00:04:36,775 --> 00:04:41,655
+One child had to leave the room. Another took down a poem, in dots.
+
+65
+00:04:41,655 --> 00:04:44,644
+Then the first one came back, and read it aloud.
+
+66
+00:04:45,894 --> 00:04:50,814
+Louis Braille died in 1852. He was 43.
+
+67
+00:04:50,814 --> 00:04:53,561
+Two years later, the school made his dots official.
+
+68
+00:04:56,211 --> 00:05:00,651
+Today they’re on medicine boxes, and on the buttons in lifts.
+
+69
+00:05:00,651 --> 00:05:03,221
+And they speak languages that he never heard.
+
+70
+00:05:04,071 --> 00:05:07,191
+In Chinese, they write down the sound.
+
+71
+00:05:07,191 --> 00:05:12,671
+This says ni hao. You know the first two already: n, i.
+
+72
+00:05:14,121 --> 00:05:17,201
+There are lines of pins that go up and down,
+
+73
+00:05:17,201 --> 00:05:20,477
+so a whole library can pass under one finger.
+
+74
+00:05:21,727 --> 00:05:26,487
+Nobody knows how many people read this way. Many prefer to listen.
+
+75
+00:05:26,487 --> 00:05:31,083
+But a voice won’t tell you how a word is spelled, or let you be alone with it.
+
+76
+00:05:33,433 --> 00:05:36,253
+I should admit that this film has a fault.
+
+77
+00:05:36,253 --> 00:05:39,287
+It’s about touching, and all that it can give you is light.
+
+78
+00:05:40,337 --> 00:05:42,797
+So here’s the sheet from the beginning.
+
+79
+00:05:42,797 --> 00:05:45,921
+You know enough now. I won’t read it to you.
+
+80
+00:05:46,971 --> 00:05:52,471
+This video was created by Uio and Claude Code. Thanks for watching.
+
+81
+00:05:52,471 --> 00:05:54,260
+The last line is yours.

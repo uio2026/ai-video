@@ -9,7 +9,8 @@ NAME, TITLE = 'Six-Dots', 'Six Dots · 六个点'
 WORKERS, CRF = int(os.environ.get('WORKERS', 2)), 20
 STEPS = {'assets': ['assets.py'], 'voice': ['voice.py'], 'sound': ['score.py'], 'picture': ['film.py', 'render'], 'covers': ['covers.py'], 'export': None, 'verify': ['verify.py']}
 SAY = {'Uio': 'Yoo-ee-oh', 'Coupvray': 'Coo-vray', 'Louis Braille': 'Loo-ee Brayl', 'Louis': 'Loo-ee', 'Barbier': 'Bar-bee-ay', 'Charles Barbier': 'Sharl Bar-bee-ay', '1812': 'eighteen twelve', '1821': 'eighteen twenty-one', '1815': 'eighteen fifteen',
-       '1840': 'eighteen forty', '1844': 'eighteen forty-four', '1852': 'eighteen fifty-two', 'ni hao': 'nee how'}
+       '1840': 'eighteen forty', '1844': 'eighteen forty-four', '1852': 'eighteen fifty-two', 'ni hao': 'nee how',
+       'The letter a becomes k. b becomes l': 'The letter A becomes K. B becomes L', 'and the letter a becomes u, b becomes v': 'and the letter A becomes U, B becomes V'}
 VOICE = ("A man of about sixty-five with a deep, calm, resonant baritone voice and natural standard British English. A retired music teacher: patient, exact, dry and quietly amused by people who need to see everything. Warm, close to the microphone, unhurried. Never solemn, never theatrical.",
          "Give me your hand. No, not like that, flat, and don't press. You'll find that it's quite small, and quite clear, and that it has been waiting there for you all along.", 100)
 EXTRA = {}
@@ -45,13 +46,13 @@ SHOTS = [
  ('learn', .6, [
   n("One dot is a. | Two, one under the other, b. | Two side by side, c.", "一个点，是a。 | 上下两个，是b。 | 左右两个，是c。", 1.4),
   n("And d, e, f, g, h, i, j. | Ten letters, and they only use the upper four places.", "然后是d、e、f、g、h、i、j。 | 十个字母，只用了上面四个位置。", 1.6),
-  n("Now the trick. Take the same ten again, and add one dot at the bottom left. | a becomes k. b becomes l. And so on, as far as t.", "诀窍来了。还是这十个，在左下角各加一个点。 | a变成k，b变成l，以此类推，一直到t。", 1.6),
-  n("Add the other one as well, and a becomes u, b becomes v. | You learn ten letters, and you get the rest almost for nothing.", "再把旁边那个点也加上，a变成u，b变成v。 | 只学十个字母，剩下的几乎白送。", 1.4),
+  n("Now the trick. Take the same ten again, and add one dot at the bottom left. | The letter a becomes k. b becomes l. And so on, as far as t.", "诀窍来了。还是这十个，在左下角各加一个点。 | a变成k，b变成l，以此类推，一直到t。", 1.6),
+  n("Add the other one as well, and the letter a becomes u, b becomes v. | You learn ten letters, and you get the rest almost for nothing.", "再把旁边那个点也加上，a变成u，b变成v。 | 只学十个字母，剩下的几乎白送。", 1.4),
   n("Where's the w? In French, hardly anybody used it. | It was added later, and it doesn't obey.", "w在哪儿？法语里几乎没人用它。 | 它是后来补上的，不守规矩。", 1.6)], .3),
  ('try', .8, [
   n("Let's try. | This one is a j, with one more dot. So it's a t.", "我们来试试。 | 这个是j，多了一个点。所以是t。", 1.6),
   n("Then h. Then e.", "然后是h。再然后是e。", 1.6),
-  n("The.", "The，英语里的“这”。", 2.0, take=1),
+  n("The.", "The，“这”。", 2.0, take=1),
   n("And now a longer one. I'll wait.", "再来一个长一点的。我等你。", 9.5),
   n("Light. | You've just read a word that you can't see at noon.", "Light，光。 | 你刚读出了一个词，一个正午时分看不见的词。", 1.8)], .3),
  ('no', .8, [
