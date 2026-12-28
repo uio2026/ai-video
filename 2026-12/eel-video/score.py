@@ -8,7 +8,7 @@ import numpy as np, soundfile as sf
 from band import *
 from look import timeline
 import scenes
-TL = timeline(); T = TL['by']; DUR = TL['duration']; L = int(DUR * SR); N = {}; GLASS = []
+TL = timeline(); T = TL['by']; DUR = TL['duration']; L = int(round(DUR * SR)); N = {}; GLASS = []
 EEL = [(0, 50), (1, 53), (1.5, 52), (2, 51), (2.5, 50), (3, 48), (4, 49), (4.5, 51), (5, 53), (5.5, 56), (6, 55), (7, 53)]; LAST = (8, 50)      # beats and keys
 def put(layer, t, k, v, l):
     if 0 <= t < DUR: N.setdefault(layer, []).append((float(t), int(k), int(v), float(l)))
@@ -89,5 +89,5 @@ def master(x, lufs=-16.):
 if __name__ == '__main__':
     music(); v, _ = sf.read(HERE / 'build/voice.wav'); v = np.pad(v, (0, max(L - len(v), 0)))[:L]; v = flt(v, 70, 'high'); v = v / rms(v[np.abs(v) > .01]) * db(-19); hall = room(np.stack([v, v]), .4, 250, 5000, 11)
     with ProcessPoolExecutor(3) as ex: m = sum(ex.map(layer, N.items()))
-    m = m + rubbed(); m = m * .92 + room(m, 2.0, 200, 5500, 5) * .32; n = noises(); d = duck(v); x = m * d * db(-2) + n * (.5 + .5 * d) + np.stack([v, v]) + hall * .06
+    m = m + rubbed(); m = m * .92 + room(m, 2.0, 200, 5500, 5) * .32; n = noises(); d = duck(v, .55); x = m * d * db(-2) + n * (.5 + .5 * d) + np.stack([v, v]) + hall * .06
     said = np.abs(v) > .01; q = lambda y: round(20 * np.log10(rms(y)), 1); print('voice', q(v[said]), '| music under it', q((m * d * db(-2))[:, said]), '| noises', q(n)); master(x)

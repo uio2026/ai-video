@@ -11,6 +11,7 @@ SAY = {'Uio': 'Yoo-ee-oh', 'Sargasso': 'Sar-gasso', 'Trieste': 'Tree-est', 'Azor
 VOICE = ("A woman of about fifty-five with a low, soft, slightly grainy alto voice and natural standard British English. She has presented wildlife films for thirty years and speaks quietly, as if the animal were very near and might hear her. Patient, warm, precise, very dry. Unhurried, close to the microphone, never sing-song, never theatrical.",
          "Stay low, and keep your voice down. It's just there, under the bank, and it knows that we're here. I've been waiting for this since Tuesday, and so, I believe, has it.", 172)
 EXTRA = {}
+ECHO = {'Keep still.': ('There. Keep still.', .98)}                 # said again with the words of an earlier take, from that second on
 def n(en, zh, pause=.55, **o): return en, zh, pause, o
 SHOTS = [
  ('cold', 5.4, [
@@ -61,10 +62,10 @@ SHOTS = [
   n("Now there are about six.", "现在，大约是六条。", 1.6),
   n("And on the North Sea, one.", "在北海沿岸，只有一条。", 1.8),
   n("There are dams across the rivers. The marshes have been drained. | And eels are smuggled out alive, by the million.", "河上筑起了水坝，沼泽被排干。 | 还有数以百万计的鳗鱼，被活着走私出去。", .9),
-  n("They could be gone | before anybody has seen it.", "也许还没等到有人看见， | 它们就已经没有了。", 2.0)], .4),
+  n("They could be gone before anybody has seen it.", "也许还没等到有人看见，它们就已经没有了。", 2.0)], .4),
  ('dark', 1.0, [
   n("So let's go there. The right sea. The right month. | A few hundred metres down.", "那我们就去那里。对的海，对的月份。 | 几百米深的地方。", 1.4),
-  n("Keep still.", "别动。", 7.5, take=1),
+  n("Keep still.", "别动。", 7.5),
   n("Here. Probably.", "就在这里。大概吧。", 4.2),
   n("We don't have this picture. | Everybody who ever looked had to stop at this point, and say so.", "这个画面，我们没有。 | 每一个找过它的人，都只能停在这里，然后承认：没看见。", 2.6),
   n("But a few days later, every spring, | there's this.", "可是每年春天，过上几天， | 就会有它。", 5.0)], .2),

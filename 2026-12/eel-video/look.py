@@ -124,10 +124,14 @@ def gl(size):
 def put(pr, **k):
     for n, v in k.items():
         if n in pr: pr[n].value = v
-def water(cam=(0., 0., 1., 0.), glow='clear', eels=(), draw=None, time=0., ripple=1., lampk=1., lampat=(0., 0.), dust=1., bubbles=9, net=.16, fade=1., dim=1., size=(W, H)):
+@lru_cache(4)
+def _band(size):
+    w, h = size; y = np.arange(int(h * .80), h)[:, None] / h; x = np.abs(np.arange(w)[None] / w - .5); e = lambda a, b, v: (lambda q: q * q * (3 - 2 * q))(np.clip((v - a) / (b - a), 0, 1)); return e(.815, .855, y) * (1 - e(.36, .47, x))
+def water(cam=(0., 0., 1., 0.), glow='clear', eels=(), draw=None, time=0., ripple=1., lampk=1., lampat=(0., 0.), dust=1., bubbles=9, net=.16, fade=1., dim=1., veil=0., size=(W, H)):
     """One picture. draw(ink) puts ink on the glass; eels is a list of animals."""
     g = gl(size); p = g['p']; tex, out, fb = g['sz'][size]; k = Ink(size, cam)
     if draw: draw(k); k.s.flushAndSubmit() if hasattr(k.s, 'flushAndSubmit') else None
+    if veil > 0 and draw: a = _band(size); k.a[-len(a):, :, 0] = (k.a[-len(a):, :, 0] * (1 - .86 * veil * a)).astype('u1')
     tex.write(k.a.tobytes()); tex.build_mipmaps(max_level=2) if False else None; tex.use(0); nodes, heads, n = [], b'', 0
     for e in eels:
         q = e['n']; lo, hi = (q[:, :2] - q[:, 2:3]).min(0), (q[:, :2] + q[:, 2:3]).max(0); nodes.append(q); heads += np.array([*e['look'], *e['more'], *lo, *hi], 'f4').tobytes() + np.array([n, len(q), int(e['L']), 0], 'i4').tobytes(); n += len(q)

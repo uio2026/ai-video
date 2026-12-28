@@ -7,7 +7,7 @@ QWEN_PYTHON names, or in the environment that the film You Have Arrived set up.
 """
 import difflib, hashlib, json, os, pathlib, re, subprocess, sys
 import numpy as np, soundfile as sf
-from script import SHOTS, SAY, VOICE, EXTRA
+from script import SHOTS, SAY, VOICE, EXTRA, ECHO
 HERE = pathlib.Path(__file__).resolve().parent; V = HERE / 'build/voice'; C = HERE / 'build/clips'; SR = 48000; ARRIVED = HERE.parent / 'you-have-arrived-video/build'
 
 def models():
@@ -19,7 +19,7 @@ def spoken(en):
     en = re.sub('[“”]', '', en.replace(' | ', ' '))
     return re.sub('|'.join(r'(?<!\w)' + re.escape(k) + r'(?!\w)' for k in sorted(SAY, key=len, reverse=True)), lambda m: SAY[m[0]], en)
 def file(text, take=0): return V / ('n-' + hashlib.sha1(f'{VOICE}{spoken(text)}{take}'.encode()).hexdigest()[:12] + '.wav')
-def lines(): return [(L[0], L[3].get('take', 0)) for _, _, X, _ in SHOTS for L in X if 'clip' not in L[3]] + [(t, 0) for t in EXTRA.values()]
+def lines(): return [(L[0], L[3].get('take', 0)) for _, _, X, _ in SHOTS for L in X if 'clip' not in L[3] and L[0] not in ECHO] + [(t, 0) for t in EXTRA.values()]
 
 # ---------------------------------------------------------------- in the Python that has the speech models
 _m = {}
@@ -86,7 +86,7 @@ def choose():
     x, sr = sf.read(best[1]); sf.write(V / 'ref.wav', x, sr); print('chosen:', pathlib.Path(best[1]).stem)
 def times(text, take=0):
     """A take without the silence round it, and when each word of the text is said."""
-    f = file(text, take); j = f.with_suffix('.json'); x, sr = sf.read(f); loud = np.convolve(np.abs(x), np.ones(240) / 240, 'same') > .012
+    f = file(ECHO[text][0]) if text in ECHO else file(text, take); j = f.with_name(f'echo-{f.stem}.json') if text in ECHO else f.with_suffix('.json'); x, sr = sf.read(f); x = x[int(ECHO[text][1] * sr):] if text in ECHO else x; loud = np.convolve(np.abs(x), np.ones(240) / 240, 'same') > .012
     a = max(int(np.argmax(loud)) - int(.03 * sr), 0); b = len(x) - max(int(np.argmax(loud[::-1])) - int(.10 * sr), 0); x = x[a:b]
     if not j.exists():
         W = [w for p in text.split(' | ') for w in p.split()]; flat = [(i, norm(q)) for i, w in enumerate(W) for q in spoken(w).replace('-', ' ').split() if norm(q)]; H = []
@@ -130,7 +130,7 @@ def lay():
                 m = f.with_suffix('.json')
                 if m.exists() and len(E) > 1: st = [0.] + json.loads(m.read_text('utf8'))['cuts'] + [dur]
             else:
-                x, sr, d = times(en, o.get('take', 0)) if file(en, o.get('take', 0)).exists() and not os.environ.get('DRAFT') else guess(en); dur = len(x) / sr; x = x / np.sqrt((x[np.abs(x) > .01] ** 2).mean()) * .1; clips.append((t, doubled(x, sr)))
+                x, sr, d = times(en, o.get('take', 0)) if (en in ECHO or file(en, o.get('take', 0)).exists()) and not os.environ.get('DRAFT') else guess(en); dur = len(x) / sr; x = x / np.sqrt((x[np.abs(x) > .01] ** 2).mean()) * .1; clips.append((t, doubled(x, sr)))
                 if d['heard'] < .86: doubt.append((d['heard'], en[:60], d.get('text', '')[:90], file(en).name))
                 words = [(w, t + p, t + q) for w, p, q in d['words']]; n_ = np.cumsum([len(p.split()) for p in E])[:-1]; st = [0.] + [d['words'][i][1] for i in n_] + [dur]
             caps = [dict(en=E[i].replace("'", '’'), zh=Z[i], start=t + st[i] - (.06 if i else .1), end=t + st[i + 1] - (.06 if i < len(E) - 1 else -.25)) for i in range(len(E)) if E[i]]

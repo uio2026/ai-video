@@ -9,7 +9,7 @@ import numpy as np, soundfile as sf
 from band import *
 from look import timeline, falling, fall, ss
 import scenes
-TL = timeline(); T = TL['by']; DUR = TL['duration']; L = int(DUR * SR); N = {}
+TL = timeline(); T = TL['by']; DUR = TL['duration']; L = int(round(DUR * SR)); N = {}
 FIG = [62, 66, 69, 71, 74, 78]                                  # the figure of the six pieces: D, F sharp, A, B, D, and at last F sharp
 def put(layer, t, k, v, l):
     if 0 <= t < DUR: N.setdefault(layer, []).append((float(t), int(k), int(v), float(l)))

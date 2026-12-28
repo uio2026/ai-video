@@ -27,7 +27,7 @@ def cold(s, t):
     if t < b:
         h = 420 + 1480 * clamp(t / (pers + .4)) + 40 * ss(pers + .4, pers + 2.2, t) + 620 * max(t - s.e(2) - .5, 0) ** 1.3; z = hop(s.c(1), pers + 1, t, 1.12, 1.34); return dict(cam=cam(lerp(-80, 130, t / b), 0, z, .04, t), dim=.7, glow='night', eels=[eel(swim(FIELD, h, 860, t, .055, 1.4, 4.2), 34)], draw=lambda k: grass(k, t), ripple=.35, net=.05, bubbles=0, dust=.4, lampk=1.15, fade=ss(.2, 2.2, t))
     d = s.c(3, 2) - .4; e = s.dur; w = t - b; A = curve((-1500, -260), (-700, -60), (-150, 40), (420, 60), (1500, 260)); B = curve((1500, -300), (800, -130), (190, -30), (-420, -70), (-1500, -250)); h = 520 + 250 * w; r = h if t < d else 520 + 250 * (d - b) - 500 * (t - d); m = s.c(3, 1) + 2.0
-    off = bump(t, m, s.c(4) - .3, .22); lit = 1.12 * (1 - .97 * off) * (1 - .5 * bump(t, m - .5, m - .32, .06)); after_ = t > s.c(4) - .5; E = [eel(swim(A, min(h, 1500), 900, t), 32), eel(swim(B, min(h, 1500), 860, t + 1), 31)] if not after_ else [eel(swim(A, 1520 + 420 * (t - s.c(4) + .5), 900, t), 32)]
+    off = bump(t, m, s.c(4) - .3, .22); lit = 1.12 * (1 - .992 * off) * (1 - .5 * bump(t, m - .5, m - .32, .06)); after_ = t > s.c(4) - .5; E = [eel(swim(A, min(h, 1500), 900, t), 32), eel(swim(B, min(h, 1500), 860, t + 1), 31)] if not after_ else [eel(swim(A, 1520 + 420 * (t - s.c(4) + .5), 900, t), 32)]
     return dict(cam=cam(0, 0, 1.06, -.03, t), glow='night', eels=E, ripple=.5, net=.12, bubbles=5, lampk=lit, fade=ss(b, b + .5, t) * (1 - ss(e - .3, e, t)))
 NAME_, PEN = writing('Nobody Has Seen It', 205)
 def title(s, t):
@@ -57,9 +57,9 @@ def mud(s, t):
         q = t - b; w1, I1 = writing('no eggs', 170); w2, I2 = writing('no milt', 170); v = 720.; S1 = v * (q - .2); S2 = v * (q - .5) - w1.L; O1, O2 = np.array([-330, -190]), np.array([330, 70])
         def d(k): [k.line(upto(P, r, S1) + O1, .95, 7) for P, r in I1]; [k.line(upto(P, r, S2) + O2, .95, 7) for P, r in I2]; z = ss(2.8, 3.6, q); k.text('Aristotle, about 350 BC', 640, 268, 38, z, italic=True, align=1); k.text('亚里士多德，约公元前350年', 640, 316, 30, z * .9, True, align=1)
         first = S2 < -40; p, u = swim(w1 if first else w2, S1 if first else S2, 210, t, .01); return dict(cam=cam(20, 20, 1.04, -.015, t), glow='mud', eels=[eel((p + (O1 if first else O2), u), 8.5, wake=.5, eye=1.3)], draw=d, bubbles=7)
-    q = t - c; Y = curve((-1300, 420), (-500, 170), (-150, 30), (230, -30), (640, -130), (1500, -420)); h = 900 + 190 * q + 80 * math.sin(q * 3.4); m = s.c(3, 1) - .1
+    q = t - c; Y = curve((-1300, 420), (-500, 170), (-150, 30), (230, -70), (640, -170), (1500, -420)); h = 900 + 190 * q + 80 * math.sin(q * 3.4); m = s.c(3, 1) - .1
     def d(k):
-        for (x, y, r, e) in ((-250, -210, 300, 1.), (330, 210, 330, 2.), (820, -420, 260, 3.), (-900, 460, 280, 4.)): A_ = np.linspace(0, 2 * np.pi, 60); R_ = r * (1 + .10 * np.sin(A_ * 2 + e) + .06 * np.sin(A_ * 3 + e * 2) + .02 * np.sin(A_ * 9 + e)); k.area(np.stack([x + R_ * np.cos(A_), y + R_ * np.sin(A_) * .72], 1), .97)
+        for (x, y, r, e) in ((-250, -210, 300, 1.), (360, 130, 250, 2.), (820, -420, 260, 3.), (-1010, 430, 260, 4.)): A_ = np.linspace(0, 2 * np.pi, 60); R_ = r * (1 + .10 * np.sin(A_ * 2 + e) + .06 * np.sin(A_ * 3 + e * 2) + .02 * np.sin(A_ * 9 + e)); k.area(np.stack([x + R_ * np.cos(A_), y + R_ * np.sin(A_) * .72], 1), .97)
         L = []
         for i in range(46):
             t0 = c + .8 + i * .11
@@ -75,7 +75,7 @@ def knife(s, t):
             k.dot(330, -60, 366, 1., w=16); k.dot(330, -60, 382, .5, w=3); k.c.save(); k.c.translate(-560, 40 - 30 * ss(0, 3, t)); k.c.rotate(-78); k.area([(-330, 0), (-150, -26), (-20, -30), (-20, 8), (-200, 14)], .96); k.area([(-20, -22), (320, -30), (338, -10), (320, 8), (-20, 2)], .96); k.c.restore(); z = ss(s.c(0, 1) + 1.6, s.c(0, 1) + 2.4, t); k.text('?', 330, 30, 280, z * .92, italic=True)
             k.text('Trieste, 1876', -560, -430, 44, ss(.6, 1.4, t), italic=True); k.text('的里雅斯特，1876年', -560, -376, 32, .9 * ss(.6, 1.4, t), True)
         E = []
-        for i in range(9): r = 215 + 95 * seed(i, 1) - 60 * (i % 3); A_ = np.linspace(0, 5.6, 90) * (1 if i % 2 else -1) + i * 2.1; W_ = Way(np.stack([330 + r * np.cos(A_) + 20 * np.sin(A_ * 3 + i), -60 + r * np.sin(A_) * .95 + 14 * np.cos(A_ * 2)], 1)); E.append(eel(swim(W_, 470 + (75 + 20 * seed(i, 2)) * t, 430, t + i, .03), 15 + 4 * seed(i, 3), wake=.35))
+        for i in range(9): r = 215 + 95 * seed(i, 1) - 60 * (i % 3); A_ = np.linspace(0, 19, 300) * (1 if i % 2 else -1) + i * 2.1; W_ = Way(np.stack([330 + r * np.cos(A_) + 20 * np.sin(A_ * 3 + i), -60 + r * np.sin(A_) * .95 + 14 * np.cos(A_ * 2)], 1)); E.append(eel(swim(W_, 470 + (75 + 20 * seed(i, 2)) * t, 430, t + i, .03), 15 + 4 * seed(i, 3), wake=.35))
         return dict(cam=cam(0, 0, 1., 0, t), glow='steel', eels=E, draw=d, ripple=.8, net=.05, fade=ss(0, .6, t))
     if t < b:
         g = clamp((t - a - .2) / 3.4); n = int(400 * g ** 1.7); z0 = s.c(1, 0) + 3.6; z = ss(z0, z0 + 2.2, t); C = cam(lerp(0, 86, z), lerp(0, -20, z), lerp(1., 11.5, z ** 2), 0, t, 1 - z)
@@ -161,7 +161,9 @@ def lives(s, t):
     if t < c[4]:
         w = t - c[3]; M = curve((-1700, -260), (-900, 60), (-250, 130), (300, 20), (820, -120), (1700, -80)); arr = 2350 * (1 - math.exp(-w * .75)) + 12 * w
         def d(k):
-            for x, side, L, b, f, a in _weed(): u = np.linspace(0, 1, 14); P = np.stack([x + L * .5 * (a + .28 * math.sin(t * .7 + f)) * u ** 1.5 * 2, side * 600 - side * L * u], 1); d_ = b * np.sin(np.pi * np.clip(u + .1, 0, 1)) ** .6; k.area(np.concatenate([P + np.stack([d_, 0 * u], 1), (P - np.stack([d_, 0 * u], 1))[::-1]]), .85)
+            for x, side, L, b, f, a in _weed():
+                if (side > 0 and abs(x) < 640) or (side < 0 and x < -560): continue
+                u = np.linspace(0, 1, 14); P = np.stack([x + L * .5 * (a + .28 * math.sin(t * .7 + f)) * u ** 1.5 * 2, side * 600 - side * L * u], 1); d_ = b * np.sin(np.pi * np.clip(u + .1, 0, 1)) ** .6; k.area(np.concatenate([P + np.stack([d_, 0 * u], 1), (P - np.stack([d_, 0 * u], 1))[::-1]]), .85)
             number(k, 3, 'yellow', '黄', ss(.2, .9, w))
         return dict(cam=cam(0, 0, 1.02, 0, t), glow='river', eels=[eel(swim(M, arr, 1500, t * (1 - .8 * ss(1.5, 4, w)), lerp(.05, .03, ss(1.5, 4, w)), 1.3, 4.), 82, wake=lerp(.8, .15, ss(1.5, 4, w)))], draw=d, net=.18, bubbles=10)
     if t < c[5]:
@@ -177,7 +179,9 @@ def _tracks():
     for i in range(26):
         if i < 5: g = SAR[i]
         elif i == 5: g = IN_
-        else: far = R.uniform(2.5, 14); a = math.radians(R.uniform(182, 246)); g = (-31.2 + far * math.sin(a) * 1.25 - 0, 39.4 + far * math.cos(a) * .9)
+        else:
+            g = (-99, 0)
+            while g[0] < -38.2: far = R.uniform(2.5, 14); a = math.radians(R.uniform(182, 246)); g = (-31.2 + far * math.sin(a) * 1.25, 39.4 + far * math.cos(a) * .9)          # the other twenty stop before the Sargasso Sea
         b = geo(*g); d = b - AZ; m = np.array([-d[1], d[0]]) / (np.linalg.norm(d) + 1e-6); w = np.linalg.norm(d); o.append(curve(tuple(AZ + R.normal(0, 3, 2)), tuple(AZ + d * .33 + m * w * R.normal(0, .06)), tuple(AZ + d * .68 + m * w * R.normal(0, .06)), tuple(b), n=60))
     return o
 def tags(s, t):
@@ -209,15 +213,18 @@ def fewer(s, t):
 # ---------------------------------------------------------------- the right place, and the lamp goes out
 def dark(s, t):
     a = s.c(0, 1); off = s.c(1) + .2; on_ = s.c(4, 1) - .6; k = 1 - ss(.4, off + 1.2, t) ** .8; b = ss(on_, on_ + 4.0, t); G = mixglow('sea', LIGHT['night'], ss(0, off, t)); M = Way([(-60, 14), (60, -14)]); see = t > on_
-    z = lerp(1.0, 2.6, ss(on_ + 1, s.dur + 10, t)); L = 118; w = t - on_; p, u = swim(M, M.L * .5 + L * .5 + 3 * w, L, t, .035, .8, 1.6); q = np.array([10 * math.sin(w * .3), -30 + 8 * math.sin(w * .23)])
+    z = lerp(1.5, 3.6, ss(on_ + 1, s.dur + 10, t)); L = 118; w = t - on_; p, u = swim(M, M.L * .5 + L * .5 + 3 * w, L, t, .035, .8, 1.6); q = np.array([10 * math.sin(w * .3), -30 + 8 * math.sin(w * .23)])
     def d(c): 
         if not see: [c.dot((seed(i, 1) - .5) * 1900 + 10 * math.sin(t * .2 + i), ((seed(i, 2) + t * .006 * (1 + seed(i, 3))) % 1 - .5) * 1100, 1 + 2 * seed(i, 4), .35 + .5 * seed(i, 5)) for i in range(90)]
-    return dict(cam=cam(0, 0, z if see else 1. + .15 * t / on_, 0, t, .6), glow=G if not see else mixglow('off', 'clear', b), eels=[eel((p + q, u), 15.5, clear=1, leaf=1, wake=.22, eye=1.7, alpha=ss(on_ + .3, on_ + 2, t))] if see else (), draw=d, ripple=1.1, net=.3 * k if not see else .15, bubbles=6 if see else 10 * float(k > .3), lampk=max(k, .016) if not see else 1., fade=ss(0, .6, t))
+    return dict(cam=cam(0, 0, z if see else 1. + .15 * t / on_, 0, t, .6), glow=G if not see else mixglow('off', 'clear', b), eels=[eel((p + q, u), 15.5, clear=1, leaf=1, wake=.22, eye=1.7, alpha=ss(on_ + .3, on_ + 2, t))] if see else (), draw=d, ripple=1.1, net=.3 * k if not see else .15, bubbles=6 if see else 10 * float(k > .3), lampk=max(k, .006) if not see else 1., fade=ss(0, .6, t))
 def end(s, t):
-    L = 118; w = t + 12; M = Way([(-60, 14), (60, -14)]); S = timeline()['by']['dark']; w0 = S.dur - (S.c(4, 1) - .6); p, u = swim(M, M.L * .5 + L * .5 + 3 * (w0 + t), L, S.start + S.dur + t, .035, .8, 1.6); v = w0 + t; q = np.array([10 * math.sin(v * .3), -30 + 8 * math.sin(v * .23)]); z = lerp(1.0, 2.6, ss(1, w0 + 10, v))
+    L = 118; w = t + 12; M = Way([(-60, 14), (60, -14)]); S = timeline()['by']['dark']; w0 = S.dur - (S.c(4, 1) - .6); p, u = swim(M, M.L * .5 + L * .5 + 3 * (w0 + t), L, S.start + S.dur + t, .035, .8, 1.6); v = w0 + t; q = np.array([10 * math.sin(v * .3), -30 + 8 * math.sin(v * .23)]); z = lerp(1.5, 3.6, ss(1, w0 + 10, v))
     a, b = drift(S.dur, .6); return dict(cam=(a / z, b / z, z, 0), glow='clear', eels=[eel((p + q, u), 15.5, clear=1, leaf=1, wake=.22, eye=1.7)], ripple=1.1, net=.15, bubbles=6, fade=1 - ss(s.dur - 2.4, s.dur - .3, t))
 SC = dict(cold=cold, title=title, mud=mud, knife=knife, leaf=leaf, ship=ship_, lives=lives, tags=tags, fewer=fewer, dark=dark, end=end)
 def bright(sid, line, cap):
     """Whether the tray is bright behind a caption, so that ink reads better than light."""
     return not (sid in ('cold', 'ship') or (sid == 'mud' and line == 1) or (sid == 'dark' and (line, cap) != (4, 1)))
-def picture(t): s = at(t); return caption(water(**{'time': t, **SC[s.id](s, t - s.start)}), t)
+def veil(s, t):
+    """How much the ink steps back behind a dark caption."""
+    return max([min(ss(q['start'] - .5, q['start'], t), 1 - ss(q['end'], q['end'] + .5, t)) for i, l in enumerate(s.lines) for j, q in enumerate(l['caps']) if bright(s.id, i, j)], default=0.)
+def picture(t): s = at(t); k = {'time': t, **SC[s.id](s, t - s.start)}; return caption(water(**k, veil=veil(s, t)), t)

@@ -39,6 +39,7 @@ def motion():
         i = j + 1
     jump = [(round((i + 1) / FPS, 2), at((i + 1) / FPS).id, round(float(d[i]), 1)) for i in range(2, len(d) - 2) if d[i] > 5 and d[i] > 5 * np.median(d[max(i - 6, 0):i + 7])]; fl = flashes(g.mean(1)); assert not still and fl[0] <= 3, f'still: {still}; {fl[0]} flashes in the second after {fl[1]}'; return f'motion: no frozen stretch, at most {fl[0]:.1f} flashes in a second; cuts at {[(a, b) for a, b, _ in jump]}'
 def sound():
+    a, b = (Path(f'build/{x}.wav') for x in ('mix', 'voice')); assert a.stat().st_mtime > b.stat().st_mtime, 'the mix is older than the voice'
     pcm = lambda p: np.frombuffer(run('-i', p, '-vn', '-ac', '1', '-ar', '8000', '-f', 'f32le', '-').stdout, 'f4'); a, b = pcm(M), pcm('build/mix.wav'); c = [np.corrcoef(a[i:i + 40000], b[i:i + 40000])[0, 1] for i in range(0, min(len(a), len(b)) - 40000, 40000) if b[i:i + 40000].std() > 1e-4]; assert min(c) > .95, min(c); return f'sound: lines up with the mix (lowest correlation {min(c):.3f})'
 def loudness():
     e = run('-i', M, '-vn', '-af', 'ebur128=peak=true', '-f', 'null', '-').stderr.decode(errors='replace'); e = e[e.rindex('Summary:'):]; q = {k: float(e.split(k + ':')[1].split()[0]) for k in ('I', 'LRA', 'Peak')}; assert -17.5 < q['I'] < -14.5 and q['Peak'] < -1, q; return f'loudness: {q}'
@@ -47,7 +48,7 @@ def words():
     """What a speech recogniser understands in the finished mix, against the script."""
     from faster_whisper import WhisperModel
     a = np.frombuffer(run('-i', M, '-vn', '-ac', '1', '-ar', '16000', '-f', 'f32le', '-').stdout, 'f4').copy(); got = NUM(' '.join(x.text for x in WhisperModel('base.en', compute_type='int8', cpu_threads=4).transcribe(a, beam_size=1, language='en', condition_on_previous_text=False)[0])); want = NUM(' '.join(L[0].replace('|', ' ') for _, _, X, _ in SHOTS for L in X))
-    q = difflib.SequenceMatcher(None, want, got, autojunk=False); r = sum(b.size for b in q.get_matching_blocks()) / len(want); Path('build/check/words.txt').write_text('\n'.join(f'{want[a:b]} -> {got[c:d]}' for op, a, b, c, d in q.get_opcodes() if op != 'equal'), 'utf8'); assert r > .84, r; return f'words: {r:.1%} recognised in the finished mix (differences in build/check/words.txt)'
+    q = difflib.SequenceMatcher(None, want, got, autojunk=False); r = sum(b.size for b in q.get_matching_blocks()) / len(want); Path('build/check/words.txt').write_text('\n'.join(f'{want[a:b]} -> {got[c:d]}' for op, a, b, c, d in q.get_opcodes() if op != 'equal'), 'utf8'); lost = [' '.join(want[a:b]) for op, a, b, c, e in q.get_opcodes() if op == 'delete' and b - a > 5]; assert r > .84 and not lost, (r, lost); return f'words: {r:.1%} recognised in the finished mix (differences in build/check/words.txt)'
 def fidelity():
     import cv2
     from film import frame
@@ -55,6 +56,10 @@ def fidelity():
     for f in fs:
         a = np.frombuffer(run('-ss', f'{max(f / FPS - .004, 0):.4f}', '-i', M, '-an', '-frames:v', '1', '-vf', 'scale=1920:1080:in_color_matrix=bt709:in_range=tv,format=gray', '-f', 'rawvideo', '-').stdout, 'u1').reshape(1080, 1920).astype('f4'); b = frame((f + .001) / FPS).astype('f4') @ np.array([.2126, .7152, .0722], 'f4'); a, b = g(a), g(b); ma, mb = g(a), g(b); va, vb, vc = g(a * a) - ma * ma, g(b * b) - mb * mb, g(a * b) - ma * mb; out.append(float((((2 * ma * mb + 6.5) * (2 * vc + 58.5)) / ((ma * ma + mb * mb + 6.5) * (va + vb + 58.5))).mean()))
     assert np.mean(out) > .965 and min(out) > .93, (np.mean(out), min(out), fs[int(np.argmin(out))] / FPS); return f'fidelity: against frames drawn again SSIM {np.mean(out):.4f}, lowest {min(out):.4f} at {fs[int(np.argmin(out))] / FPS:.1f} s'
+def takes():
+    """Every line has really been spoken: a missing one would be laid out as silence."""
+    import voice
+    gone = [t for t, k in voice.lines() if not voice.file(t, k).exists()]; assert not gone, gone; return f'takes: {len(voice.lines())} lines, all recorded'
 def facts():
     """Six pieces for six parts, the sizes that the narrator claims, and a last piece that nobody puts in."""
     from script import PARTS
@@ -64,7 +69,7 @@ def facts():
     done = [i for i in range(6) if np.allclose(scenes.MENDED[i], pose())]; assert done == [0, 1, 2, 3, 4], done
     e = TL['by']['end']; g = scenes.end(e, e.dur - 1)['P']; assert np.linalg.norm(g[5][:2]) > 5
     return f'facts: six pieces ({", ".join(str(round(a)) for a in area)} square cm), the third is the largest, the sixth the smallest, and it stays beside the plate'
-F = dict(covers=covers, captions=captions, streams=streams, motion=motion, sound=sound, loudness=loudness, words=words, fidelity=fidelity, facts=facts)
+F = dict(covers=covers, captions=captions, streams=streams, motion=motion, sound=sound, loudness=loudness, words=words, fidelity=fidelity, takes=takes, facts=facts)
 def one(n):
     try: return True, f'ok   {F[n]()}'
     except Exception as e: return False, f'FAIL {n} {repr(e)[:900]}'
