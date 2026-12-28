@@ -112,6 +112,12 @@ def brightness(name, x): L = _lum(name); return float(np.interp((x - LO[0]) / CE
 def put(pr, **k):
     for n, v in k.items():
         if n in pr: pr[n].value = v
+def exposure(eye, dir, light, on, **_):
+    """How far an eye opens at this place: by the light in front of it, and less when it looks at a window."""
+    yaw, pit = dir; f = (math.cos(pit) * math.cos(yaw), math.cos(pit) * math.sin(yaw)); x = eye[0] + f[0] * .9; w = on[0]; full = f'{light}-1' if light != 'morning' else 'morning-0'
+    for i, e in enumerate((1.2, 4.4, 8.9, 14.2, 18.6, 22.3, 27.3, 30.4, 34.)): w = lerp(w, on[i + 1], ss(e - .9, e + .9, x))
+    l = max(lerp(brightness(f'{light}-0', x), brightness(full, x), clamp(w) if light != 'morning' else 0.), .02)
+    return 1.42 * l ** -.80 / (1 + 1.1 * l * l) * (1 - .50 * ss(18.4, 19.2, eye[0]) * ss(22.4, 21.8, eye[0]) * ss(.25, .75, -f[1])) * (1 - .50 * ss(28.6, 29.8, eye[0]) * ss(33.2, 32., eye[0]) * ss(.3, .7, f[0]))
 def house(eye, dir, light='noon', on=(0,) * 10, door=1., time=0., fov=62., expo=None, keys_=1., fade=1., squeeze=0., shut=0., pair=(0., 0.), wall=0, rect=(0, 0, 1, 1), text=None, ink=0., rise=1., sunk=1., spp=4, size=(W, H), down=.74, gain=1.):
     """One picture. on says how much of each of the ten things is there."""
     g = gl(*size); p, b, q = g['p']; V = g['v']; yaw, pit = dir; f = (math.cos(pit) * math.cos(yaw), math.cos(pit) * math.sin(yaw), math.sin(pit)); full = f'{light}-1' if light != 'morning' else 'morning-0'
@@ -119,7 +125,7 @@ def house(eye, dir, light='noon', on=(0,) * 10, door=1., time=0., fov=62., expo=
         if g.get('txt') != id(text): g['rel'] = g['c'].texture((text.shape[1], text.shape[0]), 4, text.tobytes(), dtype='f4'); g['rel'].build_mipmaps(); g['rel'].anisotropy = 8.; g['rel'].repeat_x = g['rel'].repeat_y = False; g['txt'] = id(text)
         g['rel'].use(2)
     volume(g, f'{light}-0').use(0); volume(g, full).use(1)
-    if expo is None: i = int(np.searchsorted((1.2, 4.4, 8.9, 14.2, 18.6, 22.3, 27.3, 30.4, 34.), eye[0] + f[0] * .9)); l = max(lerp(brightness(f'{light}-0', eye[0] + f[0] * .9), brightness(full, eye[0] + f[0] * .9), clamp(on[i]) if full[-1] == '1' else 0.), .02); expo = 1.42 * l ** -.80 / (1 + 1.1 * l * l) * (1 - .50 * ss(18.4, 19.2, eye[0]) * ss(22.4, 21.8, eye[0]) * ss(.25, .75, -f[1])) * (1 - .50 * ss(28.6, 29.8, eye[0]) * ss(33.2, 32., eye[0]) * ss(.3, .7, f[0]))
+    if expo is None: expo = exposure(eye, dir, light, on)
     L = LIGHT[light]; put(p, volA=0, volB=1, relief=2, n=GRID, lo=LO, cell=CELL, res=tuple(map(float, size)), eye=tuple(eye), fwd=f, fov=math.radians(fov * (1 if size[0] > size[1] else 1)), expo=expo * gain, on=[float(x) for x in on], T=time, door=door, squeeze=squeeze, shut=shut, pair=pair, keys=keys_, rside=wall if text is not None else 0, rect=tuple(map(float, rect)), ink=ink, rise=rise, sunk=sunk, spp=spp, **L)
     X, F = g['t'], g['f']; put(p, first=3); p['pass'].value = 0; g['fone'].use(); V[0].render(vertices=3); g['one'].use(3); p['pass'].value = 1; F[0].use(); V[0].render(vertices=3)
     for i, cut in ((0, 1.1), (1, 0.), (2, 0.)):

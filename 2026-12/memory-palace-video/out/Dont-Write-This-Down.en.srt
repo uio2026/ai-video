@@ -1,0 +1,395 @@
+1
+00:00:02,500 --> 00:00:04,600
+I’m going to read you ten things.
+
+2
+00:00:04,600 --> 00:00:05,936
+Don’t write this down.
+
+3
+00:00:06,686 --> 00:00:10,526
+Lemons. String. A fish. Candles. Gloves.
+
+4
+00:00:10,526 --> 00:00:14,526
+Soap. A trumpet. Rice. An umbrella. Ten buttons.
+
+5
+00:00:15,176 --> 00:00:16,289
+Now you.
+
+6
+00:00:25,439 --> 00:00:27,994
+Take your time. I’m only looking for my keys.
+
+7
+00:00:31,844 --> 00:00:34,404
+If you got five or six, that’s quite normal.
+
+8
+00:00:34,404 --> 00:00:36,882
+If you got all ten, you wrote it down.
+
+9
+00:00:42,232 --> 00:00:46,432
+There’s an old way to do this better. It’s more than two thousand years old,
+
+10
+00:00:46,432 --> 00:00:50,012
+and all it takes is a house. You can borrow mine.
+
+11
+00:00:50,962 --> 00:00:54,682
+Come in. We’ll walk through it once, and there’s nothing to learn yet.
+
+12
+00:00:54,682 --> 00:00:56,303
+Just notice where you are.
+
+13
+00:00:56,453 --> 00:00:58,079
+One: the door.
+
+14
+00:00:58,729 --> 00:01:00,246
+Two: the hall.
+
+15
+00:01:01,196 --> 00:01:03,236
+Three: the bath.
+
+16
+00:01:04,386 --> 00:01:06,004
+Four: the table.
+
+17
+00:01:07,154 --> 00:01:09,258
+Five: the stairs.
+
+18
+00:01:10,808 --> 00:01:12,722
+Six: the window.
+
+19
+00:01:13,872 --> 00:01:15,451
+Seven: the bed.
+
+20
+00:01:16,601 --> 00:01:18,099
+Eight: the cupboard.
+
+21
+00:01:19,249 --> 00:01:20,634
+Nine: the hatch.
+
+22
+00:01:22,084 --> 00:01:23,728
+And ten: the roof.
+
+23
+00:01:24,778 --> 00:01:27,378
+Ten places, always in the same order.
+
+24
+00:01:27,378 --> 00:01:30,729
+You know your way round already, and it was no effort at all.
+
+25
+00:01:32,279 --> 00:01:38,119
+They say that it began with a poet from an island like this one, called Simonides.
+
+26
+00:01:38,119 --> 00:01:42,454
+He was called away from a banquet, and behind him the roof came down.
+
+27
+00:01:42,804 --> 00:01:45,004
+Nobody inside could be recognised.
+
+28
+00:01:45,004 --> 00:01:48,344
+But he closed his eyes, and he could see who had been sitting where.
+
+29
+00:01:48,344 --> 00:01:51,113
+So every family was given back its own dead.
+
+30
+00:01:51,963 --> 00:01:55,803
+Part of that is a fable. The Romans already thought so.
+
+31
+00:01:55,803 --> 00:01:59,929
+But what he noticed is true. A place remembers for you.
+
+32
+00:02:01,479 --> 00:02:05,459
+So round we go again, and this time there are things going on.
+
+33
+00:02:05,459 --> 00:02:08,616
+Look at each one as if you’ll have to describe it to the police.
+
+34
+00:02:08,866 --> 00:02:12,526
+The door. There’s a lemon in it, as big as you are.
+
+35
+00:02:12,526 --> 00:02:15,091
+You have to squeeze past, and it minds.
+
+36
+00:02:15,641 --> 00:02:18,761
+The hall. Somebody has tied it up with string,
+
+37
+00:02:18,761 --> 00:02:22,228
+every hook to every other hook, and gone home pleased.
+
+38
+00:02:22,778 --> 00:02:25,178
+The bath. There’s a fish in it.
+
+39
+00:02:25,178 --> 00:02:28,126
+It would like a towel, please, and some privacy.
+
+40
+00:02:28,776 --> 00:02:31,816
+The table. Four candles have sat down to dinner.
+
+41
+00:02:31,816 --> 00:02:34,680
+Nobody has served them, and they’re getting shorter.
+
+42
+00:02:35,330 --> 00:02:38,210
+The stairs. On the fifth step, there’s a golden glove.
+
+43
+00:02:38,210 --> 00:02:40,894
+It’s waving at you. Do wave back.
+
+44
+00:02:41,244 --> 00:02:45,764
+That one isn’t my idea. It’s from a Roman textbook, about eighty-five BC.
+
+45
+00:02:45,764 --> 00:02:49,744
+Put a golden hand at every fifth place, it says, and you won’t lose count.
+
+46
+00:02:50,194 --> 00:02:54,714
+The window. A bar of soap, the size of a mattress, is trying to climb out.
+
+47
+00:02:54,714 --> 00:02:56,097
+It keeps slipping.
+
+48
+00:02:56,747 --> 00:02:59,727
+The bed. There’s a trumpet in it, fast asleep.
+
+49
+00:02:59,727 --> 00:03:01,776
+It snores. You’d expect that.
+
+50
+00:03:03,126 --> 00:03:05,226
+The cupboard. Don’t open the cupboard.
+
+51
+00:03:05,226 --> 00:03:07,437
+It’s rice. It’s all rice.
+
+52
+00:03:08,187 --> 00:03:11,747
+The hatch. An umbrella went up the steps, and then it opened.
+
+53
+00:03:11,747 --> 00:03:13,985
+Now it’s stuck, and it blames the weather.
+
+54
+00:03:14,735 --> 00:03:19,615
+And the roof. The sky has been buttoned on to it, with ten big buttons.
+
+55
+00:03:19,615 --> 00:03:21,101
+Please don’t touch them.
+
+56
+00:03:21,851 --> 00:03:27,631
+The same old book says which pictures stay with you: the beautiful, the ugly and the ridiculous.
+
+57
+00:03:27,631 --> 00:03:31,967
+Anything ordinary falls out of your head. Like keys. Have you seen them?
+
+58
+00:03:33,517 --> 00:03:36,537
+Now the part that matters. It’s all gone.
+
+59
+00:03:36,537 --> 00:03:40,727
+At each place, say what was there. Out loud, if you’re alone.
+
+60
+00:03:41,177 --> 00:03:42,247
+The door.
+
+61
+00:03:47,297 --> 00:03:48,888
+The hall.
+
+62
+00:03:53,738 --> 00:03:54,608
+The bath.
+
+63
+00:03:59,458 --> 00:04:00,525
+The table.
+
+64
+00:04:05,375 --> 00:04:07,358
+The stairs. The fifth step.
+
+65
+00:04:12,208 --> 00:04:13,271
+The window.
+
+66
+00:04:18,121 --> 00:04:19,710
+The bed. Listen.
+
+67
+00:04:25,360 --> 00:04:27,066
+The cupboard. You were warned.
+
+68
+00:04:31,916 --> 00:04:32,858
+The hatch.
+
+69
+00:04:37,708 --> 00:04:38,700
+The roof.
+
+70
+00:04:44,650 --> 00:04:50,410
+Notice what you just did. I didn’t read you the list again. You went and fetched it.
+
+71
+00:04:50,410 --> 00:04:51,983
+That is the part that works.
+
+72
+00:04:52,333 --> 00:04:56,553
+In one experiment, some students read a text four times.
+
+73
+00:04:56,553 --> 00:05:00,533
+Others read it once, and then had to say what was in it, three times.
+
+74
+00:05:00,533 --> 00:05:05,007
+Five minutes later, the readers were ahead: eighty-three percent to seventy-one.
+
+75
+00:05:05,457 --> 00:05:08,657
+A week later, the readers had forty percent left.
+
+76
+00:05:08,657 --> 00:05:10,299
+The others had sixty-one.
+
+77
+00:05:10,849 --> 00:05:13,169
+Reading it again feels like learning.
+
+78
+00:05:13,169 --> 00:05:14,884
+Asking yourself is learning.
+
+79
+00:05:16,434 --> 00:05:20,554
+And now turn round. From the roof, back down to the door.
+
+80
+00:05:20,554 --> 00:05:22,514
+You say it, I’ll walk.
+
+81
+00:05:55,664 --> 00:05:58,224
+You never learned it backwards. Nobody does.
+
+82
+00:05:58,224 --> 00:06:00,923
+But you can walk through a house in either direction.
+
+83
+00:06:02,473 --> 00:06:06,013
+What’s it good for? Lists, names, the order of a speech.
+
+84
+00:06:06,013 --> 00:06:11,073
+In one study, people with ordinary memories practised for six weeks, half an hour at a time.
+
+85
+00:06:11,073 --> 00:06:13,421
+Four months later, they were still better at it.
+
+86
+00:06:13,771 --> 00:06:16,091
+It won’t make you understand anything.
+
+87
+00:06:16,091 --> 00:06:19,020
+Nobody has ever understood a lemon by putting it in a door.
+
+88
+00:06:19,470 --> 00:06:22,650
+And some people see no pictures in their minds at all.
+
+89
+00:06:22,650 --> 00:06:26,490
+In tests, they still knew just as well as anybody where things had been.
+
+90
+00:06:26,490 --> 00:06:28,160
+So let the places do the work.
+
+91
+00:06:28,510 --> 00:06:31,550
+Tomorrow, before breakfast, walk through it once more.
+
+92
+00:06:31,550 --> 00:06:34,052
+If you don’t, the house slowly empties.
+
+93
+00:06:35,502 --> 00:06:39,765
+For your next list, use your own house. Mine is full.
+
+94
+00:06:40,215 --> 00:06:43,247
+I’d see you out, but I still can’t find my...
+
+95
+00:06:44,797 --> 00:06:45,818
+Ah.
+
+96
+00:06:46,968 --> 00:06:48,588
+I never gave them a place.
+
+97
+00:06:48,588 --> 00:06:52,276
+And you walked past them every time, and didn’t say a word.
+
+98
+00:06:53,126 --> 00:06:58,166
+This video was created by Uio and Claude Code. Thanks for watching.
+
+99
+00:06:58,166 --> 00:06:59,528
+Don’t write that down.

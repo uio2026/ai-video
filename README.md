@@ -13,7 +13,7 @@ This is a showcase and not a ranking. Every film has its own subject, length and
 | Model | Coding tool | Films | Code only | Pictures | Footage | Recordings | Sampled instruments | Generated images |
 |---|---|---|---|---|---|---|---|---|
 | Claude Opus 5.5 | Claude Code | 27 | 8 | 19 | 4 | 2 | 3 | 0 |
-| Claude Opus 5.6 | Claude Code | 52 | 24 | 4 | 1 | 5 | 27 | 0 |
+| Claude Opus 5.6 | Claude Code | 53 | 24 | 4 | 1 | 5 | 28 | 0 |
 | `gpt-6-luna` | Codex | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
 | `gpt-6.2-astra` | Codex | 3 | 3 | 0 | 0 | 0 | 0 | 0 |
 | `gpt-6.3-astra` | Codex | 12 | 2 | 6 | 1 | 0 | 7 | 6 |
@@ -135,7 +135,7 @@ Origin says whose idea a film was:
 | 93 | **Testing, One, Two** · 试音，一、二 | Science | what sound is, how it becomes numbers, and the history of audio from the phonograph to headphones, cinema sound and today's software, told as a record with two sides and a dog that listens | 22:18 | [`2026-12/sound-video`](2026-12/sound-video/) | Code + pictures + recordings + sampled instruments | Requested | Claude Code | Claude Opus 5.6 | Finished |
 | 94 | **The Sun Would Like a Word** · 太阳有话要说 | Science | why the calendar needs leap days and once lost ten days, told by the patch of sunlight that crosses the floor of a church in Bologna every noon and is offended at having been called wrong | 6:17 | [`2026-12/noon-video`](2026-12/noon-video/) | Code + sampled instruments | Recommended | Claude Code | Claude Opus 5.6 | Finished |
 | 95 | **Left Over Right** · 左压右 | Guide | why shoelaces come undone, what holds a knot together, and three knots worth knowing, shown by one simulated rope | 4:24 | [`2026-12/knots-video`](2026-12/knots-video/) | Code + sampled instruments | Recommended | Claude Code | Claude Opus 5.6 | Finished |
-| 96 | **Don't Write This Down** · 别记下来 | Guide | how to remember a list by walking through a house, in a film that builds a memory palace in the viewer's head and then asks for everything back, also backwards | ~6 min | [`2026-12/memory-palace-video`](2026-12/memory-palace-video/) | Code + sampled instruments | Recommended | Claude Code | Claude Opus 5.6 | In progress |
+| 96 | **Don't Write This Down** · 别记下来 | Guide | how to remember a list by walking through a house, in a film that builds a memory palace in the viewer's head and then asks for everything back, also backwards | 7:05 | [`2026-12/memory-palace-video`](2026-12/memory-palace-video/) | Code + sampled instruments | Recommended | Claude Code | Claude Opus 5.6 | Finished |
 | 97 | **The Most Boring Box in the World** · 世界上最无聊的箱子 | History & culture | the shipping container, and what its eight corners did to ports, work and shops, with every scene set inside the same box | 5:36 | [`2026-12/container-video`](2026-12/container-video/) | Code + sampled instruments | Recommended | Claude Code | Claude Opus 5.6 | Finished |
 | 98 | **Sorry, But** · 对不起，但是 | Guide | how to apologize so that it holds, shown on one broken plate that is mended five wrong ways and then properly, in six pieces | ~5 min | [`2026-12/sorry-video`](2026-12/sorry-video/) | Code + sampled instruments | Recommended | Claude Code | Claude Opus 5.6 | Not started |
 | 99 | **Nobody Has Seen It** · 谁也没见过 | Science | the European eel, and more than two thousand years of trying to find out how it breeds, drawn as one line that swims away before anybody can pin it down | ~6 min | [`2026-12/eel-video`](2026-12/eel-video/) | Code + sampled instruments | Recommended | Claude Code | Claude Opus 5.6 | Not started |
