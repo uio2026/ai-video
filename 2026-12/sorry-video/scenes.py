@@ -42,7 +42,7 @@ def tailpath(x, t, up=1., y=50.):
     return o
 
 # ---------------------------------------------------------------- how it began, and five ways not to mend it
-SPIN = [(0., -46., 8.), (1.5, -24., 2.), (2.9, -6., -7.), (4.0, 7., -5.), (4.9, 11.5, 2.), (5.7, 14.5, 6.), (6.6, 18.4, 7.)]; GONE = 6.65; CRASH = 7.45; EDGE = 20.
+SPIN = [(0., -46., 8.), (1.5, -24., 2.), (2.9, -6., -7.), (4.0, 7., -5.), (4.9, 11.5, 2.), (5.7, 14.5, 6.), (6.6, 18.4, 7.)]; GONE = 6.65; CRASH = 7.62; EDGE = 20.
 @lru_cache(1)
 def _track():
     from scipy.interpolate import PchipInterpolator, CubicSpline
@@ -50,7 +50,7 @@ def _track():
 def going(t):
     u, P, far, hd = _track(); x, y = (np.interp(t, u, P[:, k]) for k in (0, 1)); v = float(np.interp(t + .05, u, far) - np.interp(t - .05, u, far)) / .1; k = ss(3.5, 6.2, t)
     p = rolling(x, y, math.degrees(np.interp(t, u, hd)), -4 * math.sin(t * 1.7) * (1 - k) + k * 9 * math.sin((t - 3.4) * 5.2), float(np.interp(t, u, far)))
-    if t > SPIN[-1][0]: s = t - SPIN[-1][0]; p = after(pose(EDGE + .5 + 9 * s, y, 0), after(pose(0, 0, 0, ((0, 1, 0), 165 * s + 260 * s * s)), after(pose(-EDGE - .5, -y, 0), p))); p[2] -= 340 * s * s
+    if t > SPIN[-1][0]: s = t - SPIN[-1][0]; f = max(s - .42, 0); p = after(pose(EDGE + .5 + 2.5 * s + 14 * f, y, 0), after(pose(0, 0, 0, ((0, 1, 0), 110 * s * s + 150 * f)), after(pose(-EDGE - .5, -y, 0), p))); p[2] -= 460 * f * f
     return p
 FRONT = {**LIGHT['evening'], 'lamp': (-34., -16., 60.)}
 def cold(s, t):

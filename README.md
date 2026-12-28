@@ -13,7 +13,7 @@ This is a showcase and not a ranking. Every film has its own subject, length and
 | Model | Coding tool | Films | Code only | Pictures | Footage | Recordings | Sampled instruments | Generated images |
 |---|---|---|---|---|---|---|---|---|
 | Claude Opus 5.5 | Claude Code | 27 | 8 | 19 | 4 | 2 | 3 | 0 |
-| Claude Opus 5.6 | Claude Code | 53 | 24 | 4 | 1 | 5 | 28 | 0 |
+| Claude Opus 5.6 | Claude Code | 54 | 24 | 4 | 1 | 5 | 29 | 0 |
 | `gpt-6-luna` | Codex | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
 | `gpt-6.2-astra` | Codex | 3 | 3 | 0 | 0 | 0 | 0 | 0 |
 | `gpt-6.3-astra` | Codex | 12 | 2 | 6 | 1 | 0 | 7 | 6 |
@@ -137,7 +137,7 @@ Origin says whose idea a film was:
 | 95 | **Left Over Right** · 左压右 | Guide | why shoelaces come undone, what holds a knot together, and three knots worth knowing, shown by one simulated rope | 4:24 | [`2026-12/knots-video`](2026-12/knots-video/) | Code + sampled instruments | Recommended | Claude Code | Claude Opus 5.6 | Finished |
 | 96 | **Don't Write This Down** · 别记下来 | Guide | how to remember a list by walking through a house, in a film that builds a memory palace in the viewer's head and then asks for everything back, also backwards | 7:05 | [`2026-12/memory-palace-video`](2026-12/memory-palace-video/) | Code + sampled instruments | Recommended | Claude Code | Claude Opus 5.6 | Finished |
 | 97 | **The Most Boring Box in the World** · 世界上最无聊的箱子 | History & culture | the shipping container, and what its eight corners did to ports, work and shops, with every scene set inside the same box | 5:36 | [`2026-12/container-video`](2026-12/container-video/) | Code + sampled instruments | Recommended | Claude Code | Claude Opus 5.6 | Finished |
-| 98 | **Sorry, But** · 对不起，但是 | Guide | how to apologize so that it holds, shown on one broken plate that is mended five wrong ways and then properly, in six pieces | ~5 min | [`2026-12/sorry-video`](2026-12/sorry-video/) | Code + sampled instruments | Recommended | Claude Code | Claude Opus 5.6 | In progress |
+| 98 | **Sorry, But** · 对不起，但是 | Guide | how to apologize so that it holds, shown on one broken plate that is mended five wrong ways and then properly, in six pieces | 4:36 | [`2026-12/sorry-video`](2026-12/sorry-video/) | Code + sampled instruments | Recommended | Claude Code | Claude Opus 5.6 | Finished |
 | 99 | **Nobody Has Seen It** · 谁也没见过 | Science | the European eel, and more than two thousand years of trying to find out how it breeds, drawn as one line that swims away before anybody can pin it down | ~6 min | [`2026-12/eel-video`](2026-12/eel-video/) | Code + sampled instruments | Recommended | Claude Code | Claude Opus 5.6 | In progress |
 | 100 | **Three Minutes, Tops** · 最多三分钟 | Guide | why everything takes longer than we think, told on a walk over felt hills by a film that promises to be over in three minutes | ~6 min | [`2026-12/nearly-there-video`](2026-12/nearly-there-video/) | Code + sampled instruments | Recommended | Claude Code | Claude Opus 5.6 | Not started |
 | 101 | **Six Dots** · 六个点 | History & culture | how Louis Braille made an alphabet for one fingertip, pressed into a single sheet of paper that can only be read when the light moves, with a last line that the viewer reads alone | ~6 min | [`2026-12/six-dots-video`](2026-12/six-dots-video/) | Code + sampled instruments | Recommended | Claude Code | Claude Opus 5.6 | Not started |
