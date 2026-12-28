@@ -41,7 +41,7 @@ LOW = dict(sund=_n(-.90, -.20, .30), sunc=(3.7, 2.7, 1.7), skyt=(.30, .45, .70),
 HIGH = dict(sund=_n(-.60, -.17, .62), sunc=(3.7, 3.5, 3.1), skyt=(.17, .40, .80), skyh=(.70, .82, .92))
 GLOOM = dict(sund=_n(-.7, .2, .5), sunc=(0., 0., 0.), skyt=(.40, .44, .50), skyh=(.56, .60, .64))
 # name: (number of the set, paint, light, the state in which its bounced light is worked out)
-SETS = {'cold': (0, GREY, DAY, (0, 0, 0)), 'hold': (1, RED, LOW, (1, 0, 0)), 'lorry': (2, OCHRE, HIGH, (.5, 0, 0)), 'ideal': (3, SEA, DAY, (1, 0, 0)), 'corner': (4, ORANGE, LOW, (0, 1, 0)), 'length': (5, BLUE, LOW, (1, 1, 0)),
+SETS = {'cold': (0, GREY, DAY, (0, 0, 0)), 'hold': (1, RED, LOW, (.815, 0, 0)), 'lorry': (2, OCHRE, HIGH, (.5, 0, 0)), 'ideal': (3, SEA, DAY, (1, 0, 0)), 'corner': (4, ORANGE, LOW, (0, 1, 0)), 'length': (5, BLUE, LOW, (0, 0, 0)),
         'docks': (6, SLATE, GLOOM, (1.02, 0, 0)), 'ports': (7, GREEN, DAY, (0, 0, 0)), 'shop': (8, ROSE, HIGH, (0, 0, 0)), 'shut': (0, CREAM, HIGH, (0, 0, 0)), 'end': (0, GREY, DAY, (0, 0, 0))}
 # ---------------------------------------------------------------- type
 _f, _k = {}, []

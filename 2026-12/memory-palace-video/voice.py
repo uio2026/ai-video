@@ -40,6 +40,8 @@ def first(x, sr):
     """What was said before the first real pause."""
     e = np.convolve(np.abs(x), np.ones(sr // 50) / (sr // 50), 'same') > .010; a = int(np.argmax(e)); n = int(.16 * sr); i = a + int(.18 * sr)
     while i < len(x) - n and e[i:i + n].any(): i += sr // 200
+    if i > 1.4 * sr:                                                               # it ran on without a pause: cut at the quietest moment of the first second
+        w = sr // 16; g = np.convolve(np.abs(x[:int(1.05 * sr)]), np.ones(w) / w, 'same'); i = int(.38 * sr) + int(np.argmin(g[int(.38 * sr):int(.98 * sr)])); y = x[:i].copy(); k = int(.03 * sr); y[-k:] *= np.linspace(1, 0, k); return y
     return x[:i + n // 2]
 def speak():
     import torch

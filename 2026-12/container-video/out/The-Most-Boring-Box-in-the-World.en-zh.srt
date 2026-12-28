@@ -1,0 +1,384 @@
+1
+00:00:02,300 --> 00:00:03,880
+This is a film about a box.
+这是一部关于箱子的片子。
+
+2
+00:00:03,880 --> 00:00:04,838
+I’m sorry.
+对不起。
+
+3
+00:00:07,688 --> 00:00:09,028
+There’s nothing in it.
+里面什么都没有。
+
+4
+00:00:09,028 --> 00:00:11,126
+I thought it best to be honest from the start.
+我觉得，还是一开始就说实话比较好。
+
+5
+00:00:11,676 --> 00:00:16,116
+It has no engine, no screen and no clever parts. The doors open.
+它没有发动机，没有屏幕，也没有什么巧妙的零件。门能开。
+
+6
+00:00:16,116 --> 00:00:18,613
+That’s the only thing it does, and you’ve just seen it.
+它就会这一样，你刚才已经看过了。
+
+7
+00:00:19,163 --> 00:00:22,603
+And it brought you your shoes, and very likely the chair you’re sitting on,
+可是，你的鞋是它送来的，你坐的椅子多半也是。
+
+8
+00:00:22,603 --> 00:00:25,161
+and it changed what half the world does for a living.
+半个世界靠什么谋生，也因为它变了样。
+
+9
+00:00:32,511 --> 00:00:33,800
+Watch the doors.
+请看门。
+
+10
+00:00:37,050 --> 00:00:42,790
+New York, 1954. A ship called the Warrior is being loaded for Germany.
+1954年，纽约。一艘叫“勇士号”的船正在装货，要开往德国。
+
+11
+00:00:42,790 --> 00:00:46,720
+Sacks, barrels, crates, cartons. One at a time.
+麻袋，木桶，板条箱，纸箱。一件一件来。
+
+12
+00:00:46,970 --> 00:00:49,030
+Somebody counted them. A hundred and ninety-four thousand,
+有人数过。一共十九万四千
+
+13
+00:00:49,030 --> 00:00:52,314
+five hundred and eighty-two pieces.
+五百八十二件。
+
+14
+00:00:52,764 --> 00:00:58,104
+It took six days to get them on board, and every single one had to be found a place, by hand.
+装船用了六天，每一件都得靠人手，给它找到位置。
+
+15
+00:00:58,104 --> 00:01:01,420
+It was hard, it was skilled, and people got hurt.
+这活儿很重，要手艺，也常有人受伤。
+
+16
+00:01:01,770 --> 00:01:07,490
+Some of it was whisky, and some of the whisky went missing. A docker’s pay, the joke went,
+有些货是威士忌，有些威士忌就不见了。当时有个笑话，说码头工人的工钱是
+
+17
+00:01:07,490 --> 00:01:11,022
+was twenty dollars a day, and all the Scotch you could carry home.
+一天二十美元，外加你搬得回家的全部威士忌。
+
+18
+00:01:14,672 --> 00:01:18,952
+Malcom McLean owned lorries, and a lorry earns nothing while it waits.
+马尔科姆·麦克莱恩是开卡车公司的。卡车一等，就不挣钱。
+
+19
+00:01:18,952 --> 00:01:20,855
+At the docks, it waited.
+而到了码头，就得等。
+
+20
+00:01:21,405 --> 00:01:26,865
+Everybody else was trying to unload faster. McLean’s idea was not to unload at all.
+别人都在想怎么卸得更快。麦克莱恩的主意是，根本不卸。
+
+21
+00:01:26,865 --> 00:01:29,799
+Leave everything in the box, and move the box.
+东西留在箱子里，搬箱子。
+
+22
+00:01:30,249 --> 00:01:35,749
+He didn’t invent it. There had been boxes on trains, carts and ships for more than a century.
+箱子不是他发明的。火车上，马车上，船上，用箱子早就用了一百多年。
+
+23
+00:01:35,749 --> 00:01:39,718
+But he saw that the box was the easy part. Everything round it had to change.
+但他看出来了：箱子好办，要改的是箱子周围的一切。
+
+24
+00:01:43,368 --> 00:01:49,628
+On the twenty-sixth of April 1956, an old tanker called the Ideal X left Newark for Houston,
+1956年4月26日，一艘叫“理想X号”的旧油轮，从纽瓦克开往休斯敦，
+
+25
+00:01:49,628 --> 00:01:53,994
+with fifty-eight boxes on her deck. Loading them had taken less than eight hours.
+甲板上放着五十八只箱子。装上去，还不到八小时。
+
+26
+00:01:54,344 --> 00:01:58,204
+To load a ton by hand cost five dollars and eighty-three cents.
+用人手装一吨货，要五美元八十三美分。
+
+27
+00:01:58,204 --> 00:02:01,263
+With the box, it was less than sixteen cents.
+用箱子，不到十六美分。
+
+28
+00:02:01,713 --> 00:02:06,893
+That was the company’s own arithmetic, and it left out the ships, the cranes and the harbours.
+这是公司自己算的账，船、吊车和码头的钱都没算进去。
+
+29
+00:02:06,893 --> 00:02:09,448
+But still. Sixteen cents.
+不过，也还是……十六美分。
+
+30
+00:02:13,198 --> 00:02:16,518
+Now for the part that really matters. It isn’t the box.
+现在来看真正要紧的部分。不是箱子。
+
+31
+00:02:16,518 --> 00:02:17,521
+It’s the corner.
+是角。
+
+32
+00:02:18,171 --> 00:02:22,831
+A block of steel with holes in it, eight to a box. A crane can take hold of it.
+一块带孔的钢，每只箱子八个。吊车可以抓住它。
+
+33
+00:02:22,831 --> 00:02:25,551
+Or a lock goes in, and makes a quarter of a turn.
+或者插进一把锁，转四分之一圈。
+
+34
+00:02:26,501 --> 00:02:29,120
+That’s it. That was the exciting bit.
+就这样。最精彩的部分已经演完了。
+
+35
+00:02:29,670 --> 00:02:34,750
+An engineer called Keith Tantlinger worked it out, and McLean’s company held the patents.
+这是工程师基思·坦特林格想出来的，专利在麦克莱恩的公司手里。
+
+36
+00:02:34,750 --> 00:02:38,271
+In January 1963, it let everybody use them.
+1963年1月，公司把专利开放给了所有人。
+
+37
+00:02:38,721 --> 00:02:41,861
+A lock that only fits your own boxes is worth something.
+只配得上自家箱子的锁，值点钱。
+
+38
+00:02:41,861 --> 00:02:44,669
+A lock that fits everybody’s is worth rather more.
+配得上所有箱子的锁，值钱得多。
+
+39
+00:02:48,219 --> 00:02:50,779
+Then they had to agree how long a box is.
+接下来，大家得商量好，箱子该有多长。
+
+40
+00:02:50,779 --> 00:02:53,294
+It took years. There were committees.
+商量了好多年。还成立了委员会。
+
+41
+00:02:53,944 --> 00:02:59,944
+McLean’s boxes were thirty-five feet long. The big company in the Pacific had twenty-four.
+麦克莱恩的箱子长三十五英尺。太平洋上的那家大公司，用二十四英尺。
+
+42
+00:02:59,944 --> 00:03:02,447
+So the standard became twenty, and forty.
+于是，标准定为二十，和四十。
+
+43
+00:03:02,797 --> 00:03:04,497
+Which was nobody’s box.
+谁家的箱子都不是这个尺寸。
+
+44
+00:03:04,497 --> 00:03:06,197
+That’s how you know that it was fair.
+可见很公平。
+
+45
+00:03:11,147 --> 00:03:14,367
+A box needs a crane, and somebody to drive it.
+搬箱子，要一台吊车，和一个开吊车的人。
+
+46
+00:03:14,367 --> 00:03:16,310
+It doesn’t need twenty men in the hold.
+不再需要船舱里的二十个人。
+
+47
+00:03:16,960 --> 00:03:21,560
+On the docks of Manhattan, nine tenths of the work disappeared in about ten years.
+曼哈顿的码头上，大约十年之间，十分之九的活儿没有了。
+
+48
+00:03:21,560 --> 00:03:25,925
+The ships went across the river to New Jersey, where there was room for the boxes.
+船都去了河对岸的新泽西，那边有地方放箱子。
+
+49
+00:03:26,575 --> 00:03:28,495
+Some of the men were looked after.
+有些人得到了安置。
+
+50
+00:03:28,495 --> 00:03:33,475
+In New York, their union won them a full year’s pay, whether there was work or not.
+在纽约，工会替他们争取到了全年的工资，不管有没有活儿干。
+
+51
+00:03:33,475 --> 00:03:38,129
+In English port towns, twenty years later, there were still fewer jobs than elsewhere.
+而在英格兰的港口城镇，二十年之后，工作还是比别处少。
+
+52
+00:03:38,779 --> 00:03:40,719
+They had known how to load a ship.
+他们曾经知道，怎样装满一艘船。
+
+53
+00:03:40,719 --> 00:03:43,676
+It’s a great deal to know, and nobody asked them again.
+那是很大的学问，后来再也没有人问过他们。
+
+54
+00:03:49,326 --> 00:03:51,866
+The ports that won had mostly been mud.
+赢了的港口，原先大多是烂泥地。
+
+55
+00:03:51,866 --> 00:03:56,603
+A marsh in New Jersey. A small harbour in Suffolk, called Felixstowe.
+新泽西的一片沼泽。英国萨福克郡的一个小港，叫费利克斯托。
+
+56
+00:03:56,953 --> 00:04:00,333
+One study looked at trade between rich countries, over twenty years,
+有一项研究，看了富裕国家之间二十年的贸易，
+
+57
+00:04:00,333 --> 00:04:04,573
+and gave the box the credit for a rise of about seven hundred percent.
+认为箱子带来的增长，大约是百分之七百。
+
+58
+00:04:04,573 --> 00:04:08,703
+That’s more than any trade agreement. And nobody ever held a summit about the box.
+比任何贸易协定都多。可从来没有人为箱子开过峰会。
+
+59
+00:04:12,453 --> 00:04:16,673
+When it costs next to nothing to move a thing, it hardly matters where it’s made.
+搬一样东西几乎不花钱的时候，在哪儿做，就不那么要紧了。
+
+60
+00:04:16,673 --> 00:04:21,213
+So a shirt is sewn here, from cloth woven there, with buttons from somewhere else.
+于是一件衬衫，在这里缝，布在那里织，扣子又来自别处。
+
+61
+00:04:21,663 --> 00:04:26,623
+That made many things cheap, and some places rich, and some factories very quiet.
+很多东西因此便宜了，有些地方富了，有些工厂静了下来。
+
+62
+00:04:26,623 --> 00:04:29,431
+The box had no opinion. It’s a box.
+箱子没有意见。它是箱子。
+
+63
+00:04:32,981 --> 00:04:34,335
+So what’s in this one?
+那么，这一只里装着什么？
+
+64
+00:04:37,385 --> 00:04:39,385
+It won’t open. It’s sealed.
+打不开，上了封条。
+
+65
+00:04:39,385 --> 00:04:45,545
+And I don’t know what’s in it, and neither does the crane, or the ship. The driver has a number.
+里面是什么，我不知道，吊车不知道，船也不知道。司机手里只有一个号码。
+
+66
+00:04:45,545 --> 00:04:48,761
+It could be pianos. It could be eleven tonnes of garlic.
+可能是钢琴。也可能是十一吨大蒜。
+
+67
+00:04:49,311 --> 00:04:51,291
+And that’s the invention, really.
+其实，这才是真正的发明。
+
+68
+00:04:51,291 --> 00:04:54,574
+A world that works because nobody has to look inside.
+一个谁也不用往里看，照样转得动的世界。
+
+69
+00:04:56,524 --> 00:05:01,264
+In 2025, about two hundred and eighty million boxes were carried by sea.
+2025年，大约有两亿八千万只箱子走了海路。
+
+70
+00:05:01,264 --> 00:05:06,200
+Fewer than fifteen hundred fell in. The rest arrived, and nobody said a word about it.
+掉进海里的，不到一千五百只。其余的都到了，谁也没提起过。
+
+71
+00:05:06,750 --> 00:05:07,888
+This was one of them.
+这是其中的一只。
+
+72
+00:05:10,338 --> 00:05:14,958
+If something in your room came from far away, it was probably in here first.
+你房间里要是有什么东西来自远方，它多半先在这里面待过。
+
+73
+00:05:14,958 --> 00:05:19,917
+It was dark, it took weeks, and nothing happened. Nothing at all.
+一片漆黑，一待几个星期，什么也没发生。什么都没有。
+
+74
+00:05:20,667 --> 00:05:23,107
+It’s the most boring box in the world.
+这是世界上最无聊的箱子。
+
+75
+00:05:23,107 --> 00:05:24,749
+I take back the apology.
+刚才那句对不起，我收回。
+
+76
+00:05:25,999 --> 00:05:29,399
+This video was created by Uio and Claude Code.
+本片由 Uio 和 Claude Code 制作。
+
+77
+00:05:29,399 --> 00:05:31,697
+Thanks for watching. Mind the doors.
+感谢观看。小心，要关门了。
