@@ -1,53 +1,61 @@
 # Don't Write This Down · 别记下来
 
-The film reads out a shopping list of ten things, once, and asks for it back. Most viewers will have lost half of it. Then it takes them for a walk through a small white house. At the end they say the whole list, and then they say it backwards.
+The film reads out a shopping list of ten things, once, and asks for it back. Most viewers will have lost some of it. Then it takes them for a walk through a small white house, four times. At the end they say the whole list, and then they say it backwards. The narrator can't find his keys.
 
 ## Goal
 
 Let a viewer build one memory palace and use it before the film is over, and know what this old trick is good for, what it isn't, and why asking yourself beats reading again.
 
-- **Narration:** English, voice by coin flip when production starts
+- **Narration:** English, male voice (coin flip), invented for this film with Qwen3-TTS from a written description: a retired teacher, kind and a little absent-minded
 - **Subtitles:** English-Chinese
 - **Input:** Code + sampled instruments
 - **Origin:** Recommended
 
-## The plan
+## How it looks and sounds
 
-**Hook.** "Lemons. String. A fish. Candles. Gloves. Soap. A trumpet. Rice. An umbrella. Ten buttons. Don't write this down." A pause. "Now you." The picture waits, politely, for much too long.
+**The idea.** A place remembers for you. The same ten corners return four times: empty, full, empty again, and backwards. By the third time the viewer sees things in them that are not in the picture.
 
-**Story.** The house is walked through four times, always by the same way.
+**Material and light.** A limewashed house on a Greek island. The walls have no colour of their own. They take it from the sky and from whatever stands in the room, because the light is really bounced about: `bake.py` works out for every point of the house what reaches it from the sun, the sky, the candles and the coloured things. The four walks are morning, noon, late afternoon and dusk.
 
-1. *Empty.* Ten places in a fixed order, from the front door to the roof. Nothing to learn yet, only a way to go.
-2. *Full.* At every place something ridiculous is going on. A lemon as big as the door has to be squeezed past, and it minds. The fish is in the bath and has asked for a towel. On the fifth step lies a golden glove, because a Roman textbook of about 85 BC says to put a golden hand at every fifth place, so that nobody loses count. The same book asks for pictures that are beautiful, ugly or comic, since ordinary ones don't stay.
-3. *Empty again.* The places are bare, and the film stops at each one until the viewer has said what was there. Only then does it come back. This is the real lesson: getting something out of your head fixes it better than putting it in once more.
-4. *Backwards,* from the roof to the door, quickly. Nobody learned the list backwards, and it works anyway.
+**Palette.** Lime white and grey stone, with one strong colour for each of the ten things and none for anything else.
 
-Between the walks: Simonides and the hall that fell in, told briefly and without jokes, with the remark that Quintilian already took it for a fable. What six weeks of practice did for people with ordinary memories. Then the limits: it keeps lists, names and the order of a speech, but it doesn't make anybody understand anything, and without another walk tomorrow the house empties.
+**Composition.** Always at the eye level of somebody walking. The things are far too big.
 
-**Running joke.** The narrator is looking for the keys the whole time. They are the one thing that was never given a place.
+**What it doesn't do.** No brain with glowing lines, no palace with columns, no ticks or scores.
 
-**The idea, as something one can see.** A place remembers for you. The same ten corners return four times, and by the third time the viewer sees things in them that are not in the picture.
+**Sound.** Each place has four notes on a plucked string, and the ten together are a tune. On the third walk the notes come first and the thing after them. On the fourth the tune is played backwards, note for note.
 
-**Material and light.** A limewashed house on a Greek island, like the one Simonides came from: thick walls, rounded corners, worn steps. The walls have no colour of their own and take it from the sky, so the four walks are morning, noon, late afternoon and dusk. Strong colour belongs only to the ten things.
+**The pauses are the film.** On the third walk nothing appears until at least 2.4 seconds after the place has been named, and `verify.py` checks that. The captions never give an answer away.
 
-**Composition.** Always at the eye level of somebody walking, and one walk is one shot. The things are far too big and are cut off by the frame.
+[CREDITS.md](CREDITS.md) lists the sources and what the film simplifies.
 
-**What it won't do.** No brain with glowing lines, no palace with columns, no floating icons, no ticks or scores. No pale studio background as in *Left Over Right*, and no patch of sunlight that travels across a floor as in *The Sun Would Like a Word*.
+## Watch
 
-**Sound.** Each place has its own short figure on a plucked string, and the ten together are a tune. In the third walk the tune comes first and the thing after it. In the fourth it is played backwards, and has to be written so that it is still a good tune.
+After a build, `out/Dont-Write-This-Down.mp4` is the film (1920 × 1080, 30 fps, stereo, open captions, 7:08). Caption files lie beside it in English, Chinese and both. The covers are `cover.jpg`, `cover-vertical.jpg`, `cover-4x3.jpg` and `cover-3x4.jpg`.
 
-## Main facts and sources
+## Rebuild
 
-- Striking, ugly or comic images, going over the places again and again, and the golden hand at the fifth place: [*Rhetorica ad Herennium*, book 3](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Rhetorica_ad_Herennium/3*.html), read for this plan.
-- Simonides and the banquet, from Cicero's *De oratore*, and the doubts about it: [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/archives/sum2008/entries/mental-imagery/ancient-imagery-mnemonics.html).
-- Six weeks of training, 40 times 30 minutes, improved recall more than memory training of another kind or none, and the difference was still there four months later: [Dresler and others, *Neuron*, 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5439266).
-- The method beats plain repetition, but the studies are mostly weak: [systematic review and meta-analysis, *British Journal of Psychology*, 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12514325/).
-- After five minutes those who had read again remembered more, 81 against 75 percent. After a week those who had tested themselves did, 61 against 40: [Roediger and Karpicke, 2006, as reported by Washington University](https://source.washu.edu/2006/03/repeated-testtaking-better-for-retention-than-repeated-studying/).
+Needs Python 3.10 or later, FFmpeg with libx264 on PATH, a graphics card with OpenGL 4.3 (compute shaders), and about 16 GB of memory for the voice. Tested on Windows 11; Linux should work with the same packages but was not tested, and macOS has no OpenGL 4.3. Nothing is paid for.
 
-## Care
+The narrator comes from [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS), which lives in its own Python environment. `voice.py` uses the environment and the models that [You Have Arrived](../you-have-arrived-video/README.md#rebuild) sets up, so follow that film's steps for the voice first.
 
-- Check before the script is written: the four percentages in the paper itself, the date and unknown author of the *Rhetorica ad Herennium*, and how many of ten spoken words people usually keep, since the hook depends on it.
-- Don't give numbers of words for the training study unless they are found in its supplement. The article prints only the statistics.
-- Don't promise that everybody will get all ten. Some people see no pictures in their minds. Find out what is known about whether the places still help them, and say it kindly.
-- The list has to work in both languages. The pictures must not depend on English puns, and each thing needs a short Chinese name.
-- The pauses are the film. Each has to be long enough to answer in, and the captions must not give the answer away.
+```powershell
+python -m pip install -r requirements.txt
+./build.ps1
+```
+
+On Linux run `./build.sh`. The first run downloads the typefaces and the sound font and works out the light, which takes about six minutes. `./clean.ps1` and `./clean.sh` remove rendered output and the baked light, and keep the downloads and the recorded speech.
+
+Run one step with its name, for example `./build.ps1 sound export`. While working on a scene, `python film.py sheet NAME shot,shot` puts a frame for each caption on `build/check/NAME.jpg`, and `python film.py render shot` renders only that shot again and joins the film.
+
+| File | Purpose |
+|---|---|
+| `script.py` | the narration in English and Chinese, the description of the voice, and the film's settings |
+| `house.glsl` | the house, the ten things and the four times of day |
+| `bake.py`, `bake.glsl` | how light bounces about in the house |
+| `picture.glsl`, `look.py` | surfaces, shadows and reflections; the way through the house, type and captions |
+| `scenes.py` | one function for each shot |
+| `voice.py` | the narrator, the time of every word, and the timeline |
+| `score.py`, `band.py` | music, noises and the mix; filters and the sound-font player |
+| `film.py`, `covers.py` | rendering; the covers |
+| `verify.py` | the checks on the finished file, and on the facts |
