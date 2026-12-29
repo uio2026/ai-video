@@ -1,0 +1,329 @@
+1
+00:00:01,700 --> 00:00:03,320
+This is one single cell.
+这是一个细胞，只有一个。
+
+2
+00:00:03,320 --> 00:00:06,078
+It has no brain, no nerves, and no plans.
+它没有大脑，没有神经，也没有计划。
+
+3
+00:00:07,128 --> 00:00:09,989
+In a few minutes, it’s going to design a railway.
+再过几分钟，它将设计出一张铁路网。
+
+4
+00:00:11,439 --> 00:00:12,611
+Watch it think.
+看，它在思考。
+
+5
+00:00:13,861 --> 00:00:16,352
+No. It can’t think. Just watch it.
+不对，它不会思考。看着就好。
+
+6
+00:00:23,002 --> 00:00:24,982
+That was the title. It didn’t notice.
+刚才那是片名。它没注意到。
+
+7
+00:00:26,832 --> 00:00:32,432
+It’s called Physarum polycephalum. It isn’t a plant, and it isn’t an animal.
+它叫多头绒泡菌。它不是植物，也不是动物。
+
+8
+00:00:32,432 --> 00:00:35,730
+People call it a slime mould. It isn’t a mould, either.
+人们叫它黏菌，可它也不是真菌。
+
+9
+00:00:36,380 --> 00:00:40,380
+One cell can have millions of nuclei and cover a whole table.
+一个细胞可以有上百万个细胞核，铺满一整张桌子。
+
+10
+00:00:40,380 --> 00:00:42,893
+It creeps a centimetre or more in an hour.
+它一小时能爬一厘米，甚至更远。
+
+11
+00:00:43,543 --> 00:00:46,663
+It even has a sort of memory, but it keeps it on the floor.
+它甚至有某种记忆，不过是存在地上的。
+
+12
+00:00:46,663 --> 00:00:52,337
+Where it has been, it leaves slime, and where there’s slime, it would rather not go again.
+爬过的地方会留下黏液，有黏液的地方，它就不太想再去。
+
+13
+00:00:53,187 --> 00:00:58,287
+I should say that this one is a simulation. It started with the first picture,
+要说明一下，这一个是模拟出来的。它从第一个画面就开始生长，
+
+14
+00:00:58,287 --> 00:01:02,619
+it follows a few simple rules, and I’m not allowed to touch it until the end.
+只遵守几条简单的规则。结束之前，我不许碰它。
+
+15
+00:01:04,469 --> 00:01:08,670
+In the year 2000, researchers in Japan put one in a maze.
+2000年，日本的研究人员把它放进了一座迷宫。
+
+16
+00:01:09,720 --> 00:01:13,400
+First, it goes everywhere. Every corner, every dead end.
+一开始，它哪儿都去。每个角落，每条死路。
+
+17
+00:01:13,400 --> 00:01:16,506
+It isn’t looking for the way. It’s trying all of them at once.
+它不是在找路，而是同时把每条路都走一遍。
+
+18
+00:01:18,756 --> 00:01:21,215
+Then they put food at both ends.
+然后，他们在两头放上食物。
+
+19
+00:01:23,265 --> 00:01:26,165
+And now it lets go. First of the dead ends.
+现在，它开始放手。先放弃死路，
+
+20
+00:01:26,165 --> 00:01:27,747
+Then of the longer ways round.
+再放弃绕远的路。
+
+21
+00:01:30,797 --> 00:01:33,817
+A few hours later there’s a single tube left,
+几个小时后，只剩下一根管子，
+
+22
+00:01:33,817 --> 00:01:35,662
+and it takes the shortest way.
+走的正是最短的路。
+
+23
+00:01:37,112 --> 00:01:39,408
+Brilliant! What foresight!
+太聪明了！多有远见！
+
+24
+00:01:40,058 --> 00:01:43,454
+I mean: no. No foresight. I do apologize.
+我是说：不，没有远见。非常抱歉。
+
+25
+00:01:45,804 --> 00:01:49,204
+So how does it do it? Come closer.
+那它是怎么做到的？靠近一点。
+
+26
+00:01:49,204 --> 00:01:51,736
+This is one of its tubes, and it pulses.
+这是它的一根管子，它在搏动。
+
+27
+00:01:52,586 --> 00:01:57,399
+Everything inside flows one way for about a minute, and then it flows back.
+里面的东西朝一个方向流大约一分钟，然后再流回来。
+
+28
+00:01:58,649 --> 00:02:00,909
+Here the way divides. One side is shorter.
+路在这里分成两条。其中一条短一些，
+
+29
+00:02:00,909 --> 00:02:03,215
+So more gets through on that side.
+所以那一边流过的更多。
+
+30
+00:02:04,465 --> 00:02:06,545
+And now the whole secret.
+全部的秘密就在这里。
+
+31
+00:02:06,545 --> 00:02:11,370
+A tube with a lot of flow gets thicker. A tube with little flow gets thinner.
+流得多的管子会变粗，流得少的管子会变细。
+
+32
+00:02:12,620 --> 00:02:16,200
+Thicker, so more flows. More flows, so it gets thicker.
+变粗，就流得更多；流得更多，就变得更粗。
+
+33
+00:02:16,200 --> 00:02:18,207
+And the other one starves.
+另一根，就慢慢饿死了。
+
+34
+00:02:20,257 --> 00:02:22,497
+Nobody has compared the two.
+没有谁比较过这两条路。
+
+35
+00:02:22,497 --> 00:02:24,809
+Nobody here even knows that there were two.
+这里甚至没有谁知道，曾经有两条路。
+
+36
+00:02:27,359 --> 00:02:29,819
+In 2010, it got a map.
+2010年，它得到了一张地图。
+
+37
+00:02:29,819 --> 00:02:34,352
+This is the land around Tokyo, with thirty-six flakes of oats, one for each town.
+这是东京周围的土地，放着三十六片燕麦，每座城镇一片。
+
+38
+00:02:35,002 --> 00:02:39,075
+The bright parts are mountains and sea. It keeps away from light.
+明亮的地方是山和海。它会避开光。
+
+39
+00:02:39,725 --> 00:02:41,985
+It starts in Tokyo. And off it goes.
+它从东京出发。这就上路了。
+
+40
+00:02:41,985 --> 00:02:46,860
+Yokohama. Chiba. Utsunomiya. And it’s never even bought a ticket.
+横滨，千叶，宇都宫。它可连一张票都没买过。
+
+41
+00:02:49,510 --> 00:02:50,970
+And then it tidies up, as before.
+然后，和刚才一样，它开始收拾。
+
+42
+00:02:50,970 --> 00:02:53,276
+In the laboratory, that took about a day.
+在实验室里，这花了大约一天。
+
+43
+00:02:58,826 --> 00:03:00,816
+And here’s the real railway.
+而这是真正的铁路。
+
+44
+00:03:03,466 --> 00:03:08,186
+They measured both. The length of all the lines together: about the same.
+他们把两者都量了一遍。线路总长：差不多。
+
+45
+00:03:08,186 --> 00:03:10,627
+How direct the journeys are: the same.
+路线有多直接：一样。
+
+46
+00:03:11,477 --> 00:03:15,137
+What happens if one line breaks? There the railway was better.
+如果断了一条线呢？这一点，铁路更强。
+
+47
+00:03:15,137 --> 00:03:19,588
+Four breaks in a hundred would cut somebody off. With the slime, fourteen.
+一百次断线里，铁路有四次会让某地断联。黏菌是十四次。
+
+48
+00:03:20,638 --> 00:03:24,558
+Still. One cell, one day, against generations of engineers.
+话虽如此。一个细胞，一天时间，对阵几代工程师。
+
+49
+00:03:24,558 --> 00:03:25,830
+It’s a genius!
+真是个天才！
+
+50
+00:03:26,880 --> 00:03:27,806
+No.
+不是。
+
+51
+00:03:29,556 --> 00:03:34,856
+It didn’t know about trains. It didn’t choose the towns: somebody put them there.
+它不知道什么是火车。城镇也不是它选的，是别人摆好的。
+
+52
+00:03:34,856 --> 00:03:37,312
+It never had to buy land, or win a vote.
+它不必买地，也不必争取选票。
+
+53
+00:03:38,162 --> 00:03:42,252
+It isn’t always this good, either. Every dish came out a little different.
+它也不是每次都这么好。每个培养皿的结果都不太一样。
+
+54
+00:03:42,252 --> 00:03:44,559
+And it would have done all of it for breadcrumbs.
+而且，换成面包屑，它也照做不误。
+
+55
+00:03:45,609 --> 00:03:48,849
+What’s true is smaller, and I think it’s better.
+真相没那么惊人，但我觉得更有意思。
+
+56
+00:03:48,849 --> 00:03:52,101
+A good network can grow without anybody who sees the whole of it.
+一张好的网络，可以在没有谁看见全局的情况下长出来。
+
+57
+00:03:53,951 --> 00:03:58,811
+So people have turned slime moulds into formulas, and left out the slime.
+于是，人们把黏菌写成了公式，省去了黏液。
+
+58
+00:03:58,811 --> 00:04:03,913
+One was tried on road maps. Another has traced the threads of gas between the galaxies.
+有一个用在公路图上，另一个描出了星系之间的气体细丝。
+
+59
+00:04:06,663 --> 00:04:09,209
+Now I’m allowed to touch it. Once.
+现在，我可以碰它了。只许一次。
+
+60
+00:04:11,459 --> 00:04:12,352
+Sorry.
+对不起。
+
+61
+00:04:14,002 --> 00:04:16,102
+It doesn’t know that it’s been cut.
+它不知道自己被切断了。
+
+62
+00:04:16,102 --> 00:04:21,384
+Here, a little less is flowing. There, a little more. That’s all the news it ever gets.
+这里流得少了一点，那里流得多了一点。它能得到的消息，仅此而已。
+
+63
+00:04:23,634 --> 00:04:28,605
+This video was created by Uio and Claude Code. Thanks for watching.
+本片由 Uio 和 Claude Code 制作。感谢观看。
+
+64
+00:04:30,855 --> 00:04:34,030
+And while I was saying that, it’s found another way.
+而就在我说这句话的时候，它已经找到了另一条路。
+
+65
+00:04:35,280 --> 00:04:36,168
+Brilliant.
+太聪明了。
+
+66
+00:04:38,018 --> 00:04:39,444
+I’m leaving it at that.
+这次，我就不改口了。

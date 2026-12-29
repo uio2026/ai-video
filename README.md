@@ -13,7 +13,7 @@ This is a showcase and not a ranking. Every film has its own subject, length and
 | Model | Coding tool | Films | Code only | Pictures | Footage | Recordings | Sampled instruments | Generated images |
 |---|---|---|---|---|---|---|---|---|
 | Claude Opus 5.5 | Claude Code | 27 | 8 | 19 | 4 | 2 | 3 | 0 |
-| Claude Opus 5.6 | Claude Code | 58 | 24 | 4 | 1 | 5 | 33 | 0 |
+| Claude Opus 5.6 | Claude Code | 59 | 24 | 4 | 1 | 5 | 34 | 0 |
 | `gpt-6-luna` | Codex | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
 | `gpt-6.2-astra` | Codex | 3 | 3 | 0 | 0 | 0 | 0 | 0 |
 | `gpt-6.3-astra` | Codex | 12 | 2 | 6 | 1 | 0 | 7 | 6 |
@@ -142,7 +142,11 @@ Origin says whose idea a film was:
 | 100 | **Three Minutes, Tops** · 最多三分钟 | Guide | why everything takes longer than we think, told on a walk over felt hills by a film that promises to be over in three minutes | 6:55 | [`2026-12/nearly-there-video`](2026-12/nearly-there-video/) | Code + sampled instruments | Recommended | Claude Code | Claude Opus 5.6 | Finished |
 | 101 | **Six Dots** · 六个点 | History & culture | how Louis Braille made an alphabet for one fingertip, pressed into a single sheet of paper that can only be read when the light moves, with a last line that the viewer reads alone | 6:29 | [`2026-12/six-dots-video`](2026-12/six-dots-video/) | Code + sampled instruments | Recommended | Claude Code | Claude Opus 5.6 | Finished |
 | 102 | **Twice as Likely** · 风险翻倍 | Guide | what a doubled risk really means, counted out on a table in seven thousand grains of rice, with one red grain that becomes two | 5:51 | [`2026-12/twice-as-likely-video`](2026-12/twice-as-likely-video/) | Code + sampled instruments | Recommended | Claude Code | Claude Opus 5.6 | Finished |
-| 103 | **It Has No Idea** · 它什么都不知道 | Science | how a slime without a brain solved a maze and drew something like Tokyo's railway, grown on screen by a simulation that is never reset | ~6 min | [`2026-12/slime-video`](2026-12/slime-video/) | Code + sampled instruments | Recommended | Claude Code | Claude Opus 5.6 | Not started |
+| 103 | **It Has No Idea** · 它什么都不知道 | Science | how a slime without a brain solved a maze and drew something like Tokyo's railway, grown on screen by a simulation that is never reset | 4:44 | [`2026-12/slime-video`](2026-12/slime-video/) | Code + sampled instruments | Recommended | Claude Code | Claude Opus 5.6 | Finished |
+
+### It Has No Idea · 它什么都不知道
+
+A yellow drop on a dark plate. It has no brain, no nerves and no plans, and in a few minutes it's going to design a railway. The slime in this film is a simulation that starts with the first picture and is never reset: it creeps across its own title, fills a maze and lets go of everything but the shortest way, and spreads over a map of the land round Tokyo until a network is left that comes close to the real one. The narrator admires its foresight and has to take that back every time. At the end he may touch it once, with a scalpel. While he is still talking, it has found another way. See [the film and production notes](2026-12/slime-video/).
 
 ### Twice as Likely · 风险翻倍
 
