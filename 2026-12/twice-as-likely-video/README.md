@@ -1,53 +1,61 @@
 # Twice as Likely · 风险翻倍
 
-A headline says that something doubles your risk. The film pours seven thousand grains of rice onto a table and asks where the doubling is. It is there: one grain has become two.
+A headline says that something doubles your risk. The film spells the headline in seven thousand grains of rice, knocks on the table, and asks you to find the doubling. It is there: one grain has become two.
 
 ## Goal
 
-Let a viewer read the next frightening or cheerful number in the news calmly: ask "twice of what?", turn a percentage into people one can count, and know why a positive test is often not what it seems.
+Let a viewer read the next frightening or cheerful number in the news calmly: ask "out of how many?", turn a percentage into people one can count, and know why a positive test is often not what it seems.
 
-- **Narration:** English, voice by coin flip when production starts
+- **Narration:** English, female voice (coin flip), invented for this film with Qwen3-TTS from a written description: a woman who read the evening news for twenty years and has given it up, quick, exact and dry
 - **Subtitles:** English-Chinese
 - **Input:** Code + sampled instruments
 - **Origin:** Recommended
 
-## The plan
+## How it looks and sounds
 
-**Hook.** "This doubles your risk." The word DOUBLES fills the screen. Then a hand's breadth of rice, and a red grain that one has to look for. "Here's your risk. Found it? Good. Now there are two."
+**The idea.** A headline and the people it is about are made of the same rice. Each headline is spelled out in grains. A knock on the table shakes it apart, and what is left can be counted. The red grains are the people to whom it happens.
 
-**Story.**
+**The numbers are really there.** Whenever the film says a number of people, that many grains lie on the table, and that many of them are red. `verify.py` counts them. The one exception is the lottery, which would need 900 kilos of rice, and the narrator says so.
 
-1. *October 1995.* A warning goes out in Britain: new contraceptive pills double the danger of a blood clot. Many women stop taking them. The table shows what the studies had found: about one in 7,000 before, about two in 7,000 now.
-2. *What the headline cost.* An estimated 13,000 additional abortions the next year. Said once, quietly, without a joke. The grains stay still.
-3. *Both halves of the trick.* The same change can be called "100 percent" or "one in 7,000". The film shows how advertising takes the large number for the benefit and the small one for the harm.
-4. *Twice of what?* The viewer gets three headlines and pours the rice for each. One of them really is alarming.
-5. *The test.* A thousand grains, ten of them red, and a sieve that is right nine times out of ten. What it catches is mostly white. 160 gynaecologists were asked this question, and about one in five found the best answer. After they had learned to count people instead of percentages, 87 percent did.
-6. *The question to keep.* Out of how many?
+**Material and light.** Long-grain rice on dark blue enamel, a sieve with a wooden hoop, and a window at the side. The palette comes from these: blue, the white of rice, wood, and one red. The table shines a little, so every grain has a faint double.
 
-**Payoff.** The headline of the beginning comes back, and the viewer does the sum before the narrator does.
+**Type.** Anton for whatever is spelled in rice, because it looks like a front page. Archivo for the numbers, which are fired into the enamel, and for the captions.
 
-**Running joke.** The narrator reads everything out twice: once as a newspaper would, once as it is. "Sausage panic." "Out of how many?" "Ah."
+**Composition.** From so near that a grain is as large as a loaf to so far that seven thousand are a field, in one movement each time.
 
-**The idea, as something one can see.** Every number in the film is really on the table and can be counted. No chart, no percentage sign without its grains.
+**What it doesn't do.** No chart, no rows of little people, no skull. It doesn't laugh at patients or doctors, and the part about what the headline cost has no joke in it.
 
-**Material and light.** Long-grain rice on a dark blue enamel table, a sieve, a wooden scoop, side light from a kitchen window. One red grain, later more. The grains fall and pile up by simulation.
+**Sound.** Each hop of each grain is known, so each landing ticks where it happens. A dry marimba plays one note for every grain that turns red. The newspaper has a fanfare of its own.
 
-**Composition.** From so near that a grain is as large as a loaf to so far that 7,000 are a field, in one movement each time.
+[CREDITS.md](CREDITS.md) lists the sources and what the film simplifies. It is a film about numbers and not advice about a medicine or a test.
 
-**What it won't do.** No icons of little people, no skull, no laughing at patients or doctors. It should look like neither a felt landscape nor embossed paper.
+## Watch
 
-**Sound.** Rice: single grains on enamel, a pour like rain, the hiss of the sieve. A dry marimba that plays one note for each red grain.
+After a build, `out/Twice-as-Likely.mp4` is the film (1920 × 1080, 30 fps, stereo, open captions, 5:51). Caption files lie beside it in English, Chinese and both. The covers are `cover.jpg`, `cover-vertical.jpg`, `cover-4x3.jpg` and `cover-3x4.jpg`.
 
-## Main facts and sources
+## Rebuild
 
-- About 1 in 7,000 and 2 in 7,000, the 13,000 additional abortions in England and Wales, and the question for the 160 gynaecologists (21 percent before, 87 percent after): G. Gigerenzer and others, "Helping Doctors and Patients Make Sense of Health Statistics", [*Psychological Science in the Public Interest* 8 (2007)](https://www.stat.berkeley.edu/~aldous/157/Papers/health_stats.pdf). Read for this plan.
-- Later work on how large the difference between the pills is: a [meta-analysis of 2001](https://www.guttmacher.org/journals/psrh/2001/05/most-refined-analysis-date-confirms-link-between-third-generation-pills-and) puts it at 1.7 times.
+Needs Python 3.10 or later, FFmpeg with libx264 on PATH, a graphics card with OpenGL 4.3, and about 16 GB of memory for the voice. Tested on Windows 11; Linux should work with the same packages but was not tested, and macOS has no OpenGL 4.3. Nothing is paid for.
 
-## Care
+The narrator comes from [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS), which lives in its own Python environment. `voice.py` uses the environment and the models that [You Have Arrived](../you-have-arrived-video/README.md#rebuild) sets up, so follow that film's steps for the voice first.
 
-- This is about how numbers are told and not advice on the pill or on screening. Say so, and say that a small risk is still a risk for the person who has it.
-- The 13,000 is an estimate, and other things happened in that year too. Check the first source, A. Furedi 1999.
-- Use the exact numbers of the test problem in the paper and check the sum with them. Say that real tests differ.
-- A relative number isn't always the wrong one. Give an example in which it matters more.
-- Choose the three headlines from real, well-documented cases, or say that they are invented.
-- `verify.py` should count the grains on the table for every number that is spoken.
+```powershell
+python -m pip install -r requirements.txt
+./build.ps1
+```
+
+On Linux run `./build.sh`. The first run downloads the typefaces and the sound font. `./clean.ps1` and `./clean.sh` remove rendered output, and keep the downloads, the arrangements of the rice and the recorded speech.
+
+Run one step with its name, for example `./build.ps1 sound export`. While working on a scene, `python film.py sheet NAME shot,shot` puts a frame for each caption on `build/check/NAME.jpg`, and `python film.py render shot` renders only that shot again and joins the film.
+
+| File | Purpose |
+|---|---|
+| `script.py` | the narration in English and Chinese, the description of the voice, and the film's settings |
+| `rice.py` | where every grain lies in each word and field, and how it hops from one to the next |
+| `scene.glsl` | rice, enamel, wood and wire under one window |
+| `look.py` | the grain and the sieve as shapes, the renderer, type and captions |
+| `scenes.py` | one function for each shot |
+| `voice.py` | the narrator, the time of every word, and the timeline |
+| `score.py`, `band.py` | music, noises and the mix; filters and the sound-font player |
+| `film.py`, `covers.py` | rendering; the covers |
+| `verify.py` | the checks on the finished file, and the counting of the rice |
