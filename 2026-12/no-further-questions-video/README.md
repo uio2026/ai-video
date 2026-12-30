@@ -6,48 +6,57 @@ A quarter past seven on the first of January. A hallway, a pair of running shoes
 
 Let a viewer start one small habit in a way that has a chance: tie it to something that happens every day anyway, make it small, expect about two months rather than three weeks, and not give up after a missed day.
 
-- **Narration:** English, voice by coin flip when production starts
+- **Narration:** English, male voice (coin flip), invented for this film with Qwen3-TTS from a written description: a barrister who has won every case for thirty years by sounding reasonable
 - **Subtitles:** English-Chinese
-- **Input:** Code + sampled instruments
+- **Input:** Code + pictures + sampled instruments (the shoes are a 3D model with photographed textures by Shopify, CC BY 4.0)
 - **Origin:** Recommended
 
-## The plan
+## How it looks and sounds
 
-**Hook.** It is dark. An alarm stops. "Ladies and gentlemen, my client is not going out there." He has three arguments and all of them are excellent. A long pause. The door closes, and the shoes are gone. "Right. Well. That was day one."
+**The idea.** One picture that never moves: the hallway at the same minute of the day. If the shoes are gone, somebody went. No person is ever shown.
 
-**Story.**
+**Material and light.** Checkered tiles, painted wood, a wool coat, an umbrella, brass, and a door with two panes of ribbed glass. Every light was rendered alone in Blender: the sky, the glow over the roofs, the street lamp, the kitchen, the Sun and the headlights of a car in eight places. `look.py` adds them up as light adds up, so each morning gets its own. The strengths follow the height of the Sun over London at 7:15, from 7.5 degrees below the horizon on 1 January to 5.7 above it on 7 March. Nobody mentions it until the lawyer does.
 
-1. *Day 1.* The lawyer's great speech: the dark, the cold, the knee, tomorrow. Everything he says is true, which is what makes him dangerous.
-2. *Days 2 to 20.* He tries something else each morning. The film shows what weakens him: the shoes stand by the door, and going out comes after something that happens anyway, the kettle. "After the kettle, I put on my shoes." He objects to the kettle.
-3. *Day 21.* He has been waiting for this: "It takes twenty-one days. It's day twenty-one. Do you feel anything? I rest my case." The film tells where the number comes from: a plastic surgeon in 1960, whose patients needed at least about three weeks to get used to their new faces.
-4. *Day 30.* The shoes are still there at half past seven. "Oh dear. That's it, then. Ruined." It is his best day. The study says that one missed day made hardly any difference. Many missed days did.
-5. *Days 31 to 65.* The mornings get quicker and his speeches shorter. "It's raining" is all that is left of a long one. Meanwhile it has grown light, and he hasn't noticed.
-6. *Day 66.* He clears his throat, and the door has already closed. What 66 is, and what it isn't: a middle value from 18 to 254 days, and the 254 were calculated and not lived.
+**Colour.** Green paint, chalk and brass are the quiet stage. The shoes are the only strong colour, until the Sun comes in.
 
-**Payoff.** Sun in the empty hallway. A long silence from a man who has never been silent. "No further questions." The door opens again.
+**Type.** Fraunces, a serif with the manners of a law firm. The number of the day is painted on the wall and is lit by whatever light there is.
 
-**Running joke.** His arguments come back in worse and worse shape. The knee changes sides.
+**Composition.** The camera stands at the height of the shoes and doesn't move until the last scene. What changes is small: mud, a wet umbrella, a letter, how neatly the shoes were put down.
 
-**The idea, as something one can see.** One picture, never cut and never moved: the hallway at the same minute of the day. If the shoes are gone, you went. No person is ever shown.
+**What it doesn't do.** No calendar with crosses, no progress line, no running figure, no music that urges.
 
-**Material and light.** Floor tiles, painted wood, a coat, an umbrella, a door with a pane of ribbed glass. The light is worked out for London at 7:15 from 1 January to 7 March: 7.5 degrees below the horizon on the first morning, sunrise at this minute around day 50, and sun through the glass and along the floor at the end. Streetlamp and blue at first, gold at last. Nobody comments on it until the lawyer does.
+**Sound.** A house in the morning: clock, kettle, rain, letterbox, laces, a heavy door. A string quartet behaves like a court. It has fewer notes each week, until one cello is left.
 
-**Composition.** The camera stands at the height of the shoes and doesn't move at all until day 66. What changes is small: mud, a wet umbrella, a letter, how neatly the shoes were put down.
+[CREDITS.md](CREDITS.md) lists the sources and what the film simplifies.
 
-**What it won't do.** No calendar with crosses, no progress line, no running figure, no before and after, no music that urges. It should look like neither rice on a table nor a landscape seen from above.
+## Watch
 
-**Sound.** A house in the morning: kettle, clock, rain, letterbox, keys, a door in a frame that needs paint. A string quartet behaves like a court: it sits down, turns pages, and has fewer notes each week.
+After a build, `out/No-Further-Questions.mp4` is the film (1920 × 1080, 30 fps, stereo, open captions, 5:11). Caption files lie beside it in English, Chinese and both. The covers are `cover.jpg`, `cover-vertical.jpg`, `cover-4x3.jpg` and `cover-3x4.jpg`.
 
-## Main facts and sources
+## Rebuild
 
-- Median of 66 days, 18 to 254, the longest one predicted by the curve after 84 days of study; one missed opportunity made no material difference, many did; "after breakfast", "after my morning coffee": P. Lally, C. H. M. van Jaarsveld, H. W. W. Potts and J. Wardle, "How are habits formed: Modelling habit formation in the real world", [*European Journal of Social Psychology* 40 (2010)](https://doi.org/10.1002/ejsp.674), 998-1009; [the author on what 66 does not mean](https://www.surrey.ac.uk/news/does-it-really-take-66-days-form-habit-we-asked-expert-dr-pippa-lally).
-- Medians of 59 to 66 days, means of 106 to 154, single people from 4 to 335, and stronger habits in the morning and when people had chosen them: B. Singh and others, ["Time to Form a Habit"](https://pmc.ncbi.nlm.nih.gov/articles/PMC11641623/), *Healthcare* 12 (2024). Read for this plan. More than half of its 20 studies had a high risk of bias.
-- The 21 days: M. Maltz, *Psycho-Cybernetics* (1960), and [University College London on the myth](https://blogs.ucl.ac.uk/bsh/2012/06/29/busting-the-21-days-habit-formation-myth/).
-- Plans of the form "if this, then that": P. M. Gollwitzer and P. Sheeran's review of 94 tests (2006), and [a later review on exercise](https://pmc.ncbi.nlm.nih.gov/articles/PMC8149892) with a smaller effect.
+Needs Python 3.10 or later, FFmpeg with libx264 on PATH, Blender 5 on PATH or named in the variable `BLENDER`, a graphics card with OpenGL 4.3, 13 GB of disk, and about 16 GB of memory for the voice. Tested on Windows 11 with an AMD card (`hall.blend.py` asks Cycles for HIP; change that word for another make). Linux should work with the same packages but was not tested, and macOS has no OpenGL 4.3. Nothing is paid for.
 
-## Care
+The narrator comes from [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS), which lives in its own Python environment. `voice.py` uses the environment and the models that [You Have Arrived](../you-have-arrived-video/README.md#rebuild) sets up, so follow that film's steps for the voice first.
 
-- 66 is the most quoted number in this field and the most misused one. Say what it is. Read the paper of 2010 itself: how many of the 96 people it could be worked out for, and whether 66 is the median.
-- The lawyer must be funny because he is right. No mockery of people who don't manage, and a word for those who can't run: the habit may be anything small.
-- Running every day isn't advice. Make the habit a walk round the block, or let him argue about that.
-- `verify.py` should check the height of the sun for each morning shown, and that the shoes are gone on every day except the missed one.
+```powershell
+python -m pip install -r requirements.txt
+./build.ps1
+```
+
+On Linux run `./build.sh`. The first run downloads the typefaces, the sound font and the shoes, and Blender then draws about 500 pictures of the hall, which took 45 minutes. `./clean.ps1` and `./clean.sh` remove rendered output, and keep the downloads, the pictures of the hall and the recorded speech.
+
+Run one step with its name, for example `./build.ps1 sound export`. While working on a scene, `python film.py sheet NAME d1,d21` puts a frame for each caption on `build/check/NAME.jpg`.
+
+| File | Purpose |
+|---|---|
+| `script.py` | the narration in English and Chinese, the description of the voice, and the film's settings |
+| `sun.py` | the height and direction of the Sun |
+| `hall.blend.py` | the hallway, built and lit in Blender |
+| `hall.py` | the mornings, what stands in the hall on each, and the list of pictures to draw |
+| `look.py` | the strength of each light, the mixing, the words on the wall, rain, dust and captions |
+| `scenes.py` | what happens when, for the pictures and for the sounds |
+| `voice.py` | the narrator, the time of every word, and the timeline |
+| `score.py`, `band.py` | music, noises and the mix; filters and the sound-font player |
+| `film.py`, `covers.py` | rendering; the covers |
+| `verify.py` | the checks on the finished file |

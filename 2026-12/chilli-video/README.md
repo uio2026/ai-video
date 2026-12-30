@@ -6,53 +6,57 @@ Somebody bites into a chilli and is sure that their mouth is burning. The film l
 
 Let a viewer understand why chillies burn without being hot: how the body tells heat, how a plant came to set off that alarm, why birds don't feel it, and what helps when it's too late.
 
-- **Narration:** English, voice by coin flip when production starts
+- **Narration:** English, male voice (coin flip), invented for this film with Qwen3-TTS from a written description: the calm operator of a scientific camera, who reports exactly what it shows
 - **Subtitles:** English-Chinese
-- **Input:** Code + sampled instruments
+- **Input:** Code + pictures + sampled instruments (3D models by others: the head and the hand from the Blender Studio, the rat from Poly Haven, all CC0)
 - **Origin:** Recommended
 
-## The plan
+## How it looks and sounds
 
-**Hook.** A picture in the colours of a heat camera: a cup of tea is white, a hand is orange, a spoon is violet. In the middle lies something dark blue. "This is the hottest thing on the table." A hand takes it. Three seconds. "Tell that to the fire brigade."
+**The idea.** The whole film is a heat picture. Every colour is a temperature, and the scale stands at the edge. Whatever hurts in this film is blue.
 
-**Story.**
+**Material and light.** There is no light at all: things are seen by their own warmth. The camera computes a temperature for every point of the picture and turns it into a colour only at the very end. Shiny things show the warmth of others, so the cup has a violet double in the table. Hands leave prints that fade, and the title is written with a warm finger. That warmth goes into ten layers of wood by a real calculation (`heat.py`).
 
-1. *The alarm.* In the tongue sit tiny gates that open at about 43 degrees and report: hot, let go. Capsaicin fits into the same gate and opens it at the temperature of the mouth. The report that reaches the brain is the same one. Nothing is burning. Everything is reporting a fire.
-2. *Who found it.* In 1997 David Julius's laboratory went through a library of genes until one of them made a cell answer to chilli, and then it answered to heat as well. A Nobel Prize in 2021.
-3. *Who doesn't mind.* A bird eats the chilli and looks at us. Its gate works for heat, but the plant has no key for it. Birds drop the seeds unharmed; the seeds that small mammals ate in an experiment did not come up.
-4. *Or was it for somebody else?* In one wild chilli some plants are hot and others mild. Where insects pierce the fruit and a fungus gets in, more of them are hot. So the fire may have been lit against a mould, and we have walked into somebody else's war.
-5. *Help.* Water, beer and bravery, tested. A study tried seven drinks on 72 people. All of them helped a little, even water. Milk helped most, skimmed or whole, and so did a cherry drink full of sugar.
-6. *The other door.* Mint does the same trick with the gate for cold.
-7. *And then we go back for more.* The one animal that is told "fire", knows better, and orders another.
+**The palette** is one scale from deep blue over violet and orange to white. Out of doors the same scale turns the picture dark, because the air is cold.
 
-**Payoff.** The heat camera turns round. Now the face glows and the sweat on it is dark: the body is really cooling itself, against a fire that doesn't exist. "That part is real."
+**Type.** Inter for what the instrument writes, and a brush for the title.
 
-**Running joke.** The narrator is calm and right all the time, until the narrator has to taste one for the recording.
+**Composition.** A table seen from the side, very near. The dark blue thing comes back in nearly every scene, with its reading: 21 degrees.
 
-**The idea, as something one can see.** The whole film is a heat picture. Every colour is a temperature, and the scale stands at the edge. Whatever hurts in this film is blue.
+**What it doesn't do.** No flames, no steam from ears, no red.
 
-**Material and light.** No light at all: things glow by their own warmth. Hands leave prints on the table that fade, tea paints the cup as it is poured, breath is a cloud. The warmth spreads by a real calculation.
+**Sound.** The kitchen as such a camera might hear it, near and without high notes, and a small band with a muted trumpet and a cuíca. Only one thing is allowed to be high: whenever the gate opens, a smoke detector joins in. It beeps on G, and the band plays in G.
 
-**Composition.** A table seen from the side, very near. The dark blue thing is always in the picture.
+[CREDITS.md](CREDITS.md) lists the sources, and says which temperatures are calculated, which are set by hand, and where the film turns into a drawing.
 
-**What it won't do.** No flames, no steam from ears, no red. It should look like neither a dark laboratory nor a lit landscape.
+## Watch
 
-**Sound.** The kitchen as the heat camera would hear it: soft, near, without high notes. A muted trumpet and a cuíca for the alarm. When the gate opens, a smoke detector joins in, in the right key.
+After a build, `out/Nobody-Is-on-Fire.mp4` is the film (1920 × 1080, 30 fps, stereo, open captions, LENGTH). Caption files lie beside it in English, Chinese and both. The covers are `cover.jpg`, `cover-vertical.jpg`, `cover-4x3.jpg` and `cover-3x4.jpg`.
 
-## Main facts and sources
+## Rebuild
 
-- The gate, found through chilli and opened by heat above about 43 °C: M. J. Caterina and others, *Nature* 389 (1997), 816-824, as described in a [review](https://pmc.ncbi.nlm.nih.gov/articles/PMC4843893), and the [Nobel Prize of 2021](https://www.nobelprize.org/prizes/medicine/2021/press-release/).
-- Birds: S.-E. Jordt and D. Julius, "Molecular basis for species-specific sensitivity to 'hot' chili peppers", [*Cell* 108 (2002)](https://scholars.duke.edu/publication/1003152), 421-430.
-- Seeds: J. J. Tewksbury and G. P. Nabhan, "Directed deterrence by capsaicin in chillies", [*Nature* 412 (2001)](https://www.nature.com/articles/35086653), 403-404.
-- The fungus: J. J. Tewksbury and others, "Evolutionary ecology of pungency in wild chilies", [*PNAS* 105 (2008)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2575311).
-- Mint and the gate for cold: D. D. McKemy, W. M. Neuhausser and D. Julius, "Identification of a cold receptor reveals a general role for TRP channels in thermosensation", [*Nature* 416 (2002)](https://doi.org/10.1038/nature719), 52-58.
-- Drinks: A. A. Nolden, G. Lenart and J. E. Hayes, "Putting out the fire", [*Physiology & Behavior* 208 (2019)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6620146).
-- Why people like it: P. Rozin and others, "Glad to be sad, and other examples of benign masochism", [*Judgment and Decision Making* 8 (2013)](https://www.cambridge.org/core/journals/judgment-and-decision-making/article/glad-to-be-sad-and-other-examples-of-benign-masochism/48C0EC2F04412F3CB6EBC18B5E539BE8).
+Needs Python 3.10 or later, FFmpeg with libx264 on PATH, Blender 5 on PATH or named in the variable `BLENDER` (only to take the head and the hand out of their file), a graphics card with OpenGL 4.3, and about 16 GB of memory for the voice. Tested on Windows 11; Linux should work with the same packages but was not tested, and macOS has no OpenGL 4.3. Nothing is paid for.
 
-## Care
+The narrator comes from [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS), which lives in its own Python environment. `voice.py` uses the environment and the models that [You Have Arrived](../you-have-arrived-video/README.md#rebuild) sets up, so follow that film's steps for the voice first.
 
-- Find a source for the payoff: a study that measured the face with a heat camera after people had eaten chilli. The first search found sweating and flushing, and warmer lips where capsaicin was put on the skin, but not this. Without a source, say only what is known.
-- The test of the drinks lasted two minutes, used spiked tomato juice, and didn't find out how they work. Don't promise a cure.
-- Pain is real even when nothing burns: never say that it is imagined. Capsaicin in the eyes or as a spray does harm.
-- "Hot" for chilli is an accident of English. In Chinese it is 辣, another word than 热 or 烫, so the opening has to work differently in the two languages.
-- `verify.py` should read temperatures back from the colours, and find the chilli at room temperature in every shot before it is eaten.
+```powershell
+python -m pip install -r requirements.txt
+./build.ps1
+```
+
+On Linux run `./build.sh`. The first run downloads the typefaces, the sound font and the models. `./clean.ps1` and `./clean.sh` remove rendered output, and keep the downloads and the recorded speech.
+
+Run one step with its name, for example `./build.ps1 sound export`. While working on a scene, `python film.py sheet NAME gate,bird` puts a frame for each caption on `build/check/NAME.jpg`, and `python film.py render gate` renders only that shot again and joins the film.
+
+| File | Purpose |
+|---|---|
+| `script.py` | the narration in English and Chinese, the description of the voice, and the film's settings |
+| `human.blend.py` | takes the head and the hand out of the Blender file |
+| `things.py` | everything that the camera looks at, as triangles with a temperature at each point |
+| `heat.py` | warmth that goes from a hand into the table and out again |
+| `look.py` | the heat camera, its scale and its readings, hands, and captions |
+| `scenes.py` | one function for each shot |
+| `voice.py` | the narrator, the time of every word, and the timeline |
+| `score.py`, `band.py` | music, noises and the mix; filters and the sound-font player |
+| `film.py`, `covers.py` | rendering; the covers |
+| `verify.py` | the checks on the finished file, which measure the temperatures again from the colours |
