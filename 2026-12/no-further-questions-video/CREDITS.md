@@ -23,5 +23,5 @@ Directed by Uio. Script, pictures, music and edit by Claude Opus 5.6 in Claude C
 - **The shoes:** [Materials Variants Shoe](https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/MaterialsVariantsShoe), © 2021 Shopify, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changed: another colour, a mirrored left shoe, and mud.
 - **Voice:** invented from a written description with [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) 1.7B (Apache License 2.0). It is nobody's voice.
 - **Instruments:** [MuseScore_General](https://ftp.osuosl.org/pub/musescore/soundfont/MuseScore_General/) sound font (MIT License). The music was written for this film, and the noises are synthesized.
-- **Type:** [Fraunces](https://fonts.google.com/specimen/Fraunces) by Undercase Type, [Noto Serif SC](https://fonts.google.com/noto/specimen/Noto+Serif+SC) and [Noto Sans SC](https://fonts.google.com/noto/specimen/Noto+Sans+SC) (all SIL Open Font License 1.1).
+- **Type:** [Fraunces](https://fonts.google.com/specimen/Fraunces) by Undercase Type and [Noto Serif SC](https://fonts.google.com/noto/specimen/Noto+Serif+SC) (both SIL Open Font License 1.1).
 - **Software:** Blender with Cycles and Open Image Denoise, Python, NumPy, SciPy, ModernGL, Skia, OpenCV, tinysoundfont, faster-whisper (with OpenAI's Whisper, MIT), FFmpeg.

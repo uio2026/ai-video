@@ -35,7 +35,7 @@ After a build, `out/No-Further-Questions.mp4` is the film (1920 × 1080, 30 fps,
 
 ## Rebuild
 
-Needs Python 3.10 or later, FFmpeg with libx264 on PATH, Blender 5 on PATH or named in the variable `BLENDER`, a graphics card with OpenGL 4.3, 13 GB of disk, and about 16 GB of memory for the voice. Tested on Windows 11 with an AMD card (`hall.blend.py` asks Cycles for HIP; change that word for another make). Linux should work with the same packages but was not tested, and macOS has no OpenGL 4.3. Nothing is paid for.
+Needs Python 3.10 or later, FFmpeg with libx264 on PATH, Blender 5 on PATH or named in the variable `BLENDER`, a graphics card with OpenGL 4.3, 8 GB of disk, and about 16 GB of memory for the voice. Tested on Windows 11 with an AMD card (`hall.blend.py` asks Cycles for HIP; change that word for another make). Linux should work with the same packages but was not tested, and macOS has no OpenGL 4.3. Nothing is paid for.
 
 The narrator comes from [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS), which lives in its own Python environment. `voice.py` uses the environment and the models that [You Have Arrived](../you-have-arrived-video/README.md#rebuild) sets up, so follow that film's steps for the voice first.
 

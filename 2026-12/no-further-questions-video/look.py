@@ -37,7 +37,7 @@ def weights(day, rain=0.):
     """How strong each light is, as red, green and blue."""
     h = clamp(sun(day)[0], LADDER[0][0], LADDER[-1][0]); i = max(k for k, r in enumerate(LADDER[:-1]) if r[0] <= h); a, b = LADDER[i], LADDER[i + 1]; u = (h - a[0]) / (b[0] - a[0]); q = {}
     for n, k in (('sky', 1), ('glow', 2)): s, c = lerp(a[k][0], b[k][0], u), mixv(a[k][1], b[k][1], u); c = mixv(c, (.72, .82, .95), rain * .7); s *= 1 - rain * (.8 if n == 'glow' else .15); q[n] = np.array(c) * s * UNIT[n]
-    q['lamp'] = np.array(LAMPC) * lerp(a[3], b[3], u) * UNIT['lamp']; q['sun'] = np.array(SUNC) * lerp(a[4], b[4], u) * UNIT['sun']; q['kitchen'] = np.array(KITC) * lerp(.22, .13, clamp((h + 7.5) / 9)) * UNIT['kitchen']; return q
+    q['lamp'] = np.array(LAMPC) * lerp(a[3], b[3], u) * UNIT['lamp'] * (day < 45); q['sun'] = np.array(SUNC) * lerp(a[4], b[4], u) * UNIT['sun'] * (day > 47); q['kitchen'] = np.array(KITC) * lerp(.22, .13, clamp((h + 7.5) / 9)) * UNIT['kitchen']; return q
 
 # ---------------------------------------------------------------- type
 _f, _k = {}, []
@@ -74,7 +74,8 @@ float drops(vec2 q, out vec2 d){                                                
 void main(){ vec2 u = gl_FragCoord.xy / res, v = u; float wet = 0.; vec2 px = vec2(gl_FragCoord.x, res.y - gl_FragCoord.y) * (1920. / res.x);
   if (rain > 0.) for (int k = 0; k < 2; k++){ vec4 q = pane[k]; if (px.x > q.x && px.x < q.z && px.y > q.y && px.y < q.w){ vec2 d; wet = drops(vec2(px.x, -px.y) / 790., d) * rain; v += d * rain * vec2(.004, .006); v = clamp(v, vec2(q.x + 3., 1080. - q.w + 3.) / vec2(1920., 1080.), vec2(q.z - 3., 1080. - q.y - 3.) / vec2(1920., 1080.)); } }
   vec3 c = vec3(0); for (int i = 0; i < n; i++) c += w[i] * texture(L[i], vec2(v.x, 1. - v.y)).rgb; c *= 1. - .25 * min(wet, 1.);
-  if (ink > 0.){ vec2 k = vec2((u.x - .5) * cam.w + cam2.x, (u.y - .5) * res.y / res.x * cam.w + cam2.y); vec3 r = vec3(sin(yaw) + k.x * cos(yaw), cos(yaw) - k.x * sin(yaw), k.y); if (r.x > .01){ float d = (cam2.z - cam.x) / r.x; float y = cam.y + d * r.y, z = cam.z + r.z * d; vec2 q = vec2((wall.y - y) / (wall.y - wall.x), (wall.w - z) / (wall.w - wall.z)); if (all(greaterThan(q, vec2(0))) && all(lessThan(q, vec2(1)))) c *= 1. + textureGrad(words, q, dFdx(q) * .8, dFdy(q) * .8).r * ink * vec3(3.3, 2.5, 2.35); } }
+  vec2 k = vec2((u.x - .5) * cam.w + cam2.x, (u.y - .5) * res.y / res.x * cam.w + cam2.y); vec3 r = vec3(sin(yaw) + k.x * cos(yaw), cos(yaw) - k.x * sin(yaw), k.y); float d_ = (cam2.z - cam.x) / max(r.x, .01); vec2 q_ = vec2((wall.y - cam.y - d_ * r.y) / (wall.y - wall.x), (wall.w - cam.z - r.z * d_) / (wall.w - wall.z)), gx = dFdx(q_) * .8, gy = dFdy(q_) * .8, e_ = min(q_, 1. - q_);
+  if (ink > 0. && r.x > .01) c *= 1. + textureGrad(words, clamp(q_, 0., 1.), gx, gy).r * smoothstep(0., .012, min(e_.x, e_.y)) * ink * vec3(3.3, 2.5, 2.35);
   if (dust > 0.){ vec2 p = vec2(u.x * res.x / res.y, u.y); for (int i = 0; i < 46; i++){ float f = float(i); vec2 a = vec2(h(vec2(f, 1.)), h(vec2(f, 2.))); a += vec2(.012 * T * (h(vec2(f, 3.)) - .3) + .02 * sin(T * .23 + f), .010 * T * (h(vec2(f, 4.)) - .6) + .015 * sin(T * .31 + f * 2.)); a = fract(a) * vec2(1.9, 1.1) - .05; float r = .0011 + .0030 * pow(h(vec2(f, 5.)), 3.); float e = exp(-dot(p - a, p - a) / (r * r)); if (e > .002) c += e * dust * (.5 + .5 * sin(T * .9 + f * 3.)) * (texture(L[0], vec2(.5 + .6 * (a.x / 1.78 - .5), .42)).rgb * w[0] * 1.5 + c * .7) * (.0022 / r); } }
   o = vec4(c, 1.); }'''
 BLUR = '''#version 430
@@ -122,17 +123,17 @@ def mixed(layers, text=None, ink=0., T=0., rain=0., dust=.0, fade=1., expo=1., d
 # ---------------------------------------------------------------- captions
 CAP, CAP2 = (250, 246, 236), (232, 224, 208)
 @lru_cache(6)
-def _cap(en, zh):
+def _cap(en, zh, sunny=False):
     a = np.zeros((150, W, 4), 'u1'); s = skia.Surface(a, colorType=skia.kRGBA_8888_ColorType); c = s.getCanvas()
     for tx, name, size, col, y, ax in ((en, 'Fraunces', 38, CAP, 58, dict(wght=480, opsz=30, SOFT=0, WONK=0)), (zh, 'NotoSerifSC', 31, CAP2, 108, dict(wght=600))):
         f = font(name, size, **ax); w = f.measureText(tx)
         if w > 1640: f.setSize(size * 1640 / w); w = 1640
-        for blur, al in ((18, .80), (8, .75), (2.5, .70)): p = skia.Paint(AntiAlias=True, Color=skia.Color(10, 12, 13, int(255 * al))); p.setMaskFilter(skia.MaskFilter.MakeBlur(skia.kNormal_BlurStyle, blur)); c.drawString(tx, (W - w) / 2, y + 1.5, f, p)
+        for blur, al in ((26, 1.), (20, .9), (12, .9), (6, .85), (2.5, .8)) if sunny else ((18, .80), (8, .75), (2.5, .70)): p = skia.Paint(AntiAlias=True, Color=skia.Color(10, 12, 13, int(255 * al))); p.setMaskFilter(skia.MaskFilter.MakeBlur(skia.kNormal_BlurStyle, blur)); c.drawString(tx, (W - w) / 2, y + 1.5, f, p)
         c.drawString(tx, (W - w) / 2, y, f, skia.Paint(AntiAlias=True, Color=skia.Color(*col)))
     m = a[..., 3:].astype('f4') / 255; return a[..., :3].astype('f4') * m, m
 def caption(im, t):
     for l in at(t).lines:
         for q in l['caps']:
             if q['start'] <= t < q['end']:
-                a = min(ss(q['start'], q['start'] + .16, t), 1 - ss(q['end'] - .14, q['end'], t)); c, m = _cap(q['en'], q['zh']); b = im[922:1072]; b[:] = np.clip(b * (1 - m * a) + c * a, 0, 255).astype('u1')
+                a = min(ss(q['start'], q['start'] + .16, t), 1 - ss(q['end'] - .14, q['end'], t)); c, m = _cap(q['en'], q['zh'], at(t).id == 'end'); b = im[922:1072]; b[:] = np.clip(b * (1 - m * a) + c * a, 0, 255).astype('u1')
     return im

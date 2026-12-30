@@ -31,7 +31,7 @@ Let a viewer understand why chillies burn without being hot: how the body tells 
 
 ## Watch
 
-After a build, `out/Nobody-Is-on-Fire.mp4` is the film (1920 × 1080, 30 fps, stereo, open captions, LENGTH). Caption files lie beside it in English, Chinese and both. The covers are `cover.jpg`, `cover-vertical.jpg`, `cover-4x3.jpg` and `cover-3x4.jpg`.
+After a build, `out/Nobody-Is-on-Fire.mp4` is the film (1920 × 1080, 30 fps, stereo, open captions, 4:54). Caption files lie beside it in English, Chinese and both. The covers are `cover.jpg`, `cover-vertical.jpg`, `cover-4x3.jpg` and `cover-3x4.jpg`.
 
 ## Rebuild
 

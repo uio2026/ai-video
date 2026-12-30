@@ -7,7 +7,7 @@ import os
 NAME, TITLE = 'No-Further-Questions', 'No Further Questions · 没有问题了'
 WORKERS, CRF = int(os.environ.get('WORKERS', 3)), 20
 STEPS = {'assets': ['assets.py'], 'voice': ['voice.py'], 'stills': ['hall.py'], 'sound': ['score.py'], 'picture': ['film.py', 'render'], 'covers': ['covers.py'], 'export': None, 'verify': ['verify.py']}
-SAY = {'Uio': 'Yoo-ee-oh', '1960': 'nineteen sixty', '2009': 'two thousand and nine', '254': 'two hundred and fifty-four', '66': 'sixty-six'}
+SAY = {'Uio': 'Yoo-ee-oh', '1960': 'nineteen sixty', '2009': 'two thousand and nine', '254': 'two hundred and fifty-four', '66': 'sixty-six', 'about…': 'about,', 'client—': 'client'}
 VOICE = ("A man of about fifty-five with a rich, warm, resonant baritone and natural British English. A barrister who has won every case for thirty years by sounding reasonable. Unhurried, silky, amused by himself, very sure of the pause, with a small wounded dignity when things go wrong. Close to the microphone, speaking to a small room. Never shouting, never like an advertisement.",
          "I have only three things to say this morning, and I think you will find that all of them are true. That has always been my trouble. I am right, and it doesn't help.", 105)
 EXTRA = {}
@@ -71,9 +71,9 @@ SHOTS = [
  ('d53', .8, [
   n("Somebody ought to object.", "总该有人反对一下吧。", 1.8)], .1),
  ('d57', .7, [
-  n("I had something. It was about, no. It's gone.", "我本来有话要说的。是关于……算了，忘了。", 1.6)], .1),
+  n("I had something. It was about… no. It's gone.", "我本来有话要说的。是关于……算了，忘了。", 1.6)], .1),
  ('d61', .7, [
-  n("Ladies and gentlemen, my client", "女士们，先生们，我的当——", .9)], .1),
+  n("Ladies and gentlemen, my client—", "女士们，先生们，我的当——", .9)], .1),
  ('d66', 5.2, [
   n("I hadn't even opened my mouth.", "我还没来得及开口呢。", 1.9),
   n("Day sixty-six. That's in the letter, too. | In that study, sixty-six days was the middle value.", "第六十六天。信里也提到了。 | 在那项研究里，六十六天是中间值。", .6),

@@ -13,7 +13,7 @@ This is a showcase and not a ranking. Every film has its own subject, length and
 | Model | Coding tool | Films | Code only | Pictures | Footage | Recordings | Sampled instruments | Generated images |
 |---|---|---|---|---|---|---|---|---|
 | Claude Opus 5.5 | Claude Code | 27 | 8 | 19 | 4 | 2 | 3 | 0 |
-| Claude Opus 5.6 | Claude Code | 59 | 24 | 4 | 1 | 5 | 34 | 0 |
+| Claude Opus 5.6 | Claude Code | 61 | 24 | 6 | 1 | 5 | 36 | 0 |
 | `gpt-6-luna` | Codex | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
 | `gpt-6.2-astra` | Codex | 3 | 3 | 0 | 0 | 0 | 0 | 0 |
 | `gpt-6.3-astra` | Codex | 12 | 2 | 6 | 1 | 0 | 7 | 6 |
@@ -143,8 +143,8 @@ Origin says whose idea a film was:
 | 101 | **Six Dots** · 六个点 | History & culture | how Louis Braille made an alphabet for one fingertip, pressed into a single sheet of paper that can only be read when the light moves, with a last line that the viewer reads alone | 6:29 | [`2026-12/six-dots-video`](2026-12/six-dots-video/) | Code + sampled instruments | Recommended | Claude Code | Claude Opus 5.6 | Finished |
 | 102 | **Twice as Likely** · 风险翻倍 | Guide | what a doubled risk really means, counted out on a table in seven thousand grains of rice, with one red grain that becomes two | 5:51 | [`2026-12/twice-as-likely-video`](2026-12/twice-as-likely-video/) | Code + sampled instruments | Recommended | Claude Code | Claude Opus 5.6 | Finished |
 | 103 | **It Has No Idea** · 它什么都不知道 | Science | how a slime without a brain solved a maze and drew something like Tokyo's railway, grown on screen by a simulation that is never reset | 4:44 | [`2026-12/slime-video`](2026-12/slime-video/) | Code + sampled instruments | Recommended | Claude Code | Claude Opus 5.6 | Finished |
-| 104 | **No Further Questions** · 没有问题了 | Guide | how a small habit takes hold, told in the same minute of sixty-six mornings by the lawyer in your head, who argues for staying at home until he runs out of arguments | 5:11 | [`2026-12/no-further-questions-video`](2026-12/no-further-questions-video/) | Code + pictures + sampled instruments | Recommended | Claude Code | Claude Opus 5.6 | In progress |
-| 105 | **Nobody Is on Fire** · 没有人着火 | Science | why chillies burn without being hot, seen from the first bite to the milk through a heat camera, in which whatever hurts is blue | ~5 min | [`2026-12/chilli-video`](2026-12/chilli-video/) | Code + pictures + sampled instruments | Recommended | Claude Code | Claude Opus 5.6 | In progress |
+| 104 | **No Further Questions** · 没有问题了 | Guide | how a small habit takes hold, told in the same minute of sixty-six mornings by the lawyer in your head, who argues for staying at home until he runs out of arguments | 5:11 | [`2026-12/no-further-questions-video`](2026-12/no-further-questions-video/) | Code + pictures + sampled instruments | Recommended | Claude Code | Claude Opus 5.6 | Finished |
+| 105 | **Nobody Is on Fire** · 没有人着火 | Science | why chillies burn without being hot, seen from the first bite to the milk through a heat camera, in which whatever hurts is blue | 4:54 | [`2026-12/chilli-video`](2026-12/chilli-video/) | Code + pictures + sampled instruments | Recommended | Claude Code | Claude Opus 5.6 | Finished |
 | 106 | **Until Somebody Comes** · 直到有人来 | Guide | what to do when somebody falls down and doesn't breathe normally, practised on a cushion while the film runs, with a red silk ribbon that only flies as long as somebody presses | ~6 min | [`2026-12/cpr-video`](2026-12/cpr-video/) | Code + sampled instruments | Recommended | Claude Code | Claude Opus 5.6 | Not started |
 | 107 | **A Hundred Thousand Sheep** · 十万只羊 | History & culture | how Alice Kober and Michael Ventris deciphered Linear B, on scraps of paper from cigarette cartons, up to the moment when the oldest Greek in the world turns out to be a list of livestock | ~6 min | [`2026-12/linear-b-video`](2026-12/linear-b-video/) | Code + sampled instruments | Recommended | Claude Code | Claude Opus 5.6 | Not started |
 

@@ -54,10 +54,10 @@ def layer(a): nm, notes = a; prog, p, lv = PROG[nm]; x = play((prog, notes, DUR)
 
 # ---------------------------------------------------------------- the kitchen
 R = np.random.default_rng(21); rnd = lambda d: R.normal(0, 1, len(tt(d)))
-def crunch(): return sum(np.pad(bp(rnd(.09), 500, 5200) * np.exp(-tt(.09) * r) * g, (int(a * SR), int(.5 * SR) - int(a * SR)))[:int(.55 * SR)] for a, r, g in ((0, 60, 1.), (.035, 90, .8), (.08, 70, .7), (.15, 110, .4), (.24, 120, .3)))
+def crunch(): return add(*(np.pad(bp(rnd(.09), 500, 5200) * np.exp(-tt(.09) * r) * g, (int(a * SR), 0)) for a, r, g in ((0, 60, 1.), (.035, 90, .8), (.08, 70, .7), (.15, 110, .4), (.24, 120, .3))))
 def pat(): return (np.sin(2 * np.pi * (88 + 30 * np.exp(-tt(.3) * 40)) * tt(.3)) + .3 * bp(rnd(.3), 200, 1500)) * np.exp(-tt(.3) * 24)
 def beep(d=.42): t = tt(d); return (np.sin(2 * np.pi * 3135.96 * t) + .18 * np.sin(2 * np.pi * 2 * 3135.96 * t)) * np.clip(t / .004, 0, 1) * np.clip((d - t) / .01, 0, 1)
-def shutter(): return bp(rnd(.12), 400, 3500) * np.exp(-tt(.12) * 90) + np.pad(bp(rnd(.06), 500, 3000) * np.exp(-tt(.06) * 120) * .7, (int(.05 * SR), 0))[:int(.12 * SR)]
+def shutter(): return add(bp(rnd(.12), 400, 3500) * np.exp(-tt(.12) * 90), np.pad(bp(rnd(.06), 500, 3000) * np.exp(-tt(.06) * 120) * .7, (int(.05 * SR), 0)))
 def drip(f=700): t = tt(.18); return np.sin(2 * np.pi * (f * t + 900 * t * t)) * np.exp(-t * 26)
 def clink(): t = tt(.6); return sum(a * np.sin(2 * np.pi * f * t) * np.exp(-t * k) for f, k, a in ((1810, 9, 1.), (2930, 14, .5), (690, 18, .5)))
 def laugh(K):

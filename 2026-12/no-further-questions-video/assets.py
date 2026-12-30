@@ -4,9 +4,9 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 HERE = Path(__file__).resolve().parent; B = HERE / 'build'; UA = {'User-Agent': 'film-build/1.0'}
 GF = 'https://raw.githubusercontent.com/google/fonts/main/ofl/'; SF = 'https://ftp.osuosl.org/pub/musescore/soundfont/MuseScore_General/'; KH = 'https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/'
-FILES = {'fonts/Fraunces.ttf': GF + 'fraunces/Fraunces%5BSOFT%2CWONK%2Copsz%2Cwght%5D.ttf', 'fonts/NotoSansSC.ttf': GF + 'notosanssc/NotoSansSC%5Bwght%5D.ttf', 'fonts/NotoSerifSC.ttf': GF + 'notoserifsc/NotoSerifSC%5Bwght%5D.ttf',
+FILES = {'fonts/Fraunces.ttf': GF + 'fraunces/Fraunces%5BSOFT%2CWONK%2Copsz%2Cwght%5D.ttf', 'fonts/NotoSerifSC.ttf': GF + 'notoserifsc/NotoSerifSC%5Bwght%5D.ttf',
          'models/shoe.glb': KH + 'MaterialsVariantsShoe/glTF-Binary/MaterialsVariantsShoe.glb', 'sf/MuseScore_General.sf3': SF + 'MuseScore_General.sf3', 'sf/MuseScore_General_License.md': SF + 'MuseScore_General_License.md'}
-HAVEN = {'rubber_boots': '2k'}                                  # models from Poly Haven (CC0)
+HAVEN = {}                                                      # models from Poly Haven, by name and size: none so far
 def fetch(url):
     for k in range(6):
         try: return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=180).read()

@@ -88,7 +88,7 @@ def house():
         if s.id in ('d3', 'd34'):
             bed(a, s.end, water, db(-37 if s.id == 'd3' else -39), .3, .3); [put(bp(rnd(.05), 900, 5000) * np.exp(-tt(.05) * 160), t, R.uniform(.004, .022), R.uniform(-.5, .3)) for t in R.uniform(a, s.end, int(26 * s.dur))]
         if p['kettle']:
-            f, c = p['kettle']; g = np.clip((k - a - f) / 2., 0, 1) * (k < a + (c or s.dur)); m = (k >= a + f) & (k < a + (c or s.dur) + .8); g = np.where(k < a + (c or s.dur), g, np.exp(-(k - a - (c or s.dur)) * 6)); o[:, m] += (hiss * g)[:, m] * db(-45) * np.array([[1.25], [.45]])
+            f, c = p['kettle']; g = np.clip((k - a - f) / 2., 0, 1) * (k < a + (c or s.dur)); m = (k >= a + f) & (k < a + (c or s.dur) + .8); g = np.where(k < a + (c or s.dur), g, np.exp(-np.maximum(k - a - (c or s.dur), 0) * 6)); o[:, m] += (hiss * g)[:, m] * db(-45) * np.array([[1.25], [.45]])
             if c: put(click(), a + c, .085, -.6)
         for x0, d, way in p['cars']: u = np.clip((k - a - x0 + .4) / (d + .8), 0, 1); e = np.sin(np.pi * u) ** 2.2; m = e > 0; q = np.clip((u * 2 - 1) * way, -1, 1); o[:, m] += ((street * db(-31) + water * db(-47)) * e * np.stack([np.sqrt(.5 - .45 * q), np.sqrt(.5 + .45 * q)]) * 1.3)[:, m]
         if p.get('lace'): put(laces(1.0 if s.id not in ('d66',) else .5), a + p['lace'], .035, .35); [put(step(), a + p['off'] - .30 + j * .24, .05, .2 - .2 * j) for j in range(2)]

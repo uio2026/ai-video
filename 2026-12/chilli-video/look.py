@@ -100,12 +100,16 @@ _keep = {}
 def arr(name):
     if name not in _keep: _keep[name] = mesh(name)
     return _keep[name]
-def _vao(g, name, v=None, T=None):
+def _vao(g, name):
     M = g['mesh']
     if name not in M: c = g['c']; a = arr(name); b = c.buffer(np.concatenate([a[0], a[2], a[3][:, None]], 1).astype('f4').tobytes(), dynamic=True); i = c.buffer(reserve=40 * 4000, dynamic=True); M[name] = (c.vertex_array(g['P'], [(b, '3f 3f 1f', 'p', 'n', 'a'), (i, '4f 4f 2f/i', 'i0', 'i1', 'i2')], c.buffer(a[1].astype('i4').tobytes())), b, i, [False])
-    m = M[name]; new = v is not None or T is not None
-    if new or m[3][0]: a = arr(name); p = a[0] if v is None else v; n = a[2] if v is None else normals(p, a[1]); m[1].write(np.concatenate([p, n, (a[3] if T is None else T)[:, None]], 1).astype('f4').tobytes()); m[3][0] = new
-    return m
+    return M[name]
+def fill(m, d):
+    """The points of one thing, as warm as it is: written just before it is drawn, because two things may share a shape and not their warmth."""
+    v, T = d.get('v'), d.get('Tv'); new = v is not None or T is not None
+    if new or m[3][0]:
+        if '_b' not in d: a = arr(d['name']); p = a[0] if v is None else v; n = a[2] if v is None else normals(p, a[1]); d['_b'] = np.concatenate([p, n, (a[3] if T is None else T)[:, None]], 1).astype('f4').tobytes()
+        m[1].write(d['_b']); m[3][0] = new
 def quat(ax, deg): ax = np.asarray(ax, 'f8'); ax = ax / np.linalg.norm(ax); a = math.radians(deg) / 2; return np.array([*(ax * math.sin(a)), math.cos(a)])
 def qmul(a, b): (x, y, z, w), (X, Y, Z, Q) = a, b; return np.array([w * X + x * Q + y * Z - z * Y, w * Y - x * Z + y * Q + z * X, w * Z + x * Y - y * X + z * Q, w * Q - x * X - y * Y - z * Z])
 def qrot(q, v): v = np.asarray(v, 'f8'); u = q[:3]; return v + 2 * np.cross(u, np.cross(u, v) + q[3] * v)
@@ -127,10 +131,10 @@ def shoot(cam, things, table=None, warm=(), blobs=(), plume=None, amb=ROOM, rim=
     """One picture. table: (x0, y0, x1, y1) or None; warm: [(surface temperatures above the room, rect)]; plume: rows of x, y, z, radius, warmth."""
     import moderngl as m
     g = gl(*size); c = g['c']; vp = cam.vp(*size).T; e = tuple(cam.eye.tolist()); P, X = g['P'], []
-    for d in things: v = _vao(g, d['name'], d.get('v'), d.get('Tv')); X.append((v, d))
+    for d in things: X.append((_vao(g, d['name']), d))
     def draw(flip, only=None):
         for v, d in X:
-            v[2].orphan(); v[2].write(d['I'].tobytes()); put(P, grain=d.get('grain', .35), rim=d.get('rim', rim), front=d.get('front', front)); v[0].render(m.TRIANGLES, instances=len(d['I']))
+            fill(v, d); v[2].orphan(); v[2].write(d['I'].tobytes()); put(P, grain=d.get('grain', .35), rim=d.get('rim', rim), front=d.get('front', front)); v[0].render(m.TRIANGLES, instances=len(d['I']))
     put(P, VP=vp, eye=e, amb=amb, flip=0.); T_ = g['T']; g['ms'].use(); c.clear(amb, 900., 0., 1.); c.disable(m.DEPTH_TEST); B = g['B']; bl = (list(blobs) + [(0, 0, 0, 0, 0)] * 6)[:6]; put(B, res=tuple(map(float, size)), amb=amb, sky_=sky_); B['blob'].value = [tuple(map(float, b[:4])) for b in bl]; B['hot'].value = [float(b[4]) for b in bl]; g['vb'].render(vertices=3); c.copy_framebuffer(g['mirf'], g['ms']); c.enable(m.DEPTH_TEST)
     if table:
         put(P, flip=1.); draw(True); c.copy_framebuffer(g['mirf'], g['ms']); g['ms'].use(); g['ms'].clear(amb, 900., 0., 1.); c.disable(m.DEPTH_TEST); g['vb'].render(vertices=3); c.enable(m.DEPTH_TEST); put(P, flip=0.); tx = []

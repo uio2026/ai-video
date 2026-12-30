@@ -43,7 +43,7 @@ def layers(i, t):
     if i == 'd31':
         w = weights(31); k = int((t - p['shut']) * FPS) + len(SWING); return lit(f'E0-{min(max(k, 0), 11):02d}', w, 0)
     if i == 'sun':
-        k = (t - p['open']) * FPS; w = weights(66); a = lit('E2-11', w, 0, 66); return a if k < -6 else fadein(a, [('O-00', (1., 1., 1.))], ss(-6, 0, k)) if k < 0 else [(f'O-{min(int(k), 25):02d}', (1., 1., 1.))]
+        k = (t - p['open']) * FPS; w = weights(66); a = lit('E2-11', w, 0, 66); return a if k < -6 else fadein(a, [('O-00', np.ones(3))], ss(-6, 0, k)) if k < 0 else [(f'O-{min(int(k), 25):02d}', np.ones(3))]
     u = ss(.35, .75, t); x = MOVES * (.5 - .5 * math.cos(math.pi * clamp((t - 1.0) / 11.))); k = min(int(x), MOVES - 1); M_ = [(f'M-{k:03d}', np.ones(3) * (1 - x + k)), (f'M-{k + 1:03d}', np.ones(3) * (x - k))]; return fadein([('O-25', np.ones(3))], M_, u)
 def picture(t):
     s = at(t); q = t - s.start; i = s.id; S = timeline()['S']; k = S.index(s); L = layers(i, q)
@@ -57,4 +57,4 @@ def picture(t):
     if i == 'end': opened = 1.
     fade = ss(0, .8, t) * (1 - ss(s.dur - .7, s.dur - .1, q) if i == 'end' else 1); rain = {'d3': 1., 'd34': .9}.get(i, 0.)
     if rain and plan(i)['go'] and plan(i)['go'] < q < plan(i)['shut']: rain = 0.
-    return caption(mixed(L, text, ink, t, rain, dust * (1 + 1.6 * opened) * (0 if rain else 1), fade, lerp(1., .40, opened), .78), t)
+    return caption(mixed(L, text, ink, t, rain, dust * (1 - .35 * opened) * (0 if rain else 1), fade, lerp(1., .40, opened), lerp(.78, .26, opened)), t)
