@@ -6,7 +6,7 @@ breaks and must match in both languages. SAY writes a word the way the voice has
 import os
 NAME, TITLE = 'Until-Somebody-Comes', 'Until Somebody Comes · 直到有人来'
 WORKERS, CRF = int(os.environ.get('WORKERS', 3)), 20
-STEPS = {'assets': ['assets.py'], 'voice': ['voice.py'], 'things': ['things.py'], 'cloth': ['cloth.py'], 'sound': ['score.py'], 'picture': ['film.py', 'render'], 'covers': ['covers.py'], 'export': None, 'verify': ['verify.py']}
+STEPS = {'assets': ['assets.py'], 'voice': ['voice.py'], 'things': ['things.py'], 'light': ['light.py'], 'cloth': ['cloth.py'], 'sound': ['score.py'], 'picture': ['film.py', 'render'], 'covers': ['covers.py'], 'export': None, 'verify': ['verify.py']}
 SAY = {'Uio': 'Yoo-ee-oh'}
 BPM = 110.
 VOICE = ("A woman of about forty-eight with a warm, steady, slightly low voice and natural standard British English. She has taught first aid in village halls for twenty years, and nothing makes her nervous. Practical, kind, unhurried, very clear, with dry humour that comes and goes in half a second. She speaks to one person who is kneeling on the floor beside her. Never dramatic, never like an advertisement.",
