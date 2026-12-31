@@ -41,6 +41,7 @@ Send the six stills to Uio with one line on the idea, and carry on without waiti
 ## Colour
 
 - **Quiet stage, strong subject.** One hue for the stage, one ink for type, one accent. The accent means something: whatever has it belongs together. Strong colour covers 1 to 17 percent of a card on Apple's page and never more than 12 percent of a frame in the Voyager film.
+- **Modern colour is the default.** Uio prefers it to period colour, such as the four muted poster inks of *This Sentence Has No Proof*. A historical subject can show its time through objects, type and light, and doesn't need the faded palette of its century. Use a period palette only when the brief asks for one.
 - **Dark is a choice.** Use it for night, space, the deep sea, a cinema or grief, and not because things glow nicely on it. The same goes for beige paper.
 - **Plan colour over time.** One hue for each chapter on the same quiet ground is a simple way: the change of colour announces the change of subject. Put one still of every scene in a row. The row should have a shape: calm stretches, one or two moments of full colour, and a reason for each change.
 - Shadows and greys take a little of the stage's hue. Pure black, pure white and pure grey look unlit.

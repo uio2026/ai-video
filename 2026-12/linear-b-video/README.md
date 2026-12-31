@@ -31,7 +31,7 @@ Let a viewer understand how a script can be deciphered when both the writing and
 
 **The idea, as something one can see.** Everything happens on scraps of paper under one desk lamp. A card is laid down, moved, turned over, or put into a box. When two cards belong together, they fit edge to edge, and what is printed on their backs, bits of old Christmas cards, joins up to a picture.
 
-**Material and light.** Cut paper of the 1940s: greeting cards, circulars, envelopes, cigarette cartons, a wooden desk, a lamp with a green shade. The colours come from the printed backs.
+**Material and light.** Cut paper of the 1940s: greeting cards, circulars, envelopes and cigarette cartons, on a clean, pale desk under one clear lamp. The things belong to the period and the colours don't: the printed backs are the only strong colours, and they are fresh and not faded.
 
 **Composition.** From above and from the side of the desk, very near, with a hand's shadow and never a face.
 
