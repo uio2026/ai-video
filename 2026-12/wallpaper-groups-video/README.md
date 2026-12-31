@@ -38,7 +38,7 @@ Every dated claim in the narration has a source in [CREDITS.md](CREDITS.md).
 
 ## Watch
 
-After a build, `out/The-Seventeen.mp4` is the full-quality master (1920 × 1080, 30 fps, stereo AAC, captions burned in, 22:28) and `out/The-Seventeen_compressed.mp4` is the copy for sharing and uploading, encoded from the master. Caption files are `out/seventeen.en.srt`, `out/seventeen.zh.srt` and, with both languages, `out/seventeen.en-zh.srt`. The covers are `cover.jpg` and `cover-vertical.jpg`. None of these are in Git; the build makes them.
+After a build, `out/The-Seventeen.mp4` is the full-quality master (1920 × 1080, 30 fps, stereo AAC, captions burned in, 22:28) and `out/The-Seventeen_compressed.mp4` is the copy for sharing and uploading, encoded from the master. Caption files are `out/subtitles/seventeen.en.srt`, `out/subtitles/seventeen.zh.srt` and, with both languages, `out/subtitles/seventeen.en-zh.srt`. The covers are `out/cover.jpg` and `out/cover-vertical.jpg`. None of these are in Git; the build makes them.
 
 ## Rebuild
 
@@ -67,8 +67,8 @@ On macOS or Linux run `./build.sh`. Both call `python build.py`, which runs thes
 | `manim` | `render_manim.py` | the reasoning shots in `build/shots/` (lossless, each as long as its stretch of narration) |
 | `sound` | `score.py` | `out/mix.wav`, the music, cues and voice at −16 LUFS |
 | `picture` | `film.py` | `build/picture.mp4`, every shot with crossfades and burned-in captions, drawn in four parts side by side |
-| `covers` | `film.py covers` | `cover.jpg` and `cover-vertical.jpg` (4:4:4 JPEG) |
-| `srt` | `build.py` | the three caption files in `out/` |
+| `covers` | `film.py covers` | `out/cover.jpg` and `out/cover-vertical.jpg` (4:4:4 JPEG) |
+| `srt` | `build.py` | the three caption files in `out/subtitles/` |
 | `export` | FFmpeg | the master and the compressed copy |
 | `verify` | `verify.py` | checks of streams, lengths, loudness, black and frozen frames, captions, covers and the compressed copy |
 

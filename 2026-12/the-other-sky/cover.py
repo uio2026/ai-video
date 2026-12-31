@@ -1,6 +1,7 @@
 """A separate camera setup for the theatrical key art."""
 from render import Renderer,Image,ImageDraw,ImageFont,FONT_DIR
 from geometry import *
+import os
 def lettering(w,h,vertical):
     image=Image.new('L',(w,h));d=ImageDraw.Draw(image)
     def write(s,y,size,gap):
@@ -34,7 +35,8 @@ def render_cover(w,h,vertical):
                lamp=a[:3,3]+aim*.63,aim=aim)
     rgb=r.frame(47.2,state)
     im=Image.frombytes('RGB',(w,h),rgb).transpose(Image.Transpose.FLIP_TOP_BOTTOM)
-    im.save('cover-vertical.jpg' if vertical else 'cover.jpg',quality=92,subsampling=0)
+    os.makedirs('out',exist_ok=True)
+    im.save('out/cover-vertical.jpg' if vertical else 'out/cover.jpg',quality=92,subsampling=0)
 if __name__=='__main__':
     render_cover(1920,1080,False)
     render_cover(1080,1920,True)

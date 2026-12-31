@@ -4,8 +4,8 @@ import sys
 from PIL import Image
 from look import *
 from hall import draw, HALL
-C = {'16x9': ('cover.jpg', (1920, 1080), 'wide', dict(eye=(-.62, .16, .30), lens=29., shift=(0., .045), yaw=27.)), '4x3': ('cover-4x3.jpg', (1440, 1080), 'wide', dict(eye=(-.56, .10, .32), lens=29., shift=(0., .06), yaw=24.)),
-     '9x16': ('cover-vertical.jpg', (1080, 1920), 'door', dict(eye=(-.27, .02, .62), lens=43., shift=(0., .085), yaw=0.)), '3x4': ('cover-3x4.jpg', (1080, 1440), 'door', dict(eye=(-.27, -.05, .62), lens=43., shift=(0., .060), yaw=0.))}
+C = {'16x9': ('out/cover.jpg', (1920, 1080), 'wide', dict(eye=(-.62, .16, .30), lens=29., shift=(0., .045), yaw=27.)), '4x3': ('out/cover-4x3.jpg', (1440, 1080), 'wide', dict(eye=(-.56, .10, .32), lens=29., shift=(0., .06), yaw=24.)),
+     '9x16': ('out/cover-vertical.jpg', (1080, 1920), 'door', dict(eye=(-.27, .02, .62), lens=43., shift=(0., .085), yaw=0.)), '3x4': ('out/cover-3x4.jpg', (1080, 1440), 'door', dict(eye=(-.27, -.05, .62), lens=43., shift=(0., .060), yaw=0.))}
 SIGN = ((('No', .185, 0), ('Further', .185, 0), ('Questions', .150, 0)), ('没有问题了', .098, 1))
 def sign(im, size, cam):
     """Lettering on the upper pane, in dark green, where a lawyer would have his name."""

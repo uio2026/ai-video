@@ -31,7 +31,7 @@ Each particle sounds a note set by its mass, and those notes make the tune of th
 
 ## Watch
 
-After a build, `out/StandardModel.mp4` is the main film (1920 × 1080, 60 fps, stereo, open captions) and `out/StandardModel-compact.mp4` is a smaller copy. Caption files are `out/standard-model.en.srt`, `out/standard-model.zh.srt` and, with both languages, `out/standard-model.en-zh.srt`. The covers are `cover.jpg` and `cover-vertical.jpg`. [CREDITS.md](CREDITS.md) lists the data, the sources and the licence of every picture.
+After a build, `out/StandardModel.mp4` is the main film (1920 × 1080, 60 fps, stereo, open captions) and `out/StandardModel-compact.mp4` is a smaller copy. Caption files are `out/subtitles/standard-model.en.srt`, `out/subtitles/standard-model.zh.srt` and, with both languages, `out/subtitles/standard-model.en-zh.srt`. The covers are `out/cover.jpg` and `out/cover-vertical.jpg`. [CREDITS.md](CREDITS.md) lists the data, the sources and the licence of every picture.
 
 ## Rebuild
 

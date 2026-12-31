@@ -50,10 +50,10 @@ def tall_3x4():
     scene(600, 1262, 1.09, 222, 620, 2.7, [*b((0, -300), (0, -170), (-10, -25), (-160, 60), (-390, -10), (-470, -280), (-400, -520), (-470, -700)), (198, 680)], (600, 935, 345, 345))
     text('The Fly', 540, 175, 164, 'text'); text('in the Bottle', 540, 318, 144, 'text'); text('瓶中之蝇', 540, 438, 96, 'accent', f='zh')
     text('Ludwig Wittgenstein', 540, 1366, 50, 'text', f='ital'); text('维特根斯坦 · 1889–1951', 540, 1416, 32, 'text', f='zh')
-def make_4x3(): make(1440, 1080, wide_4x3, 'cover-4x3.jpg')
-def make_3x4(): make(1080, 1440, tall_3x4, 'cover-3x4.jpg')
+def make_4x3(): make(1440, 1080, wide_4x3, 'out/cover-4x3.jpg')
+def make_3x4(): make(1080, 1440, tall_3x4, 'out/cover-3x4.jpg')
 
 
 if __name__ == '__main__':      # python covers.py 4x3 3x4 draws only those
     import sys
-    ALL = {'16x9': lambda: make(1920, 1080, wide, 'cover.jpg'), '9x16': lambda: make(1080, 1920, tall, 'cover-vertical.jpg'), '4x3': make_4x3, '3x4': make_3x4}; [ALL[k]() for k in sys.argv[1:] or ALL]
+    ALL = {'16x9': lambda: make(1920, 1080, wide, 'out/cover.jpg'), '9x16': lambda: make(1080, 1920, tall, 'out/cover-vertical.jpg'), '4x3': make_4x3, '3x4': make_3x4}; [ALL[k]() for k in sys.argv[1:] or ALL]

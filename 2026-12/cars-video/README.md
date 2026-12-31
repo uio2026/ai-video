@@ -43,7 +43,7 @@ There is one tune. Its first four notes say the title: short, short, short, long
 
 ## Watch
 
-After a build, `out/Dont-Stop-the-Line.mp4` is the film (1920 × 1080, 30 fps, stereo, open captions, 15 chapter marks, 46:41). Caption files lie beside it in English, Chinese and both. The covers are `cover.jpg` and `cover-vertical.jpg`. [translation.md](translation.md) sets the narration beside the Chinese subtitles. [CREDITS.md](CREDITS.md) lists every picture, film and sound with its terms; the sources of the facts are in the [production plan](../../docs/superpowers/plans/2026-12-23-cars-film.md#facts-as-the-film-will-say-them).
+After a build, `out/Dont-Stop-the-Line.mp4` is the film (1920 × 1080, 30 fps, stereo, open captions, 15 chapter marks, 46:41). Caption files lie in `out/subtitles/`, in English, Chinese and both. The covers are `out/cover.jpg` and `out/cover-vertical.jpg`. [translation.md](translation.md) sets the narration beside the Chinese subtitles. [CREDITS.md](CREDITS.md) lists every picture, film and sound with its terms; the sources of the facts are in the [production plan](../../docs/superpowers/plans/2026-12-23-cars-film.md#facts-as-the-film-will-say-them).
 
 ## Rebuild
 

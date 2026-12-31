@@ -15,10 +15,10 @@ def run(*args):
 if __name__ == "__main__":
     if sys.argv[1:] == ["--clean"]:
         files = [
-            "cover.jpg",
-            "cover-vertical.jpg",
-            "cover-4x3.jpg",
-            "cover-3x4.jpg",
+            "out/cover.jpg",
+            "out/cover-vertical.jpg",
+            "out/cover-4x3.jpg",
+            "out/cover-3x4.jpg",
             "build/progress.log",
             "build/performance.json",
             "build/test.jpg",

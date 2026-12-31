@@ -1,6 +1,6 @@
 """Decode the Chinese edition and check it: python check.py [name ...]. The checks run side by side.
 
-Borrows the checks of ../verify.py for streams, motion, sound, loudness, covers and picture quality, and adds its own for
+Borrows the checks of ../verify.py for streams, motion, sound, loudness and picture quality, and adds its own for covers,
 captions, for words on the screen that aren't Chinese, for the narration as Whisper hears it in the finished file, and for
 the original film, which has to be the file it was.
 """
@@ -13,11 +13,16 @@ os.chdir(E.HERE); V.NAME = str(E.HERE.parent / 'out/Dragon-Bones-zh'); V.M = V.N
 ORIGINAL = E.HERE.parent / 'build/original.sha256'
 
 
+def covers():
+    from PIL import Image, JpegImagePlugin
+    for n, size in (('cover.jpg', (1920, 1080)), ('cover-vertical.jpg', (1080, 1920)), ('cover-4x3.jpg', (1440, 1080)), ('cover-3x4.jpg', (1080, 1440))):
+        with Image.open(E.HERE.parent / 'out/zh' / n) as im: im.load(); assert im.size == size and JpegImagePlugin.get_sampling(im) == 0, n
+    return 'covers: sizes right, 4:4:4'
 def captions():
     caps = [q for s in V.TL['shots'] for l in s['lines'] for q in l['caps']]
     for q in caps: bad = [ch for ch in q['zh'] if not I.face('zh').unicharToGlyph(ord(ch))]; assert not bad, (q['zh'], bad)
     for a, b in zip(caps, caps[1:]): assert a['end'] <= b['start'] + .01 and a['end'] - a['start'] > .35, (a, b)
-    assert pathlib.Path(V.NAME + '.srt').read_text('utf8').count('-->') == len(caps); wide = max(I.tw(E.shown(q['zh']), 46, 'zh') for q in caps)
+    assert (E.HERE.parent / 'out/subtitles/Dragon-Bones-zh.srt').read_text('utf8').count('-->') == len(caps); wide = max(I.tw(E.shown(q['zh']), 46, 'zh') for q in caps)
     fast = [q['zh'] for q in caps if len(re.findall(r'\w', q['zh'])) / (q['end'] - q['start']) > 7.5]; return f'captions: {len(caps)}, every character has a glyph, none overlap, the widest is {wide:.0f} px; over 7.5 characters a second: {fast}'
 def _drawn(ts):
     """Every string that is drawn at some moments of the film. The letterforms and the shader are left out, so this takes seconds."""
@@ -54,7 +59,7 @@ def original():
 
 
 if __name__ == '__main__':
-    jobs = dict(covers=(V.covers,), captions=(captions,), streams=(V.streams, V.M), motion=(V.motion, V.M), sound=(V.sound, V.M), loudness=(V.loudness,), latin=(latin,), heard=(heard,), fidelity=(V.fidelity,))
+    jobs = dict(covers=(covers,), captions=(captions,), streams=(V.streams, V.M), motion=(V.motion, V.M), sound=(V.sound, V.M), loudness=(V.loudness,), latin=(latin,), heard=(heard,), fidelity=(V.fidelity,))
     if ORIGINAL.exists(): jobs['original'] = (original,)
     ok = True
     with ThreadPoolExecutor(3) as ex:

@@ -74,6 +74,6 @@ def compose(w, h, hole, face, rows, out):
 
 if __name__ == "__main__":
     compose(1920, 1080, (960, 610, 620, 225), ("cabinet", 0.505, 0.165, 1640),
-            [("Le Nom effacé", "hand", 262, 960, 196, 0), ("NAPOLÉON", "didot", 74, 960, 938, 26), ("une vie et ses traces", "italic", 44, 960, 1014, 0)], "cover.jpg")
+            [("Le Nom effacé", "hand", 262, 960, 196, 0), ("NAPOLÉON", "didot", 74, 960, 938, 26), ("une vie et ses traces", "italic", 44, 960, 1014, 0)], "out/cover.jpg")
     compose(1080, 1920, (540, 1050, 465, 320), ("cabinet", 0.505, 0.165, 1830),
-            [("Le Nom", "hand", 330, 560, 270, 0), ("effacé", "hand", 330, 590, 505, 0), ("NAPOLÉON", "didot", 92, 540, 1580, 26), ("une vie et ses traces", "italic", 58, 540, 1690, 0)], "cover-vertical.jpg")
+            [("Le Nom", "hand", 330, 560, 270, 0), ("effacé", "hand", 330, 590, 505, 0), ("NAPOLÉON", "didot", 92, 540, 1580, 26), ("une vie et ses traces", "italic", 58, 540, 1690, 0)], "out/cover-vertical.jpg")

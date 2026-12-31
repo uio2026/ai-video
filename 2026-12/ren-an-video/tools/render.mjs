@@ -1,6 +1,6 @@
 // Headless renderer for web/index.html.
 //   node tools/render.mjs snap 12.5 40 80        -> build/snaps/*.jpg (+ console errors)
-//   node tools/render.mjs cover                   -> cover.jpg, cover-vertical.jpg
+//   node tools/render.mjs cover                   -> out/cover.jpg, out/cover-vertical.jpg
 //   node tools/render.mjs video [--workers 5] [--fps 30] [--from s] [--to s]   -> build/video.mp4
 import http from 'node:http';
 import fs from 'node:fs';
@@ -91,9 +91,9 @@ if (mode === 'snap') {
   await ctx.browser.close();
 } else if (mode === 'cover') {
   // The two covers, drawn by window.renderCover in web/film.js:
-  //   node tools/render.mjs cover  -> cover.jpg (1920x1080) and cover-vertical.jpg (1080x1920) in this video's folder
+  //   node tools/render.mjs cover  -> out/cover.jpg (1920x1080) and out/cover-vertical.jpg (1080x1920) in this video's folder
   const ctx = await openPage(port);
-  for (const [orient, w, h, name] of [['h', 1920, 1080, 'cover.jpg'], ['v', 1080, 1920, 'cover-vertical.jpg']]) {
+  for (const [orient, w, h, name] of [['h', 1920, 1080, 'out/cover.jpg'], ['v', 1080, 1920, 'out/cover-vertical.jpg']]) {
     await ctx.page.setViewport({ width: w, height: h, deviceScaleFactor: 1 });
     await ctx.page.evaluate(o => window.renderCover(o), orient);
     const el = await ctx.page.$('#c');

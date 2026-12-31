@@ -6,8 +6,8 @@ A nine-year-old and her grandfather get up before dawn to watch the first ship l
 
 - [Master](out/The-Day-We-Leave.mp4) and [compact copy](out/The-Day-We-Leave-compact.mp4)
 - [An Hour Back](out/An-Hour-Back.wav), the original piano score with synthesized strings
-- [English subtitles](out/The-Day-We-Leave.en.srt) and [Chinese subtitles](out/The-Day-We-Leave.zh.srt). Both languages are already visible in the picture.
-- [Horizontal cover](cover.jpg) and [vertical cover](cover-vertical.jpg)
+- [English subtitles](out/subtitles/The-Day-We-Leave.en.srt) and [Chinese subtitles](out/subtitles/The-Day-We-Leave.zh.srt). Both languages are already visible in the picture.
+- [Horizontal cover](out/cover.jpg) and [vertical cover](out/cover-vertical.jpg)
 
 ## Goal
 

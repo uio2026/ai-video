@@ -31,7 +31,7 @@ Let a viewer give better answers to "How long will it take?": understand why the
 
 ## Watch
 
-After a build, `out/Three-Minutes-Tops.mp4` is the film (1920 × 1080, 30 fps, stereo, open captions, 6:55). Caption files lie beside it in English, Chinese and both. The covers are `cover.jpg`, `cover-vertical.jpg`, `cover-4x3.jpg` and `cover-3x4.jpg`.
+After a build, `out/Three-Minutes-Tops.mp4` is the film (1920 × 1080, 30 fps, stereo, open captions, 6:55). Caption files lie in `out/subtitles/`, in English, Chinese and both. The covers are `out/cover.jpg`, `out/cover-vertical.jpg`, `out/cover-4x3.jpg` and `out/cover-3x4.jpg`.
 
 ## Rebuild
 

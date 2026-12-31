@@ -17,9 +17,9 @@ Introduce floriculture and floral culture through a Dutch bouquet, forcing tulip
 |---|---|
 | `out/flower-calendar.mp4` | Master, 1920 × 1080, 24 fps, H.264 CRF 14, BT.709, stereo AAC 48 kHz |
 | `out/flower-calendar_compressed.mp4` | Smaller copy from the master with the same sound and burned-in captions |
-| `out/flower-calendar.srt` | Timed bilingual transcript. Enabling it over the film will duplicate the visible captions. |
+| `out/subtitles/flower-calendar.srt` | Timed bilingual transcript. Enabling it over the film will duplicate the visible captions. |
 | `out/five-petals.wav` | Original score and sound effects without speech, 24-bit stereo |
-| `cover.jpg`, `cover-vertical.jpg` | Separate 16:9 and 9:16 cover compositions, 4:4:4 JPEG |
+| `out/cover.jpg`, `out/cover-vertical.jpg` | Separate 16:9 and 9:16 cover compositions, 4:4:4 JPEG |
 | `out/flower-calendar-originals.zip` | Ten original PNGs, narration WAVs, timing files, script, prompts and credits |
 
 The film follows the repository’s [CC BY-NC 4.0 license](../../LICENSE-CONTENT.md). Include [CREDITS.md](CREDITS.md) with the film or soundtrack. Keep the adapted piano sample credit and DVIDS disclaimer. No paid service or account is required to rebuild from the local art.

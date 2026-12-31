@@ -1,6 +1,6 @@
 // Checks the repository against the rules in AGENTS.md that a script can verify.
 // Usage (from anywhere):  node tools/check-repo.mjs [--covers]      or  npm run check
-//   --covers  also fail when a finished film's cover.jpg or cover-vertical.jpg is missing locally
+//   --covers  also fail when a finished film's out/cover.jpg or out/cover-vertical.jpg is missing locally
 //             (covers are kept out of Git, so a fresh clone has none; without the flag that is a warning).
 // Exit code 0 means no errors. Warnings never fail the check.
 import fs from 'node:fs';
@@ -23,7 +23,7 @@ const ORIGINS = ['Requested', 'Recommended'];   // Uio asked for the film, or an
 const NEW_RULES_FROM = 93;    // films from this number on also state their input and origin in their own README
 const TWO_COVERS = no => (no < 45 && no !== 22 && no !== 23) || no === 78;   // these films still have the first two covers only; all others have four
 const MONTH = /^20\d\d-(0[1-9]|1[0-2])$/;
-const COVERS = [['cover.jpg', 1920, 1080], ['cover-vertical.jpg', 1080, 1920], ['cover-4x3.jpg', 1440, 1080], ['cover-3x4.jpg', 1080, 1440]];
+const COVERS = [['out/cover.jpg', 1920, 1080], ['out/cover-vertical.jpg', 1080, 1920], ['out/cover-4x3.jpg', 1440, 1080], ['out/cover-3x4.jpg', 1080, 1440]];
 const inputsOf = text => text === 'Code only' ? [] : text?.startsWith('Code + ') ? text.slice(7).split(' + ') : null;
 const validInput = text => {
   const used = inputsOf(text);
@@ -104,7 +104,15 @@ for (const r of films) {
   if (!r.title) err(`README.md: row ${r.no} has no **title** in its Film column`);
   else if (!readmeText.split('\n').some(l => l.startsWith('### ') && l.slice(4).split(' · ')[0].trim() === r.title))
     err(`README.md: no "### ${r.title}" summary for ${r.folder}`);
+  checkPlaces(r.folder);
   if (r.status === 'Finished') checkCovers(r.folder, r.no);
+}
+
+// Covers belong in out/ and subtitle files in out/subtitles/.
+function checkPlaces(folder) {
+  const names = dir => exists(dir) ? fs.readdirSync(path.join(root, dir)) : [];
+  for (const f of names(folder)) if (/^cover.*\.jpe?g$/i.test(f)) err(`${folder}/${f} belongs in ${folder}/out/`);
+  for (const dir of [folder, `${folder}/out`]) for (const f of names(dir)) if (/\.(srt|vtt|ass)$/i.test(f)) err(`${dir}/${f} belongs in ${folder}/out/subtitles/`);
 }
 
 // Each film README says what the film is for, so that a rebuild keeps its purpose, voice and languages.

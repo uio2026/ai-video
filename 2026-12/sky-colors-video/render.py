@@ -147,7 +147,7 @@ def stills():
         Image.frombytes('RGB',(1920,1080),pix).resize((480,270)).save('build/%02d.jpg'%l['n'],quality=92)
 def covers():
     global target,ui
-    for w,h,file in [(1920,1080,'cover.jpg'),(1080,1920,'cover-vertical.jpg')]:
+    for w,h,file in [(1920,1080,'out/cover.jpg'),(1080,1920,'out/cover-vertical.jpg')]:
         target=ctx.simple_framebuffer((w,h),components=3)
         target.use()
         ui=ctx.texture((w,h),4)

@@ -27,7 +27,7 @@ An original solo piano performance with changing landscapes and an orbit around 
 
 The city is imaginary and the geography and passage of time follow the score. The soundtrack contains only piano. The visual credit appears over the last decay.
 
-The local `out/` folder holds `Meridian-4K.mp4` (3840×2160), `Meridian-1080p.mp4`, `Meridian.wav` (44.1 kHz stereo) and `Meridian.mid`. Four JPEG covers sit beside this file. Media and intermediate renders stay outside Git.
+The local `out/` folder holds `Meridian-4K.mp4` (3840×2160), `Meridian-1080p.mp4`, `Meridian.wav` (44.1 kHz stereo) and `Meridian.mid`. The four JPEG covers are there too. Media and intermediate renders stay outside Git.
 
 ## Music and animation
 

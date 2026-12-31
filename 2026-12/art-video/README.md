@@ -28,9 +28,9 @@ A brief history of art through the question each age asked, with Claude's own vi
 | File | What it is |
 |---|---|
 | `out/forty_thousand_years_of_looking.mp4` | 1920×1080, 30 fps, H.264 High (BT.709), AAC 256 kbps stereo, −16 LUFS / −1.5 dBTP, 10:49 |
-| `cover.jpg`, `cover-vertical.jpg` | Covers: one frame of the film with the bilingual title from `web/cover.html`; 1920×1080 and 1080×1920 JPEG in this video's folder |
-| `out/subtitles_bilingual.srt` | English and Chinese in each cue |
-| `out/subtitles_en.srt`, `out/subtitles_zh.srt` | One language each |
+| `out/cover.jpg`, `out/cover-vertical.jpg` | Covers: one frame of the film with the bilingual title from `web/cover.html`; 1920×1080 and 1080×1920 JPEG |
+| `out/subtitles/subtitles_bilingual.srt` | English and Chinese in each cue |
+| `out/subtitles/subtitles_en.srt`, `out/subtitles/subtitles_zh.srt` | One language each |
 
 The video is a build product and is not committed (see `.gitignore`). The subtitle files are text and are committed.
 
@@ -110,7 +110,7 @@ Requirements:
 ./build.ps1
 ```
 
-On Linux or macOS: `./build.sh` (or `pwsh ./build.ps1`). The film is written to `out/forty_thousand_years_of_looking.mp4` and the covers to `cover.jpg` and `cover-vertical.jpg`. To start again from nothing, run `./clean.ps1` (or `./clean.sh`) first; add `-All` (`--all`) to also discard the downloaded artworks and the cached narration.
+On Linux or macOS: `./build.sh` (or `pwsh ./build.ps1`). The film is written to `out/forty_thousand_years_of_looking.mp4` and the covers to `out/cover.jpg` and `out/cover-vertical.jpg`. To start again from nothing, run `./clean.ps1` (or `./clean.sh`) first; add `-All` (`--all`) to also discard the downloaded artworks and the cached narration.
 
 ### Step by step
 
@@ -121,12 +121,12 @@ By hand, from this video's folder (on macOS and Linux, type `python3` where thes
 ```powershell
 npm install
 python tools/fetch_art.py      # download the artworks from Wikimedia Commons (about 300 MB) -> build/art, web/art.js, CREDITS.md
-python tools/tts.py            # narration + timeline + subtitles -> build/narration.wav, web/timeline.js, out/*.srt
+python tools/tts.py            # narration + timeline + subtitles -> build/narration.wav, web/timeline.js, out/subtitles/*.srt
 python tools/music.py          # original score, synced to the timeline -> build/music.wav
 python tools/mix.py            # voice + music, loudness-normalised -> build/mix.wav, build/preview_mix.m4a
 node tools/render.mjs video --workers 5   # every frame through headless Chrome -> build/video.mp4
 python tools/mix.py --mux      # final film -> out/forty_thousand_years_of_looking.mp4
-node tools/render.mjs cover    # cover: one frame + the title in web/cover.html -> cover.jpg, cover-vertical.jpg
+node tools/render.mjs cover    # cover: one frame + the title in web/cover.html -> out/cover.jpg, out/cover-vertical.jpg
 ```
 
 Each step writes its results to `build/` and reads only what earlier steps produced, so a step can be rerun after you change its input. Narration lines are cached by text hash, so editing one line of `script.json` only re-synthesizes that line. After a narration change, rerun every step from `tts.py` on, because the timeline moves.

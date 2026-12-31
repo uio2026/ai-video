@@ -224,7 +224,7 @@ def cover(S, wide):
             particle(S, Now(t, 0, 1), name, 540 + (col - (many - 1) / 2) * 160, 1410 + 160 * row, 66)
         S.text(540, 1858, "seventeen particles, three forces, one page", 40, "serif", IVORY, 1, "m", gain=1.1)
     S.finish(1.0, 1.15, t)
-    Image.fromarray(S.pixels()).save("cover.jpg" if wide else "cover-vertical.jpg", quality=94, subsampling=0)
+    Image.fromarray(S.pixels()).save("out/cover.jpg" if wide else "out/cover-vertical.jpg", quality=94, subsampling=0)
 
 
 if __name__ == "__main__":

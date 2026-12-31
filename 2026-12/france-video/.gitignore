@@ -1,4 +1,3 @@
 /build/
-/cover*.jpg
 /out/*
-!/out/*.srt
+!/out/subtitles/

@@ -11,7 +11,7 @@ def shot(tall, eye=None, at=None, cup=None):
         return S, dict(ink=L, slot=(1, 0, 0), eye=V(0, 1.9, eye or (7.3 if tall else 5.35)), at=V(0, at or (1.75 if tall else 1.55), 0), focus=V(0, 1.6, 1.46), centre=V(0, 1.4, 0), radius=3.8, fov=33, lens=.05, soft=.18)
     return f
 if __name__ == '__main__':
-    if WANT('4x3'): Image.fromarray(np.ascontiguousarray(Stage(1440, 1080, 96).draw(shot(False, 6.1, 1.62, -1.72))[..., :3])).save(HERE / 'cover-4x3.jpg', quality=94, subsampling=0)
-    if WANT('3x4'): Image.fromarray(np.ascontiguousarray(Stage(1080, 1440, 96).draw(shot(True, 7.3, 1.70, -1.35))[..., :3])).save(HERE / 'cover-3x4.jpg', quality=94, subsampling=0)
+    if WANT('4x3'): Image.fromarray(np.ascontiguousarray(Stage(1440, 1080, 96).draw(shot(False, 6.1, 1.62, -1.72))[..., :3])).save(HERE / 'out/cover-4x3.jpg', quality=94, subsampling=0)
+    if WANT('3x4'): Image.fromarray(np.ascontiguousarray(Stage(1080, 1440, 96).draw(shot(True, 7.3, 1.70, -1.35))[..., :3])).save(HERE / 'out/cover-3x4.jpg', quality=94, subsampling=0)
     if not WANT('16x9') and not WANT('9x16'): sys.exit()
-    Image.fromarray(np.ascontiguousarray(Stage(1920, 1080, 96).draw(shot(False))[..., :3])).save(HERE / 'cover.jpg', quality=94, subsampling=0); Image.fromarray(np.ascontiguousarray(Stage(1080, 1920, 96).draw(shot(True))[..., :3])).save(HERE / 'cover-vertical.jpg', quality=94, subsampling=0)
+    Image.fromarray(np.ascontiguousarray(Stage(1920, 1080, 96).draw(shot(False))[..., :3])).save(HERE / 'out/cover.jpg', quality=94, subsampling=0); Image.fromarray(np.ascontiguousarray(Stage(1080, 1920, 96).draw(shot(True))[..., :3])).save(HERE / 'out/cover-vertical.jpg', quality=94, subsampling=0)

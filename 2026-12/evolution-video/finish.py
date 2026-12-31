@@ -42,9 +42,10 @@ def posters():
         label(d, x - 6, y + 391, "in the Flipper", 158, ivory, 4, "lm", 888)
         label(d, x, y + 562, "鲸 鳍 里 的 手    ·    生 物 演 化 史", 43, dim, 3, "lm", 868)
         label(d, x, h - 96, "U I O    /    C O D E X", 24, ivory, 1, "lm")
-        name = "cover-vertical.jpg" if vertical else "cover.jpg"
+        name = "out/cover-vertical.jpg" if vertical else "out/cover.jpg"
+        Path("out").mkdir(exist_ok=True)
         img.save(name, quality=96, subsampling=0)
-        img.resize((w // 2, h // 2)).save("build/" + name, quality=94)
+        img.resize((w // 2, h // 2)).save("build/" + Path(name).name, quality=94)
 
 
 def mix():

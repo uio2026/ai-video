@@ -31,7 +31,7 @@ class Tall(Stage):
         s.p['pal'].write((np.array([RGB[i] for i in INKS]) / 255).astype('f4').tobytes()); s.p['off'].write((np.random.default_rng(3).uniform(-1, 1, (5, 2)) * 3.6).astype('f4').tobytes()); s.p['on_'].write(np.ones(5, 'f4').tobytes()); s.f.use(); s.va.render(vertices=3); return np.frombuffer(s.o.read(), 'u1').reshape(h, w, 4)[::-1].copy()
 def press(w, h, fn, name): Tall.size = w, h; Image.fromarray(Tall(w, h).draw(fn)[..., :3]).save(HERE / name, quality=94, subsampling=0)
 if __name__ == '__main__':
-    if WANT('4x3'): press(1440, 1080, wide_4x3, 'cover-4x3.jpg')
-    if WANT('3x4'): press(1080, 1440, tall_3x4, 'cover-3x4.jpg')
+    if WANT('4x3'): press(1440, 1080, wide_4x3, 'out/cover-4x3.jpg')
+    if WANT('3x4'): press(1080, 1440, tall_3x4, 'out/cover-3x4.jpg')
     if not WANT('16x9') and not WANT('9x16'): sys.exit()
-    Tall.size = 1080, 1920; im = Stage().draw(lambda b: wide(b), 0, 1., 4)[..., :3]; m = im[29:934, 33:1888]; Image.fromarray(np.ascontiguousarray(m)).resize((1856, 1016), Image.LANCZOS).save(HERE / 'build/_w.png'); big = np.asarray(Image.open(HERE / 'build/_w.png')); im = im.copy(); y0, x0 = 32, 32; im[:] = np.asarray(Image.fromarray(im[938:1060, 300:1620]).resize((1920, 1080), Image.LANCZOS)); im[y0:y0 + 1016, x0:x0 + 1856] = big; Image.fromarray(im).save(HERE / 'cover.jpg', quality=94, subsampling=0); Image.fromarray(Tall(1080, 1920).draw(tall)[..., :3]).save(HERE / 'cover-vertical.jpg', quality=94, subsampling=0)
+    Tall.size = 1080, 1920; im = Stage().draw(lambda b: wide(b), 0, 1., 4)[..., :3]; m = im[29:934, 33:1888]; Image.fromarray(np.ascontiguousarray(m)).resize((1856, 1016), Image.LANCZOS).save(HERE / 'build/_w.png'); big = np.asarray(Image.open(HERE / 'build/_w.png')); im = im.copy(); y0, x0 = 32, 32; im[:] = np.asarray(Image.fromarray(im[938:1060, 300:1620]).resize((1920, 1080), Image.LANCZOS)); im[y0:y0 + 1016, x0:x0 + 1856] = big; Image.fromarray(im).save(HERE / 'out/cover.jpg', quality=94, subsampling=0); Image.fromarray(Tall(1080, 1920).draw(tall)[..., :3]).save(HERE / 'out/cover-vertical.jpg', quality=94, subsampling=0)

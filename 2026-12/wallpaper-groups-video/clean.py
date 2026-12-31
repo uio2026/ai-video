@@ -1,7 +1,7 @@
 """Remove what the build renders: python clean.py [--dry-run]
 
-Removes out/, the rendered shots and picture in build/, Manim's media/ and the
-covers. Keeps build/assets (archive pictures), build/voice (speech) and
+Removes out/ with the film and the covers, the rendered shots and picture in
+build/, and Manim's media/. Keeps build/assets (archive pictures), build/voice (speech) and
 build/fonts, which are slow or rate-limited downloads, and build/durations.json
 and build/asr.json, which are measured from the speech. Touches nothing
 outside this folder.
@@ -17,7 +17,7 @@ DRY = "--dry-run" in sys.argv or "-n" in sys.argv
 
 
 def doomed():
-    out = [HERE / "out", HERE / "media", HERE / "cover.jpg", HERE / "cover-vertical.jpg"]
+    out = [HERE / "out", HERE / "media"]
     build = HERE / "build"
     if build.is_dir():
         out += [p for p in sorted(build.iterdir()) if p.name not in KEEP]

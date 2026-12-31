@@ -26,7 +26,7 @@ Every field is calculated on the GPU from its sources and drawn as flowing grain
 
 ## Watch
 
-After a build, `out/Maxwell.mp4` is the main film (1920 × 1080, 30 fps, stereo, open captions, 11:00) and `out/Maxwell-compact.mp4` is a smaller copy. Caption files are `out/maxwell.en.srt`, `out/maxwell.zh.srt` and, with both languages, `out/maxwell.en-zh.srt`. The covers are `cover.jpg` and `cover-vertical.jpg`. [CREDITS.md](CREDITS.md) lists the sources and the licence of every picture.
+After a build, `out/Maxwell.mp4` is the main film (1920 × 1080, 30 fps, stereo, open captions, 11:00) and `out/Maxwell-compact.mp4` is a smaller copy. Caption files are `out/subtitles/maxwell.en.srt`, `out/subtitles/maxwell.zh.srt` and, with both languages, `out/subtitles/maxwell.en-zh.srt`. The covers are `out/cover.jpg` and `out/cover-vertical.jpg`. [CREDITS.md](CREDITS.md) lists the sources and the licence of every picture.
 
 ## Rebuild
 

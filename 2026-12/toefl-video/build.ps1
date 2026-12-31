@@ -22,12 +22,12 @@ try {
   $py = if ($env:OS -eq 'Windows_NT' -or -not (Get-Command python3 -ErrorAction SilentlyContinue)) { 'python' } else { 'python3' }
 
   $steps = [ordered]@{
-    tts    = { & $py tools/tts.py }                                  # narration, word timings, subtitles -> build/narration.wav, web/timeline.js, out/*.srt
+    tts    = { & $py tools/tts.py }                                  # narration, word timings, subtitles -> build/narration.wav, web/timeline.js, out/subtitles/*.srt
     music  = { & $py tools/music.py }                                # the original score, following the timeline -> build/music.wav
     mix    = { & $py tools/mix.py }                                  # voice + score at -16 LUFS -> build/mix.wav, build/preview_mix.m4a
     render = { node tools/render.mjs video --workers $Workers }      # every frame through headless Chrome -> build/video.mp4
     mux    = { & $py tools/mix.py --mux }                            # picture + sound -> out/toefl_mapped.mp4
-    cover  = { node tools/cover.mjs }                                # web/cover.html -> cover.jpg (1920x1080), cover-vertical.jpg (1080x1920)
+    cover  = { node tools/cover.mjs }                                # web/cover.html -> out/cover.jpg (1920x1080), out/cover-vertical.jpg (1080x1920)
   }
 
   foreach ($tool in $py, 'node', 'ffmpeg') {

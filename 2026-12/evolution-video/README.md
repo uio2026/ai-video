@@ -16,8 +16,8 @@ Trace the history of life from microbial mats to modern biodiversity through fos
 ## Local files
 
 - [Watch the chaptered film](out/the-hand-in-the-flipper.mp4)
-- [English](out/subtitles_en.srt) · [简体中文](out/subtitles_zh.srt) · [Both languages](out/subtitles_bilingual.srt)
-- [Landscape cover](cover.jpg) · [Portrait cover](cover-vertical.jpg)
+- [English](out/subtitles/subtitles_en.srt) · [简体中文](out/subtitles/subtitles_zh.srt) · [Both languages](out/subtitles/subtitles_bilingual.srt)
+- [Landscape cover](out/cover.jpg) · [Portrait cover](out/cover-vertical.jpg)
 - [Bilingual script](story.txt) · [Image manifest](media.json)
 
 Subtitles are also burned into the picture. Binary media stays outside Git.

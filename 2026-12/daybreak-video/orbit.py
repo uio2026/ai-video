@@ -466,7 +466,8 @@ if __name__ == "__main__" and "proof" in sys.argv:
 
 
 def covers():
-    for w, h, f in [(1920, 1080, "cover.jpg"), (1080, 1920, "cover-vertical.jpg")]:
+    P("out").mkdir(exist_ok=True)
+    for w, h, f in [(1920, 1080, "out/cover.jpg"), (1080, 1920, "out/cover-vertical.jpg")]:
         target(w, h)
         im = ImageOps.flip(Image.frombytes("RGB", (w, h), shutter(95 * 24, 12, True)))
         vertical = w < h

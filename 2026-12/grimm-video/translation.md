@@ -1,6 +1,6 @@
 # Once Upon a Correction: the script in three languages
 
-The play is spoken in German. The film shows German and Chinese; an English subtitle file lies beside it. Words in the inner quotation marks are the Grimms' own, from the edition named; [quotes.py](quotes.py) lists each with its page.
+The play is spoken in German. The film shows German and Chinese; an English subtitle file lies in `out/subtitles/`. Words in the inner quotation marks are the Grimms' own, from the edition named; [quotes.py](quotes.py) lists each with its page.
 
 ## The mother
 

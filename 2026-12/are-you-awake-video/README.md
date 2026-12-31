@@ -16,7 +16,7 @@ A small traveller asks a snowy valley a question in three flashes of light.
 - `out/are-you-awake-4K.mp4` is the native 3840 × 2160 master.
 - `out/are-you-awake-1080p.mp4` is a Lanczos reduction to 1920 × 1080 in the default build.
 - Both play at 24 fps for 60 seconds with H.264 video and stereo AAC at 48 kHz.
-- `cover.jpg` and `cover-vertical.jpg` are separately framed 1920 × 1080 and 1080 × 1920 JPEGs at 4:4:4.
+- `out/cover.jpg` and `out/cover-vertical.jpg` are separately framed 1920 × 1080 and 1080 × 1920 JPEGs at 4:4:4.
 
 Media is generated locally and excluded from Git.
 

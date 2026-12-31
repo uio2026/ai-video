@@ -10,8 +10,8 @@ original = (
     "out/Lightspan.mp4",
     "out/Lightspan-compact.mp4",
     "out/Two Shores.wav",
-    "cover.jpg",
-    "cover-vertical.jpg",
+    "out/cover.jpg",
+    "out/cover-vertical.jpg",
 )
 extended = (
     "build/extended.mp4",

@@ -28,8 +28,8 @@ def tall_3x4(p):      # 810 units wide
     p.genie = dict(spout=(937, 668), head=(955, 505), size=98, a=1., open=1.1, look=(.0, .2), hands=((770, 612), (1140, 606)), smile=.35); [star(b, 1150 + 66 * i, 706, 24, 'red' if i == 2 else 'amber', 0. if i < 2 else 1., line=3) for i in range(3)]; couple(b, 745, 1165, .58, 1014); rim(p, 555, 1365)
 def save(im, n): Image.fromarray(np.ascontiguousarray(im[..., :3])).save(HERE / n, quality=94, subsampling=0)
 if __name__ == '__main__':
-    if WANT('4x3'): save(Stage().draw(wide_4x3, T)[:, 240:1680], 'cover-4x3.jpg')
-    if WANT('3x4'): save(Stage(2560, 1440, 4 / 3).draw(tall_3x4, T)[:, 740:1820], 'cover-3x4.jpg')
-    if WANT('16x9'): save(Stage().draw(wide, T), 'cover.jpg')
+    if WANT('4x3'): save(Stage().draw(wide_4x3, T)[:, 240:1680], 'out/cover-4x3.jpg')
+    if WANT('3x4'): save(Stage(2560, 1440, 4 / 3).draw(tall_3x4, T)[:, 740:1820], 'out/cover-3x4.jpg')
+    if WANT('16x9'): save(Stage().draw(wide, T), 'out/cover.jpg')
     K = 16 / 9
-    if WANT('9x16'): save(Stage(3414, 1920, K).draw(tall, T)[:, 1167:2247], 'cover-vertical.jpg')
+    if WANT('9x16'): save(Stage(3414, 1920, K).draw(tall, T)[:, 1167:2247], 'out/cover-vertical.jpg')

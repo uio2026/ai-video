@@ -55,9 +55,9 @@ Introduce Qu Yuan's *Li Sao*, entirely in Chinese: Chu, the poet's life, the poe
 | File | What it is |
 |---|---|
 | `out/li_sao.mp4` | 1920×1080, 30 fps, H.264 (BT.709), AAC 256 kbps stereo, −16 LUFS / −1.5 dBTP, 23:13 |
-| `cover.jpg`, `cover-vertical.jpg` | Covers: 1920×1080 and 1080×1920 JPEG (4:4:4) |
-| `out/subtitles_zh.srt` | What is spoken: the narration and the poem |
-| `out/subtitles_zh_rendering.srt` | The same, with the modern rendering under each couplet of the poem |
+| `out/cover.jpg`, `out/cover-vertical.jpg` | Covers: 1920×1080 and 1080×1920 JPEG (4:4:4) |
+| `out/subtitles/subtitles_zh.srt` | What is spoken: the narration and the poem |
+| `out/subtitles/subtitles_zh_rendering.srt` | The same, with the modern rendering under each couplet of the poem |
 | [`script.md`](script.md) | Everything spoken, in order, with the modern rendering of the poem (written by `tools/script_md.py`) |
 
 ## Chapters
@@ -143,7 +143,7 @@ Supported platforms: Windows, macOS and Linux. The film was built and checked on
 ```
 
 On Linux or macOS: `./build.sh` (or `pwsh ./build.ps1`). The film is written to `out/li_sao.mp4` and the covers to
-`cover.jpg` and `cover-vertical.jpg`. A full build takes about 30 minutes on a 12-core machine; the render itself takes
+`out/cover.jpg` and `out/cover-vertical.jpg`. A full build takes about 30 minutes on a 12-core machine; the render itself takes
 about 18 minutes. To start again from nothing, run `./clean.ps1` (or `./clean.sh`) first; it keeps the downloads and the
 cached narration, and `-All` (`--all`) removes those too.
 

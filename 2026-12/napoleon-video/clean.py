@@ -6,7 +6,7 @@ import sys
 from pathlib import Path
 
 os.chdir(Path(__file__).resolve().parent)
-names = ["cover.jpg", "cover-vertical.jpg", "out/mix.wav", "out/Le-Nom-efface.mp4", "out/Le-Nom-efface-compact.mp4"]
+names = ["out/cover.jpg", "out/cover-vertical.jpg", "out/mix.wav", "out/Le-Nom-efface.mp4", "out/Le-Nom-efface-compact.mp4"]
 names += [f"build/{n}" for n in ("picture.mp4", "parts.txt", "durations.json", "times.json", "mix_raw.wav", "voice_raw.wav")]
 folders = ["build/parts", "build/look", "build/depth", "build/large"]
 if "frames" in sys.argv:

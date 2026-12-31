@@ -32,7 +32,7 @@ The score sets one question to music: a rising five-note motif that stops short 
 
 ## Watch
 
-After a build, `out/Tomorrow-Imagined.mp4` is the full-quality master (1920 × 1080, 30 fps, stereo, open captions, 15:15) and `out/Tomorrow-Imagined_compressed.mp4` is the copy for sharing and uploading. Caption files are `out/scifi.en.srt`, `out/scifi.zh.srt` and, with both languages, `out/scifi.en-zh.srt`. The covers are `cover.jpg` and `cover-vertical.jpg`. [CREDITS.md](CREDITS.md) lists the sources and licence of every picture and clip, the facts the script relies on, and the terms that may limit publishing.
+After a build, `out/Tomorrow-Imagined.mp4` is the full-quality master (1920 × 1080, 30 fps, stereo, open captions, 15:15) and `out/Tomorrow-Imagined_compressed.mp4` is the copy for sharing and uploading. Caption files are `out/subtitles/scifi.en.srt`, `out/subtitles/scifi.zh.srt` and, with both languages, `out/subtitles/scifi.en-zh.srt`. The covers are `out/cover.jpg` and `out/cover-vertical.jpg`. [CREDITS.md](CREDITS.md) lists the sources and licence of every picture and clip, the facts the script relies on, and the terms that may limit publishing.
 
 ## Rebuild
 

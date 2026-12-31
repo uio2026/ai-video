@@ -3,7 +3,7 @@
     python film.py                     the whole picture, in parallel parts, into build/picture.mp4
     python film.py still 12.5 300      single frames into build/check
     python film.py sheet [FIRST LAST]  three frames of every shot, as contact sheets in build/check
-    python film.py covers              cover.jpg and cover-vertical.jpg
+    python film.py covers              out/cover.jpg and out/cover-vertical.jpg
     python film.py part F0 F1 PATH     frames F0..F1-1 into one file (used by the whole-film run)
 """
 
@@ -359,7 +359,7 @@ def cover(wide):
         S.text(540, 930, "and the questions they leave us", 36, "italic", IVORY, 0.92)
         S.text(540, 1820, "history · the boom · the future", 28, "sans", AMBER, 0.95, spacing=2)
     out = S.render(allp, allc, t, None, 0.0, 1.0)
-    Image.fromarray(out).save("cover.jpg" if wide else "cover-vertical.jpg", quality=93, subsampling=0)
+    Image.fromarray(out).save("out/cover.jpg" if wide else "out/cover-vertical.jpg", quality=93, subsampling=0)
 
 
 if __name__ == "__main__":

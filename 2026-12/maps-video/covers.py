@@ -16,7 +16,7 @@ def wide_4x3(b):
 def tall_3x4(b):
     b.box = (0, 0, 1080, 1440); b.maps = [Place(globe(20, 10, 1.4), 540, 850, 268)]; b.ring(540, 850, 390, w=3); cartouche(b, 540, 272, .82, True); rose(b, 205, 1205, 158, 1., 0., (.6, -.8), mood='up'); monster(b, 865, 1362, .85, 1., 'shock', sign='!', look=-.5)
 if __name__ == '__main__':
-    if WANT('4x3'): Image.fromarray(np.ascontiguousarray(Stage(1440, 1080, 1440, 1080).draw(wide_4x3)[..., :3])).save(HERE / 'cover-4x3.jpg', quality=94, subsampling=0)
-    if WANT('3x4'): Image.fromarray(np.ascontiguousarray(Stage(1080, 1440, 1080, 1440).draw(tall_3x4)[..., :3])).save(HERE / 'cover-3x4.jpg', quality=94, subsampling=0)
+    if WANT('4x3'): Image.fromarray(np.ascontiguousarray(Stage(1440, 1080, 1440, 1080).draw(wide_4x3)[..., :3])).save(HERE / 'out/cover-4x3.jpg', quality=94, subsampling=0)
+    if WANT('3x4'): Image.fromarray(np.ascontiguousarray(Stage(1080, 1440, 1080, 1440).draw(tall_3x4)[..., :3])).save(HERE / 'out/cover-3x4.jpg', quality=94, subsampling=0)
     if not WANT('16x9') and not WANT('9x16'): sys.exit()
-    Image.fromarray(np.ascontiguousarray(Stage().draw(wide)[..., :3])).save(HERE / 'cover.jpg', quality=94, subsampling=0); Image.fromarray(np.ascontiguousarray(Stage(1080, 1920, 1080, 1920).draw(tall)[..., :3])).save(HERE / 'cover-vertical.jpg', quality=94, subsampling=0)
+    Image.fromarray(np.ascontiguousarray(Stage().draw(wide)[..., :3])).save(HERE / 'out/cover.jpg', quality=94, subsampling=0); Image.fromarray(np.ascontiguousarray(Stage(1080, 1920, 1080, 1920).draw(tall)[..., :3])).save(HERE / 'out/cover-vertical.jpg', quality=94, subsampling=0)

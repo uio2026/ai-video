@@ -17,7 +17,7 @@ class BuildTest(unittest.TestCase):
 
     def test_cleaning_keeps_data_and_speech(self):
         with tempfile.TemporaryDirectory() as d:
-            d = pathlib.Path(d); keep = ['stories.json', 'regions.json', 'script.py', 'build/voice/a.wav', 'build/voice.wav', 'build/timeline.json', 'out/notes.txt']; go = ['out/Film.mp4', 'out/Film.en.srt', 'cover.jpg', 'cover-vertical.jpg', 'cover-4x3.jpg', 'cover-3x4.jpg', 'build/parts/a.mkv', 'build/check/a.jpg', 'build/picture.mkv', 'build/mix.wav']
+            d = pathlib.Path(d); keep = ['stories.json', 'regions.json', 'script.py', 'build/voice/a.wav', 'build/voice.wav', 'build/timeline.json', 'out/notes.txt']; go = ['out/Film.mp4', 'out/subtitles/Film.en.srt', 'out/cover.jpg', 'out/cover-vertical.jpg', 'out/cover-4x3.jpg', 'out/cover-3x4.jpg', 'build/parts/a.mkv', 'build/check/a.jpg', 'build/picture.mkv', 'build/mix.wav']
             for f in keep + go: (d / f).parent.mkdir(parents=True, exist_ok=True); (d / f).write_text('x')
             build.clean(d, 'Film')
             self.assertEqual([f for f in keep if not (d / f).exists()], [])

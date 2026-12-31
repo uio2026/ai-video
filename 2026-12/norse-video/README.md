@@ -29,8 +29,8 @@ Retell the Norse myths as one story, from creation to Ragnarök, through real pu
 | File | What it is |
 |---|---|
 | `out/twilight_of_the_gods.mp4` | 1920×1080, 30 fps, H.264 High (BT.709), AAC 256 kbps stereo, −16 LUFS / −1.5 dBTP, 20:25 |
-| `cover.jpg`, `cover-vertical.jpg` | Covers: Emil Doepler's Odin riding against the wolf, with the bilingual title from `web/cover.html`; 1920×1080 and 1080×1920 JPEG in this video's folder |
-| `out/subtitles_en.srt`, `out/subtitles_zh.srt`, `out/subtitles_bilingual.srt` | Subtitles |
+| `out/cover.jpg`, `out/cover-vertical.jpg` | Covers: Emil Doepler's Odin riding against the wolf, with the bilingual title from `web/cover.html`; 1920×1080 and 1080×1920 JPEG |
+| `out/subtitles/subtitles_en.srt`, `out/subtitles/subtitles_zh.srt`, `out/subtitles/subtitles_bilingual.srt` | Subtitles |
 
 ## Chapters
 
@@ -90,7 +90,7 @@ web/norse.js + web/scenes_*.js ◄───────────────�
 ./build.ps1
 ```
 
-On Linux or macOS: `./build.sh` (or `pwsh ./build.ps1`). The film is written to `out/twilight_of_the_gods.mp4`, and the covers to `cover.jpg` and `cover-vertical.jpg`. To start again from nothing, run `./clean.ps1` (or `./clean.sh`) first. It keeps the downloaded pictures and the cached narration; add `-All` (`--all`) to remove those too.
+On Linux or macOS: `./build.sh` (or `pwsh ./build.ps1`). The film is written to `out/twilight_of_the_gods.mp4`, and the covers to `out/cover.jpg` and `out/cover-vertical.jpg`. To start again from nothing, run `./clean.ps1` (or `./clean.sh`) first. It keeps the downloaded pictures and the cached narration; add `-All` (`--all`) to remove those too.
 
 ### Step by step
 

@@ -22,7 +22,8 @@ def cover(v, t, tall, new=False):
 def _word(b, tx, s, x, y, w, font, tr, bitten):
     q, _, L = glyphs(tx, s, font, tr); q = fat(q, w) if w else q
     with b.figure(14, x, y, 0, 1, None, 700): b.part(q); [b.cut(bites(L / 2 + dx, dy, r, math.pi, 5, 3), circ(L / 2 + r * .5, dy, r * .8)) for dx, dy, r in bitten]
+def made(p): p.parent.mkdir(exist_ok=True); return p
 def make(name, w, h, tall, new=False):
-    st = Stage(w, h); im = st.draw(lambda v, t: cover(v, t, tall, new), 60.4, -8); Image.fromarray(im).save(HERE / name, quality=94, subsampling=0); print(name, im.shape)
+    st = Stage(w, h); im = st.draw(lambda v, t: cover(v, t, tall, new), 60.4, -8); Image.fromarray(im).save(made(HERE / name), quality=94, subsampling=0); print(name, im.shape)
 if __name__ == '__main__':
-    ALL = {'16x9': ('cover.jpg', 1920, 1080, False), '9x16': ('cover-vertical.jpg', 1080, 1920, True), '4x3': ('cover-4x3.jpg', 1440, 1080, False, True), '3x4': ('cover-3x4.jpg', 1080, 1440, True, True)}; [make(*ALL[k]) for k in sys.argv[1:] or ALL]
+    ALL = {'16x9': ('out/cover.jpg', 1920, 1080, False), '9x16': ('out/cover-vertical.jpg', 1080, 1920, True), '4x3': ('out/cover-4x3.jpg', 1440, 1080, False, True), '3x4': ('out/cover-3x4.jpg', 1080, 1440, True, True)}; [make(*ALL[k]) for k in sys.argv[1:] or ALL]

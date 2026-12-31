@@ -26,8 +26,8 @@ const browser = await puppeteer.launch({ executablePath: CHROME, headless: 'new'
 const page = await browser.newPage();
 await page.setViewport({ width: 1920, height: 1080, deviceScaleFactor: 1 });
 await page.goto(pathToFileURL(path.join(ROOT, 'web', 'cover.html')).href, { waitUntil: 'load' });
-saveJpg(Buffer.from(await page.screenshot({ type: 'png' })), path.join(ROOT, 'cover.jpg'));
+saveJpg(Buffer.from(await page.screenshot({ type: 'png' })), path.join(ROOT, 'out/cover.jpg'));
 await page.setViewport({ width: 1080, height: 1920, deviceScaleFactor: 1 });
-saveJpg(Buffer.from(await page.screenshot({ type: 'png' })), path.join(ROOT, 'cover-vertical.jpg'));
+saveJpg(Buffer.from(await page.screenshot({ type: 'png' })), path.join(ROOT, 'out/cover-vertical.jpg'));
 await browser.close();
-console.log('cover images -> cover.jpg, cover-vertical.jpg');
+console.log('cover images -> out/cover.jpg, out/cover-vertical.jpg');

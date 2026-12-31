@@ -13,7 +13,7 @@ with wave.open("out/Glasswing.wav") as src:
     assert (src.getnframes(), src.getframerate(), src.getnchannels()) == (7680000, 48000, 2)
     orig = np.frombuffer(src.readframes(src.getnframes()), "<i2").reshape(-1, 2).astype("f").mean(1)
     assert np.max(abs(orig)) < 32500
-for f, size in [("cover.jpg", (1920, 1080)), ("cover-vertical.jpg", (1080, 1920))]:
+for f, size in [("out/cover.jpg", (1920, 1080)), ("out/cover-vertical.jpg", (1080, 1920))]:
     with Image.open(f) as im:
         assert im.size == size and JpegImagePlugin.get_sampling(im) == 0
         im.load()

@@ -13,7 +13,7 @@ Follow the construction from the ridge to the steel frame of the Throne Hall.
 
 ## Watch
 
-The main file is `out/Neuschwanstein.mp4`. The smaller `out/Neuschwanstein-compact.mp4` keeps the 1920 × 1080 frame and 24 fps. Both have stereo audio and open captions. The build also writes English and Chinese SRTs, the stereo mix `out/Ridge.wav`, and two JPEG covers in this folder.
+The main file is `out/Neuschwanstein.mp4`. The smaller `out/Neuschwanstein-compact.mp4` keeps the 1920 × 1080 frame and 24 fps. Both have stereo audio and open captions. The build also writes English and Chinese SRTs in `out/subtitles/`, the stereo mix `out/Ridge.wav`, and two JPEG covers in `out/`.
 
 ## Rebuild
 

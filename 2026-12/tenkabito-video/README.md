@@ -28,7 +28,7 @@ The score is synthesized: koto, biwa, shakuhachi, drums and strings. Each ruler 
 
 ## Watch
 
-After a build, `out/Tenkabito.mp4` is the main film (1920 × 1080, 30 fps, stereo, open Japanese and Chinese captions) and `out/Tenkabito-compact.mp4` is a smaller copy. Caption files are `out/tenkabito.ja.srt`, `out/tenkabito.zh.srt` and, with both languages, `out/tenkabito.ja-zh.srt`. The covers are `cover.jpg` and `cover-vertical.jpg`. [translation.md](translation.md) sets the narration beside its English meaning and the Chinese captions. [CREDITS.md](CREDITS.md) lists the historical sources and the licence of every picture.
+After a build, `out/Tenkabito.mp4` is the main film (1920 × 1080, 30 fps, stereo, open Japanese and Chinese captions) and `out/Tenkabito-compact.mp4` is a smaller copy. Caption files are `out/subtitles/tenkabito.ja.srt`, `out/subtitles/tenkabito.zh.srt` and, with both languages, `out/subtitles/tenkabito.ja-zh.srt`. The covers are `out/cover.jpg` and `out/cover-vertical.jpg`. [translation.md](translation.md) sets the narration beside its English meaning and the Chinese captions. [CREDITS.md](CREDITS.md) lists the historical sources and the licence of every picture.
 
 ## Rebuild
 

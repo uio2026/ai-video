@@ -17,10 +17,10 @@ class Tall(Stage):
         super().__init__(w, h); g = s.g; P = lambda f: g.program(vertex_shader=VS, fragment_shader=f.replace('vec2 P=vec2(1920.,1080.)', f'vec2 P=vec2({w}.,{h}.)')); s.p, s.po = P(FS), P(POST); s.q[s.p], s.q[s.po] = g.vertex_array(s.p, []), g.vertex_array(s.po, []); s.a = [np.zeros((h, w, 4), 'u1') for _ in '12']; s.t = [g.texture((w, h), 4) for _ in '123']
         for q in s.t: q.repeat_x = q.repeat_y = False
 if __name__ == '__main__':
-    if WANT('16x9'): Image.fromarray(np.ascontiguousarray(Stage().draw(wide)[..., :3])).save(HERE / 'cover.jpg', quality=94, subsampling=0)
+    if WANT('16x9'): Image.fromarray(np.ascontiguousarray(Stage().draw(wide)[..., :3])).save(HERE / 'out/cover.jpg', quality=94, subsampling=0)
     import scenes
     make = skia.Surface.MakeRasterDirect; skia.Surface.MakeRasterDirect = staticmethod(lambda info, a: make(skia.ImageInfo.Make(a.shape[1], a.shape[0], skia.kRGBA_8888_ColorType, skia.kPremul_AlphaType), a))
-    for k, name, w, h, x, y, fn in (('9x16', 'cover-vertical.jpg', 1080, 1920, 1020, 1800, tall), ('4x3', 'cover-4x3.jpg', 1440, 1080, 1380, 916, wide_4x3), ('3x4', 'cover-3x4.jpg', 1080, 1440, 1020, 1330, tall_3x4)):
+    for k, name, w, h, x, y, fn in (('9x16', 'out/cover-vertical.jpg', 1080, 1920, 1020, 1800, tall), ('4x3', 'out/cover-4x3.jpg', 1440, 1080, 1380, 916, wide_4x3), ('3x4', 'out/cover-3x4.jpg', 1080, 1440, 1020, 1330, tall_3x4)):
         if not WANT(k): continue
         for m in (glass, scenes): m.X1, m.Y1 = x, y      # the edges of the glass
         X1, Y1 = x, y; Image.fromarray(np.ascontiguousarray(Tall(w, h).draw(fn)[..., :3])).save(HERE / name, quality=94, subsampling=0)

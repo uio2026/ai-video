@@ -87,7 +87,8 @@ def stamp(t):
 
 def subtitles():
     for k, lang in enumerate(["en", "zh"]):
-        Path("out/" + lang + ".srt").write_text(
+        Path("out/subtitles").mkdir(parents=True, exist_ok=True)
+        Path("out/subtitles/" + lang + ".srt").write_text(
             "".join(
                 f"{i + 1}\n{stamp(a)} --> {stamp(b)}\n{lines[i][k]}\n\n"
                 for i, (a, b) in enumerate(zip(cues, ends))
@@ -188,9 +189,10 @@ if __name__ == "__main__":
             sheet.paste(draw(fbo, t).resize((640, 360)), (j % 2 * 640, j // 2 * 360))
         sheet.save("build/check.jpg", quality=94)
     else:
+        Path("out").mkdir(exist_ok=True)
         for name, target in [
-            ("cover.jpg", fbo),
-            ("cover-vertical.jpg", ctx.simple_framebuffer((1080, 1920))),
+            ("out/cover.jpg", fbo),
+            ("out/cover-vertical.jpg", ctx.simple_framebuffer((1080, 1920))),
         ]:
             draw(target, 20, True).save(name, quality=96, subsampling=0)
         proc = sp.Popen(

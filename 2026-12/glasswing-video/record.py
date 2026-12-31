@@ -69,7 +69,8 @@ def posters():
             Image.fromarray((np.tile(shade[:, None], (1, w)) * 255).astype("uint8")),
         )
         im.paste(c, ((w - c.width) // 2, y), c)
-        im.save("cover-vertical.jpg" if vertical else "cover.jpg", quality=96, subsampling=0)
+        os.makedirs("out", exist_ok=True)
+        im.save("out/cover-vertical.jpg" if vertical else "out/cover.jpg", quality=96, subsampling=0)
 
 
 def render():

@@ -12,8 +12,8 @@ os.chdir(Path(__file__).resolve().parent)
 def clean():
     # The Blender projects and their rolling backups can contain hand edits.
     files = [
-        "cover.jpg",
-        "cover-vertical.jpg",
+        "out/cover.jpg",
+        "out/cover-vertical.jpg",
         "out/Daybreak.wav",
         "out/Daybreak.mp4",
         "out/Daybreak-compact.mp4",

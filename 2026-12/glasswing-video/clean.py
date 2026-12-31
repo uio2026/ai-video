@@ -4,8 +4,8 @@ root = Path(__file__).resolve().parent
 names = [
     "build/bands.npy",
     "build/proof.jpg",
-    "cover.jpg",
-    "cover-vertical.jpg",
+    "out/cover.jpg",
+    "out/cover-vertical.jpg",
     "out/Glasswing.mp4",
     "out/Glasswing-compact.mp4",
     "out/Glasswing.wav",

@@ -12,8 +12,8 @@ for pattern in (
     "build/music.wav",
     "out/are-you-awake-4K.mp4",
     "out/are-you-awake-1080p.mp4",
-    "cover.jpg",
-    "cover-vertical.jpg",
+    "out/cover.jpg",
+    "out/cover-vertical.jpg",
 ):
     for item in root.glob(pattern):
         if item.is_file() and item.resolve().is_relative_to(root):

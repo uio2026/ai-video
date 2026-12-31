@@ -1,4 +1,4 @@
-"""Compose cover.jpg (1920x1080) and cover-vertical.jpg (1080x1920) from the processed plates.
+"""Compose out/cover.jpg (1920x1080) and out/cover-vertical.jpg (1080x1920) from the processed plates.
 
 Achilles held back by Athena stands for the Iliad, Odysseus stringing the bow for the Odyssey.
 """
@@ -111,7 +111,7 @@ def horizontal():
     img[:, :820] += ach * ramp[::-1][None, :, None] * 0 + ach * np.clip(np.linspace(1.4, -0.3, 820), 0, 1)[None, :, None]
     img[:, W - 820:] += ody * np.clip(np.linspace(-0.3, 1.4, 820), 0, 1)[None, :, None]
     base = finish(img).convert("RGBA")
-    save(Image.alpha_composite(base, title_layer((W, H), W / 2, H / 2 + 10)), "cover.jpg")
+    save(Image.alpha_composite(base, title_layer((W, H), W / 2, H / 2 + 10)), "out/cover.jpg")
 
 
 def vertical():
@@ -122,7 +122,7 @@ def vertical():
     img[:820] += ach * np.clip(np.linspace(1.5, -0.25, 820), 0, 1)[:, None, None]
     img[H - 820:] += ody * np.clip(np.linspace(-0.25, 1.5, 820), 0, 1)[:, None, None]
     base = finish(img).convert("RGBA")
-    save(Image.alpha_composite(base, title_layer((W, H), W / 2, H / 2, 1.0)), "cover-vertical.jpg")
+    save(Image.alpha_composite(base, title_layer((W, H), W / 2, H / 2, 1.0)), "out/cover-vertical.jpg")
 
 
 if __name__ == "__main__":

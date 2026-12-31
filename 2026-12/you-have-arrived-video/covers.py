@@ -5,7 +5,7 @@ from PIL import Image
 import shots
 from shots import *
 from sets import font, ck, pen, text
-HERE = pathlib.Path(__file__).resolve().parent
+HERE = pathlib.Path(__file__).resolve().parent; (HERE / 'out').mkdir(exist_ok=True)
 
 
 def scene(S, tall):
@@ -38,10 +38,10 @@ def main():
     E = Engine(1920, 1080, 2); shots.W = World(E)
     globals()['W'] = shots.W; want = sys.argv[1:] or ['4x3', '3x4', 'first']
     for k, w, h, cam, tall in (('4x3', 1440, 1080, ((-.35, 1.25, .95), (-1.20, 1.60, -4.3), 40), False), ('3x4', 1080, 1440, ((.25, 1.15, 1.75), (0, 2.08, -4.3), 48), True)):
-        if k in want: V = Engine(w, h, 2, share=E); S = Stage(1.); S.cam(*cam); scene(S, tall); Image.fromarray(title(V.render(S), tall, True)).save(HERE / f'cover-{k}.jpg', quality=93, subsampling=0)
+        if k in want: V = Engine(w, h, 2, share=E); S = Stage(1.); S.cam(*cam); scene(S, tall); Image.fromarray(title(V.render(S), tall, True)).save(HERE / f'out/cover-{k}.jpg', quality=93, subsampling=0)
     if 'first' not in want: return
-    S = Stage(1.); S.cam((-.35, 1.25, .80), (-1.42, 1.60, -4.3), 38); scene(S, False); Image.fromarray(title(E.render(S), False)).save(HERE / 'cover.jpg', quality=93, subsampling=0)
-    V = Engine(1080, 1920, 2, share=E); S = Stage(1.); S.cam((.25, 1.15, 1.75), (0, 1.95, -4.3), 58); scene(S, True); Image.fromarray(title(V.render(S), True)).save(HERE / 'cover-vertical.jpg', quality=93, subsampling=0)
+    S = Stage(1.); S.cam((-.35, 1.25, .80), (-1.42, 1.60, -4.3), 38); scene(S, False); Image.fromarray(title(E.render(S), False)).save(HERE / 'out/cover.jpg', quality=93, subsampling=0)
+    V = Engine(1080, 1920, 2, share=E); S = Stage(1.); S.cam((.25, 1.15, 1.75), (0, 1.95, -4.3), 58); scene(S, True); Image.fromarray(title(V.render(S), True)).save(HERE / 'out/cover-vertical.jpg', quality=93, subsampling=0)
 
 
 if __name__ == '__main__': main()

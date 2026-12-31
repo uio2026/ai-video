@@ -85,8 +85,8 @@ def timeline():
         time += length + gap
     starts['credit'] = time
     starts['end'] = int(np.ceil(time + 6))
-    Path('out').mkdir(exist_ok=True)
-    Path('out/flower-calendar.srt').write_text(''.join(
+    Path('out/subtitles').mkdir(parents=True, exist_ok=True)
+    Path('out/subtitles/flower-calendar.srt').write_text(''.join(
         f'{i}\n{stamp(a)} --> {stamp(b)}\n{en}\n{zh}\n\n'
         for i,(a,b,en,zh) in enumerate(cues,1)), encoding='utf-8-sig')
     Path('build').mkdir(exist_ok=True)

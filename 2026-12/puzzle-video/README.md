@@ -25,8 +25,8 @@ Teach beginners to solve the 3×3 cube, the Pyraminx and the Megaminx, with one 
 | File | What it is |
 |---|---|
 | `out/rubiks_cube_solving_tutorial.mp4` | 1920×1080, 30 fps, H.264 High (BT.709), AAC 256 kbps stereo, −16 LUFS / −1.5 dBTP, 11:54 |
-| `cover.jpg`, `cover-vertical.jpg` | Covers: one frame of the film with the bilingual title from `web/cover.html`; 1920×1080 and 1080×1920 JPEG in this video's folder |
-| `out/subtitles_en.srt`, `out/subtitles_zh.srt`, `out/subtitles_bilingual.srt` | Subtitles |
+| `out/cover.jpg`, `out/cover-vertical.jpg` | Covers: one frame of the film with the bilingual title from `web/cover.html`; 1920×1080 and 1080×1920 JPEG |
+| `out/subtitles/subtitles_en.srt`, `out/subtitles/subtitles_zh.srt`, `out/subtitles/subtitles_bilingual.srt` | Subtitles |
 
 ## Chapters
 
@@ -102,7 +102,7 @@ web/puzzle.js + web/stage.js + web/scenes*.js ◄──────────�
 ./build.ps1
 ```
 
-On Linux or macOS: `./build.sh` (or `pwsh ./build.ps1`). The film is written to `out/rubiks_cube_solving_tutorial.mp4`, and the covers to `cover.jpg` and `cover-vertical.jpg`. To start again from nothing, run `./clean.ps1` (or `./clean.sh`) first; add `-All` (`--all`) to also discard the cached narration.
+On Linux or macOS: `./build.sh` (or `pwsh ./build.ps1`). The film is written to `out/rubiks_cube_solving_tutorial.mp4`, and the covers to `out/cover.jpg` and `out/cover-vertical.jpg`. To start again from nothing, run `./clean.ps1` (or `./clean.sh`) first; add `-All` (`--all`) to also discard the cached narration.
 
 ### Step by step
 

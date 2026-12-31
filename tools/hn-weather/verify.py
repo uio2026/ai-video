@@ -21,7 +21,7 @@ def covers():
 def captions():
     bad = {ch for q in CAPS for ch in q['en'] + q['zh'] if not face_for(ch)}; assert not bad, bad
     for a, b in zip(CAPS, CAPS[1:]): assert a['end'] <= b['start'] + .01, (a['en'], b['en'])
-    for x in ('en', 'zh', 'en-zh'): assert Path(f'{N}.{x}.srt').read_text('utf8').count('-->') == len(CAPS)
+    for x in ('en', 'zh', 'en-zh'): assert (N.parent / 'subtitles' / f'{N.name}.{x}.srt').read_text('utf8').count('-->') == len(CAPS)
     fast = [q['zh'] for q in CAPS if len(q['zh']) / (q['end'] - q['start']) > 9]; return f'captions: {len(CAPS)}, every letter has a glyph, none overlap; over 9 Chinese characters a second: {fast}'
 def streams():
     v, a = json.loads(sp.check_output(['ffprobe', '-v', 'error', '-show_streams', '-of', 'json', M]))['streams']

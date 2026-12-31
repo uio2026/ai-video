@@ -71,12 +71,12 @@ def stamp(t):
 
 
 def subtitles():
-    Path("out").mkdir(exist_ok=True)
+    Path("out/subtitles").mkdir(parents=True, exist_ok=True)
     rows = {"en": [(a, b, en) for a, b, en, _ in CAPTIONS], "zh": [(a, b, zh) for a, b, _, zh in CAPTIONS]}
     rows["en-zh"] = [(a, b, f"{en}\n{zh}") for a, b, en, zh in CAPTIONS]
     for lang, part in rows.items():
         text = "".join(f"{n}\n{stamp(a)} --> {stamp(b)}\n{s}\n\n" for n, (a, b, s) in enumerate(part, 1))
-        Path(f"out/astronomy.{lang}.srt").write_text(text, encoding="utf8", newline="\n")
+        Path(f"out/subtitles/astronomy.{lang}.srt").write_text(text, encoding="utf8", newline="\n")
 
 
 if __name__ == "__main__":

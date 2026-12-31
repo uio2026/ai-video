@@ -44,12 +44,12 @@ widest = max(letters.caption(c[2], c[3]).shape[1] / 2 for c in CAPTIONS)
 assert widest < 1760, widest
 fast = [(round(len(c[3]) / (c[1] - c[0]), 1), c[3]) for c in CAPTIONS if len(c[3]) / (c[1] - c[0]) > 8]
 print("widest caption", round(widest), "px; faster than 8 characters a second:", fast)
-for name, size in (("cover.jpg", (1920, 1080)), ("cover-vertical.jpg", (1080, 1920))):
+for name, size in (("out/cover.jpg", (1920, 1080)), ("out/cover-vertical.jpg", (1080, 1920))):
     with Image.open(name) as im:
         im.load()
         assert im.size == size and JpegImagePlugin.get_sampling(im) == 0
 for lang in ("zh", "ja", "ja-zh"):
-    assert Path(f"out/tenkabito.{lang}.srt").read_text(encoding="utf8").count("-->") == len(CAPTIONS)
+    assert Path(f"out/subtitles/tenkabito.{lang}.srt").read_text(encoding="utf8").count("-->") == len(CAPTIONS)
 source = np.frombuffer(pipe("-i", "out/mix.wav", "-ac", "1", "-ar", "16000", "-f", "f32le", "-"), "f4")
 voice = np.frombuffer(pipe("-i", "build/voice_raw.wav", "-ac", "1", "-ar", "16000", "-f", "f32le", "-"), "f4")
 for t in CUES:

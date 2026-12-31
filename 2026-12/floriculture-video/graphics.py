@@ -108,7 +108,8 @@ def covers():
     for flag in [False,True]:
         im=title_art(flag)
         title_letters(im,flag)
-        im.save('cover'+('-vertical' if flag else '')+'.jpg',quality=96,subsampling=0)
+        Path('out').mkdir(exist_ok=True)
+        im.save('out/cover'+('-vertical' if flag else '')+'.jpg',quality=96,subsampling=0)
 
 
 def base(n):

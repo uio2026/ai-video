@@ -221,7 +221,7 @@ def cover(wide):
         S.text(540, 870, "AN INTRODUCTION TO PHYSICS", 26, "sans", IVORY, 1.0, spacing=0.2, shadow=0.7)
         S.text(540, 920, "物理学入门", 30, "hansans", AMBER, 1.0, spacing=0.3, shadow=0.7)
     out = S.finish(1.0, grain=0.006)
-    Image.fromarray(out).save("cover.jpg" if wide else "cover-vertical.jpg", quality=94, subsampling=0)
+    Image.fromarray(out).save("out/cover.jpg" if wide else "out/cover-vertical.jpg", quality=94, subsampling=0)
 
 
 if __name__ == "__main__":

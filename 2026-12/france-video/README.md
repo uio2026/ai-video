@@ -15,7 +15,7 @@ A practical first-trip guide to France by train (Paris, Strasbourg, Lyon, Avigno
 
 ## Watch
 
-After a build, `out/Twelve-Days-in-France.mp4` is the main film (1920 × 1080, 30 fps, stereo, open captions) and `out/Twelve-Days-in-France-compact.mp4` is a smaller copy. Caption files are `out/france.en.srt` and `out/france.zh.srt`. The covers are `cover.jpg` and `cover-vertical.jpg`.
+After a build, `out/Twelve-Days-in-France.mp4` is the main film (1920 × 1080, 30 fps, stereo, open captions) and `out/Twelve-Days-in-France-compact.mp4` is a smaller copy. Caption files are `out/subtitles/france.en.srt` and `out/subtitles/france.zh.srt`. The covers are `out/cover.jpg` and `out/cover-vertical.jpg`.
 
 ## Rebuild
 

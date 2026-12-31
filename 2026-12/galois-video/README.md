@@ -30,8 +30,8 @@ A complete, step-by-step proof with Galois theory that the general quintic canno
 | File | What it is |
 |---|---|
 | `out/why_no_quintic_formula.mp4` | 1920×1080, 30 fps, H.264 High (BT.709), AAC 256 kbps stereo, −16 LUFS / −1.5 dBTP, 47:07 |
-| `cover.jpg`, `cover-vertical.jpg` | Covers: the film's closing frame with the bilingual title from `web/cover.html`; 1920×1080 and 1080×1920 JPEG |
-| `out/subtitles_en.srt`, `out/subtitles_zh.srt`, `out/subtitles_bilingual.srt` | Subtitles |
+| `out/cover.jpg`, `out/cover-vertical.jpg` | Covers: the film's closing frame with the bilingual title from `web/cover.html`; 1920×1080 and 1080×1920 JPEG |
+| `out/subtitles/subtitles_en.srt`, `out/subtitles/subtitles_zh.srt`, `out/subtitles/subtitles_bilingual.srt` | Subtitles |
 
 ## Chapters
 
@@ -90,7 +90,7 @@ web/math.js + web/scenes*.js ◄────────────────
 ./build.ps1
 ```
 
-On Linux or macOS: `./build.sh` (or `pwsh ./build.ps1`). The film is written to `out/why_no_quintic_formula.mp4`, and the covers to `cover.jpg` and `cover-vertical.jpg`. Rendering 47 minutes takes a while: about 85,000 frames on six Chrome workers. To start again from nothing, run `./clean.ps1` (or `./clean.sh`) first; add `-All` (`--all`) to also discard the cached narration.
+On Linux or macOS: `./build.sh` (or `pwsh ./build.ps1`). The film is written to `out/why_no_quintic_formula.mp4`, and the covers to `out/cover.jpg` and `out/cover-vertical.jpg`. Rendering 47 minutes takes a while: about 85,000 frames on six Chrome workers. To start again from nothing, run `./clean.ps1` (or `./clean.sh`) first; add `-All` (`--all`) to also discard the cached narration.
 
 ### Step by step
 

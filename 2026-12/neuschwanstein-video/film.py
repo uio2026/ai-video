@@ -226,7 +226,7 @@ def covers():
         )
         darken(im, 3 if v else 1)
         heading(im, v)
-        im.save("cover" + ("-vertical" if v else "") + ".jpg", quality=96, subsampling=0)
+        im.save("out/cover" + ("-vertical" if v else "") + ".jpg", quality=96, subsampling=0)
 
 
 @lru_cache(None)
@@ -310,7 +310,8 @@ def prepare():
         for i, t in enumerate(cues):
             subtitles(i)
             data += f"{i + 1}\n{stamp(t)} --> {stamp(t + dur[i] + 0.24)}\n{lines[i][j]}\n\n"
-        Path(["out/en.srt", "out/zh.srt"][j]).write_text(data, encoding="utf8")
+        Path("out/subtitles").mkdir(parents=True, exist_ok=True)
+        Path(["out/subtitles/en.srt", "out/subtitles/zh.srt"][j]).write_text(data, encoding="utf8")
     covers()
 
 

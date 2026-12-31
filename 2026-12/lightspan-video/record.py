@@ -119,8 +119,8 @@ def posters(extended=False):
         else:
             c = card(2)
             pic.paste(c, (1090, 391), c)
-        folder = Path("out/extended") if extended else Path(".")
-        folder.mkdir(exist_ok=True)
+        folder = Path("out/extended") if extended else Path("out")
+        folder.mkdir(parents=True, exist_ok=True)
         pic.save(
             folder / ("cover-vertical.jpg" if vertical else "cover.jpg"), quality=96, subsampling=0
         )

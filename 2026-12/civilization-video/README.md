@@ -30,9 +30,9 @@ The human story from the first campfires to the forces shaping the next century,
 | File | What it is |
 |---|---|
 | `out/the_long_fire.mp4` | 1920×1080, 30 fps, H.264 High (BT.709), AAC 256 kbps stereo, −16 LUFS / −1.5 dBTP, 12:07 |
-| `cover.jpg`, `cover-vertical.jpg` | Covers: one frame of the film with the bilingual title from `web/cover.html`; 1920×1080 and 1080×1920 JPEG in this video's folder |
-| `out/subtitles_bilingual.srt` | English and Chinese in each cue |
-| `out/subtitles_en.srt`, `out/subtitles_zh.srt` | One language each |
+| `out/cover.jpg`, `out/cover-vertical.jpg` | Covers: one frame of the film with the bilingual title from `web/cover.html`; 1920×1080 and 1080×1920 JPEG |
+| `out/subtitles/subtitles_bilingual.srt` | English and Chinese in each cue |
+| `out/subtitles/subtitles_en.srt`, `out/subtitles/subtitles_zh.srt` | One language each |
 
 The video is a build product and is not committed (see `.gitignore`). The subtitle files are text and are committed.
 
@@ -123,12 +123,12 @@ On Linux or macOS: `./build.sh` (or `pwsh ./build.ps1`). The film is written to 
 ```powershell
 npm install
 python tools/fetch_assets.py       # assets: pictures, Earth textures, map, CO2 data -> build/img, build/*.js, data/credits.json, CREDITS.md
-python tools/tts.py                # tts:    narration, timeline, subtitles -> build/narration.wav, web/timeline.js, out/*.srt
+python tools/tts.py                # tts:    narration, timeline, subtitles -> build/narration.wav, web/timeline.js, out/subtitles/*.srt
 python tools/music.py              # music:  the score, synced to the timeline -> build/music.wav
 python tools/mix.py                # mix:    voice + score, loudness-normalized -> build/mix.wav, build/preview_mix.m4a
 node tools/render.mjs video --workers 6   # render: every frame through headless Chrome -> build/video.mp4
 python tools/mix.py --mux          # mux:    the final film -> out/the_long_fire.mp4
-node tools/render.mjs cover        # cover:  one frame + the title in web/cover.html -> cover.jpg, cover-vertical.jpg
+node tools/render.mjs cover        # cover:  one frame + the title in web/cover.html -> out/cover.jpg, out/cover-vertical.jpg
 ```
 
 Each step reads only what earlier steps produced, so a step can be rerun after its input changes. Downloads are cached in `build/src` and narration lines in `build/tts` (by text hash, so editing one line of `script.json` re-synthesizes only that line). After a narration change, rerun from `tts` on, because the timeline moves.

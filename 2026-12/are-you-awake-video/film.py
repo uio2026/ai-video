@@ -241,7 +241,7 @@ def covers():
     for w, h, suffix in [(1920, 1080, ""), (1080, 1920, "-vertical")]:
         f = Film(w, h, True)
         poster = f.still(40.18)
-        poster.save("cover" + suffix + ".jpg", quality=95, subsampling=0)
+        poster.save("out/cover" + suffix + ".jpg", quality=95, subsampling=0)
         poster.resize((w // 2, h // 2)).save("build/card" + suffix + ".jpg", quality=93)
 
 

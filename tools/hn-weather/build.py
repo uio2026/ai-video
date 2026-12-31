@@ -17,8 +17,8 @@ def subtitles(timeline):
 def export(edition):
     """The shots are already at delivery quality, so the picture is only joined with the sound."""
     from steps import need
-    need(edition, 'build/timeline.json', 'build/picture.mkv', 'build/mix.wav'); e, q = Path(edition), info(edition); B, N = e / 'build', e / 'out' / q['FILE']; N.parent.mkdir(exist_ok=True); tmp = B / 'picture.mp4'
-    for lang, s in subtitles(json.loads((B / 'timeline.json').read_text('utf8'))).items(): Path(f'{N}.{lang}.srt').write_text(s, 'utf8', newline='\n')
+    need(edition, 'build/timeline.json', 'build/picture.mkv', 'build/mix.wav'); e, q = Path(edition), info(edition); B, N = e / 'build', e / 'out' / q['FILE']; S = e / 'out/subtitles'; S.mkdir(parents=True, exist_ok=True); tmp = B / 'picture.mp4'
+    for lang, s in subtitles(json.loads((B / 'timeline.json').read_text('utf8'))).items(): (S / f'{N.name}.{lang}.srt').write_text(s, 'utf8', newline='\n')
     sp.run(['ffmpeg', '-v', 'error', '-y', '-i', str(B / 'picture.mkv'), '-c', 'copy', '-video_track_timescale', '30000', str(tmp)], check=True)      # a fine clock, so that every frame can sit exactly on its thirtieth of a second
     sp.run(['ffmpeg', '-v', 'error', '-y', '-i', str(tmp), '-i', str(B / 'mix.wav'), '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-bsf:v', 'setts=pts=round(PTS/1000)*1000:dts=round(DTS/1000)*1000:duration=1000', '-video_track_timescale', '30000', '-c:a', 'aac', '-b:a', '256k',
             '-metadata', 'title=' + q['TITLE'], '-metadata', 'artist=Uio and Claude', '-metadata:s:a:0', 'language=eng', '-shortest', '-movflags', '+faststart', f'{N}.mp4'], check=True); tmp.unlink()
@@ -26,7 +26,7 @@ def clean(edition, name=None):
     """Remove rendered output. The stories, the script, downloads and recorded speech stay."""
     from steps import COVERS
     e = Path(edition); name = name or info(edition)['FILE']
-    for f in [*(c[0] for c in COVERS), f'out/{name}.mp4', *(f'out/{name}.{x}.srt' for x in ('en', 'zh', 'en-zh')), 'build/picture.mkv', 'build/picture.mp4', 'build/mix.wav', 'build/premix.wav', *(str(p.relative_to(e)) for p in (e / 'build').glob('light-*.npy'))]: (e / f).unlink(missing_ok=True)
+    for f in [*(c[0] for c in COVERS), f'out/{name}.mp4', *(f'out/subtitles/{name}.{x}.srt' for x in ('en', 'zh', 'en-zh')), 'build/picture.mkv', 'build/picture.mp4', 'build/mix.wav', 'build/premix.wav', *(str(p.relative_to(e)) for p in (e / 'build').glob('light-*.npy'))]: (e / f).unlink(missing_ok=True)
     for d in ('build/parts', 'build/check'):
         if (e / d).is_dir() and not (e / d).is_symlink(): shutil.rmtree(e / d)
 

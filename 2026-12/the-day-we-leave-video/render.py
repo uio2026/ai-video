@@ -198,7 +198,7 @@ def covers():
         else:
             tracked(im, "THE DAY WE LEAVE", 242, 100, 12)
             tracked(im, "A FILM BY UIO AND CODEX", 365, 25, 7, True)
-        im.save("cover-vertical.jpg" if vertical else "cover.jpg", quality=96, subsampling=0)
+        im.save("out/cover-vertical.jpg" if vertical else "out/cover.jpg", quality=96, subsampling=0)
 
 
 def preview():

@@ -29,12 +29,12 @@ assert widest < 1700, widest
 quick = [c[3] for c in CAPTIONS if len(c[3]) / (c[1] - c[0]) > 9]
 brief = [(round(c[1] - c[0], 2), c[2]) for c in CAPTIONS if c[1] - c[0] < 0.9]
 print(len(CAPTIONS), "captions, widest", widest, "px; over 9 Chinese characters a second:", quick, "; under 0.9 s:", brief)
-for name, size in (("cover.jpg", (1920, 1080)), ("cover-vertical.jpg", (1080, 1920))):
+for name, size in (("out/cover.jpg", (1920, 1080)), ("out/cover-vertical.jpg", (1080, 1920))):
     with Image.open(name) as im:
         im.load()
         assert im.size == size and JpegImagePlugin.get_sampling(im) == 0
 for lang in ("en", "zh", "en-zh"):
-    text = Path(f"out/physics.{lang}.srt").read_text(encoding="utf8")
+    text = Path(f"out/subtitles/physics.{lang}.srt").read_text(encoding="utf8")
     assert text.count("-->") == len(CAPTIONS) and all(stamp(c[0]) + " -->" in text for c in CAPTIONS), "stale captions: run timeline.py"
 source = np.frombuffer(pipe("-i", "out/mix.wav", "-ac", "1", "-ar", "16000", "-f", "f32le", "-"), "f4")
 voice = np.frombuffer(pipe("-i", "build/voice_raw.wav", "-ac", "1", "-ar", "16000", "-f", "f32le", "-"), "f4")

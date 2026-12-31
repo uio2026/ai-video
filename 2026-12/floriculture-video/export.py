@@ -66,7 +66,7 @@ def check():
     scores=list(map(float,re.findall(r'All:([\d.]+)',Path('build/ssim.log').read_text())))
     print('sampled SSIM',len(scores),sum(scores)/len(scores),'minimum',min(scores))
     assert len(scores)==duration and sum(scores)/len(scores)>.98
-    for path,size in [('cover.jpg',(1920,1080)),('cover-vertical.jpg',(1080,1920))]:
+    for path,size in [('out/cover.jpg',(1920,1080)),('out/cover-vertical.jpg',(1080,1920))]:
         with Image.open(path) as im:
             assert im.size==size and JpegImagePlugin.get_sampling(im)==0
 

@@ -36,7 +36,7 @@ Every picture is made of the same 64,000 points of light. Photographs, type, cha
 
 ## Watch
 
-After a build, `out/the-age-of-ai.mp4` is the film (1920 × 1080, 30 fps, H.264, stereo AAC, open captions, 15:27). `out/the-age-of-ai-compact.mp4` is a smaller copy. Caption files are `out/the-age-of-ai.en.srt`, `out/the-age-of-ai.zh.srt` and `out/the-age-of-ai.en-zh.srt`. The covers are `cover.jpg` (1920 × 1080) and `cover-vertical.jpg` (1080 × 1920), both 4:4:4 JPEG. Media stays out of Git, so these files exist only after a build.
+After a build, `out/the-age-of-ai.mp4` is the film (1920 × 1080, 30 fps, H.264, stereo AAC, open captions, 15:27). `out/the-age-of-ai-compact.mp4` is a smaller copy. Caption files are `out/subtitles/the-age-of-ai.en.srt`, `out/subtitles/the-age-of-ai.zh.srt` and `out/subtitles/the-age-of-ai.en-zh.srt`. The covers are `out/cover.jpg` (1920 × 1080) and `out/cover-vertical.jpg` (1080 × 1920), both 4:4:4 JPEG. Media stays out of Git, so these files exist only after a build.
 
 ## Rebuild
 

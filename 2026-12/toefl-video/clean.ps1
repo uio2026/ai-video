@@ -1,7 +1,7 @@
 <#
 .SYNOPSIS
   Removes the files the last build produced, so the next build starts fresh.
-  The subtitles in out/ and web/timeline.js are kept: they are committed to the repository.
+  The subtitles in out/subtitles/ and web/timeline.js are kept: they are committed to the repository.
 
 .EXAMPLE
   ./clean.ps1        # remove build outputs, the final film and the covers; keep build/tts (narration, cached by text)
@@ -21,7 +21,7 @@ try {
     Get-ChildItem build | Where-Object { $_.Name -notin @('tts') } | ForEach-Object { Remove-Path $_.FullName }
   }
   Remove-Path out/toefl_mapped.mp4
-  Remove-Path cover.jpg
-  Remove-Path cover-vertical.jpg
+  Remove-Path out/cover.jpg
+  Remove-Path out/cover-vertical.jpg
   Write-Host 'clean.'
 } finally { Pop-Location }

@@ -27,7 +27,7 @@ The film is built on real pictures and real data. Photographs from Webb, Hubble,
 
 ## Watch
 
-After a build, `out/Looking-Up.mp4` is the main film (1920 × 1080, 30 fps, stereo, open captions, 12:24) and `out/Looking-Up-compact.mp4` is a smaller copy. Caption files are `out/astronomy.en.srt`, `out/astronomy.zh.srt` and, with both languages, `out/astronomy.en-zh.srt`. The covers are `cover.jpg` and `cover-vertical.jpg`. [CREDITS.md](CREDITS.md) lists the sources and the licence of every picture and data set.
+After a build, `out/Looking-Up.mp4` is the main film (1920 × 1080, 30 fps, stereo, open captions, 12:24) and `out/Looking-Up-compact.mp4` is a smaller copy. Caption files are `out/subtitles/astronomy.en.srt`, `out/subtitles/astronomy.zh.srt` and, with both languages, `out/subtitles/astronomy.en-zh.srt`. The covers are `out/cover.jpg` and `out/cover-vertical.jpg`. [CREDITS.md](CREDITS.md) lists the sources and the licence of every picture and data set.
 
 ## Rebuild
 

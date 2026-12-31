@@ -30,7 +30,7 @@ The waltz is for accordion, violin, plucked strings and a music box. Rain has a 
 
 ## Watch
 
-After a build, `out/Lost-Property.mp4` is the film (1920 × 1080, 30 fps, stereo, 2:13). The covers are `cover.jpg`, `cover-vertical.jpg`, `cover-4x3.jpg` and `cover-3x4.jpg`. [CREDITS.md](CREDITS.md) lists what the film was made with.
+After a build, `out/Lost-Property.mp4` is the film (1920 × 1080, 30 fps, stereo, 2:13). The covers are `out/cover.jpg`, `out/cover-vertical.jpg`, `out/cover-4x3.jpg` and `out/cover-3x4.jpg`. [CREDITS.md](CREDITS.md) lists what the film was made with.
 
 ## Rebuild
 

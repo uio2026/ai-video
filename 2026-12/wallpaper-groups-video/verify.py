@@ -119,7 +119,7 @@ def motion(path):
 
 def captions():
     for lang in ("en", "zh", "en-zh"):
-        path = Path(f"out/seventeen.{lang}.srt")
+        path = Path(f"out/subtitles/seventeen.{lang}.srt")
         text = path.read_text(encoding="utf8") if path.exists() else ""
         caps = timeline.CAPTIONS
         good = text.count("-->") == len(caps) and all(f"{timeline.stamp(c[0])} --> {timeline.stamp(c[1])}" in text
@@ -131,7 +131,7 @@ def captions():
 
 
 def covers():
-    for name, size in (("cover.jpg", (1920, 1080)), ("cover-vertical.jpg", (1080, 1920))):
+    for name, size in (("out/cover.jpg", (1920, 1080)), ("out/cover-vertical.jpg", (1080, 1920))):
         with Image.open(name) as im:
             im.load()
             sampling = JpegImagePlugin.get_sampling(im)

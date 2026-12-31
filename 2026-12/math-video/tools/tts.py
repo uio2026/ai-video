@@ -4,7 +4,7 @@ Outputs:
   build/tts/line_XX.mp3 + .json  (cached by text hash)
   build/timeline.json, web/timeline.js
   build/narration.wav            (48 kHz mono, placed on the master timeline)
-  out/subtitles_en.srt, out/subtitles_zh.srt
+  out/subtitles/subtitles_en.srt, out/subtitles/subtitles_zh.srt
 """
 import asyncio, hashlib, json, os, subprocess, sys, types, inspect, wave
 import numpy as np
@@ -15,7 +15,7 @@ BUILD = os.path.join(ROOT, "build")
 TTS_DIR = os.path.join(BUILD, "tts")
 OUT = os.path.join(ROOT, "out")
 SR = 48000
-for d in (BUILD, TTS_DIR, OUT, os.path.join(ROOT, "web")):
+for d in (BUILD, TTS_DIR, os.path.join(OUT, "subtitles"), os.path.join(ROOT, "web")):
     os.makedirs(d, exist_ok=True)
 
 # Patch edge-tts to request the higher-bitrate 96 kbps stream (verified accepted by the service).
@@ -144,7 +144,7 @@ async def main():
             for ln in sc["lines"]:
                 rows.append(f"{k}\n{srt_time(ln['start'] - 0.1)} --> {srt_time(ln['end'] + 0.35)}\n{ln[lang]}\n")
                 k += 1
-        open(os.path.join(OUT, f"subtitles_{lang}.srt"), "w", encoding="utf-8").write("\n".join(rows))
+        open(os.path.join(OUT, "subtitles", f"subtitles_{lang}.srt"), "w", encoding="utf-8").write("\n".join(rows))
     print("done")
 
 asyncio.run(main())

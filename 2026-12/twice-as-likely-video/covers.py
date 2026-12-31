@@ -13,10 +13,10 @@ def two(m):
 def three(m):
     m.text('Twıce', 0, 9.4, H_, space=.42); X = tittle(m, 0); m.text('as', 0, 1.0, H_, space=.42); m.text('Lıkely', 0, -7.4, H_, space=.42); X += tittle(m, 0); return [(X[0], 9.4 + H_ * .955, 1.45), (X[1], -7.4 + H_ * .955, 1.7)]
 zh = lambda *q: tuple((tx, x, y, h, .5, 800, 'NotoSansSC') for tx, x, y, h in q)
-C = {'16x9': ('cover.jpg', (1920, 1080), two, dict(x=0, y=-.1, wide=36.5, tilt=24), zh(('风险', 11.6, -3.6, 2.35), ('翻倍', 11.6, -7.1, 2.35))),
-     '4x3': ('cover-4x3.jpg', (1440, 1080), two, dict(x=0, y=.1, wide=46, tilt=20), zh(('风险', 11.6, -3.6, 2.35), ('翻倍', 11.6, -7.1, 2.35))),
-     '3x4': ('cover-3x4.jpg', (1080, 1440), three, dict(x=0, y=1.1, wide=60, tilt=15), zh(('风险翻倍', 0, -13.2, 2.7),)),
-     '9x16': ('cover-vertical.jpg', (1080, 1920), three, dict(x=0, y=.9, wide=81, tilt=15), zh(('风险翻倍', 0, -13.8, 3.0),))}
+C = {'16x9': ('out/cover.jpg', (1920, 1080), two, dict(x=0, y=-.1, wide=36.5, tilt=24), zh(('风险', 11.6, -3.6, 2.35), ('翻倍', 11.6, -7.1, 2.35))),
+     '4x3': ('out/cover-4x3.jpg', (1440, 1080), two, dict(x=0, y=.1, wide=46, tilt=20), zh(('风险', 11.6, -3.6, 2.35), ('翻倍', 11.6, -7.1, 2.35))),
+     '3x4': ('out/cover-3x4.jpg', (1080, 1440), three, dict(x=0, y=1.1, wide=60, tilt=15), zh(('风险翻倍', 0, -13.2, 2.7),)),
+     '9x16': ('out/cover-vertical.jpg', (1080, 1920), three, dict(x=0, y=.9, wide=81, tilt=15), zh(('风险翻倍', 0, -13.8, 3.0),))}
 if __name__ == '__main__':
     done = {}
     for k in sys.argv[1:] or C:

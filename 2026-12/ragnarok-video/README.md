@@ -17,7 +17,7 @@ An animated Ragnarök without narration, in luminous shadow play, from the gods'
 
 ## Watch
 
-A build writes `out/Wolf-Age - 4K.mp4` (3840 × 2160) and `out/Wolf-Age.mp4` (1920 × 1080). The covers are the JPEG files `cover.jpg` (1920 × 1080) and `cover-vertical.jpg` (1080 × 1920). These files are generated locally and are not stored in Git.
+A build writes `out/Wolf-Age - 4K.mp4` (3840 × 2160) and `out/Wolf-Age.mp4` (1920 × 1080). The covers are the JPEG files `out/cover.jpg` (1920 × 1080) and `out/cover-vertical.jpg` (1080 × 1920). These files are generated locally and are not stored in Git.
 
 ## The scenes
 
@@ -73,7 +73,7 @@ The production export was rendered on Windows 11 with an AMD Radeon RX 6750 XT. 
 **Step by step** (`./build.ps1 -Step <name>`, `./build.ps1 -From <name>`; `sh build.sh <name>`, `sh build.sh --from <name>`):
 
 1. `sound`: `python sound.py` synthesizes the score and effects and normalizes them to `build/audio.wav`.
-2. `cover`: `python cover.py` renders `cover.jpg` and `cover-vertical.jpg` from the film's own shots and sets the title over them.
+2. `cover`: `python cover.py` renders `out/cover.jpg` and `out/cover-vertical.jpg` from the film's own shots and sets the title over them.
 3. `render`: `python film.py render --uhd` renders each shot to its own segment in `build/seg4k/` with a 1080p copy in `build/seg/`. Without `--uhd` it renders at 1920 × 1080. Add `--shots fenrir horn` to re-render only some shots.
 4. `assemble`: `python film.py assemble --uhd` joins the segments, adds the sound and writes the films to `out/`.
 

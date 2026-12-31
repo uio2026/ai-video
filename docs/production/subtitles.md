@@ -12,6 +12,10 @@ At 1080p, start around 34 px for English and 31 px for Chinese. Keep the block w
 
 For bilingual projects using the shared `script.json` pipeline, align the ` | ` phrase boundaries in `en` and `zh`. When supplying custom `say` wording, give each phrase its own list item without separators. The item count must match the phrase count.
 
+## Files
+
+Write the subtitle files to `out/subtitles/`, one for each language and one with both, such as `out/subtitles/<film>.en.srt`, `<film>.zh.srt` and `<film>.en-zh.srt`.
+
 ## Review
 
 Check short and long phrases against the spoken timing. Look for wrapping, clipping, low contrast, missing CJK glyphs and overlap with important details in the rendered film.

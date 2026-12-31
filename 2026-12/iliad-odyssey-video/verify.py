@@ -61,7 +61,7 @@ def frames():
 
 
 def covers():
-    for name, size in [("cover.jpg", (1920, 1080)), ("cover-vertical.jpg", (1080, 1920))]:
+    for name, size in [("out/cover.jpg", (1920, 1080)), ("out/cover-vertical.jpg", (1080, 1920))]:
         im = Image.open(name)
         factors = [(c[1], c[2]) for c in im.layer]  # JPEG sampling factors; 4:4:4 is 1x1 for every component
         print(name, im.size, "sampling", factors)

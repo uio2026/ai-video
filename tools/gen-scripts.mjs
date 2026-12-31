@@ -7,7 +7,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const repo = process.argv[2];
-const FOUR_COVERS = ['cover.jpg', 'cover-vertical.jpg', 'cover-4x3.jpg', 'cover-3x4.jpg'];
+const FOUR_COVERS = ['out/cover.jpg', 'out/cover-vertical.jpg', 'out/cover-4x3.jpg', 'out/cover-3x4.jpg'];
 // Films live in a folder for each month: math-video is found as 2026-12/math-video.
 const months = fs.readdirSync(repo).filter(d => /^20\d\d-\d\d$/.test(d));
 function folderOf(video) {
@@ -21,61 +21,61 @@ const VIDEOS = {
   'toefl-video': {
     title: 'The TOEFL, Mapped', what: 'narration, score, mix, picture, final film, covers', film: 'toefl_mapped.mp4', workers: 6, keep: ['tts'],
     keepNote: 'build/tts (narration, cached by text)',
-    covers: ['cover.jpg', 'cover-vertical.jpg'],
+    covers: ['out/cover.jpg', 'out/cover-vertical.jpg'],
     steps: [
-      ['tts', 'py', 'tools/tts.py', 'narration, word timings, subtitles -> build/narration.wav, web/timeline.js, out/*.srt'],
+      ['tts', 'py', 'tools/tts.py', 'narration, word timings, subtitles -> build/narration.wav, web/timeline.js, out/subtitles/*.srt'],
       ['music', 'py', 'tools/music.py', 'the original score, following the timeline -> build/music.wav'],
       ['mix', 'py', 'tools/mix.py', 'voice + score at -16 LUFS -> build/mix.wav, build/preview_mix.m4a'],
       ['render', 'node', 'tools/render.mjs video --workers $W', 'every frame through headless Chrome -> build/video.mp4'],
       ['mux', 'py', 'tools/mix.py --mux', 'picture + sound -> out/toefl_mapped.mp4'],
-      ['cover', 'node', 'tools/cover.mjs', 'web/cover.html -> cover.jpg (1920x1080), cover-vertical.jpg (1080x1920)'],
+      ['cover', 'node', 'tools/cover.mjs', 'web/cover.html -> out/cover.jpg (1920x1080), out/cover-vertical.jpg (1080x1920)'],
     ],
   },
   'ielts-video': {
     title: 'IELTS, Explained', what: 'narration, score, mix, picture, final film, covers', film: 'ielts_explained.mp4', workers: 6, keep: ['tts'],
     keepNote: 'build/tts (narration, cached by text)',
-    covers: ['cover.jpg', 'cover-vertical.jpg'],
+    covers: ['out/cover.jpg', 'out/cover-vertical.jpg'],
     steps: [
-      ['tts', 'py', 'tools/tts.py', 'narration, word timings, subtitles -> build/narration.wav, web/timeline.js, out/*.srt'],
+      ['tts', 'py', 'tools/tts.py', 'narration, word timings, subtitles -> build/narration.wav, web/timeline.js, out/subtitles/*.srt'],
       ['music', 'py', 'tools/music.py', 'the original score, following the timeline -> build/music.wav'],
       ['mix', 'py', 'tools/mix.py', 'voice + score at -16 LUFS -> build/mix.wav, build/preview_mix.m4a'],
       ['render', 'node', 'tools/render.mjs video --workers $W', 'every frame through headless Chrome -> build/video.mp4'],
       ['mux', 'py', 'tools/mix.py --mux', 'picture + sound -> out/ielts_explained.mp4'],
-      ['cover', 'node', 'tools/cover.mjs', 'web/cover.html -> cover.jpg (1920x1080), cover-vertical.jpg (1080x1920)'],
+      ['cover', 'node', 'tools/cover.mjs', 'web/cover.html -> out/cover.jpg (1920x1080), out/cover-vertical.jpg (1080x1920)'],
     ],
   },
   'li-sao-video': {
     title: 'Li Sao', what: 'checked text and script, pictures, narration, score, mix, picture, final film, covers', film: 'li_sao.mp4', workers: 8, keep: ['tts', 'art_src', 'src'],
     keepNote: 'build/art_src (downloads), build/src (the source text) and build/tts (narration, cached by text)',
-    kept: 'The subtitles in out/, script.md, web/timeline.js, web/art.js and CREDITS.md are kept: they are committed.',
+    kept: 'The subtitles in out/subtitles/, script.md, web/timeline.js, web/art.js and CREDITS.md are kept: they are committed.',
     keptSh: '(the committed subtitles, script.md and web/*.js are kept)',
-    covers: ['cover.jpg', 'cover-vertical.jpg'],
+    covers: ['out/cover.jpg', 'out/cover-vertical.jpg'],
     steps: [
       ['check', 'py', ['tools/verify_text.py', 'tools/check_script.py', 'tools/script_md.py'], 'the poem matches the Chuci buzhu text, every glyph is in the fonts -> script.md'],
       ['fetch', 'py', 'tools/fetch_art.py', 'pictures from Wikimedia Commons, licences checked -> build/art, web/art.js, CREDITS.md'],
-      ['tts', 'py', 'tools/tts.py', 'narration, the time of every character, subtitles -> build/narration.wav, web/timeline.js, out/*.srt'],
+      ['tts', 'py', 'tools/tts.py', 'narration, the time of every character, subtitles -> build/narration.wav, web/timeline.js, out/subtitles/*.srt'],
       ['music', 'py', 'tools/music.py', 'the score, following the timeline -> build/music.wav'],
       ['mix', 'py', 'tools/mix.py', 'voice + score -> build/mix.wav, build/preview_mix.m4a'],
       ['render', 'node', 'tools/render.mjs video --workers $W', 'every frame through headless Chrome -> build/video.mp4'],
       ['mux', 'py', 'tools/mix.py --mux', 'picture + sound -> out/li_sao.mp4'],
-      ['cover', 'node', 'tools/render.mjs cover', 'the two covers -> cover.jpg (1920x1080), cover-vertical.jpg (1080x1920)'],
+      ['cover', 'node', 'tools/render.mjs cover', 'the two covers -> out/cover.jpg (1920x1080), out/cover-vertical.jpg (1080x1920)'],
     ],
   },
   'ren-an-video': {
     title: 'Letter to Ren An (Bao Ren An Shu)', what: 'checked script, pictures, narration, score, mix, picture, final film, covers', film: 'ren_an_letter.mp4', workers: 6, keep: ['tts', 'art_src'],
     keepNote: 'build/art_src (downloads) and build/tts (narration, cached by text)',
-    kept: 'The subtitles in out/, translation.md, web/timeline.js, web/art.js and CREDITS.md are kept: they are committed.',
+    kept: 'The subtitles in out/subtitles/, translation.md, web/timeline.js, web/art.js and CREDITS.md are kept: they are committed.',
     keptSh: '(the committed subtitles, translation.md and web/*.js are kept)',
-    covers: ['cover.jpg', 'cover-vertical.jpg'],
+    covers: ['out/cover.jpg', 'out/cover-vertical.jpg'],
     steps: [
       ['check', 'py', ['tools/check_script.py', 'tools/translation.py'], 'the letter matches its source text, every glyph is in the fonts -> translation.md'],
       ['fetch', 'py', 'tools/fetch_art.py', 'pictures from Wikimedia Commons, licences checked -> build/art, web/art.js, CREDITS.md'],
-      ['tts', 'py', 'tools/tts.py', 'narration, the time of every character, subtitles -> build/narration.wav, web/timeline.js, out/*.srt'],
+      ['tts', 'py', 'tools/tts.py', 'narration, the time of every character, subtitles -> build/narration.wav, web/timeline.js, out/subtitles/*.srt'],
       ['music', 'py', 'tools/music.py', 'the score, following the timeline -> build/music.wav'],
       ['mix', 'py', 'tools/mix.py', 'voice + score -> build/mix.wav, build/preview_mix.m4a'],
       ['render', 'node', 'tools/render.mjs video --workers $W', 'every frame through headless Chrome -> build/video.mp4'],
       ['mux', 'py', 'tools/mix.py --mux', 'picture + sound -> out/ren_an_letter.mp4'],
-      ['cover', 'node', 'tools/render.mjs cover', 'the two covers -> cover.jpg (1920x1080), cover-vertical.jpg (1080x1920)'],
+      ['cover', 'node', 'tools/render.mjs cover', 'the two covers -> out/cover.jpg (1920x1080), out/cover-vertical.jpg (1080x1920)'],
     ],
   },
   'norse-video': {
@@ -83,12 +83,12 @@ const VIDEOS = {
     keepNote: 'build/art_src (downloads) and build/tts (narration, cached by text)',
     steps: [
       ['fetch', 'py', 'tools/fetch_art.py', 'pictures from Wikimedia Commons, checked -> build/art, web/art.js, CREDITS.md'],
-      ['tts', 'py', 'tools/tts.py', 'narration, timeline, subtitles -> build/narration.wav, web/timeline.js, out/*.srt'],
+      ['tts', 'py', 'tools/tts.py', 'narration, timeline, subtitles -> build/narration.wav, web/timeline.js, out/subtitles/*.srt'],
       ['music', 'py', 'tools/music.py', 'the score, following the timeline -> build/music.wav'],
       ['mix', 'py', 'tools/mix.py', 'voice + score -> build/mix.wav, build/preview_mix.m4a'],
       ['render', 'node', 'tools/render.mjs video --workers $W', 'every frame through headless Chrome -> build/video.mp4'],
       ['mux', 'py', 'tools/mix.py --mux', 'picture + sound -> out/twilight_of_the_gods.mp4'],
-      ['cover', 'node', 'tools/render.mjs cover', 'one frame + the titles from web/cover.html -> cover.jpg (1920x1080), cover-vertical.jpg (1080x1920)'],
+      ['cover', 'node', 'tools/render.mjs cover', 'one frame + the titles from web/cover.html -> out/cover.jpg (1920x1080), out/cover-vertical.jpg (1080x1920)'],
     ],
   },
   'attention-video': {
@@ -97,12 +97,12 @@ const VIDEOS = {
     steps: [
       ['fetch', 'py', 'tools/fetch_paper.py', 'the paper from arXiv (or ../../papers), checked, its figures and tables -> build/paper, web/paper.js'],
       ['verify', 'py', 'tools/verify.py', 'every number the film shows, checked against the paper or recomputed (stops the build on a failure)'],
-      ['tts', 'py', 'tools/tts.py', 'script check (male narrator pinned), narration, timeline, subtitles -> build/narration.wav, web/timeline.js, out/*.srt'],
+      ['tts', 'py', 'tools/tts.py', 'script check (male narrator pinned), narration, timeline, subtitles -> build/narration.wav, web/timeline.js, out/subtitles/*.srt'],
       ['music', 'py', 'tools/music.py', 'the score, following the timeline -> build/music.wav'],
       ['mix', 'py', 'tools/mix.py', 'voice + score -> build/mix.wav, build/preview_mix.m4a'],
       ['render', 'node', 'tools/render.mjs video --workers $W', 'every frame through headless Chrome -> build/video.mp4'],
       ['mux', 'py', 'tools/mix.py --mux', 'picture + sound -> out/attention_is_all_you_need.mp4'],
-      ['cover', 'node', 'tools/render.mjs cover', 'one frame + the titles from web/cover.html -> cover.jpg (1920x1080), cover-vertical.jpg (1080x1920)'],
+      ['cover', 'node', 'tools/render.mjs cover', 'one frame + the titles from web/cover.html -> out/cover.jpg (1920x1080), out/cover-vertical.jpg (1080x1920)'],
     ],
   },
   'adeline-video': {
@@ -113,21 +113,21 @@ const VIDEOS = {
       ['analyze', 'py', ['tools/analyze.py', 'tools/check_timeline.py'], 'beats, phrases and a slot per painting from the recording, checked; the levelled audio -> web/timeline.js, build/audio.wav, build/preview_mix.m4a'],
       ['render', 'node', 'tools/render.mjs video --workers $W', 'every frame through headless Chrome -> build/video.mp4'],
       ['mux', 'py', 'tools/mux.py', 'picture + the recording -> out/ballade_pour_adeline.mp4'],
-      ['cover', 'node', 'tools/render.mjs cover', 'one frame + the titles from web/cover.html -> cover.jpg (1920x1080), cover-vertical.jpg (1080x1920)'],
+      ['cover', 'node', 'tools/render.mjs cover', 'one frame + the titles from web/cover.html -> out/cover.jpg (1920x1080), out/cover-vertical.jpg (1080x1920)'],
     ],
   },
   'galois-video': {
     title: 'Why There Is No Quintic Formula', what: 'checked mathematics, narration, score, mix, picture, final film', film: 'why_no_quintic_formula.mp4', workers: 6, keep: ['tts'],
     keepNote: 'build/tts (narration, cached by text)',
-    covers: ['cover.jpg', 'cover-vertical.jpg'],
+    covers: ['out/cover.jpg', 'out/cover-vertical.jpg'],
     steps: [
       ['verify', 'py', 'tools/verify.py', 'every computed claim the film shows, checked (stops the build on a failure)'],
-      ['tts', 'py', 'tools/tts.py', 'narration, timeline, subtitles -> build/narration.wav, web/timeline.js, out/*.srt'],
+      ['tts', 'py', 'tools/tts.py', 'narration, timeline, subtitles -> build/narration.wav, web/timeline.js, out/subtitles/*.srt'],
       ['music', 'py', 'tools/music.py', 'the score, following the timeline -> build/music.wav'],
       ['mix', 'py', 'tools/mix.py', 'voice + score -> build/mix.wav, build/preview_mix.m4a'],
       ['render', 'node', 'tools/render.mjs video --workers $W', 'every frame through headless Chrome -> build/video.mp4'],
       ['mux', 'py', 'tools/mix.py --mux', 'picture + sound -> out/why_no_quintic_formula.mp4'],
-      ['cover', 'node', 'tools/render.mjs cover', 'one frame + the titles from web/cover.html -> cover.jpg (1920x1080), cover-vertical.jpg (1080x1920)'],
+      ['cover', 'node', 'tools/render.mjs cover', 'one frame + the titles from web/cover.html -> out/cover.jpg (1920x1080), out/cover-vertical.jpg (1080x1920)'],
     ],
   },
   'puzzle-video': {
@@ -135,12 +135,12 @@ const VIDEOS = {
     keepNote: 'build/tts (narration, cached by text)',
     steps: [
       ['solve', 'node', 'tools/solve.mjs', 'the three example solves, checked stage by stage -> web/solves.js'],
-      ['tts', 'py', 'tools/tts.py', 'narration, timeline, subtitles -> build/narration.wav, web/timeline.js, out/*.srt'],
+      ['tts', 'py', 'tools/tts.py', 'narration, timeline, subtitles -> build/narration.wav, web/timeline.js, out/subtitles/*.srt'],
       ['music', 'py', 'tools/music.py', 'the score, following the timeline -> build/music.wav'],
       ['mix', 'py', 'tools/mix.py', 'voice + score -> build/mix.wav, build/preview_mix.m4a'],
       ['render', 'node', 'tools/render.mjs video --workers $W', 'every frame through headless Chrome -> build/video.mp4'],
       ['mux', 'py', 'tools/mix.py --mux', 'picture + sound -> out/rubiks_cube_solving_tutorial.mp4'],
-      ['cover', 'node', 'tools/render.mjs cover', 'one frame + the titles from web/cover.html -> cover.jpg (1920x1080), cover-vertical.jpg (1080x1920)'],
+      ['cover', 'node', 'tools/render.mjs cover', 'one frame + the titles from web/cover.html -> out/cover.jpg (1920x1080), out/cover-vertical.jpg (1080x1920)'],
     ],
   },
   'civilization-video': {
@@ -148,24 +148,24 @@ const VIDEOS = {
     keepNote: 'build/src (downloads) and build/tts (narration, cached by text)',
     steps: [
       ['assets', 'py', 'tools/fetch_assets.py', 'pictures, map, CO2 data -> build/img, build/*.js, CREDITS.md'],
-      ['tts', 'py', 'tools/tts.py', 'narration, timeline, subtitles -> build/narration.wav, web/timeline.js, out/*.srt'],
+      ['tts', 'py', 'tools/tts.py', 'narration, timeline, subtitles -> build/narration.wav, web/timeline.js, out/subtitles/*.srt'],
       ['music', 'py', 'tools/music.py', 'the score -> build/music.wav'],
       ['mix', 'py', 'tools/mix.py', 'voice + score -> build/mix.wav, build/preview_mix.m4a'],
       ['render', 'node', 'tools/render.mjs video --workers $W', 'every frame through headless Chrome -> build/video.mp4'],
       ['mux', 'py', 'tools/mix.py --mux', 'picture + sound -> out/the_long_fire.mp4'],
-      ['cover', 'node', 'tools/render.mjs cover', 'one frame + the titles from web/cover.html -> cover.jpg (1920x1080), cover-vertical.jpg (1080x1920)'],
+      ['cover', 'node', 'tools/render.mjs cover', 'one frame + the titles from web/cover.html -> out/cover.jpg (1920x1080), out/cover-vertical.jpg (1080x1920)'],
     ],
   },
   'algebra-video': {
     title: 'The Beauty of Abstract Algebra', what: 'narration, data, score, picture, final film', film: 'the_beauty_of_abstract_algebra.mp4', workers: 6, keep: ['tts'],
     keepNote: 'build/tts (narration, cached by text)',
     steps: [
-      ['tts', 'py', 'tools/tts.py', 'narration, timeline, subtitles -> build/narration.wav, web/timeline.js, out/*.srt'],
+      ['tts', 'py', 'tools/tts.py', 'narration, timeline, subtitles -> build/narration.wav, web/timeline.js, out/subtitles/*.srt'],
       ['data', 'py', 'tools/data.py', 'precomputed picture data -> web/data.js'],
       ['music', 'py', 'tools/music.py', 'the score, synced to the timeline -> build/music.wav'],
       ['render', 'node', 'tools/render.mjs video --workers $W', 'every frame through headless Chrome -> build/video.mp4'],
       ['mux', 'py', 'tools/mix.py --mux', 'voice + score, then picture + sound -> out/the_beauty_of_abstract_algebra.mp4'],
-      ['cover', 'node', 'tools/render.mjs cover', 'one frame + the titles from web/cover.html -> cover.jpg (1920x1080), cover-vertical.jpg (1080x1920)'],
+      ['cover', 'node', 'tools/render.mjs cover', 'one frame + the titles from web/cover.html -> out/cover.jpg (1920x1080), out/cover-vertical.jpg (1080x1920)'],
     ],
   },
   'art-video': {
@@ -173,34 +173,34 @@ const VIDEOS = {
     keepNote: 'build/art_src (downloads) and build/tts (narration, cached by text)',
     steps: [
       ['assets', 'py', 'tools/fetch_art.py', 'artworks from Wikimedia Commons -> build/art, web/art.js, CREDITS.md'],
-      ['tts', 'py', 'tools/tts.py', 'narration, timeline, subtitles -> build/narration.wav, web/timeline.js, out/*.srt'],
+      ['tts', 'py', 'tools/tts.py', 'narration, timeline, subtitles -> build/narration.wav, web/timeline.js, out/subtitles/*.srt'],
       ['music', 'py', 'tools/music.py', 'the score, synced to the timeline -> build/music.wav'],
       ['mix', 'py', 'tools/mix.py', 'voice + score -> build/mix.wav, build/preview_mix.m4a'],
       ['render', 'node', 'tools/render.mjs video --workers $W', 'every frame through headless Chrome -> build/video.mp4'],
       ['mux', 'py', 'tools/mix.py --mux', 'picture + sound -> out/forty_thousand_years_of_looking.mp4'],
-      ['cover', 'node', 'tools/render.mjs cover', 'one frame + the titles from web/cover.html -> cover.jpg (1920x1080), cover-vertical.jpg (1080x1920)'],
+      ['cover', 'node', 'tools/render.mjs cover', 'one frame + the titles from web/cover.html -> out/cover.jpg (1920x1080), out/cover-vertical.jpg (1080x1920)'],
     ],
   },
   'math-video': {
     title: 'The Beauty of Mathematics', what: 'narration, score, picture, final film', film: 'math_beauty_promo.mp4', workers: 5, keep: ['tts'],
     keepNote: 'build/tts (narration, cached by text)',
     steps: [
-      ['tts', 'py', 'tools/tts.py', 'narration, timeline, subtitles -> build/narration.wav, web/timeline.js, out/*.srt'],
+      ['tts', 'py', 'tools/tts.py', 'narration, timeline, subtitles -> build/narration.wav, web/timeline.js, out/subtitles/*.srt'],
       ['music', 'py', 'tools/music.py', 'the score -> build/music.wav'],
       ['render', 'node', 'tools/render.mjs video --workers $W', 'every frame through headless Chrome -> build/video.mp4'],
       ['mux', 'py', 'tools/mix.py --mux', 'voice + score, then picture + sound -> out/math_beauty_promo.mp4'],
-      ['cover', 'node', 'tools/render.mjs cover', 'one frame + the titles from web/cover.html -> cover.jpg (1920x1080), cover-vertical.jpg (1080x1920)'],
+      ['cover', 'node', 'tools/render.mjs cover', 'one frame + the titles from web/cover.html -> out/cover.jpg (1920x1080), out/cover-vertical.jpg (1080x1920)'],
     ],
   },
   'stardust-video': {
     title: 'From Stardust to Thought', what: 'narration, score, picture, final film', film: 'from_stardust_to_thought.mp4', workers: 6, keep: ['tts'],
     keepNote: 'build/tts (narration, cached by text)',
     steps: [
-      ['tts', 'py', 'tools/tts.py', 'narration, timeline, subtitles -> build/narration.wav, web/timeline.js, out/*.srt'],
+      ['tts', 'py', 'tools/tts.py', 'narration, timeline, subtitles -> build/narration.wav, web/timeline.js, out/subtitles/*.srt'],
       ['music', 'py', 'tools/music.py', 'the score, synced to the timeline -> build/music.wav'],
       ['render', 'node', 'tools/render.mjs video --workers $W', 'every frame through headless Chrome -> build/video.mp4'],
       ['mux', 'py', 'tools/mix.py --mux', 'voice + score, then picture + sound -> out/from_stardust_to_thought.mp4'],
-      ['cover', 'node', 'tools/render.mjs cover', 'one frame + the titles from web/cover.html -> cover.jpg (1920x1080), cover-vertical.jpg (1080x1920)'],
+      ['cover', 'node', 'tools/render.mjs cover', 'one frame + the titles from web/cover.html -> out/cover.jpg (1920x1080), out/cover-vertical.jpg (1080x1920)'],
     ],
   },
 };
@@ -321,7 +321,7 @@ function cleanPs1(c) {
   return `<#
 .SYNOPSIS
   Removes the files the last build produced, so the next build starts fresh.
-  ${c.kept || 'The subtitles in out/ and web/timeline.js are kept: they are committed to the repository.'}
+  ${c.kept || 'The subtitles in out/subtitles/ and web/timeline.js are kept: they are committed to the repository.'}
 
 .EXAMPLE
   ./clean.ps1        # remove build outputs, the final film and the covers; keep ${c.keepNote}
@@ -340,14 +340,14 @@ if ($All) {
   Get-ChildItem build | Where-Object { $_.Name -notin @(${c.keep.map(k => `'${k}'`).join(', ')}) } | ForEach-Object { Remove-Path $_.FullName }
 }
 Remove-Path out/${c.film}
-${(c.covers || ['cover.jpg', 'cover-vertical.jpg']).map(f => `Remove-Path ${f}`).join('\n')}
+${(c.covers || ['out/cover.jpg', 'out/cover-vertical.jpg']).map(f => `Remove-Path ${f}`).join('\n')}
 Write-Host 'clean.'
 `;
 }
 
 function cleanSh(c) {
   return `#!/usr/bin/env sh
-# Removes the files the last build produced ${c.keptSh || '(the committed subtitles in out/ are kept)'}.
+# Removes the files the last build produced ${c.keptSh || '(the committed subtitles in out/subtitles/ are kept)'}.
 #   ./clean.sh         remove build outputs, the final film and the covers; keep ${c.keepNote}
 #   ./clean.sh --all   remove the whole build/ folder too
 set -e
@@ -360,7 +360,7 @@ elif [ -d build ]; then
     case "$p" in ${c.keep.map(k => `build/${k}`).join('|')}) ;; *) rm -rf "$p" && echo "removed $p" ;; esac
   done
 fi
-rm -f out/${c.film} ${(c.covers || ['cover.jpg', 'cover-vertical.jpg']).join(' ')}
+rm -f out/${c.film} ${(c.covers || ['out/cover.jpg', 'out/cover-vertical.jpg']).join(' ')}
 echo "clean."
 `;
 }

@@ -25,7 +25,7 @@ The closing title follows the last scene in each cut. The two new sequences use 
 
 - `out/Lightspan.mp4` is the high-bitrate master. `out/Lightspan-compact.mp4` is the smaller viewing copy. Both are 1920 × 1080 H.264 at 24 fps with 48 kHz stereo AAC and run for 74⅔ seconds. The film has brief English location titles, no dialogue and two bright transitions.
 - `out/Two Shores.wav` contains the original score and effects mix at 48 kHz, 16-bit stereo.
-- `cover.jpg` and `cover-vertical.jpg` are separately framed 4:4:4 JPEG posters. All media is generated locally and excluded from Git.
+- `out/cover.jpg` and `out/cover-vertical.jpg` are separately framed 4:4:4 JPEG posters. All media is generated locally and excluded from Git.
 
 ## Rebuilding
 

@@ -2,7 +2,7 @@
   python film.py                 render every frame into build/picture.mp4 (parallel; WORKERS processes)
   python film.py still T [T...]  draw single frames at T seconds into build/check/still_T.png
   python film.py sheet           three frames of every step into build/check/sheet_<scene>.png
-  python film.py covers          draw cover.jpg and cover-vertical.jpg
+  python film.py covers          draw out/cover.jpg and out/cover-vertical.jpg
 """
 import math
 import os
@@ -340,7 +340,7 @@ def wheel(c, cx, cy, R, lit=(), a=1.0, names=True, size=44):
 def covers():
     from PIL import Image
     chord = {48: 0.9, 60: 1.0, 64: 1.0, 67: 1.0}
-    for name, (w, h) in (("cover.jpg", (1920, 1080)), ("cover-vertical.jpg", (1080, 1920))):
+    for name, (w, h) in (("out/cover.jpg", (1920, 1080)), ("out/cover-vertical.jpg", (1080, 1920))):
         surf = skia.Surface(w, h)
         c = surf.getCanvas()
         vertical = h > w

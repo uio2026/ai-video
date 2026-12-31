@@ -30,7 +30,7 @@ DEPENDS = {
               ["out/mix.wav", "build/voice_raw.wav"]),
     "picture": (PICTURE_CODE + ["build/timeline.json", "build/shots/*.mov", "build/assets/*"], ["build/picture.mp4"]),
     "covers": (["film.py", "shots.py", "patterns.py", "motifs.py", "groups.py", "style.py", "fonts.py"],
-               ["cover.jpg", "cover-vertical.jpg"]),
+               ["out/cover.jpg", "out/cover-vertical.jpg"]),
     "export": (["build.py", "build/picture.mp4", "out/mix.wav"], [NAME + ".mp4", NAME + "_compressed.mp4"]),
 }
 STEPS = ["assets", "voice", "manim", "sound", "picture", "covers", "srt", "export", "verify"]
@@ -117,17 +117,17 @@ def covers():
 
 
 def srt():
-    """out/seventeen.en.srt, .zh.srt and .en-zh.srt from the same caption times as the burned-in captions."""
+    """out/subtitles/seventeen.en.srt, .zh.srt and .en-zh.srt from the same caption times as the burned-in captions."""
     require_real()
     import timeline
 
-    Path("out").mkdir(exist_ok=True)
+    Path("out/subtitles").mkdir(parents=True, exist_ok=True)
     rows = {lang: timeline.captions(lang) for lang in ("en", "zh")}
     rows["en-zh"] = [(a, b, f"{en}\n{zh}") for (a, b, en), (_, _, zh) in zip(rows["en"], rows["zh"])]
     for lang, caps in rows.items():
         text = "".join(f"{n}\n{timeline.stamp(a)} --> {timeline.stamp(b)}\n{t}\n\n" for n, (a, b, t) in enumerate(caps, 1))
-        Path(f"out/seventeen.{lang}.srt").write_text(text, encoding="utf8", newline="\n")
-        print(f"  out/seventeen.{lang}.srt: {len(caps)} captions", flush=True)
+        Path(f"out/subtitles/seventeen.{lang}.srt").write_text(text, encoding="utf8", newline="\n")
+        print(f"  out/subtitles/seventeen.{lang}.srt: {len(caps)} captions", flush=True)
 
 
 def export():

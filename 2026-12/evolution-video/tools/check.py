@@ -71,6 +71,6 @@ for i, c in enumerate(
         ],
         check=True,
     )
-for name, size in [("cover", (1920, 1080)), ("cover-vertical", (1080, 1920))]:
+for name, size in [("out/cover", (1920, 1080)), ("out/cover-vertical", (1080, 1920))]:
     with Image.open(name + ".jpg") as im:
         assert im.size == size and all(l[1:3] == (1, 1) for l in im.layer)

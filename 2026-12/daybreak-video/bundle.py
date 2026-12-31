@@ -14,8 +14,8 @@ with ZipFile("out/Daybreak-Blender.zip", "w", ZIP_STORED) as bundle:
         "build/winter.mp4",
         "build/spark.mp4",
         "build/flight.mp4",
-        "cover.jpg",
-        "cover-vertical.jpg",
+        "out/cover.jpg",
+        "out/cover-vertical.jpg",
         "README.md",
         "CREDITS.md",
     ]:

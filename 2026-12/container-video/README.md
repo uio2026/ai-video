@@ -29,7 +29,7 @@ Let a viewer see how one plain box and its eight corners rearranged the world, w
 
 ## Watch
 
-After a build, `out/The-Most-Boring-Box-in-the-World.mp4` is the film (1920 × 1080, 30 fps, stereo, open captions, 5:36). Caption files lie beside it in English, Chinese and both. The covers are `cover.jpg`, `cover-vertical.jpg`, `cover-4x3.jpg` and `cover-3x4.jpg`.
+After a build, `out/The-Most-Boring-Box-in-the-World.mp4` is the film (1920 × 1080, 30 fps, stereo, open captions, 5:36). Caption files lie in `out/subtitles/`, in English, Chinese and both. The covers are `out/cover.jpg`, `out/cover-vertical.jpg`, `out/cover-4x3.jpg` and `out/cover-3x4.jpg`.
 
 ## Rebuild
 

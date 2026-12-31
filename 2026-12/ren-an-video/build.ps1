@@ -24,12 +24,12 @@ try {
   $steps = [ordered]@{
     check  = { & $py tools/check_script.py; if ($LASTEXITCODE) { return }; & $py tools/translation.py } # the letter matches its source text, every glyph is in the fonts -> translation.md
     fetch  = { & $py tools/fetch_art.py }                            # pictures from Wikimedia Commons, licences checked -> build/art, web/art.js, CREDITS.md
-    tts    = { & $py tools/tts.py }                                  # narration, the time of every character, subtitles -> build/narration.wav, web/timeline.js, out/*.srt
+    tts    = { & $py tools/tts.py }                                  # narration, the time of every character, subtitles -> build/narration.wav, web/timeline.js, out/subtitles/*.srt
     music  = { & $py tools/music.py }                                # the score, following the timeline -> build/music.wav
     mix    = { & $py tools/mix.py }                                  # voice + score -> build/mix.wav, build/preview_mix.m4a
     render = { node tools/render.mjs video --workers $Workers }      # every frame through headless Chrome -> build/video.mp4
     mux    = { & $py tools/mix.py --mux }                            # picture + sound -> out/ren_an_letter.mp4
-    cover  = { node tools/render.mjs cover }                         # the two covers -> cover.jpg (1920x1080), cover-vertical.jpg (1080x1920)
+    cover  = { node tools/render.mjs cover }                         # the two covers -> out/cover.jpg (1920x1080), out/cover-vertical.jpg (1080x1920)
   }
 
   foreach ($tool in $py, 'node', 'ffmpeg') {

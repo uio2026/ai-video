@@ -5,7 +5,7 @@ import shutil
 from pathlib import Path
 
 os.chdir(Path(__file__).resolve().parent)
-for name in ["cover.jpg", "cover-vertical.jpg", "build/picture.mp4", "build/parts.txt", "build/durations.json", "build/film.log",
+for name in ["out/cover.jpg", "out/cover-vertical.jpg", "build/picture.mp4", "build/parts.txt", "build/durations.json", "build/film.log",
              "build/voice_raw.wav", "build/mix_raw.wav", *[f"build/part{k}.mp4" for k in range(32)]]:
     Path(name).unlink(missing_ok=True)
 for folder in ("out", "build/check"):

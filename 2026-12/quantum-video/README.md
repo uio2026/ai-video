@@ -32,7 +32,7 @@ The score is for bowed glass, strings and plucked strings. Its notes are clouds 
 
 ## Watch
 
-After a build, `out/Nobody-Asked-the-Cat.mp4` is the film (1920 × 1080, 30 fps, stereo, open captions, 4:27). Caption files lie beside it in English, Chinese and both. The covers are `cover.jpg`, `cover-vertical.jpg`, `cover-4x3.jpg` and `cover-3x4.jpg`. [CREDITS.md](CREDITS.md) lists the sources and what the film simplifies.
+After a build, `out/Nobody-Asked-the-Cat.mp4` is the film (1920 × 1080, 30 fps, stereo, open captions, 4:27). Caption files lie in `out/subtitles/`, in English, Chinese and both. The covers are `out/cover.jpg`, `out/cover-vertical.jpg`, `out/cover-4x3.jpg` and `out/cover-3x4.jpg`. [CREDITS.md](CREDITS.md) lists the sources and what the film simplifies.
 
 ## Rebuild
 

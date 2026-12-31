@@ -64,12 +64,12 @@ def stamp(t):
 
 
 def subtitles():
-    Path("out").mkdir(exist_ok=True)
+    Path("out/subtitles").mkdir(parents=True, exist_ok=True)
     for k, lang in enumerate(("en", "zh")):
         text = ""
         for i, t in enumerate(CUES):
             text += f"{i + 1}\n{stamp(t)} --> {stamp(t + LENGTH[i] + 0.2)}\n{LINES[i][k]}\n\n"
-        Path(f"out/france.{lang}.srt").write_text(text, encoding="utf8", newline="\n")
+        Path(f"out/subtitles/france.{lang}.srt").write_text(text, encoding="utf8", newline="\n")
 
 
 if __name__ == "__main__":

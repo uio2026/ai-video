@@ -11,7 +11,7 @@ Follow a survey probe and a manta ray through a submerged world.
 
 ## Watch
 
-The local exports are `out/The Other Sky.mp4` (1080p) and `out/The Other Sky - 4K.mp4` (2160p). Both play at 30 frames per second with stereo sound. The covers are the JPEG files `cover.jpg` and `cover-vertical.jpg`. The project generates these files locally.
+The local exports are `out/The Other Sky.mp4` (1080p) and `out/The Other Sky - 4K.mp4` (2160p). Both play at 30 frames per second with stereo sound. The covers are the JPEG files `out/cover.jpg` and `out/cover-vertical.jpg`. The project generates these files locally.
 
 ## Render
 

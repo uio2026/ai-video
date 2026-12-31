@@ -8,7 +8,7 @@ from scipy.io import wavfile
 
 from timing import DURATION, FPS, cues
 
-for f, dims in [("cover.jpg", (1920, 1080)), ("cover-vertical.jpg", (1080, 1920))]:
+for f, dims in [("out/cover.jpg", (1920, 1080)), ("out/cover-vertical.jpg", (1080, 1920))]:
     with Image.open(f) as im:
         assert im.size == dims and JpegImagePlugin.get_sampling(im) == 0
         im.load()
@@ -16,7 +16,7 @@ rate, raw = wavfile.read("out/Ridge.wav")
 assert raw.shape == (rate * DURATION, 2)
 mono = raw.astype("f").mean(1)
 for lang in ["en", "zh"]:
-    assert Path("out/" + lang + ".srt").read_text(encoding="utf8").count("-->") == len(cues)
+    assert Path("out/subtitles/" + lang + ".srt").read_text(encoding="utf8").count("-->") == len(cues)
 for f in ("out/Neuschwanstein.mp4", "out/Neuschwanstein-compact.mp4"):
     v, a = json.loads(sp.check_output(["ffprobe", "-v", "error", "-show_streams", "-of", "json", f]))[
         "streams"

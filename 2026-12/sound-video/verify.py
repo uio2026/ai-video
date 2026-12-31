@@ -12,14 +12,14 @@ import checks
 M = f'out/{NAME}.mp4'; TL = timeline(); CAPS = [q for s in TL['shots'] for l in s['lines'] for q in l['caps']]; N = total()
 def run(*a): return sp.run(['ffmpeg', '-hide_banner', '-threads', '3', *a], capture_output=True, check=True)
 def covers():
-    for n, size in (('cover.jpg', (1920, 1080)), ('cover-vertical.jpg', (1080, 1920)), ('cover-4x3.jpg', (1440, 1080)), ('cover-3x4.jpg', (1080, 1440))):
+    for n, size in (('out/cover.jpg', (1920, 1080)), ('out/cover-vertical.jpg', (1080, 1920)), ('out/cover-4x3.jpg', (1440, 1080)), ('out/cover-3x4.jpg', (1080, 1440))):
         with Image.open(n) as im: im.load(); assert im.size == size and JpegImagePlugin.get_sampling(im) == 0, n
     return 'covers: sizes right, 4:4:4'
 def captions():
     from fontTools.ttLib import TTFont
     for k, f in (('en', 'Archivo'), ('zh', 'NotoSansSC')): cm = TTFont(f'build/fonts/{f}.ttf').getBestCmap(); bad = {ch for q in CAPS for ch in q[k] if ord(ch) not in cm}; assert not bad, bad
     for a, b in zip(CAPS, CAPS[1:]): assert a['end'] <= b['start'] + .01, (a['en'], b['en'])
-    for x in ('en', 'zh', 'en-zh'): assert Path(f'out/{NAME}.{x}.srt').read_text('utf8').count('-->') == len(CAPS)
+    for x in ('en', 'zh', 'en-zh'): assert Path(f'out/subtitles/{NAME}.{x}.srt').read_text('utf8').count('-->') == len(CAPS)
     fast = [(round(len(q['zh']) / (q['end'] - q['start']), 1), q['zh']) for q in CAPS if len(q['zh']) / (q['end'] - q['start']) > 11]; assert not fast, fast; return f'captions: {len(CAPS)}, every letter has a glyph, none overlap, none too fast'
 def streams():
     v, a = json.loads(sp.check_output(['ffprobe', '-v', 'error', '-show_streams', '-of', 'json', M]))['streams']; assert (v['width'], v['height'], v['pix_fmt'], v['color_space'], int(v['nb_frames'])) == (1920, 1080, 'yuv420p', 'bt709', N), (v['nb_frames'], N)

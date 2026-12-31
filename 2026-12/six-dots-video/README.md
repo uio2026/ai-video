@@ -31,7 +31,7 @@ Let a viewer know how braille came about and why it works, and read a first few 
 
 ## Watch
 
-After a build, `out/Six-Dots.mp4` is the film (1920 × 1080, 30 fps, stereo, open captions, 6:29). Caption files lie beside it in English, Chinese and both. The covers are `cover.jpg`, `cover-vertical.jpg`, `cover-4x3.jpg` and `cover-3x4.jpg`.
+After a build, `out/Six-Dots.mp4` is the film (1920 × 1080, 30 fps, stereo, open captions, 6:29). Caption files lie in `out/subtitles/`, in English, Chinese and both. The covers are `out/cover.jpg`, `out/cover-vertical.jpg`, `out/cover-4x3.jpg` and `out/cover-3x4.jpg`.
 
 ## Rebuild
 

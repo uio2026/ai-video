@@ -13,7 +13,7 @@ An electronic instrumental brings a glass butterfly to life inside a clockwork g
 
 - `out/Glasswing.mp4` and `out/Glasswing-compact.mp4` are the high-bitrate and compact cuts. Each runs 2:40 at 1920 × 1080, 30 fps with stereo AAC. There are fast camera moves and brief bright transitions.
 - `out/Glasswing.wav` is the 48 kHz stereo master. `out/Glasswing.mp3` is the 320 kb/s listening copy.
-- `cover.jpg` and `cover-vertical.jpg` are the separately framed posters.
+- `out/cover.jpg` and `out/cover-vertical.jpg` are the separately framed posters.
 - [Reference breakdown and reusable prompts](STYLE.md) describes the visual approach. [Credits](CREDITS.md) covers the sample licence.
 
 ## From sound to motion

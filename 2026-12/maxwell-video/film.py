@@ -214,7 +214,7 @@ def cover(wide):
             sc.eq(S, i, 540, 660 + 120 * i, 52, 1)
         S.text(540, 1860, "four lines that make light", 40, "italic", (0.92, 0.88, 0.80), 1)
     out = S.finish(1.0)
-    Image.fromarray(out).save("cover.jpg" if wide else "cover-vertical.jpg", quality=94, subsampling=0)
+    Image.fromarray(out).save("out/cover.jpg" if wide else "out/cover-vertical.jpg", quality=94, subsampling=0)
 
 
 if __name__ == "__main__":

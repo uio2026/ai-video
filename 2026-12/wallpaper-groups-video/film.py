@@ -6,7 +6,7 @@ BT.709), into build/picture.mp4.  No sound: score.py and build.py add it.
     python film.py --jobs 1             # in one process
     python film.py --from 600 --to 640  # a preview of that span -> build/preview.mp4
     python film.py --png 12.5,640,903   # single frames -> build/frames/t0012.50.png
-    python film.py covers               # cover.jpg and cover-vertical.jpg
+    python film.py covers               # out/cover.jpg and out/cover-vertical.jpg
 """
 import argparse
 import math
@@ -157,7 +157,7 @@ def pngs(times):
 
 # ================================================================== covers
 def covers():
-    """cover.jpg (1920x1080) and cover-vertical.jpg (1080x1920), 4:4:4 JPEG."""
+    """out/cover.jpg (1920x1080) and out/cover-vertical.jpg (1080x1920), 4:4:4 JPEG."""
     from PIL import Image
 
     import patterns
@@ -183,7 +183,8 @@ def covers():
 
     a = make(1920, 1080, (120, 330), (128, 70, 34), "la", ((1300, 540), 1.5))
     b = make(1080, 1920, (540, 1250), (112, 64, 30), "ma", ((540, 560), 1.5))
-    for im, name in ((a, "cover.jpg"), (b, "cover-vertical.jpg")):
+    for im, name in ((a, "out/cover.jpg"), (b, "out/cover-vertical.jpg")):
+        (HERE / name).parent.mkdir(exist_ok=True)
         im.save(HERE / name, quality=92, subsampling=0)
         print(name, im.size)
 

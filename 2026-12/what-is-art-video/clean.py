@@ -2,12 +2,12 @@ from pathlib import Path
 
 root = Path(__file__).resolve().parent
 files = [
-    "cover.jpg",
-    "cover-vertical.jpg",
+    "out/cover.jpg",
+    "out/cover-vertical.jpg",
     "out/What-Is-Art.mp4",
     "out/What-Is-Art-compact.mp4",
-    "out/en.srt",
-    "out/zh.srt",
+    "out/subtitles/en.srt",
+    "out/subtitles/zh.srt",
     "out/Window.wav",
     "build/film.mp4",
     "build/check.jpg",

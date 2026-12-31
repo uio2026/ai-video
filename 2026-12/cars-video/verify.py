@@ -9,7 +9,7 @@ import film
 from cards import font
 M = 'out/Dont-Stop-the-Line.mp4'; T, N = film.T, film.N; run = lambda *a: sp.run(['ffmpeg', '-hide_banner', '-threads', '3', *a], capture_output=True, check=True)
 def covers():
-    for n, size in (('cover.jpg', (1920, 1080)), ('cover-vertical.jpg', (1080, 1920))):
+    for n, size in (('out/cover.jpg', (1920, 1080)), ('out/cover-vertical.jpg', (1080, 1920))):
         with Image.open(n) as im: im.load(); assert im.size == size and JpegImagePlugin.get_sampling(im) == 0, n
     return 'covers: sizes right, 4:4:4'
 def captions():
@@ -17,7 +17,7 @@ def captions():
     for q in C:
         for k, f in (('en', 'LibreFranklin'), ('zh', 'NotoSansSC')): bad = [c for c in q[k] if not font(f, 30, 500).unicharToGlyph(ord(c))]; assert not bad, (q[k], bad)
     for a, b in zip(C, C[1:]): assert a['end'] <= b['start'] + .01, (a['en'], b['en'])
-    for x in ('en', 'zh', 'en-zh'): assert Path(M.replace('.mp4', f'.{x}.srt')).read_text('utf8').count('-->') == len(C)
+    for x in ('en', 'zh', 'en-zh'): assert Path(f'out/subtitles/{Path(M).stem}.{x}.srt').read_text('utf8').count('-->') == len(C)
     fast = [(q['zh'], round(len(q['zh']) / (q['end'] - q['start']), 1)) for q in C if len(q['zh']) / (q['end'] - q['start']) > 9.5]; return f'captions: {len(C)}, every letter has a glyph, none overlap; fast ones: {fast}'
 def streams():
     i = json.loads(sp.check_output(['ffprobe', '-v', 'error', '-show_streams', '-show_chapters', '-of', 'json', M])); v, a = i['streams'][:2]; assert (v['width'], v['height'], v['pix_fmt'], v['color_space'], int(v['nb_frames'])) == (1920, 1080, 'yuv420p', 'bt709', N), (v['nb_frames'], N); assert a['channels'] == 2 and a['sample_rate'] == '48000' and abs(float(a['duration']) - float(v['duration'])) < .05 and len(i['chapters']) == 15

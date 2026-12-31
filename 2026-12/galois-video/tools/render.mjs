@@ -1,6 +1,6 @@
 // Headless renderer for web/index.html.
 //   node tools/render.mjs snap 12.5 40 80            -> build/snaps/t_XXXX.XX.jpg (+ console errors, missed word cues)
-//   node tools/render.mjs cover [t]                 -> cover.jpg, cover-vertical.jpg
+//   node tools/render.mjs cover [t]                 -> out/cover.jpg, out/cover-vertical.jpg
 //   node tools/render.mjs video [--workers 6] [--fps 30] [--from s] [--to s] [--out name.mp4]  -> build/video.mp4
 import http from 'node:http';
 import fs from 'node:fs';
@@ -102,7 +102,7 @@ if (mode === 'snap') {
   await ctx.browser.close();
 } else if (mode === 'cover') {
   // The two covers: one frame of the film, with subtitles and HUD hidden, under the title layers in web/cover.html.
-  //   node tools/render.mjs cover [t]  -> cover.jpg (1920x1080) and cover-vertical.jpg (1080x1920) in this video's folder
+  //   node tools/render.mjs cover [t]  -> out/cover.jpg (1920x1080) and out/cover-vertical.jpg (1080x1920) in this video's folder
   // web/cover.html picks the frame with data-time="<seconds>"; a t on the command line overrides it.
   // <body data-cover="h|v"> chooses its horizontal or vertical layer and stage framing.
   const coverFile = path.join(ROOT, 'web', 'cover.html');
@@ -114,7 +114,7 @@ if (mode === 'snap') {
     for (const id of ['subs', 'hud', 'controls']) { const e = document.getElementById(id); if (e) e.style.visibility = 'hidden'; }
     const layer = document.createElement('div'); layer.innerHTML = h; document.body.appendChild(layer);
   }, html);
-  const jpg = path.join(ROOT, 'cover.jpg'), vjpg = path.join(ROOT, 'cover-vertical.jpg');
+  const jpg = path.join(ROOT, 'out/cover.jpg'), vjpg = path.join(ROOT, 'out/cover-vertical.jpg');
   for (const [orient, w, h, file] of [['h', 1920, 1080, jpg], ['v', 1080, 1920, vjpg]]) {
     await ctx.page.setViewport({ width: w, height: h, deviceScaleFactor: 1 });
     await ctx.page.evaluate(async o => {

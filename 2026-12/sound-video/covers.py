@@ -4,10 +4,10 @@ from PIL import Image
 from kit import *
 GREY = dict(coat='7f7b75', dark='4c4945', pale='e2ded5', nose='1f1d1b', eye='1f1d1b', tongue='8d8882', flat=0)
 #        file                  size          dog (x, y, scale)   title: lines, left edge, baseline, size, line height   Chinese (x, y, size)   foot
-SHAPES = {'16x9': ('cover.jpg', (1920, 1080), (1330, 500, 1.36), ('Testing,', 'One,', 'Two'), 96, 330, 236, 226, (104, 910, 96), (104, 996)),
-          '9x16': ('cover-vertical.jpg', (1080, 1920), (540, 1090, 1.62), ('Testing,', 'One, Two'), 74, 270, 198, 200, (80, 590, 92), (540, 1850)),
-          '4x3': ('cover-4x3.jpg', (1440, 1080), (1010, 480, 1.22), ('Testing,', 'One,', 'Two'), 64, 300, 176, 172, (70, 768, 74), (70, 1010)),
-          '3x4': ('cover-3x4.jpg', (1080, 1440), (540, 800, 1.26), ('Testing,', 'One, Two'), 66, 220, 200, 188, (72, 492, 82), (540, 1398))}
+SHAPES = {'16x9': ('out/cover.jpg', (1920, 1080), (1330, 500, 1.36), ('Testing,', 'One,', 'Two'), 96, 330, 236, 226, (104, 910, 96), (104, 996)),
+          '9x16': ('out/cover-vertical.jpg', (1080, 1920), (540, 1090, 1.62), ('Testing,', 'One, Two'), 74, 270, 198, 200, (80, 590, 92), (540, 1850)),
+          '4x3': ('out/cover-4x3.jpg', (1440, 1080), (1010, 480, 1.22), ('Testing,', 'One,', 'Two'), 64, 300, 176, 172, (70, 768, 74), (70, 1010)),
+          '3x4': ('out/cover-3x4.jpg', (1080, 1440), (540, 800, 1.26), ('Testing,', 'One, Two'), 66, 220, 200, 188, (72, 492, 82), (540, 1398))}
 def rings(c, x, y, cols, r1, gap=74, w=30, a=1.):
     for i in range(int(r1 / gap)): ring(c, x, y, 300 + gap * i, cols[i % len(cols)], w, a)
 def cover(k):

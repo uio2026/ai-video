@@ -4,7 +4,7 @@ Outputs:
   build/tts/line_XX.mp3 + .json  (cached by text hash)
   build/timeline.json
   build/narration.wav            (48 kHz mono, placed on the master timeline)
-  out/subtitles_en.srt, out/subtitles_zh.srt
+  out/subtitles/subtitles_en.srt, out/subtitles/subtitles_zh.srt
 """
 
 import asyncio
@@ -23,7 +23,7 @@ BUILD = os.path.join(ROOT, "build")
 TTS_DIR = os.path.join(BUILD, "tts")
 OUT = os.path.join(ROOT, "out")
 SR = 48000
-for d in (BUILD, TTS_DIR, OUT):
+for d in (BUILD, TTS_DIR, os.path.join(OUT, "subtitles")):
     os.makedirs(d, exist_ok=True)
 
 HQ = C
@@ -211,7 +211,7 @@ async def main():
         for k, cue in enumerate(cues, 1):
             caption = cue[lang] if lang != "bilingual" else cue["en"] + "\n" + cue["zh"]
             rows.append(f"{k}\n{srt_time(cue['s'])} --> {srt_time(cue['e'])}\n{caption}\n")
-        open(os.path.join(OUT, f"subtitles_{lang}.srt"), "w", encoding="utf-8").write("\n".join(rows))
+        open(os.path.join(OUT, "subtitles", f"subtitles_{lang}.srt"), "w", encoding="utf-8").write("\n".join(rows))
     print("done")
 
 

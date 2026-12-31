@@ -49,14 +49,14 @@ peak = np.max(abs(samples))
 assert 0.25 < peak < 1
 timing = json.loads(Path("build/timing.json").read_text(encoding="utf8"))
 for lang in ("en", "zh"):
-    lines = Path(f"out/The-Day-We-Leave.{lang}.srt").read_text(encoding="utf8").strip().split("\n\n")
+    lines = Path(f"out/subtitles/The-Day-We-Leave.{lang}.srt").read_text(encoding="utf8").strip().split("\n\n")
     assert len(lines) == len(timing)
     for i, c in enumerate(timing):
         assert lines[i].endswith(c[lang]) and 0 < c["start"] < c["end"] < seconds
         assert i == 0 or c["start"] > timing[i - 1]["end"]
         y = samples[round(c["start"] * 48000) : round(c["end"] * 48000)]
         assert np.sqrt(np.mean(y * y)) > 0.04
-for file, size in [("cover.jpg", (1920, 1080)), ("cover-vertical.jpg", (1080, 1920))]:
+for file, size in [("out/cover.jpg", (1920, 1080)), ("out/cover-vertical.jpg", (1080, 1920))]:
     with Image.open(file) as im:
         assert im.size == size and JpegImagePlugin.get_sampling(im) == 0
 print(

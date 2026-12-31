@@ -1,4 +1,4 @@
-"""The covers: the idiot, very close, in the city it lives in. python covers.py writes cover.jpg and cover-vertical.jpg."""
+"""The covers: the idiot, very close, in the city it lives in. python covers.py writes out/cover.jpg and out/cover-vertical.jpg."""
 import subprocess, sys
 from PIL import Image
 import city as C
@@ -25,5 +25,5 @@ def draw():
 
 if __name__ == '__main__':
     if len(sys.argv) > 2: [subprocess.run([sys.executable, __file__, k], check=True) for k in sys.argv[1:]]; sys.exit()
-    out = f'cover-{NEW}.jpg' if NEW else 'cover-vertical.jpg' if TALL else 'cover.jpg'; im = Image.fromarray(draw()[..., [2, 1, 0]].copy()); im.save(C.HERE / out, quality=94, subsampling=0); print(out, im.size)
+    out = f'out/cover-{NEW}.jpg' if NEW else 'out/cover-vertical.jpg' if TALL else 'out/cover.jpg'; im = Image.fromarray(draw()[..., [2, 1, 0]].copy()); im.save(C.HERE / out, quality=94, subsampling=0); print(out, im.size)
     if not TALL and not NEW: [subprocess.run([sys.executable, __file__, k], check=True) for k in ('tall', '4x3', '3x4')]

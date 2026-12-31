@@ -25,12 +25,12 @@ han = set(map(chr, TTFont(os.environ.get("CHINESE", signs.HAN)).getBestCmap()))
 latin = set(map(chr, TTFont(signs.LATIN).getBestCmap()))
 assert not set("".join(x[1] for x in LINES) + "".join(s["zh"] for s in SIGNS)) - han
 assert not set("".join(x[0] for x in LINES) + "".join(s["top"] + s["main"] for s in SIGNS)) - latin
-for name, size in (("cover.jpg", (1920, 1080)), ("cover-vertical.jpg", (1080, 1920))):
+for name, size in (("out/cover.jpg", (1920, 1080)), ("out/cover-vertical.jpg", (1080, 1920))):
     with Image.open(name) as im:
         im.load()
         assert im.size == size and JpegImagePlugin.get_sampling(im) == 0
 for lang in ("en", "zh"):
-    assert Path(f"out/france.{lang}.srt").read_text(encoding="utf8").count("-->") == len(LINES)
+    assert Path(f"out/subtitles/france.{lang}.srt").read_text(encoding="utf8").count("-->") == len(LINES)
 source = np.frombuffer(pipe("-i", "out/waltz_mix.wav", "-ac", "1", "-ar", "16000", "-f", "f32le", "-"), "f4")
 for tag in ("", "-compact"):
     path = NAME + tag + ".mp4"

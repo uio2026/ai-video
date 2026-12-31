@@ -1,4 +1,4 @@
-"""The covers: a photograph of the toys (toys/cover_scene.py) and the title. python cover.py writes cover.jpg and cover-vertical.jpg."""
+"""The covers: a photograph of the toys (toys/cover_scene.py) and the title. python cover.py writes out/cover.jpg and out/cover-vertical.jpg."""
 import os, subprocess as sp, sys
 from pathlib import Path
 import numpy as np, skia
@@ -21,4 +21,4 @@ def cover(k, out):
     a = s.makeImageSnapshot().toarray(colorType=skia.kRGBA_8888_ColorType)[..., :3]; Image.fromarray(a).save(out, quality=94, subsampling=0, optimize=True)
 if __name__ == '__main__':
     [shoot(k) for k in ('wide', 'tall') if not (Path(f'build/cover_{k}.png').exists() and 'type' in sys.argv)]          # python cover.py type: only the lettering again
-    cover('wide', 'cover.jpg'); cover('tall', 'cover-vertical.jpg')
+    cover('wide', 'out/cover.jpg'); cover('tall', 'out/cover-vertical.jpg')

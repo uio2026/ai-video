@@ -20,7 +20,7 @@ def art(v):
         mountain(s, 560, 1360, 800, 120, .28, 200, 21); s.stroke([(690, 960), (960, 970), (1240, 958)], [3, 8, 4], .9, dry=.5); person(s, 940, 960, t, 'z', .98, pose='lie', eyes=0.); s.text('Who Is', 838, 130, 74, 'Cormorant', 1.25, 1., vertical=False, wet=.05); s.text('Dreaming?', 838, 206, 74, 'Cormorant', 1.25, 1., vertical=False, wet=.05); butterfly(s, 850, 520, .06, 2.4, .2)
     return s
 for k, w, h in (('4x3', 1440, 1080), ('3x4', 1080, 1440)):
-    if WANT(k): full = h * 16 // 9; im = Stage(full, h).draw(art(k), (960, 540, 1.))[..., :3]; Image.fromarray(np.ascontiguousarray(im[:, (full - w) // 2:(full + w) // 2])).save(HERE / f'cover-{k}.jpg', quality=93, subsampling=0)
-for k, name, w, h, v in (('16x9', 'cover.jpg', 1920, 1080, False), ('9x16', 'cover-vertical.jpg', 1080, 1920, True)):
+    if WANT(k): full = h * 16 // 9; im = Stage(full, h).draw(art(k), (960, 540, 1.))[..., :3]; Image.fromarray(np.ascontiguousarray(im[:, (full - w) // 2:(full + w) // 2])).save(HERE / f'out/cover-{k}.jpg', quality=93, subsampling=0)
+for k, name, w, h, v in (('16x9', 'out/cover.jpg', 1920, 1080, False), ('9x16', 'out/cover-vertical.jpg', 1080, 1920, True)):
     if not WANT(k): continue
     im = Stage(3416 if v else w, h).draw(art(v), (960, 540, 1.))[..., :3]; im = im[:, 1168:2248] if v else im; Image.fromarray(np.ascontiguousarray(im)).save(HERE / name, quality=93, subsampling=0)

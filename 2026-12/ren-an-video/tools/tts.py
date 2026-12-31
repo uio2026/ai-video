@@ -4,8 +4,8 @@ Reads script.json and writes
   build/tts/line_XXX_<hash>.mp3 + .json   audio and word timings for every line (cached by voice, rate and text)
   build/timeline.json, web/timeline.js    scenes, lines and the time every shown character is spoken
   build/narration.wav                     48 kHz mono narration on the master timeline
-  out/subtitles_zh.srt                    what is spoken: the narration, and the letter in classical Chinese
-  out/subtitles_zh_translation.srt        the same, with the modern translation under each line of the letter
+  out/subtitles/subtitles_zh.srt                    what is spoken: the narration, and the letter in classical Chinese
+  out/subtitles/subtitles_zh_translation.srt        the same, with the modern translation under each line of the letter
 
 Polyphonic and rare characters are given spoken forms through script.json's "readings": the voice reads the
 substituted text, which has the same length, so every shown character keeps the time it is spoken.
@@ -21,7 +21,7 @@ TTS_DIR = os.path.join(BUILD, "tts")
 OUT = os.path.join(ROOT, "out")
 SR = 48000
 FPS = 30
-for d in (BUILD, TTS_DIR, OUT, os.path.join(ROOT, "web")):
+for d in (BUILD, TTS_DIR, os.path.join(OUT, "subtitles"), os.path.join(ROOT, "web")):
     os.makedirs(d, exist_ok=True)
 
 # Ask the service for its 96 kbps stream instead of the default 48 kbps one.
@@ -229,7 +229,7 @@ async def main():
                     with_tr.append((c["s"], c["e"], c["text"]))
     for name, cues in (("subtitles_zh", plain), ("subtitles_zh_translation", with_tr)):
         rows = [f"{k}\n{srt_time(s)} --> {srt_time(e)}\n{txt}\n" for k, (s, e, txt) in enumerate(cues, 1)]
-        with open(os.path.join(OUT, name + ".srt"), "w", encoding="utf-8") as f:
+        with open(os.path.join(OUT, "subtitles", name + ".srt"), "w", encoding="utf-8") as f:
             f.write("\n".join(rows))
     print(f"{len(plain)} subtitle cues written")
 

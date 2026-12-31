@@ -4,7 +4,7 @@ Reads script.json and writes:
   build/tts/line_XX_<hash>.mp3 + .json   per-line audio + word timings (cached by text hash)
   build/timeline.json, web/timeline.js   scene / line / chunk / word timings that drive picture and music
   build/narration.wav                    48 kHz mono narration on the master timeline
-  out/subtitles_en.srt, out/subtitles_zh.srt, out/subtitles_bilingual.srt
+  out/subtitles/subtitles_en.srt, out/subtitles/subtitles_zh.srt, out/subtitles/subtitles_bilingual.srt
 
 A " | " inside a line's `en` / `zh` / `say` text splits it into subtitle chunks that are
 shown one after another, each starting when its first word is spoken. Absolute-value bars are
@@ -20,7 +20,7 @@ TTS_DIR = os.path.join(BUILD, "tts")
 OUT = os.path.join(ROOT, "out")
 SR = 48000
 FPS = 30
-for d in (BUILD, TTS_DIR, OUT, os.path.join(ROOT, "web")):
+for d in (BUILD, TTS_DIR, os.path.join(OUT, "subtitles"), os.path.join(ROOT, "web")):
     os.makedirs(d, exist_ok=True)
 
 # Ask the service for its 96 kbps stream instead of the default 48 kbps one.
@@ -176,7 +176,7 @@ async def main():
     for name, fmt in (("en", lambda c: c["en"]), ("zh", lambda c: c["zh"]),
                       ("bilingual", lambda c: c["en"] + "\n" + c["zh"])):
         rows = [f"{k}\n{srt_time(c['s'])} --> {srt_time(c['e'])}\n{fmt(c)}\n" for k, c in enumerate(cues, 1)]
-        with open(os.path.join(OUT, f"subtitles_{name}.srt"), "w", encoding="utf-8") as f:
+        with open(os.path.join(OUT, "subtitles", f"subtitles_{name}.srt"), "w", encoding="utf-8") as f:
             f.write("\n".join(rows))
     print(f"{len(cues)} subtitle cues written")
 

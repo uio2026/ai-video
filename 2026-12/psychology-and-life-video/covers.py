@@ -34,7 +34,7 @@ def cover(tall):
     else:
         letters(kit.G, c, 555, 455, 385); strip(c, 'in Sixteen Chapters', 560, 610, 92, 'slab', CREAM, INK); strip(c, '十六章里的你', 560, 760, 104, 'zh', NAVY, '#ffe3a0', 1.2); strip(c, 'PSYCHOLOGY AND LIFE', 560, 905, 58, 'big', RED, CREAM, -1)
         cam = dict(eye=(0, 11.8, 25.5), target=(0, 4.7, -1), fov=31.5, lens=.16)
-    im = kit.G.render(cam, dict(LIGHT), over=s.toarray(colorType=skia.kRGBA_8888_ColorType).tobytes(), expo=1.2); Image.fromarray(im.copy()).save(HERE / ('cover-vertical.jpg' if tall else 'cover.jpg'), quality=95, subsampling=0)
+    im = kit.G.render(cam, dict(LIGHT), over=s.toarray(colorType=skia.kRGBA_8888_ColorType).tobytes(), expo=1.2); Image.fromarray(im.copy()).save(HERE / ('out/cover-vertical.jpg' if tall else 'out/cover.jpg'), quality=95, subsampling=0)
 
 
 def cover_new(shape):
@@ -49,7 +49,7 @@ def cover_new(shape):
         house(up(.6, -2.6, 1.), [1] * 16, 9, 1.0); person(up(-5.0, 3.0, 1.), 'you', eyes='r', brow=.5, mouth='wry', arms=((14, 6), (150, 14)), scale=.84)
         letters(G, c, 540, 330, 330); strip(c, 'in Sixteen Chapters', 540, 446, 70, 'slab', CREAM, INK); strip(c, '十六章里的你', 540, 558, 80, 'zh', NAVY, '#ffe3a0', 1.2); strip(c, 'PSYCHOLOGY AND LIFE', 540, 1308, 60, 'big', RED, CREAM, -1); strip(c, '《心理学与生活》', 540, 1404, 54, 'zh', CREAM, INK, .8)
         cam = dict(eye=(0, 15, 38), target=(0, 9.0, -.6), fov=35., lens=.16)
-    im = G.render(cam, dict(LIGHT), over=s.toarray(colorType=skia.kRGBA_8888_ColorType).tobytes(), expo=1.2); Image.fromarray(im.copy()).save(HERE / f'cover-{shape}.jpg', quality=95, subsampling=0)
+    im = G.render(cam, dict(LIGHT), over=s.toarray(colorType=skia.kRGBA_8888_ColorType).tobytes(), expo=1.2); Image.fromarray(im.copy()).save(HERE / f'out/cover-{shape}.jpg', quality=95, subsampling=0)
 
 
 if __name__ == '__main__':                               # each in its own process: one graphics context at a time

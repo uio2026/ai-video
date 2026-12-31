@@ -29,7 +29,7 @@ The experiments are rendered on the GPU in two original engines written for this
 
 ## Watch
 
-After a build, `out/How-the-World-Works.mp4` is the full-quality master (1920 × 1080, 30 fps, stereo, open captions, 11:44) and `out/How-the-World-Works_compressed.mp4` is the copy for sharing and uploading. Caption files are `out/physics.en.srt`, `out/physics.zh.srt` and, with both languages, `out/physics.en-zh.srt`. The covers are `cover.jpg` and `cover-vertical.jpg`. [CREDITS.md](CREDITS.md) lists the sources and licence of every picture and clip, and the facts the script relies on.
+After a build, `out/How-the-World-Works.mp4` is the full-quality master (1920 × 1080, 30 fps, stereo, open captions, 11:44) and `out/How-the-World-Works_compressed.mp4` is the copy for sharing and uploading. Caption files are `out/subtitles/physics.en.srt`, `out/subtitles/physics.zh.srt` and, with both languages, `out/subtitles/physics.en-zh.srt`. The covers are `out/cover.jpg` and `out/cover-vertical.jpg`. [CREDITS.md](CREDITS.md) lists the sources and licence of every picture and clip, and the facts the script relies on.
 
 ## Rebuild
 

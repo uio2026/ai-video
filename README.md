@@ -586,7 +586,7 @@ script.json ──tts──► narration + word timings ──► timeline ─�
 3. **Picture.** `web/` is a web page that can draw any moment of the film. Visual events are cued to words in the narration, so a formula appears exactly when it is named. `tools/render.mjs` opens the page in headless Chrome, draws every frame and hands them to ffmpeg.
 4. **Music.** `tools/music.py` composes the score against the same timeline, so its accents land where the picture changes: the title, each new chapter, the final chord.
 5. **Mix and mux.** `tools/mix.py` mixes voice and music to a steady −16 LUFS and joins them with the picture.
-6. **Cover.** `node tools/render.mjs cover` draws one chosen frame with the title from `web/cover.html` on top, saved as a JPEG cover in the film's folder.
+6. **Cover.** `node tools/render.mjs cover` draws one chosen frame with the title from `web/cover.html` on top, saved as a JPEG cover in the film's `out/` folder.
 
 In this workflow, rebuilding after an edit to `script.json` updates the narration, timing, captions and music together.
 
@@ -620,9 +620,9 @@ ai-video/
 │       ├── tools/           production scripts where used
 │       ├── build.ps1/.sh    build entry points where supported
 │       ├── clean.ps1/.sh    remove the last build's output
-│       ├── cover*.jpg       the covers once built (not in git)
 │       ├── build/           intermediate files (not in git)
-│       └── out/             the subtitles, plus the film once built (media not in git)
+│       └── out/             the film and its covers (cover*.jpg) once built (not in git)
+│           └── subtitles/   the subtitle files
 ├── docs/, tools/            guidance and tools shared by the films
 └── node_modules/            shared JavaScript packages (not in git)
 ```

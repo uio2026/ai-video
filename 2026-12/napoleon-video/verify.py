@@ -44,12 +44,12 @@ fast = [(round(len(c[2]) / (c[1] - c[0]), 1), c[2]) for c in CAPTIONS if len(c[2
 fast_zh = [(round(len(c[3]) / (c[1] - c[0]), 1), c[3]) for c in CAPTIONS if len(c[3]) / (c[1] - c[0]) > 9]
 print("widest caption", round(widest), "px; quick French", fast, "quick Chinese", fast_zh)
 assert all(a[1] <= b[0] + 1e-6 for a, b in zip(CAPTIONS, CAPTIONS[1:]))
-for name, size in (("cover.jpg", (1920, 1080)), ("cover-vertical.jpg", (1080, 1920))):
+for name, size in (("out/cover.jpg", (1920, 1080)), ("out/cover-vertical.jpg", (1080, 1920))):
     with Image.open(name) as im:
         im.load()
         assert im.size == size and JpegImagePlugin.get_sampling(im) == 0, name
 for lang in ("fr", "zh", "fr-zh"):
-    assert Path(f"out/napoleon.{lang}.srt").read_text(encoding="utf8").count("-->") == len(CAPTIONS)
+    assert Path(f"out/subtitles/napoleon.{lang}.srt").read_text(encoding="utf8").count("-->") == len(CAPTIONS)
 mono = lambda path, *cut: np.frombuffer(pipe("-i", path, *cut, "-vn", "-ac", "1", "-ar", "16000", "-f", "f32le", "-"), "f4")
 source, voice = mono("out/mix.wav"), mono("build/voice_raw.wav")
 for t in CUES:

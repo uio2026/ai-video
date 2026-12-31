@@ -57,7 +57,7 @@ def stamp(seconds):
 
 async def main():
     Path("build").mkdir(exist_ok=True)
-    Path("out").mkdir(exist_ok=True)
+    Path("out/subtitles").mkdir(parents=True, exist_ok=True)
     parts, cues = [], []
     t = 0
     for row in Path("story.txt").read_text(encoding="utf-8-sig").splitlines():
@@ -76,7 +76,7 @@ async def main():
             f"{i + 1}\n{stamp(c['start'] - 0.1)} --> {stamp(c['end'] + 0.17)}\n{c[lang]}\n"
             for i, c in enumerate(cues)
         ]
-        Path(f"out/The-Day-We-Leave.{lang}.srt").write_text("\n".join(blocks), encoding="utf8")
+        Path(f"out/subtitles/The-Day-We-Leave.{lang}.srt").write_text("\n".join(blocks), encoding="utf8")
 
 
 if __name__ == "__main__":

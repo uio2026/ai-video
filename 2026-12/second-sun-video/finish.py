@@ -14,8 +14,8 @@ assert a['channels']==2 and int(a['sample_rate'])==48000
 assert all(abs(float(s['duration'])-30)<.002 for s in streams)
 run(['ffmpeg','-v','error','-xerror','-i',movie,'-f','null','-'],check=True)
 for path,ts,filters,dims in [
-    ('cover.jpg','1.875','scale=1920:1080:flags=lanczos',(1920,1080)),
-    ('cover-vertical.jpg','9.75','crop=1216:2160:1432:0,scale=1080:1920:flags=lanczos',(1080,1920))]:
+    ('out/cover.jpg','1.875','scale=1920:1080:flags=lanczos',(1920,1080)),
+    ('out/cover-vertical.jpg','9.75','crop=1216:2160:1432:0,scale=1080:1920:flags=lanczos',(1080,1920))]:
     run(['ffmpeg','-loglevel','error','-y','-ss',ts,'-i',movie,'-frames:v','1','-vf',filters,
          '-pix_fmt','yuvj444p','-q:v','1',path],check=True)
     with Image.open(path) as im:

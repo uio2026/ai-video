@@ -21,9 +21,9 @@ A short, upbeat promotional film that makes viewers feel the beauty of mathemati
 | File | What it is |
 |---|---|
 | `out/math_beauty_promo.mp4` | 1920×1080 at 30 fps, H.264 High (BT.709, TV range), AAC 256 kbps stereo, −16 LUFS / −1.5 dBTP |
-| `cover.jpg`, `cover-vertical.jpg` | Covers: one frame of the film with the bilingual title from `web/cover.html`; 1920×1080 and 1080×1920 JPEG in this video's folder |
-| `out/subtitles_en.srt` | English subtitles (also burned in) |
-| `out/subtitles_zh.srt` | Chinese subtitles (also burned in) |
+| `out/cover.jpg`, `out/cover-vertical.jpg` | Covers: one frame of the film with the bilingual title from `web/cover.html`; 1920×1080 and 1080×1920 JPEG |
+| `out/subtitles/subtitles_en.srt` | English subtitles (also burned in) |
+| `out/subtitles/subtitles_zh.srt` | Chinese subtitles (also burned in) |
 
 ## Chapters
 
@@ -49,7 +49,7 @@ A short, upbeat promotional film that makes viewers feel the beauty of mathemati
 ```
 script.json ──► tools/tts.py ──► build/narration.wav
    (text)                        build/timeline.json + web/timeline.js   (scene, line and word timings)
-                                 out/subtitles_en.srt, out/subtitles_zh.srt
+                                 out/subtitles/subtitles_en.srt, out/subtitles/subtitles_zh.srt
                                         │
               ┌─────────────────────────┼──────────────────────────┐
               ▼                         ▼                          ▼
@@ -92,7 +92,7 @@ The source material is:
 ./build.ps1
 ```
 
-On Linux or macOS: `./build.sh` (or `pwsh ./build.ps1`). The film is written to `out/math_beauty_promo.mp4` and the covers to `cover.jpg` and `cover-vertical.jpg`. To start again from nothing, run `./clean.ps1` (or `./clean.sh`) first; add `-All` (`--all`) to also discard the cached narration.
+On Linux or macOS: `./build.sh` (or `pwsh ./build.ps1`). The film is written to `out/math_beauty_promo.mp4` and the covers to `out/cover.jpg` and `out/cover-vertical.jpg`. To start again from nothing, run `./clean.ps1` (or `./clean.sh`) first; add `-All` (`--all`) to also discard the cached narration.
 
 ### Step by step
 

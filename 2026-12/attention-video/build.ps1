@@ -24,12 +24,12 @@ try {
   $steps = [ordered]@{
     fetch  = { & $py tools/fetch_paper.py }                          # the paper from arXiv (or ../../papers), checked, its figures and tables -> build/paper, web/paper.js
     verify = { & $py tools/verify.py }                               # every number the film shows, checked against the paper or recomputed (stops the build on a failure)
-    tts    = { & $py tools/tts.py }                                  # script check (male narrator pinned), narration, timeline, subtitles -> build/narration.wav, web/timeline.js, out/*.srt
+    tts    = { & $py tools/tts.py }                                  # script check (male narrator pinned), narration, timeline, subtitles -> build/narration.wav, web/timeline.js, out/subtitles/*.srt
     music  = { & $py tools/music.py }                                # the score, following the timeline -> build/music.wav
     mix    = { & $py tools/mix.py }                                  # voice + score -> build/mix.wav, build/preview_mix.m4a
     render = { node tools/render.mjs video --workers $Workers }      # every frame through headless Chrome -> build/video.mp4
     mux    = { & $py tools/mix.py --mux }                            # picture + sound -> out/attention_is_all_you_need.mp4
-    cover  = { node tools/render.mjs cover }                         # one frame + the titles from web/cover.html -> cover.jpg (1920x1080), cover-vertical.jpg (1080x1920)
+    cover  = { node tools/render.mjs cover }                         # one frame + the titles from web/cover.html -> out/cover.jpg (1920x1080), out/cover-vertical.jpg (1080x1920)
   }
 
   foreach ($tool in $py, 'node', 'ffmpeg') {

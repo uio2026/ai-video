@@ -11,7 +11,7 @@ def wide_4x3(b):
 def tall_3x4(b):
     printed(b, 60, 60, 960, 40, 26, 34, a=.13); b.on('page'); b.text('THE WRONG', 540, 180, 142, 'ink', 'sc'); b.text('Don Quixote', 540, 350, 182, 'ink', 'rm'); b.text('冒牌堂吉诃德', 540, 486, 118, 'rust', 'zh'); gy = ground(b, 1330, ph=.6, a=.6, w=1160); gy2 = ground(b, 1010, ph=1.4, a=.35, w=1160, n=4); b.on('up'); knight(b, 330, 1036, 1.72, 1.05, .8, lance=-.16, look=-.1); falseq(b, 720, 1362, 2.0, 1.3, d=-1, talk=1.)
 if __name__ == '__main__':
-    if WANT('4x3'): Image.fromarray(np.ascontiguousarray(Stage(1440, 1080, 1440, 1080).draw(wide_4x3, 5, 1., 1.3)[..., :3])).save(HERE / 'cover-4x3.jpg', quality=94, subsampling=0)
-    if WANT('3x4'): Image.fromarray(np.ascontiguousarray(Stage(1080, 1440, 1080, 1440).draw(tall_3x4, 5, 1., 1.3)[..., :3])).save(HERE / 'cover-3x4.jpg', quality=94, subsampling=0)
+    if WANT('4x3'): Image.fromarray(np.ascontiguousarray(Stage(1440, 1080, 1440, 1080).draw(wide_4x3, 5, 1., 1.3)[..., :3])).save(HERE / 'out/cover-4x3.jpg', quality=94, subsampling=0)
+    if WANT('3x4'): Image.fromarray(np.ascontiguousarray(Stage(1080, 1440, 1080, 1440).draw(tall_3x4, 5, 1., 1.3)[..., :3])).save(HERE / 'out/cover-3x4.jpg', quality=94, subsampling=0)
     if not WANT('16x9') and not WANT('9x16'): sys.exit()
-    Image.fromarray(np.ascontiguousarray(Stage().draw(wide, 5, 1., 1.3)[..., :3])).save(HERE / 'cover.jpg', quality=94, subsampling=0); Image.fromarray(np.ascontiguousarray(Stage(1080, 1920, 1080, 1920).draw(tall, 5, 1., 1.3)[..., :3])).save(HERE / 'cover-vertical.jpg', quality=94, subsampling=0)
+    Image.fromarray(np.ascontiguousarray(Stage().draw(wide, 5, 1., 1.3)[..., :3])).save(HERE / 'out/cover.jpg', quality=94, subsampling=0); Image.fromarray(np.ascontiguousarray(Stage(1080, 1920, 1080, 1920).draw(tall, 5, 1., 1.3)[..., :3])).save(HERE / 'out/cover-vertical.jpg', quality=94, subsampling=0)

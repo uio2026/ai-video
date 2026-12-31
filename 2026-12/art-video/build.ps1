@@ -23,12 +23,12 @@ try {
 
   $steps = [ordered]@{
     assets = { & $py tools/fetch_art.py }                            # artworks from Wikimedia Commons -> build/art, web/art.js, CREDITS.md
-    tts    = { & $py tools/tts.py }                                  # narration, timeline, subtitles -> build/narration.wav, web/timeline.js, out/*.srt
+    tts    = { & $py tools/tts.py }                                  # narration, timeline, subtitles -> build/narration.wav, web/timeline.js, out/subtitles/*.srt
     music  = { & $py tools/music.py }                                # the score, synced to the timeline -> build/music.wav
     mix    = { & $py tools/mix.py }                                  # voice + score -> build/mix.wav, build/preview_mix.m4a
     render = { node tools/render.mjs video --workers $Workers }      # every frame through headless Chrome -> build/video.mp4
     mux    = { & $py tools/mix.py --mux }                            # picture + sound -> out/forty_thousand_years_of_looking.mp4
-    cover  = { node tools/render.mjs cover }                         # one frame + the titles from web/cover.html -> cover.jpg (1920x1080), cover-vertical.jpg (1080x1920)
+    cover  = { node tools/render.mjs cover }                         # one frame + the titles from web/cover.html -> out/cover.jpg (1920x1080), out/cover-vertical.jpg (1080x1920)
   }
 
   foreach ($tool in $py, 'node', 'ffmpeg') {

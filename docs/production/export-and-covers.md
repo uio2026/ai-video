@@ -23,7 +23,7 @@ If the user asks for a master too, name the compressed copy `<film>_compressed.m
 
 ## JPEG delivery
 
-Place all four covers in the film folder. Compose each shape separately, from the film's own artwork, so that important text and artwork fit. Don't crop, stretch or pad one cover to make another.
+Place all four covers in the film's `out/` folder, beside the video. Compose each shape separately, from the film's own artwork, so that important text and artwork fit. Don't crop, stretch or pad one cover to make another.
 
 | File | Shape | Dimensions |
 | --- | --- | --- |

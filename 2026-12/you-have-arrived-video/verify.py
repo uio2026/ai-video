@@ -10,7 +10,7 @@ run = lambda *a: sp.run(['ffmpeg', '-hide_banner', '-threads', '3', *a], capture
 
 
 def covers():
-    for n, size in (('cover.jpg', (1920, 1080)), ('cover-vertical.jpg', (1080, 1920)), ('cover-4x3.jpg', (1440, 1080)), ('cover-3x4.jpg', (1080, 1440))):
+    for n, size in (('out/cover.jpg', (1920, 1080)), ('out/cover-vertical.jpg', (1080, 1920)), ('out/cover-4x3.jpg', (1440, 1080)), ('out/cover-3x4.jpg', (1080, 1440))):
         with Image.open(HERE / n) as im: im.load(); assert im.size == size and JpegImagePlugin.get_sampling(im) == 0, n
     return 'covers: sizes right, 4:4:4'
 
@@ -21,7 +21,7 @@ def captions():
         for q, f in ((e, font('Jost.ttf', 39, 500)), (z, font('NotoSansSC.ttf', 33, 500))):
             bad = [c for c in q if c != ' ' and not f.unicharToGlyph(ord(c))]; assert not bad, (q, bad); assert f.measureText(q) < 1640, q
     for p, q in zip(CAPS, CAPS[1:]): assert p[1] <= q[0] + .001, (p, q)
-    for x in ('en', 'zh', 'en-zh'): assert pathlib.Path(f'{NAME}.{x}.srt').read_text('utf8').count('-->') == len(CAPS)
+    for x in ('en', 'zh', 'en-zh'): assert (HERE / f'out/subtitles/{pathlib.Path(NAME).name}.{x}.srt').read_text('utf8').count('-->') == len(CAPS)
     fast = [z for a, b, e, z in CAPS if len(z) / (b - a) > 9]; return f'captions: {len(CAPS)}, every letter has a glyph, none overlap, all fit; over 9 Chinese characters a second: {fast}'
 
 

@@ -19,7 +19,7 @@ if extended:
 
     DURATION = TIMES[-1]
 prefix = "Lightspan-Extended" if extended else "Lightspan"
-folder = Path("out/extended") if extended else Path(".")
+folder = Path("out/extended") if extended else Path("out")
 with wave.open("out/Two Shores - Extended.wav" if extended else "out/Two Shores.wav") as f:
     assert f.getnchannels() == 2 and f.getframerate() == 48000
     assert f.getnframes() == round(48000 * DURATION)

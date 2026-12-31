@@ -43,10 +43,10 @@ def tall_3x4():
     sky(1080, 1440, 540, 780); finger(420, 735, .92, -.05)
     P.rect(-20, 1190, 1120, 280, 'brick', shade='wine', frm=(0, 1190), to=(0, 1440)); crew(540, 1218, .72)
     text('A VERY', 540, 205, 214, 'navy'); text('SMALL CUT', 540, 402, 224, 'brick'); text('一道小伤口', 540, 518, 104, 'navy', f='zhead')
-def make_4x3(): make(1440, 1080, wide_4x3, 'cover-4x3.jpg')
-def make_3x4(): make(1080, 1440, tall_3x4, 'cover-3x4.jpg')
+def make_4x3(): make(1440, 1080, wide_4x3, 'out/cover-4x3.jpg')
+def make_3x4(): make(1080, 1440, tall_3x4, 'out/cover-3x4.jpg')
 
 
 if __name__ == '__main__':      # python covers.py 4x3 3x4 draws only those
     import sys
-    ALL = {'16x9': lambda: make(1920, 1080, wide, 'cover.jpg'), '9x16': lambda: make(1080, 1920, tall, 'cover-vertical.jpg'), '4x3': make_4x3, '3x4': make_3x4}; [ALL[k]() for k in sys.argv[1:] or ALL]
+    ALL = {'16x9': lambda: make(1920, 1080, wide, 'out/cover.jpg'), '9x16': lambda: make(1080, 1920, tall, 'out/cover-vertical.jpg'), '4x3': make_4x3, '3x4': make_3x4}; [ALL[k]() for k in sys.argv[1:] or ALL]

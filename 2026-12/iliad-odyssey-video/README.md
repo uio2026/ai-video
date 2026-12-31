@@ -46,9 +46,9 @@ picture. Chapter titles name the part and episode in the top-left corner.
 | File | What it is |
 |---|---|
 | `out/Iliad-Odyssey.mp4` | The film: H.264 1920×1080 30 fps BT.709, AAC 256 kbps stereo, −16 LUFS |
-| `out/Iliad-Odyssey.zh.srt` | Chinese subtitles (also burned into the picture) |
+| `out/subtitles/Iliad-Odyssey.zh.srt` | Chinese subtitles (also burned into the picture) |
 | `out/Iliad-Odyssey-score.wav` | The score alone |
-| `cover.jpg`, `cover-vertical.jpg` | 1920×1080 and 1080×1920 covers, JPEG 4:4:4 |
+| `out/cover.jpg`, `out/cover-vertical.jpg` | 1920×1080 and 1080×1920 covers, JPEG 4:4:4 |
 
 ## Rebuild
 

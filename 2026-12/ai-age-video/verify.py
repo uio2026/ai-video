@@ -39,11 +39,11 @@ fast = [(round(len(c[3]) / (c[1] - c[0]), 1), c[3]) for c in CAPTIONS if len(c[3
 short = [(round(c[1] - c[0], 2), c[2]) for c in CAPTIONS if c[1] - c[0] < 1.0]
 say(len(CAPTIONS), "captions; widest", widest, "px; Chinese over 9 characters a second:", fast, "; under 1 s:", short)
 for lang in ("en", "zh", "en-zh"):
-    text = Path(f"out/the-age-of-ai.{lang}.srt").read_text(encoding="utf8")
+    text = Path(f"out/subtitles/the-age-of-ai.{lang}.srt").read_text(encoding="utf8")
     assert text.count("-->") == len(CAPTIONS) and all(stamp(c[0]) + " -->" in text for c in CAPTIONS), "stale captions: run timeline.py"
 
 # covers
-for name, size in (("cover.jpg", (1920, 1080)), ("cover-vertical.jpg", (1080, 1920))):
+for name, size in (("out/cover.jpg", (1920, 1080)), ("out/cover-vertical.jpg", (1080, 1920))):
     with Image.open(name) as im:
         im.load()
         assert im.size == size and JpegImagePlugin.get_sampling(im) == 0, (name, im.size)

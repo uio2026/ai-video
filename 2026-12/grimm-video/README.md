@@ -21,7 +21,7 @@ We also meet the people who told the tales, many of them young, educated women f
 Let a viewer know that the famous tales were edited for forty-five years, and enjoy catching the editor.
 
 - **Narration:** German, with a small cast. The narrator's voice is female (coin flip). None of the voices belongs to anybody: Qwen3-TTS invented a dry narrator, an old actress, a girl and a frog from written descriptions
-- **Subtitles:** German-Chinese; an English `.srt` file lies beside the film, and [translation.md](translation.md) has the whole script in German, English and Chinese
+- **Subtitles:** German-Chinese; an English `.srt` file lies in `out/subtitles/`, and [translation.md](translation.md) has the whole script in German, English and Chinese
 
 ## How it looks and sounds
 
@@ -33,7 +33,7 @@ A band of six sits in the pit and has one waltz. When the pen starts to write, e
 
 ## Watch
 
-After a build, `out/Once-Upon-a-Correction.mp4` is the film (1920 × 1080, 30 fps, stereo, open captions, 3:38). Caption files lie beside it in German, Chinese, both, and English. The covers are `cover.jpg`, `cover-vertical.jpg`, `cover-4x3.jpg` and `cover-3x4.jpg`. [CREDITS.md](CREDITS.md) lists the sources and what the film simplifies.
+After a build, `out/Once-Upon-a-Correction.mp4` is the film (1920 × 1080, 30 fps, stereo, open captions, 3:38). Caption files lie in `out/subtitles/`, in German, Chinese, both, and English. The covers are `out/cover.jpg`, `out/cover-vertical.jpg`, `out/cover-4x3.jpg` and `out/cover-3x4.jpg`. [CREDITS.md](CREDITS.md) lists the sources and what the film simplifies.
 
 ## Rebuild
 

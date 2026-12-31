@@ -22,12 +22,12 @@ try {
   $py = if ($env:OS -eq 'Windows_NT' -or -not (Get-Command python3 -ErrorAction SilentlyContinue)) { 'python' } else { 'python3' }
 
   $steps = [ordered]@{
-    tts    = { & $py tools/tts.py }                                  # narration, timeline, subtitles -> build/narration.wav, web/timeline.js, out/*.srt
+    tts    = { & $py tools/tts.py }                                  # narration, timeline, subtitles -> build/narration.wav, web/timeline.js, out/subtitles/*.srt
     data   = { & $py tools/data.py }                                 # precomputed picture data -> web/data.js
     music  = { & $py tools/music.py }                                # the score, synced to the timeline -> build/music.wav
     render = { node tools/render.mjs video --workers $Workers }      # every frame through headless Chrome -> build/video.mp4
     mux    = { & $py tools/mix.py --mux }                            # voice + score, then picture + sound -> out/the_beauty_of_abstract_algebra.mp4
-    cover  = { node tools/render.mjs cover }                         # one frame + the titles from web/cover.html -> cover.jpg (1920x1080), cover-vertical.jpg (1080x1920)
+    cover  = { node tools/render.mjs cover }                         # one frame + the titles from web/cover.html -> out/cover.jpg (1920x1080), out/cover-vertical.jpg (1080x1920)
   }
 
   foreach ($tool in $py, 'node', 'ffmpeg') {

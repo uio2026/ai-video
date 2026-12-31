@@ -23,7 +23,7 @@ import pitchcheck as pc
 HERE = os.path.dirname(os.path.abspath(__file__))
 B = os.path.join(HERE, "build")
 OUT = os.path.join(HERE, "out")
-FILM = os.path.join(OUT, "music-theory-heard.mp4")
+FILM = os.path.join(OUT, "subtitles", "music-theory-heard.mp4")
 SR = 48000
 LOG = []
 FAIL = []
@@ -115,7 +115,7 @@ def caption_checks(tl):
     check(all(a < b for a, b in ts) and all(ts[i][1] <= ts[i + 1][0] + 1e-6 for i in range(len(ts) - 1)),
           "captions: cue times increase and never overlap")
     # the SRT files say the same as the timeline
-    srt = open(os.path.join(OUT, "music-theory-heard.en-zh.srt"), encoding="utf-8").read().strip().split("\n\n")
+    srt = open(os.path.join(OUT, "subtitles", "music-theory-heard.en-zh.srt"), encoding="utf-8").read().strip().split("\n\n")
     check(len(srt) == len(tl["cues"]), f"captions: en-zh SRT has {len(srt)} cues, timeline {len(tl['cues'])}")
     # each caption phrase starts within 0.4 s of its words in the narration
     late = []
@@ -261,7 +261,7 @@ def frame_checks(total):
 
 def cover_checks():
     from PIL import Image
-    for name, size in (("cover.jpg", (1920, 1080)), ("cover-vertical.jpg", (1080, 1920))):
+    for name, size in (("out/cover.jpg", (1920, 1080)), ("out/cover-vertical.jpg", (1080, 1920))):
         p = os.path.join(HERE, name)
         if not os.path.exists(p):
             check(False, f"{name} exists")

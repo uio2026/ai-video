@@ -46,7 +46,7 @@ No external assets, downloads or paid services are needed.
 ./build.ps1
 ```
 
-On macOS or Linux, run `./build.sh`. The film is written to `out/ielts_explained.mp4` (1920×1080, 30 fps, AAC stereo). The build also writes `out/subtitles_en.srt`, `subtitles_zh.srt` and `subtitles_bilingual.srt`, plus `cover.jpg` (1920×1080) and `cover-vertical.jpg` (1080×1920) in this folder. Use `./build.ps1 -Workers 3` (or `WORKERS=3 ./build.sh`) on a smaller machine.
+On macOS or Linux, run `./build.sh`. The film is written to `out/ielts_explained.mp4` (1920×1080, 30 fps, AAC stereo). The build also writes `out/subtitles/subtitles_en.srt`, `subtitles_zh.srt` and `subtitles_bilingual.srt`, plus `out/cover.jpg` (1920×1080) and `out/cover-vertical.jpg` (1080×1920) in this folder. Use `./build.ps1 -Workers 3` (or `WORKERS=3 ./build.sh`) on a smaller machine.
 
 ### Step by step
 

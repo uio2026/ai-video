@@ -131,12 +131,12 @@ def build():
     Path("build/timeline.json").write_text(json.dumps({"duration": total, "shots": shots, "captions": caps,
                                                        "voice": voice}, ensure_ascii=False, indent=1),
                                            encoding="utf-8")
-    Path("out").mkdir(exist_ok=True)
+    Path("out/subtitles").mkdir(parents=True, exist_ok=True)
     srt = []
     for n, (a, b, c) in enumerate(caps, 1):
         f = lambda x: f"{int(x // 3600):02d}:{int(x % 3600 // 60):02d}:{int(x % 60):02d},{int(round(x % 1 * 1000)) % 1000:03d}"
         srt.append(f"{n}\n{f(a)} --> {f(b)}\n{c}\n")
-    Path("out/Iliad-Odyssey.zh.srt").write_text("\n".join(srt), encoding="utf-8")
+    Path("out/subtitles/Iliad-Odyssey.zh.srt").write_text("\n".join(srt), encoding="utf-8")
     print(f"{len(shots)} shots, {len(caps)} captions, {total / 60:.1f} min")
     return total
 

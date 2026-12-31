@@ -60,7 +60,7 @@ def verify_exports():
         for s in streams:
             assert abs(float(s["duration"]) - duration) < 0.03
         print(file, video["nb_frames"], "frames,", audio["duration"], "seconds of stereo sound")
-    for f, size in [("cover.jpg", (1920, 1080)), ("cover-vertical.jpg", (1080, 1920)), ("cover-4x3.jpg", (1440, 1080)), ("cover-3x4.jpg", (1080, 1440))]:
+    for f, size in [("out/cover.jpg", (1920, 1080)), ("out/cover-vertical.jpg", (1080, 1920)), ("out/cover-4x3.jpg", (1440, 1080)), ("out/cover-3x4.jpg", (1080, 1440))]:
         with Image.open(f) as im:
             assert im.size == size and JpegImagePlugin.get_sampling(im) == 0
 

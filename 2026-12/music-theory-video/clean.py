@@ -3,7 +3,7 @@
   python clean.py         remove the film, the mix, the covers, the drawn picture, the music renders and the checks
   python clean.py --all   also remove build/ entirely (fonts, piano samples, the speech)
 
-Only generated files are removed. The scripts, README, credits and the caption files in out/ (which are kept
+Only generated files are removed. The scripts, README, credits and the caption files in out/subtitles/ (which are kept
 in Git) are never touched.
 """
 import glob
@@ -27,10 +27,10 @@ def rm(path):
 
 def main():
     for f in glob.glob(os.path.join(HERE, "out", "*")):
-        if not f.endswith(".srt"):
+        if os.path.basename(f) != "subtitles":
             rm(os.path.relpath(f, HERE))
-    rm("cover.jpg")
-    rm("cover-vertical.jpg")
+    rm("out/cover.jpg")
+    rm("out/cover-vertical.jpg")
     if "--all" in sys.argv:
         rm("build")
         return

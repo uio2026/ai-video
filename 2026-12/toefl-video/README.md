@@ -47,7 +47,7 @@ No downloaded assets or paid services are needed.
 ./build.ps1
 ```
 
-On macOS or Linux, run `./build.sh`. The film is written to `out/toefl_mapped.mp4` (1920×1080, 30 fps, AAC stereo). The build also writes `out/subtitles_en.srt`, `subtitles_zh.srt` and `subtitles_bilingual.srt`, plus `cover.jpg` (1920×1080) and `cover-vertical.jpg` (1080×1920) in this folder. On a smaller machine, use `./build.ps1 -Workers 3` (or `WORKERS=3 ./build.sh`).
+On macOS or Linux, run `./build.sh`. The film is written to `out/toefl_mapped.mp4` (1920×1080, 30 fps, AAC stereo). The build also writes `out/subtitles/subtitles_en.srt`, `subtitles_zh.srt` and `subtitles_bilingual.srt`, plus `out/cover.jpg` (1920×1080) and `out/cover-vertical.jpg` (1080×1920) in this folder. On a smaller machine, use `./build.ps1 -Workers 3` (or `WORKERS=3 ./build.sh`).
 
 ### Step by step
 

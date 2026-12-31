@@ -421,8 +421,8 @@ def picture(screen, t):
 def covers():
     """Compose each cover for its own shape from the photograph of the Bay of Angels."""
     looks = (
-        ("cover.jpg", 1920, 1080, (0.30, 0.50, 1.0), 1.95, (0.715, 0.60)),
-        ("cover-vertical.jpg", 1080, 1920, (0.36, 0.50, 1.0), 2.05, (0.5, 0.735)),
+        ("out/cover.jpg", 1920, 1080, (0.30, 0.50, 1.0), 1.95, (0.715, 0.60)),
+        ("out/cover-vertical.jpg", 1080, 1920, (0.36, 0.50, 1.0), 2.05, (0.5, 0.735)),
     )
     for name, w, h, view, size, (cx, cy) in looks:
         screen = Screen(w, h)

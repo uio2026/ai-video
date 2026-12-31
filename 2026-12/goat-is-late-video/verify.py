@@ -26,7 +26,7 @@ def panes():
         g = np.array([G[round(s * FPS) + i].mean() for i in range(-6, 7)]); d = np.diff(g); j = int(np.argmax(d)) - 5; see = s + j / FPS; out.append((round(on - s, 3), round(see - s, 3), round(float(d.max()), 1)))
     bad = [(k + 1, *o) for k, o in enumerate(out) if abs(o[0]) > .034 or (k not in (2, 3, 4) and (o[2] < .5 or abs(o[1]) > .034))]; assert not bad, bad; return f'strokes: sound within {max(abs(o[0]) for o in out) * 1000:.0f} ms, light within {max(abs(o[1]) for k, o in enumerate(out) if k not in (2, 3, 4)) * 1000:.0f} ms of the table'
 def covers():
-    for n, size in (('cover.jpg', (1920, 1080)), ('cover-vertical.jpg', (1080, 1920)), ('cover-4x3.jpg', (1440, 1080)), ('cover-3x4.jpg', (1080, 1440))):
+    for n, size in (('out/cover.jpg', (1920, 1080)), ('out/cover-vertical.jpg', (1080, 1920)), ('out/cover-4x3.jpg', (1440, 1080)), ('out/cover-3x4.jpg', (1080, 1440))):
         with Image.open(n) as im: im.load(); assert im.size == size and JpegImagePlugin.get_sampling(im) == 0, n
     return 'covers: sizes right, 4:4:4'
 def streams():

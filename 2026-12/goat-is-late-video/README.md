@@ -37,7 +37,7 @@ Two jokes are for readers. The Goat eats "Is L" out of *The Goat Is Late*, which
 
 ## Watch
 
-After a build, `out/The-Goat-Is-Late.mp4` is the film (1920 × 1080, 30 fps, stereo, 2:36). The covers are `cover.jpg`, `cover-vertical.jpg`, `cover-4x3.jpg` and `cover-3x4.jpg`. [CREDITS.md](CREDITS.md) lists what the film was made with.
+After a build, `out/The-Goat-Is-Late.mp4` is the film (1920 × 1080, 30 fps, stereo, 2:36). The covers are `out/cover.jpg`, `out/cover-vertical.jpg`, `out/cover-4x3.jpg` and `out/cover-3x4.jpg`. [CREDITS.md](CREDITS.md) lists what the film was made with.
 
 ## Rebuild
 

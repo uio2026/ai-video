@@ -2,7 +2,7 @@
 
 A short personal essay about a lit window and the last train. What changes when the viewer learns who left the light on?
 
-Watch `out/What-Is-Art.mp4` or `out/What-Is-Art-compact.mp4`. Both cuts run 1:50 at 1920 × 1080, 24 fps, with English narration, English and Chinese open captions, and 48 kHz stereo AAC. Matching subtitle files and the uncompressed stereo mix are in `out/`. Both JPEG posters are in the project root.
+Watch `out/What-Is-Art.mp4` or `out/What-Is-Art-compact.mp4`. Both cuts run 1:50 at 1920 × 1080, 24 fps, with English narration, English and Chinese open captions, and 48 kHz stereo AAC. Matching subtitle files are in `out/subtitles/` and the uncompressed stereo mix is in `out/`. Both JPEG posters are in `out/`.
 
 ## Goal
 

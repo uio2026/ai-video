@@ -12,5 +12,5 @@ elif [ -d build ]; then
     case "$p" in build/tts|build/art_src|build/src) ;; *) rm -rf "$p" && echo "removed $p" ;; esac
   done
 fi
-rm -f out/li_sao.mp4 cover.jpg cover-vertical.jpg
+rm -f out/li_sao.mp4 out/cover.jpg out/cover-vertical.jpg
 echo "clean."

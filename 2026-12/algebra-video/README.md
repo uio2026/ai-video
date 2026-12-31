@@ -23,9 +23,9 @@ Show a general audience the idea of symmetry and groups, and where it leads: Gal
 | File | What it is |
 |---|---|
 | `out/the_beauty_of_abstract_algebra.mp4` | 1920×1080, 30 fps, H.264 High (BT.709), AAC 256 kbps stereo, −16 LUFS / −1.5 dBTP |
-| `cover.jpg`, `cover-vertical.jpg` | Covers: one frame of the film with the bilingual title from `web/cover.html`; 1920×1080 and 1080×1920 JPEG in this video's folder |
-| `out/subtitles_bilingual.srt` | English and Chinese in each cue |
-| `out/subtitles_en.srt`, `out/subtitles_zh.srt` | One language each |
+| `out/cover.jpg`, `out/cover-vertical.jpg` | Covers: one frame of the film with the bilingual title from `web/cover.html`; 1920×1080 and 1080×1920 JPEG |
+| `out/subtitles/subtitles_bilingual.srt` | English and Chinese in each cue |
+| `out/subtitles/subtitles_en.srt`, `out/subtitles/subtitles_zh.srt` | One language each |
 
 The video is a build product and is not committed (see `.gitignore`). The subtitle files are text and are committed.
 
@@ -75,7 +75,7 @@ The instruments are additive and subtractive synthesis: a celesta for the theme,
 ```
 script.json ──► tools/tts.py ──► build/narration.wav
    (text)                         build/timeline.json + web/timeline.js  (scene, line, chunk and word timings)
-                                  out/subtitles_{en,zh,bilingual}.srt
+                                  out/subtitles/subtitles_{en,zh,bilingual}.srt
                                          │
 tools/data.py ──► web/data.js            │   (E8 projection, root braids, QR matrix)
                                          │
@@ -115,7 +115,7 @@ Tested on Windows 11 with an AMD GPU. The build scripts and the renderer also ha
 ./build.ps1
 ```
 
-On Linux or macOS: `./build.sh` (or `pwsh ./build.ps1`). The film is written to `out/the_beauty_of_abstract_algebra.mp4` and the covers to `cover.jpg` and `cover-vertical.jpg`. To start again from nothing, run `./clean.ps1` (or `./clean.sh`) first; add `-All` (`--all`) to also discard the cached narration.
+On Linux or macOS: `./build.sh` (or `pwsh ./build.ps1`). The film is written to `out/the_beauty_of_abstract_algebra.mp4` and the covers to `out/cover.jpg` and `out/cover-vertical.jpg`. To start again from nothing, run `./clean.ps1` (or `./clean.sh`) first; add `-All` (`--all`) to also discard the cached narration.
 
 ### Step by step
 

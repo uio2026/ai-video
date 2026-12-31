@@ -11,7 +11,7 @@ def wide_4x3(b):
 def tall_3x4(b):
     b.form([(0, 0), (1080, 0), (1080, 1440), (0, 1440)], .07, .8, smooth=False, edge=0); bust(b, 540, 915, 1.78, .9, .12, -1, .3); head(b, 540, 915, 1.78, DARK, 'curly', -1, wear='cook'); b.text('The Last', 540, 222, 212, 'sc', back=True); b.text('Case', 540, 408, 212, 'sc', back=True); b.text('最后一例', 540, 556, 122, 'zh', back=True); b.thread([(-40, 1060), (110, 1130), (290, 1272), (460, 1345), (630, 1322)], 16)
 if __name__ == '__main__':
-    if WANT('4x3'): Image.fromarray(np.ascontiguousarray(Stage(1440, 1080, 1440, 1080).draw(wide_4x3, 5, 1., 1.3)[..., :3])).save(HERE / 'cover-4x3.jpg', quality=94, subsampling=0)
-    if WANT('3x4'): Image.fromarray(np.ascontiguousarray(Stage(1080, 1440, 1080, 1440).draw(tall_3x4, 5, 1., 1.3)[..., :3])).save(HERE / 'cover-3x4.jpg', quality=94, subsampling=0)
+    if WANT('4x3'): Image.fromarray(np.ascontiguousarray(Stage(1440, 1080, 1440, 1080).draw(wide_4x3, 5, 1., 1.3)[..., :3])).save(HERE / 'out/cover-4x3.jpg', quality=94, subsampling=0)
+    if WANT('3x4'): Image.fromarray(np.ascontiguousarray(Stage(1080, 1440, 1080, 1440).draw(tall_3x4, 5, 1., 1.3)[..., :3])).save(HERE / 'out/cover-3x4.jpg', quality=94, subsampling=0)
     if not WANT('16x9') and not WANT('9x16'): sys.exit()
-    Image.fromarray(np.ascontiguousarray(Stage().draw(wide, 5, 1., 1.3)[..., :3])).save(HERE / 'cover.jpg', quality=94, subsampling=0); Image.fromarray(np.ascontiguousarray(Stage(1080, 1920, 1080, 1920).draw(tall, 5, 1., 1.3)[..., :3])).save(HERE / 'cover-vertical.jpg', quality=94, subsampling=0)
+    Image.fromarray(np.ascontiguousarray(Stage().draw(wide, 5, 1., 1.3)[..., :3])).save(HERE / 'out/cover.jpg', quality=94, subsampling=0); Image.fromarray(np.ascontiguousarray(Stage(1080, 1920, 1080, 1920).draw(tall, 5, 1., 1.3)[..., :3])).save(HERE / 'out/cover-vertical.jpg', quality=94, subsampling=0)

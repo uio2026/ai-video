@@ -103,9 +103,9 @@ def stamp(x):
 
 
 def write_srt(cues):
-    os.makedirs(OUT, exist_ok=True)
+    os.makedirs(os.path.join(OUT, "subtitles"), exist_ok=True)
     for suffix, fn in (("en", lambda c: c["en"]), ("zh", lambda c: c["zh"]), ("en-zh", lambda c: c["en"] + "\n" + c["zh"])):
-        with open(os.path.join(OUT, f"music-theory-heard.{suffix}.srt"), "w", encoding="utf-8", newline="") as f:
+        with open(os.path.join(OUT, "subtitles", f"music-theory-heard.{suffix}.srt"), "w", encoding="utf-8", newline="") as f:
             for i, c in enumerate(cues, 1):
                 f.write(f"{i}\n{stamp(c['t0'])} --> {stamp(c['t1'])}\n{fn(c)}\n\n")
 

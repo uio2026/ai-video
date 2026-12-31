@@ -35,7 +35,7 @@ The music is Schubert and Brahms: Brahms played at the family's house, and Wittg
 
 ## Watch
 
-After a build, `out/The-Fly-in-the-Bottle.mp4` is the full-quality master (1920 × 1080, 30 fps, stereo, open captions, 8:45) and `out/The-Fly-in-the-Bottle_compressed.mp4` is the copy for sharing and uploading. Caption files lie beside them in English, Chinese and both. The covers are `cover.jpg`, `cover-vertical.jpg`, `cover-4x3.jpg` and `cover-3x4.jpg`. [CREDITS.md](CREDITS.md) lists the sources, their terms, and which stories are well attested and which are not.
+After a build, `out/The-Fly-in-the-Bottle.mp4` is the full-quality master (1920 × 1080, 30 fps, stereo, open captions, 8:45) and `out/The-Fly-in-the-Bottle_compressed.mp4` is the copy for sharing and uploading. Caption files lie in `out/subtitles/`, in English, Chinese and both. The covers are `out/cover.jpg`, `out/cover-vertical.jpg`, `out/cover-4x3.jpg` and `out/cover-3x4.jpg`. [CREDITS.md](CREDITS.md) lists the sources, their terms, and which stories are well attested and which are not.
 
 ## Rebuild
 

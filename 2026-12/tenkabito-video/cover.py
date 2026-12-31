@@ -79,7 +79,7 @@ def covers(make):
     boxes = [(470, 594, 340, 410, RED), (900, 594, 340, 410, GOLD), (1330, 594, 340, 410, GREEN)]
     faces(page, boxes)
     names(page, boxes, 48)
-    page.convert("RGB").save("cover.jpg", quality=95, subsampling=0)
+    page.convert("RGB").save("out/cover.jpg", quality=95, subsampling=0)
 
     w, h = 1080, 1920
     page = wash(make(w, h), w, h, (0.60, 0.235, 0.155), (470, 560), 0.92)
@@ -88,4 +88,4 @@ def covers(make):
     boxes = [(70, 1290, 290, 420, RED), (395, 1290, 290, 420, GOLD), (720, 1290, 290, 420, GREEN)]
     faces(page, boxes)
     names(page, boxes, 46)
-    page.convert("RGB").save("cover-vertical.jpg", quality=95, subsampling=0)
+    page.convert("RGB").save("out/cover-vertical.jpg", quality=95, subsampling=0)

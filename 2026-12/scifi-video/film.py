@@ -281,7 +281,7 @@ def cover(wide):
             y = mix(cy - r, cy + r, (k + 0.5) / 8)
             S.text(cx + r + 64, y, year, 22, "sans", AMBER, 0.85, spacing=0.15, shadow=0.8)
     img = S.finish(1.0, grain=0.005, vignette=0.4)
-    Image.fromarray(img).save("cover.jpg" if wide else "cover-vertical.jpg", quality=94, subsampling=0)
+    Image.fromarray(img).save("out/cover.jpg" if wide else "out/cover-vertical.jpg", quality=94, subsampling=0)
 
 
 if __name__ == "__main__":

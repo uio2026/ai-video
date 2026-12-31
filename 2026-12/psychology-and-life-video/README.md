@@ -37,7 +37,7 @@ The music is an original score for a small library-jazz band, written as notes a
 
 ## Watch
 
-After a build, `out/You-in-Sixteen-Chapters.mp4` is the full-quality master (1920 × 1080, 30 fps, stereo, open captions, 9:00) and `out/You-in-Sixteen-Chapters_compressed.mp4` is the copy for sharing and uploading. Caption files lie beside them in English, Chinese and both. The covers are `cover.jpg`, `cover-vertical.jpg`, `cover-4x3.jpg` and `cover-3x4.jpg`. [CREDITS.md](CREDITS.md) lists the sources, their terms, and how each study stands today.
+After a build, `out/You-in-Sixteen-Chapters.mp4` is the full-quality master (1920 × 1080, 30 fps, stereo, open captions, 9:00) and `out/You-in-Sixteen-Chapters_compressed.mp4` is the copy for sharing and uploading. Caption files lie in `out/subtitles/`, in English, Chinese and both. The covers are `out/cover.jpg`, `out/cover-vertical.jpg`, `out/cover-4x3.jpg` and `out/cover-3x4.jpg`. [CREDITS.md](CREDITS.md) lists the sources, their terms, and how each study stands today.
 
 ## Rebuild
 

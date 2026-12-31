@@ -45,7 +45,7 @@ with wave.open("out/Daybreak.wav", "rb") as f:
     assert (f.getnframes(), f.getnchannels(), f.getframerate()) == (5760000, 2, 48000)
 for f in ["Flight", "Spark", "Edit"]:
     assert Path("out/Daybreak-" + f + ".blend").stat().st_size > 50000
-for f, dims in [("cover.jpg", (1920, 1080)), ("cover-vertical.jpg", (1080, 1920))]:
+for f, dims in [("out/cover.jpg", (1920, 1080)), ("out/cover-vertical.jpg", (1080, 1920))]:
     with Image.open(f) as im:
         im.load()
         assert im.size == dims and JpegImagePlugin.get_sampling(im) == 0

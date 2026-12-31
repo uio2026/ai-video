@@ -21,7 +21,7 @@ try {
     Get-ChildItem build | Where-Object { $_.Name -notin @('art_src') } | ForEach-Object { Remove-Path $_.FullName }
   }
   Remove-Path out/ballade_pour_adeline.mp4
-  Remove-Path cover.jpg
-  Remove-Path cover-vertical.jpg
+  Remove-Path out/cover.jpg
+  Remove-Path out/cover-vertical.jpg
   Write-Host 'clean.'
 } finally { Pop-Location }

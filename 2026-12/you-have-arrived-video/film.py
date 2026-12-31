@@ -84,12 +84,12 @@ def render(ids=None, workers=3):
 NAME = 'You-Have-Arrived'
 def srt():
     ts = lambda t: f'{int(t // 3600):02}:{int(t // 60) % 60:02}:{int(t) % 60:02},{int(round(t % 1 * 1000)) % 1000:03}'
-    for x in ('en', 'zh', 'en-zh'): (OUT / f'{NAME}.{x}.srt').write_text('\n'.join(f'{k + 1}\n{ts(a)} --> {ts(b)}\n' + dict(en=e, zh=z).get(x, f'{e}\n{z}') + '\n' for k, (a, b, e, z) in enumerate(CAPS)), encoding='utf8')
+    for x in ('en', 'zh', 'en-zh'): (OUT / 'subtitles' / f'{NAME}.{x}.srt').write_text('\n'.join(f'{k + 1}\n{ts(a)} --> {ts(b)}\n' + dict(en=e, zh=z).get(x, f'{e}\n{z}') + '\n' for k, (a, b, e, z) in enumerate(CAPS)), encoding='utf8')
 
 
 def join():
     """The parts one after the other, with the sound. The picture isn't encoded again."""
-    OUT.mkdir(exist_ok=True); srt(); l = B / 'parts.txt'; l.write_text(''.join(f"file 'parts/{i}.mp4'\n" for i in T['order']))
+    (OUT / 'subtitles').mkdir(parents=True, exist_ok=True); srt(); l = B / 'parts.txt'; l.write_text(''.join(f"file 'parts/{i}.mp4'\n" for i in T['order']))
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', str(l), '-i', str(B / 'mix.wav'), '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '256k', '-movflags', '+faststart', '-metadata', 'title=You Have Arrived', str(OUT / f'{NAME}.mp4')], check=True); print(OUT / f'{NAME}.mp4')
 
 

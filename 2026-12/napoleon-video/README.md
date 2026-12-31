@@ -36,7 +36,7 @@ The score is the symphony itself, in a public-domain recording. Its Maggiore bre
 
 ## Watch
 
-After a build, `out/Le-Nom-efface.mp4` is the main film (1920 × 1080, 30 fps, stereo, open French and Chinese captions) and `out/Le-Nom-efface-compact.mp4` is a smaller copy. Caption files are `out/napoleon.fr.srt`, `out/napoleon.zh.srt` and, with both languages, `out/napoleon.fr-zh.srt`. The covers are `cover.jpg` and `cover-vertical.jpg`. [translation.md](translation.md) sets the narration beside its English meaning and the Chinese captions. [CREDITS.md](CREDITS.md) lists the sources and the terms of every picture, clip and sound.
+After a build, `out/Le-Nom-efface.mp4` is the main film (1920 × 1080, 30 fps, stereo, open French and Chinese captions) and `out/Le-Nom-efface-compact.mp4` is a smaller copy. Caption files are `out/subtitles/napoleon.fr.srt`, `out/subtitles/napoleon.zh.srt` and, with both languages, `out/subtitles/napoleon.fr-zh.srt`. The covers are `out/cover.jpg` and `out/cover-vertical.jpg`. [translation.md](translation.md) sets the narration beside its English meaning and the Chinese captions. [CREDITS.md](CREDITS.md) lists the sources and the terms of every picture, clip and sound.
 
 ## Rebuild
 

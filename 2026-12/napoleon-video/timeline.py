@@ -76,10 +76,10 @@ def stamp(t):
 
 
 def subtitles():
-    Path("out").mkdir(exist_ok=True)
+    Path("out/subtitles").mkdir(parents=True, exist_ok=True)
     for lang, pick in (("fr", lambda f, z: f), ("zh", lambda f, z: z), ("fr-zh", lambda f, z: f"{f}\n{z}")):
         text = "".join(f"{n}\n{stamp(a)} --> {stamp(b)}\n{pick(f, z)}\n\n" for n, (a, b, f, z) in enumerate(CAPTIONS, 1))
-        Path(f"out/napoleon.{lang}.srt").write_text(text, encoding="utf8", newline="\n")
+        Path(f"out/subtitles/napoleon.{lang}.srt").write_text(text, encoding="utf8", newline="\n")
 
 
 if __name__ == "__main__":

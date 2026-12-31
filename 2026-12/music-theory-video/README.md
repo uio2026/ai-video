@@ -52,7 +52,7 @@ There is no background score. The music is the examples themselves, with narrati
 
 ## Watch
 
-After a build, `out/music-theory-heard.mp4` is the film: 1920 × 1080, 30 fps, H.264, stereo AAC at 48 kHz, open captions, 18:36. The caption files are `out/music-theory-heard.en.srt`, `out/music-theory-heard.zh.srt` and `out/music-theory-heard.en-zh.srt`. The covers are `cover.jpg` (1920 × 1080) and `cover-vertical.jpg` (1080 × 1920), both 4:4:4 JPEG. Media stays out of Git, so these files exist only after a build.
+After a build, `out/music-theory-heard.mp4` is the film: 1920 × 1080, 30 fps, H.264, stereo AAC at 48 kHz, open captions, 18:36. The caption files are `out/subtitles/music-theory-heard.en.srt`, `out/subtitles/music-theory-heard.zh.srt` and `out/subtitles/music-theory-heard.en-zh.srt`. The covers are `out/cover.jpg` (1920 × 1080) and `out/cover-vertical.jpg` (1080 × 1920), both 4:4:4 JPEG. Media stays out of Git, so these files exist only after a build.
 
 ## Rebuild
 
@@ -90,7 +90,7 @@ On macOS or Linux, install the same packages and run `./build.sh`. The picture i
 
 `python verify.py audio` runs the audio checks on `out/mix.wav` before any picture exists. For looking at pictures, `python film.py still 334 940` draws single frames, and `python film.py sheet` draws contact sheets of every scene into `build/check`.
 
-`./clean.ps1` or `./clean.sh` removes the rendered output: the film and the mix in `out/`, the covers, the drawn picture, the example renders and the checks. The caption files in `out/` are kept, since they are in Git. It keeps the downloads, the tuning and the speech in `build/`, so a rebuild does not need the network again. Add `--all` to remove `build/` as well.
+`./clean.ps1` or `./clean.sh` removes the rendered output: the film and the mix in `out/`, the covers, the drawn picture, the example renders and the checks. The caption files in `out/subtitles/` are kept, since they are in Git. It keeps the downloads, the tuning and the speech in `build/`, so a rebuild does not need the network again. Add `--all` to remove `build/` as well.
 
 ### What verify checks
 

@@ -104,7 +104,7 @@ class Flight:
         return self.fbo.read(components=3,alignment=1)
 
 def covers(renderer):
-    for size,name in [((1920,1080),'cover.jpg'),((1080,1920),'cover-vertical.jpg')]:
+    for size,name in [((1920,1080),'out/cover.jpg'),((1080,1920),'out/cover-vertical.jpg')]:
         image=Image.frombytes('RGB',size,renderer.frame(40.8,size)).transpose(Image.Transpose.FLIP_TOP_BOTTOM)
         draw=ImageDraw.Draw(image)
         for font in ['georgia.ttf','/System/Library/Fonts/Supplemental/Georgia.ttf','DejaVuSerif.ttf']:

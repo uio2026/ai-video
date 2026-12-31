@@ -5,7 +5,7 @@ import shutil
 from pathlib import Path
 
 os.chdir(Path(__file__).resolve().parent)
-names = ["cover.jpg", "cover-vertical.jpg", "out/mix.wav", "out/Tenkabito.mp4", "out/Tenkabito-compact.mp4"]
+names = ["out/cover.jpg", "out/cover-vertical.jpg", "out/mix.wav", "out/Tenkabito.mp4", "out/Tenkabito-compact.mp4"]
 names += [f"build/{n}" for n in ("picture.mp4", "picture.part.mp4", "durations.json", "map_color.png", "map_height.npy",
                                  "map_province.png", "letters.jpg", "bird.jpg")]
 names += [f"build/{n}_raw.wav" for n in ("mix", "music", "scene", "voice")]

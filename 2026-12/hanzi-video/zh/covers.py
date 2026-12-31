@@ -22,4 +22,4 @@ def draw(k):
 
 if __name__ == '__main__':
     if len(sys.argv) != 2: [q.wait() for q in [subprocess.Popen([sys.executable, __file__, k]) for k in sys.argv[1:] or SIZE]]; sys.exit()
-    k = sys.argv[1]; M.W, M.H, out = SIZE[k]; im = Image.fromarray(draw(k)[..., :3].copy()); im.save(HERE / out, quality=94, subsampling=0); print(out, im.size)
+    k = sys.argv[1]; M.W, M.H, out = SIZE[k]; im = Image.fromarray(draw(k)[..., :3].copy()); to = HERE.parent / 'out/zh' / out; to.parent.mkdir(parents=True, exist_ok=True); im.save(to, quality=94, subsampling=0); print(out, im.size)

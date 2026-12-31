@@ -92,12 +92,12 @@ def stamp(t):
 
 
 def subtitles():
-    Path("out").mkdir(exist_ok=True)
+    Path("out/subtitles").mkdir(parents=True, exist_ok=True)
     rows = {"ja": [(a, b, ja) for a, b, ja, _ in CAPTIONS], "zh": [(a, b, zh) for a, b, _, zh in CAPTIONS]}
     rows["ja-zh"] = [(a, b, f"{ja}\n{zh}") for a, b, ja, zh in CAPTIONS]
     for lang, part in rows.items():
         text = "".join(f"{n}\n{stamp(a)} --> {stamp(b)}\n{s}\n\n" for n, (a, b, s) in enumerate(part, 1))
-        Path(f"out/tenkabito.{lang}.srt").write_text(text, encoding="utf8", newline="\n")
+        Path(f"out/subtitles/tenkabito.{lang}.srt").write_text(text, encoding="utf8", newline="\n")
 
 
 if __name__ == "__main__":
