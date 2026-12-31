@@ -13,7 +13,7 @@ This is a showcase and not a ranking. Every film has its own subject, length and
 | Model | Coding tool | Films | Code only | Pictures | Footage | Recordings | Sampled instruments | Generated images |
 |---|---|---|---|---|---|---|---|---|
 | Claude Opus 5.5 | Claude Code | 27 | 8 | 19 | 4 | 2 | 3 | 0 |
-| Claude Opus 5.6 | Claude Code | 62 | 24 | 6 | 1 | 5 | 37 | 0 |
+| Claude Opus 5.6 | Claude Code | 63 | 24 | 7 | 1 | 5 | 38 | 0 |
 | `gpt-6-luna` | Codex | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
 | `gpt-6.2-astra` | Codex | 3 | 3 | 0 | 0 | 0 | 0 | 0 |
 | `gpt-6.3-astra` | Codex | 12 | 2 | 6 | 1 | 0 | 7 | 6 |
@@ -145,9 +145,13 @@ Origin says whose idea a film was:
 | 103 | **It Has No Idea** · 它什么都不知道 | Science | how a slime without a brain solved a maze and drew something like Tokyo's railway, grown on screen by a simulation that is never reset | 4:44 | [`2026-12/slime-video`](2026-12/slime-video/) | Code + sampled instruments | Recommended | Claude Code | Claude Opus 5.6 | Finished |
 | 104 | **No Further Questions** · 没有问题了 | Guide | how a small habit takes hold, told in the same minute of sixty-six mornings by the lawyer in your head, who argues for staying at home until he runs out of arguments | 5:11 | [`2026-12/no-further-questions-video`](2026-12/no-further-questions-video/) | Code + pictures + sampled instruments | Recommended | Claude Code | Claude Opus 5.6 | Finished |
 | 105 | **Nobody Is on Fire** · 没有人着火 | Science | why chillies burn without being hot, seen from the first bite to the milk through a heat camera, in which whatever hurts is blue | 4:54 | [`2026-12/chilli-video`](2026-12/chilli-video/) | Code + pictures + sampled instruments | Recommended | Claude Code | Claude Opus 5.6 | Finished |
-| 106 | **Until Somebody Comes** · 直到有人来 | Guide | what to do when somebody falls down and doesn't breathe normally, practised on a cushion while the film runs, with a red silk ribbon that only flies as long as somebody presses | ~6 min | [`2026-12/cpr-video`](2026-12/cpr-video/) | Code + sampled instruments | Recommended | Claude Code | Claude Opus 5.6 | Not started |
+| 106 | **Until Somebody Comes** · 直到有人来 | Guide | what to do when somebody falls down and doesn't breathe normally, practised on a cushion while the film runs, with a red silk ribbon that only flies as long as somebody presses | 5:24 | [`2026-12/cpr-video`](2026-12/cpr-video/) | Code + pictures + sampled instruments | Recommended | Claude Code | Claude Opus 5.6 | Finished |
 | 107 | **A Hundred Thousand Sheep** · 十万只羊 | History & culture | how Alice Kober and Michael Ventris deciphered Linear B, on scraps of paper from cigarette cartons, up to the moment when the oldest Greek in the world turns out to be a list of livestock | ~6 min | [`2026-12/linear-b-video`](2026-12/linear-b-video/) | Code + sampled instruments | Recommended | Claude Code | Claude Opus 5.6 | Not started |
 | 108 | **Who Has the Key?** · 谁有钥匙？ | News | what people in tech discussed on Hacker News in December 2026, told as an Advent calendar of chocolate that is sorted by subject, with doors as big as their votes | 10:31 | [`2026-12/hn-2026-12-video`](2026-12/hn-2026-12-video/) | Code + sampled instruments | Requested | Claude Code | Claude Opus 5.6 | Finished |
+
+### Until Somebody Comes · 直到有人来
+
+"Please fetch a cushion. I'll wait." And the film really waits. Then it teaches the viewer, on the floor of a white room in the morning, what to do when somebody falls down and doesn't breathe normally. Nine metres of red silk lie there, and they fly only while somebody presses: they are the blood that has to reach the far end of the room. So the film never has to explain why one mustn't stop. It asks the viewer to stop, for four seconds, and shows how long it takes to get the ribbon up again. The ribbon also notices who is getting tired, before they do. One beat of 110 a minute runs from the first second, a band plays as well as the viewer presses, and at the end somebody comes through the door. The cushion makes a full recovery. See [the film and production notes](2026-12/cpr-video/).
 
 ### Who Has the Key? · 谁有钥匙？
 

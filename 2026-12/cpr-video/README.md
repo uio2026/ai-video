@@ -1,56 +1,66 @@
 # Until Somebody Comes · 直到有人来
 
-A white room, and a red silk ribbon that hangs in the air. It only flies while somebody presses. The film lasts about as long as an ambulance would like to take, and asks the viewer to fetch a cushion and join in.
+A white room, and nine metres of red silk that only fly while somebody presses. The film asks the viewer to fetch a cushion and join in, and it lasts about as long as an ambulance would like to take.
 
 ## Goal
 
 Let a viewer do the one thing that helps when somebody falls down and doesn't breathe normally: recognise it, call, press hard and fast in the middle of the chest, and go on until somebody comes.
 
-- **Narration:** English, voice by coin flip when production starts
+- **Narration:** English, female voice (coin flip), invented for this film with Qwen3-TTS from a written description: a teacher of first aid whom nothing makes nervous. One line belongs to a second invented voice, the paramedic at the door.
 - **Subtitles:** English-Chinese
-- **Input:** Code + sampled instruments
+- **Input:** Code + pictures + sampled instruments (the model of the hand is by the Blender Studio, CC0)
 - **Origin:** Recommended
 
-## The plan
+It is a film and not a course. It follows the European and British guidelines of 2025 for adults, as they stood on 31 December 2026.
 
-**Hook.** "Please fetch a cushion. I'll wait." The film waits. A white room, silence, a ribbon on the floor. "Thank you. Put it on the floor. In about five minutes you'll be tired, and you'll know how to do this."
+## How it looks and sounds
 
-**Story.**
+**The idea.** The ribbon is the blood that has to reach the far end of the room. It flies while somebody presses, and never for any other reason.
 
-1. *Is it that?* Somebody has fallen down. They don't answer. They may gasp now and then, and that is what fools people: gasping isn't breathing. Two questions are enough. Then call, put the telephone on loudspeaker, and send somebody for the defibrillator.
-2. *Where and how.* The middle of the chest, one hand on the other, straight arms, shoulders above. Five to six centimetres. "That's deeper than you'd like. It is meant to be."
-3. *How fast.* 100 to 120 a minute. The music has been playing at 110 since the first second, and so has every cut. Now the viewer presses. With each press the ribbon jumps forward and rises.
-4. *Stop for a moment.* The narrator asks the viewer to stop. The ribbon sinks at once, and afterwards it takes many presses to lift it again. No sentence about blood pressure could say it better.
-5. *What everybody is afraid of.* Breaking something, doing it wrong, being sued, mouth to mouth. Each fear gets one calm answer.
-6. *You're getting tired.* People get worse after about a minute and don't notice. The ribbon does. Change over, without a gap.
-7. *The box that talks.* The defibrillator tells you what to do, and it doesn't shock a heart that doesn't need it.
+**The device.** The same ribbon tells everything: how slowly it starts, how fast it falls when one stops, how it sags when the hands get tired, and that it goes on when somebody else takes over. `cloth.py` calculates it as real cloth in a wind that only the presses make.
 
-**Payoff.** A door opens, out of the picture. Somebody says: "We'll take it from here." The ribbon goes on flying without us. "You can stop now." It is the first silence since the beginning.
+**Material and light.** White paint, pale boards, and the morning Sun through four windows. The light is calculated: it goes back and forth between the walls until it settles (`light.py`), and the Sun and its shadows are drawn sharply on top. The hands are plaster, like a cast in a museum.
 
-**Running joke.** Small and only about the cushion, which is the calmest patient there has ever been. None about the person on the floor.
+**Colour.** Red belongs to the ribbon. The cushion is blue, and everything else is white and wood. The defibrillator has the green of the real sign.
 
-**The idea, as something one can see.** The ribbon is the blood that has to reach the far end of the room. It flies while somebody presses, and never for any other reason.
+**Type.** Bricolage Grotesque, painted on the walls where the Sun can shine on it.
 
-**Material and light.** One long ribbon of red silk, a real cloth simulation driven by the presses, in a white room with morning light. No body, no blood, no blue lights.
+**Composition.** The ribbon runs from the cushion into the depth of the room. The further it gets, the better it goes.
 
-**Composition.** The ribbon runs from the near left into the depth of the room. The further it gets, the better it goes.
+**What it doesn't do.** No actor, no dummy, no heart, no blue lights, no frightening sounds. No joke about the person on the floor, only about the cushion.
 
-**What it won't do.** No actors, no dummy, no heart drawing, no frightening sounds. It should look like neither the green hallway nor the blue heat picture, and it is the first bright white film for a long time.
+**Sound.** One beat of 110 a minute from the first second, and every press lies on it. The band listens to the same number that moves the ribbon: who presses well has everybody playing. When the presses stop, the players leave off one after the other. After "You can stop now" it is quiet for the first time.
 
-**Sound.** A band that plays at exactly 110 beats a minute. When the presses stop, so does the band, one instrument after the other.
+[CREDITS.md](CREDITS.md) lists the sources and what the film simplifies.
 
-## Main facts and sources
+## Watch
 
-- 100 to 120 a minute, at least 5 and not more than 6 centimetres, as few breaks as possible, only pressing for those who haven't been trained, telephone on loudspeaker: European Resuscitation Council, [guidelines of 2025](https://www.erc.edu/for-everyone/learn-cpr/guidelines-for-everyone/), and [Resuscitation Council UK, adult basic life support 2025](https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines).
-- Help from bystanders and an early shock double to quadruple the chance to survive, and the risk of doing harm is very low: [the same UK guidelines](https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/systems-saving-lives-guidelines).
-- Pressing gets worse after one minute, and people don't notice: ["Decay in quality of closed-chest compressions over time"](https://pubmed.ncbi.nlm.nih.gov/7661418/) (1995). It was a test with a dummy.
-- Changing every minute or every two: [a crossover trial of 2020](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7482023/), also with a dummy.
+After a build, `out/Until-Somebody-Comes.mp4` is the film (1920 × 1080, 30 fps, stereo, open captions, 5:24). Caption files lie in `out/subtitles/`, in English, Chinese and both. The covers are `out/cover.jpg`, `out/cover-vertical.jpg`, `out/cover-4x3.jpg` and `out/cover-3x4.jpg`.
 
-## Care
+## Rebuild
 
-- Check every instruction against the text of the guidelines on the day of production, and have the emergency number right for the viewer: 112, 999, 911, 120 in China. Say "your emergency number".
-- It is for adults. Children and people who have nearly drowned need breaths first. Say so, briefly.
-- Find a source for gasping, and for how quickly the pressure falls in a break and how slowly it returns, before scene 4 is written.
-- Most people who are helped don't survive. The film must not promise that they do, or let those who tried feel guilty.
-- A film doesn't replace a course. Recommend one at the end.
-- `verify.py` should measure the beat in the finished sound, between 100 and 120 without a gap where the film says "press", and check that the ribbon falls whenever the presses stop.
+Needs Python 3.10 or later, FFmpeg with libx264 on PATH, a graphics card with OpenGL 4.3, and about 16 GB of memory for the voice. The hand is taken out of a Blender file, which needs Blender 5 on PATH or in the variable `BLENDER`, unless [Nobody Is on Fire](../chilli-video/) has been built before. Tested on Windows 11; Linux should work with the same packages but was not tested, and macOS has no OpenGL 4.3. Nothing is paid for.
+
+The voices come from [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS), which lives in its own Python environment. `voice.py` uses the environment and the models that [You Have Arrived](../you-have-arrived-video/README.md#rebuild) sets up, so follow that film's steps for the voice first.
+
+```powershell
+python -m pip install -r requirements.txt
+./build.ps1
+```
+
+On Linux run `./build.sh`. The first run downloads the typefaces, the sound font and the hand. `./clean.ps1` and `./clean.sh` remove rendered output, and keep the downloads and the recorded speech.
+
+Run one step with its name, for example `./build.ps1 sound export`. While working on a scene, `python film.py sheet NAME stop,tired` puts a frame for each caption on `build/check/NAME.jpg`, and `python film.py render stop` renders only that shot again and joins the film.
+
+| File | Purpose |
+|---|---|
+| `script.py` | the narration in English and Chinese, the descriptions of the voices, and the film's settings |
+| `beats.py` | when the film presses, how deep and how well |
+| `things.py`, `human.blend.py` | cushion, hands, telephone, box; takes the hand out of the Blender file |
+| `light.py` | the light in the room |
+| `cloth.py` | the ribbon |
+| `look.py`, `scenes.py` | the camera and the captions; one function for each shot |
+| `voice.py` | the voices, the time of every word, and the timeline |
+| `score.py`, `band.py` | music, noises and the mix; filters and the sound-font player |
+| `film.py`, `covers.py` | rendering; the covers |
+| `verify.py` | the checks on the finished file, which measure the beat in the sound and the ribbon in the picture |
