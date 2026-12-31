@@ -11,6 +11,7 @@ The 41 old forms (oracle bone, bronze, Warring States, silk, slip and seal scrip
 - Music written for this film and played by [MuseScore_General](https://ftp.osuosl.org/pub/musescore/soundfont/MuseScore_General/), a sound font by S. Christian Collins and others, MIT License
 - The sound effects are synthesized in `score.py`
 - Voice: [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M), voice `bf_isabella`, Apache License 2.0
+- Voice of the Chinese edition: [Qwen3-TTS 1.7B](https://github.com/QwenLM/Qwen3-TTS), VoiceDesign and Base, Apache License 2.0. The voice was invented from a description and belongs to nobody
 
 ## Type and software
 
@@ -32,6 +33,8 @@ Checked in December 2026.
 - The scheme of 1956: [Wikipedia](https://en.wikipedia.org/wiki/Chinese_Character_Simplification_Scheme)
 - Unread characters and the reward: [CGTN](https://news.cgtn.com/news/3445444d35517a6333566d54/index.html) gives 100,000 yuan, the figure in the film; [*Smithsonian* magazine](https://www.smithsonianmag.com/smart-news/museum-offers-15000-letter-deciphering-oracle-bones-180964213/) gives another
 
+- The cat, in the Chinese edition: Li Shizhen, *Bencao Gangmu*, "貓，苗、茅二音，其名自呼" ([Wikisource](https://zh.wikisource.org/wiki/%E6%9C%AC%E8%8D%89%E7%B6%B1%E7%9B%AE_%28%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC%29/%E7%8D%B8%E4%B9%8B%E4%BA%8C)). 苗 as its sound half, and the word as an imitation of the call: [Wiktionary](https://en.wiktionary.org/wiki/%E8%B2%93)
+
 ## What is simplified
 
 - The bones in the film are drawings, not particular finds. The signs on Lady Hao's shell are real characters but not her inscription, whose text stands beside it in translation.
@@ -39,3 +42,4 @@ Checked in December 2026.
 - The signs on the unread bone are invented.
 - That 卜 imitated the sound of the crack is a common suggestion, not a certainty.
 - "Eight in ten" counts characters in dictionaries. Among the most common characters the share is smaller.
+- In the Chinese edition, 犭 is called a dog because it is the side form of 犬. In characters it marks four-legged animals in general. Li Shizhen also passes on another explanation, that cats protect the seedlings from mice; the film leaves it out.

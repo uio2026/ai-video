@@ -19,6 +19,8 @@ Show viewers who may not read Chinese how the characters work and why they look 
 - **Narration:** English, female voice (coin flip), synthesized with Kokoro's `bf_isabella`
 - **Subtitles:** English-Chinese
 
+There is also a [Chinese edition](#the-chinese-edition), *差点被喝掉的汉字*, with Mandarin narration and Chinese subtitles only.
+
 ## How it looks and sounds
 
 Every shot is a surface under a moving lamp. The shapes are drawn as flat layers, and a shader turns them into bone, bronze, bamboo, stone, paper, lead, wood or a screen, with carving, casting, ink and light. The old forms of the characters are real ones, taken from drawings on Wikimedia Commons. They are kept as distance fields, so they can be written stroke by stroke and one form can turn into the next. In the section on how characters are built, the part with the meaning is red and the part with the sound is blue.
@@ -57,6 +59,28 @@ Run one step with its name, for example `./build.ps1 sound export`. The steps ar
 | `score.py` | the music, the effects and the mix |
 | `assets.py` | the downloads |
 | `verify.py` | decodes the film and checks streams, motion, sound, captions, covers and picture quality |
+
+## The Chinese edition
+
+*差点被喝掉的汉字* ("The Writing That Was Nearly Drunk") is the same film for people who do read Chinese. Uio asked for it in December 2026, beside the original, which is unchanged. After a build it is `out/Dragon-Bones-zh.mp4` (1920 × 1080, 30 fps, stereo, open captions, 9:40) with its caption file `out/Dragon-Bones-zh.srt` and its four covers in `zh/`.
+
+- **Narration:** Mandarin, a female voice like the original's, invented for this edition with Qwen3-TTS from a written description
+- **Subtitles:** Chinese only. Labels in the pictures are Chinese only too. What is left in Latin letters is pinyin, the makers' names, and three exhibits: the word *knight*, the printer's alphabet and the keyboard
+
+What is different:
+
+- The example for the two halves of a character is 猫 (cat) and no longer 媽 (mother) with its horse. The meaning half is 犭, a dog, and the sound half is 苗, a seedling. Li Shizhen wrote in the *Bencao Gangmu*, the book of medicines that also lists dragon bone, that the cat calls its own name. 喵, 瞄 and 描 follow, the keyboard types *mao*, and the message in pictures is about the cat. The horse stays where the film shows how one character changed its look over three thousand years.
+- 猫 and its relatives are shown in the forms that are standard on the mainland, because the older 貓 has another animal on its left and not the dog.
+- The English pun on *I* and *eye* is now a duck sent for 呀, which people do write.
+- The whale is introduced with "pretend you have never seen this character", because these viewers have.
+
+It needs the original's downloads (`./build.ps1 assets` or `./build.sh assets`), the packages in `requirements.txt` with `pypinyin`, and Qwen3-TTS in its own Python environment. `zh/voice.py` uses the environment and the models that [You Have Arrived](../you-have-arrived-video/README.md#rebuild) sets up. Then one command builds it, on any system:
+
+```powershell
+python zh/make.py
+```
+
+The steps are `voice`, `sound`, `picture`, `covers`, `export` and `check`, and `python zh/make.py clean` removes what was rendered. `zh/script.py` holds the title and the narration, `zh/edition.py` the shots that differ. Everything else is drawn by the original's own code, which the edition loads without changing it.
 
 ## Choices
 

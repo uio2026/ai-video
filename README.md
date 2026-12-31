@@ -378,7 +378,7 @@ In 1930 Hilbert promised on the radio that mathematics will know everything, one
 
 ### Dragon Bones · 龙骨
 
-Three thousand years of Chinese characters for people who may not read any, told surface by surface: bone, bronze, bamboo, paper, lead and screens, each lit like an object in a museum. It opens with medicine that could write, shows why pictures run out at "because", and finds the way out in a bad joke that several civilizations made independently. The two halves of a character are taken apart until a viewer can read *whale*. A turtle walks through the whole film in the form its character had at the time. See [the film and production notes](2026-12/hanzi-video/).
+Three thousand years of Chinese characters for people who may not read any, told surface by surface: bone, bronze, bamboo, paper, lead and screens, each lit like an object in a museum. It opens with medicine that could write, shows why pictures run out at "because", and finds the way out in a bad joke that several civilizations made independently. The two halves of a character are taken apart until a viewer can read *whale*. A turtle walks through the whole film in the form its character had at the time. A second edition, *差点被喝掉的汉字*, is entirely in Chinese and takes apart 猫, the cat, which has a dog in it. See [the film and production notes](2026-12/hanzi-video/).
 
 ### A Very Small Cut · 一道小伤口
 
