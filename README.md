@@ -13,7 +13,7 @@ This is a showcase and not a ranking. Every film has its own subject, length and
 | Model | Coding tool | Films | Code only | Pictures | Footage | Recordings | Sampled instruments | Generated images |
 |---|---|---|---|---|---|---|---|---|
 | Claude Opus 5.5 | Claude Code | 27 | 8 | 19 | 4 | 2 | 3 | 0 |
-| Claude Opus 5.6 | Claude Code | 61 | 24 | 6 | 1 | 5 | 36 | 0 |
+| Claude Opus 5.6 | Claude Code | 62 | 24 | 6 | 1 | 5 | 37 | 0 |
 | `gpt-6-luna` | Codex | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
 | `gpt-6.2-astra` | Codex | 3 | 3 | 0 | 0 | 0 | 0 | 0 |
 | `gpt-6.3-astra` | Codex | 12 | 2 | 6 | 1 | 0 | 7 | 6 |
@@ -147,6 +147,11 @@ Origin says whose idea a film was:
 | 105 | **Nobody Is on Fire** · 没有人着火 | Science | why chillies burn without being hot, seen from the first bite to the milk through a heat camera, in which whatever hurts is blue | 4:54 | [`2026-12/chilli-video`](2026-12/chilli-video/) | Code + pictures + sampled instruments | Recommended | Claude Code | Claude Opus 5.6 | Finished |
 | 106 | **Until Somebody Comes** · 直到有人来 | Guide | what to do when somebody falls down and doesn't breathe normally, practised on a cushion while the film runs, with a red silk ribbon that only flies as long as somebody presses | ~6 min | [`2026-12/cpr-video`](2026-12/cpr-video/) | Code + sampled instruments | Recommended | Claude Code | Claude Opus 5.6 | Not started |
 | 107 | **A Hundred Thousand Sheep** · 十万只羊 | History & culture | how Alice Kober and Michael Ventris deciphered Linear B, on scraps of paper from cigarette cartons, up to the moment when the oldest Greek in the world turns out to be a list of livestock | ~6 min | [`2026-12/linear-b-video`](2026-12/linear-b-video/) | Code + sampled instruments | Recommended | Claude Code | Claude Opus 5.6 | Not started |
+| 108 | **Who Has the Key?** · 谁有钥匙？ | News | what people in tech discussed on Hacker News in December 2026, told as an Advent calendar of chocolate that is sorted by subject, with doors as big as their votes | 10:31 | [`2026-12/hn-2026-12-video`](2026-12/hn-2026-12-video/) | Code + sampled instruments | Requested | Claude Code | Claude Opus 5.6 | Finished |
+
+### Who Has the Key? · 谁有钥匙？
+
+Three knocks on a blue door, and nobody opens. December 2026 on Hacker News is an Advent calendar here, sorted by subject instead of by date, and each of its twelve doors is exactly as big as the votes of its stories. Behind them lies chocolate: a lock that snaps, a horse with somebody inside, dozens of AI agents at a wedding, seven prizes with three bites in them, a library that sinks into its shelves. One door was open before we came, one has another door behind it, and behind one there is no chocolate. The film was made with Claude and says so before it opens the door with that name. The biggest door isn't the loudest: it holds what people made. There is one more, very small, and it is there from the first picture on. Every claim is listed with its source. See [the film and production notes](2026-12/hn-2026-12-video/).
 
 ### Nobody Is on Fire · 没有人着火
 

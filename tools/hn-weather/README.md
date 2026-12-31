@@ -1,6 +1,6 @@
 # The Hacker News Weather · 黑客新闻天气预报
 
-The engine of a monthly film about [Hacker News](https://news.ycombinator.com/). It turns a month of stories into a weather map: every story with 200 points or more is a mountain, its height is its votes, and the weather over it is the number of comments per vote. Each month is a film folder of its own, `hn-YYYY-MM-video`, in the folder of the month in which it is made: December 2026 is made in January, so it is `2027-01/hn-2026-12-video`. The first is [November 2026](../../2026-12/hn-2026-11-video/).
+The engine of a monthly film about [Hacker News](https://news.ycombinator.com/). It turns a month of stories into a weather map: every story with 200 points or more is a mountain, its height is its votes, and the weather over it is the number of comments per vote. Each month is a film folder of its own, `hn-YYYY-MM-video`, in the folder of the month in which it is made: December 2026 is made in January, so it is `2027-01/hn-2026-12-video`. The first is [November 2026](../../2026-12/hn-2026-11-video/). December 2026 also has a film of a different kind, [Who Has the Key?](../../2026-12/hn-2026-12-video/), which does not use this engine.
 
 A running joke holds the series together: the forecaster is always wrong. Each film ends with a forecast for the next month, and the next film opens by checking it.
 
