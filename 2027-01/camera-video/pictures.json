@@ -1,0 +1,848 @@
+{
+ "street": {
+  "file": "Boulevard du Temple by Daguerre.jpg",
+  "size": [
+   3441,
+   2472
+  ],
+  "license": "Public domain",
+  "author": "Louis Daguerre"
+ },
+ "noon": {
+  "file": "Boulevard du Temple, midi, Daguerre.png",
+  "size": [
+   1200,
+   859
+  ],
+  "license": "Public domain",
+  "author": "Louis Daguerre"
+ },
+ "man": {
+  "file": "Daguerre 2.jpg",
+  "size": [
+   1560,
+   2112
+  ],
+  "license": "Public domain",
+  "author": "Louis Daguerre"
+ },
+ "duomo": {
+  "file": "Duomo 2025.jpg",
+  "size": [
+   5205,
+   3718
+  ],
+  "license": "CC BY 4.0",
+  "author": "sagesolar"
+ },
+ "encyclo": {
+  "file": "Camera obscura.png",
+  "size": [
+   3530,
+   5600
+  ],
+  "license": "Public domain",
+  "author": "Denis Diderot / Jean Le Rond d'Alembert"
+ },
+ "alhazen": {
+  "file": "Ibn al-Haytham crop.jpg",
+  "size": [
+   710,
+   939
+  ],
+  "license": "Public domain",
+  "author": "Adolph Boÿ, engraved by Jeremias Falck. Used as the frontispiece to Johannes Hevelius, Sel"
+ },
+ "alhazen_eye": {
+  "file": "Alhazen1652.png",
+  "size": [
+   540,
+   600
+  ],
+  "license": "Public domain",
+  "author": "Copy of the Kitab al-Manazir (MS Fatih 3212, vol. 1, fol. 81b, Süleimaniye Mosque Library,"
+ },
+ "kircher": {
+  "file": "1646 Athanasius Kircher - Camera obscura.jpg",
+  "size": [
+   2604,
+   1487
+  ],
+  "license": "Public domain",
+  "author": "Athanasius Kircher"
+ },
+ "thai": {
+  "file": "เงาสะท้อนพระธาตุลำปางหลวง.jpg",
+  "size": [
+   5184,
+   3456
+  ],
+  "license": "CC BY-SA 4.0",
+  "author": "Pitchayawat"
+ },
+ "gemma": {
+  "file": "1545 gemma frisius - camera-obscura-sonnenfinsternis 1545-650x337.jpg",
+  "size": [
+   650,
+   337
+  ],
+  "license": "Public domain",
+  "author": "Leonardo da Vinci"
+ },
+ "leaves": {
+  "file": "Solar eclipse crescent projections on Cowrock Mountain, GA - August 21, 2017.jpg",
+  "size": [
+   3837,
+   2558
+  ],
+  "license": "CC BY-SA 4.0",
+  "author": "Zeete"
+ },
+ "prague": {
+  "file": "Camera obscura Prague.jpg",
+  "size": [
+   1500,
+   1000
+  ],
+  "license": "CC BY 3.0",
+  "author": "Gampe"
+ },
+ "barbaro": {
+  "file": "Daniele Barbaro.jpg",
+  "size": [
+   5350,
+   6102
+  ],
+  "license": "Public domain",
+  "author": "Paolo Veronese"
+ },
+ "box18": {
+  "file": "Camera Obscura box18thCentury.jpg",
+  "size": [
+   738,
+   648
+  ],
+  "license": "Public domain",
+  "author": "unknown illustrator"
+ },
+ "museum": {
+  "file": "Camerae-obscurae.jpg",
+  "size": [
+   1974,
+   1313
+  ],
+  "license": "CC BY-SA 3.0",
+  "author": "Edal Anton Lefterov"
+ },
+ "niepce": {
+  "file": "Posthumous portrait of Nicéphore Niépce.jpg",
+  "size": [
+   1240,
+   1547
+  ],
+  "license": "Public domain",
+  "author": "Léonard François Berger"
+ },
+ "heliograph": {
+  "file": "Untitled (point de vue), Niépce 1827 — HRC 2020 (cropped).jpg",
+  "size": [
+   4530,
+   3810
+  ],
+  "license": "Public domain",
+  "author": "Nicéphore Niépce"
+ },
+ "legras": {
+  "file": "View from the Window at Le Gras, Joseph Nicéphore Niépce.jpg",
+  "size": [
+   2597,
+   1805
+  ],
+  "license": "Public domain",
+  "author": "Joseph Nicéphore Niépce"
+ },
+ "daguerre": {
+  "file": "Louis Jacques Mandé Daguerre 1844 Thiesson.jpg",
+  "size": [
+   1934,
+   2559
+  ],
+  "license": "Public domain",
+  "author": "E. Thiesson"
+ },
+ "atelier": {
+  "file": "Daguerreotype Daguerre Atelier 1837.jpg",
+  "size": [
+   800,
+   583
+  ],
+  "license": "Public domain",
+  "author": "Louis Daguerre"
+ },
+ "notredame": {
+  "file": "Daguerre Notre Dame et lÎle de la-Cité vers 1838.jpg",
+  "size": [
+   800,
+   597
+  ],
+  "license": "Public domain",
+  "author": "Louis Daguerre"
+ },
+ "daguerreplate": {
+  "file": "Susse Frères Daguerreotype camera 1839.jpg",
+  "size": [
+   1738,
+   1385
+  ],
+  "license": "Public domain",
+  "author": "Liudmila & Nelson"
+ },
+ "lattice": {
+  "file": "Latticed window at lacock abbey 1835.jpg",
+  "size": [
+   489,
+   638
+  ],
+  "license": "Public domain",
+  "author": "William Fox Talbot (1800-1877)"
+ },
+ "nelson": {
+  "file": "Henry Fox Talbot - The Building of Nelson^s Column - B2018.20.3 - Yale Center for British Art.jpg",
+  "size": [
+   1920,
+   1601
+  ],
+  "license": "CC0",
+  "author": ""
+ },
+ "cornelius": {
+  "file": "1839 Self-portrait by Robert Cornelius (cropped).jpg",
+  "size": [
+   1654,
+   2099
+  ],
+  "license": "Public domain",
+  "author": "Robert Cornelius"
+ },
+ "headrest": {
+  "file": "Device to hold heads during Daguerreotype exposure.JPG",
+  "size": [
+   1200,
+   1600
+  ],
+  "license": "Public domain",
+  "author": "Roi Boshi"
+ },
+ "brady": {
+  "file": "Daguerreotype tintype photographer model studio table brady stand cast iron portrait photos.jpg",
+  "size": [
+   2314,
+   1376
+  ],
+  "license": "Public domain",
+  "author": "Composite assembled by Cramyourspam, vintage photos by Anonymous 1864 photographer, Anonym"
+ },
+ "chopin": {
+  "file": "Frederic Chopin photo.jpeg",
+  "size": [
+   1180,
+   1664
+  ],
+  "license": "Public domain",
+  "author": "Louis-Auguste Bisson"
+ },
+ "wellington": {
+  "file": "Portrait of the Duke of Wellington, 1844, by Antoine Claudet.jpg",
+  "size": [
+   1912,
+   2480
+  ],
+  "license": "Public domain",
+  "author": "Antoine Claudet"
+ },
+ "jackson": {
+  "file": "Andrew Jackson Daguerreotype.jpg",
+  "size": [
+   1200,
+   1370
+  ],
+  "license": "Public domain",
+  "author": "Unidentified photographer."
+ },
+ "veteran": {
+  "file": "1860 Anonyme Un vétéran et sa femme Ambrotype.jpg",
+  "size": [
+   2172,
+   2868
+  ],
+  "license": "Public domain",
+  "author": "Unknown authorUnknown author"
+ },
+ "willy": {
+  "file": "'Willy' smiling. Mary Dillwyn Col. 1853.jpg",
+  "size": [
+   372,
+   544
+  ],
+  "license": "Public domain",
+  "author": "Mary Dillwyn"
+ },
+ "sydneyneg": {
+  "file": "North Sydney and Sydney Harbour, by C Bayliss B Holtermann, 1875, XR 45a.jpg",
+  "size": [
+   3500,
+   2490
+  ],
+  "license": "Public domain",
+  "author": "Charles Bayliss / Bernhardt Holtermann"
+ },
+ "van": {
+  "file": "Roger Fenton's waggon.jpg",
+  "size": [
+   3135,
+   3300
+  ],
+  "license": "Public domain",
+  "author": "Roger Fenton (1819–1869)"
+ },
+ "valley": {
+  "file": "Valley of the shadow of death.jpg",
+  "size": [
+   5635,
+   4317
+  ],
+  "license": "Public domain",
+  "author": "Roger Fenton"
+ },
+ "plates": {
+  "file": "Eastman glass plates.jpg",
+  "size": [
+   2421,
+   3079
+  ],
+  "license": "CC BY-SA 4.0",
+  "author": "Jill House"
+ },
+ "shutter1875": {
+  "file": "Camera shutter 1875 by A A Pearson, Leeds City Museum.jpg",
+  "size": [
+   3072,
+   2304
+  ],
+  "license": "CC BY-SA 4.0",
+  "author": "Chemical Engineer"
+ },
+ "focalplane": {
+  "file": "Focal-plane shutter.jpg",
+  "size": [
+   2202,
+   1986
+  ],
+  "license": "CC BY-SA 3.0",
+  "author": "Hustvedt"
+ },
+ "muybridge": {
+  "file": "Portrait of Eadweard Muybridge seated at base of tree (1872).jpg",
+  "size": [
+   1076,
+   1386
+  ],
+  "license": "Public domain",
+  "author": "Carleton Watkins"
+ },
+ "apparatus": {
+  "file": "Muybridge's Apparatus for Photographing Objects in Motion.jpg",
+  "size": [
+   3000,
+   2250
+  ],
+  "license": "CC0",
+  "author": "Smithsonian Museum of American History"
+ },
+ "sallie": {
+  "file": "Eadweard Muybridge-Sallie Gardner 1878.jpg",
+  "size": [
+   4352,
+   2713
+  ],
+  "license": "Public domain",
+  "author": "Eadweard Muybridge"
+ },
+ "gericault": {
+  "file": "Le Derby de 1821 à Epsom - Théodore Géricault - Musée du Louvre Peintures MI 708.jpg",
+  "size": [
+   3759,
+   2743
+  ],
+  "license": "Public domain",
+  "author": "Théodore Géricault"
+ },
+ "rochester": {
+  "file": "Eastman Kodak HQ 1900.jpg",
+  "size": [
+   4439,
+   3409
+  ],
+  "license": "Public domain",
+  "author": "Detroit Publishing Company"
+ },
+ "snap1": {
+  "file": "Children paddling in the sea (2781022096).jpg",
+  "size": [
+   1187,
+   1200
+  ],
+  "license": "No restrictions",
+  "author": "National Media Museum from UK"
+ },
+ "barnack": {
+  "file": "Oskar Barnack.jpg",
+  "size": [
+   1035,
+   1457
+  ],
+  "license": "Public domain",
+  "author": "Oskar Barnack, Germany"
+ },
+ "urleica": {
+  "file": "Ur-Leica IMG 0259.JPG",
+  "size": [
+   3087,
+   2055
+  ],
+  "license": "CC BY-SA 2.0 fr",
+  "author": "Rama"
+ },
+ "wetzlar": {
+  "file": "1914 Oskar Barnack Wetzlar Eisenmarkt.jpg",
+  "size": [
+   2072,
+   1396
+  ],
+  "license": "Public domain",
+  "author": "Oskar Barnack (died 1936, in Bad Nauheim, Germany)"
+ },
+ "cutaway": {
+  "file": "Nikon SLR Camera cutaway.jpg",
+  "size": [
+   3000,
+   2219
+  ],
+  "license": "CC BY-SA 4.0",
+  "author": "Martin Vorel"
+ },
+ "land": {
+  "file": "Edwin H. Land, founder, Polaroid (cropped).jpg",
+  "size": [
+   1196,
+   1593
+  ],
+  "license": "Public domain",
+  "author": "Gotfryd, Bernard, photographer"
+ },
+ "model95": {
+  "file": "Polaroid Land Camera Model 95 - MIT Museum - DSC03766.JPG",
+  "size": [
+   3648,
+   5472
+  ],
+  "license": "CC0",
+  "author": "Daderot"
+ },
+ "ribbon": {
+  "file": "Tartan Ribbon.jpg",
+  "size": [
+   1100,
+   900
+  ],
+  "license": "Public domain",
+  "author": "James Clerk Maxwell"
+ },
+ "emir": {
+  "file": "Prokudin-Gorskii-19.jpg",
+  "size": [
+   3307,
+   2859
+  ],
+  "license": "Public domain",
+  "author": "Sergei Prokudin-Gorskii"
+ },
+ "kirgiz": {
+  "file": "Prokudin-Gorskii-18.jpg",
+  "size": [
+   2866,
+   2664
+  ],
+  "license": "Public domain",
+  "author": "Sergei Prokudin-Gorskii"
+ },
+ "tea": {
+  "file": "Group of workers harvesting tea Chakva Prokudin-Gorsky.jpg",
+  "size": [
+   3232,
+   2829
+  ],
+  "license": "Public domain",
+  "author": "Sergei Prokudin-Gorskii"
+ },
+ "lumiere": {
+  "file": "Lumière brothers.jpg",
+  "size": [
+   5702,
+   7460
+  ],
+  "license": "Public domain",
+  "author": "Unknown authorUnknown author"
+ },
+ "starch": {
+  "file": "Microphoto of Autochrome plate.jpg",
+  "size": [
+   800,
+   728
+  ],
+  "license": "CC0",
+  "author": "Janke"
+ },
+ "eiffel": {
+  "file": "Tour Eiffel autochrome collection Albert Kahn museum.jpg",
+  "size": [
+   2821,
+   3819
+  ],
+  "license": "Public domain",
+  "author": "Auguste Léon"
+ },
+ "walden": {
+  "file": "NBSFirstScanImageRestored.jpg",
+  "size": [
+   4869,
+   5933
+  ],
+  "license": "Public domain",
+  "author": "Russell A. Kirsch"
+ },
+ "ccd": {
+  "file": "IECCD55-20.jpg",
+  "size": [
+   2223,
+   1457
+  ],
+  "license": "CC0",
+  "author": "Olli Niemitalo"
+ },
+ "sasson": {
+  "file": "Steve sasson.jpg",
+  "size": [
+   1156,
+   1542
+  ],
+  "license": "CC BY 3.0",
+  "author": "Aljawad"
+ },
+ "sassoncam": {
+  "file": "Kodak Sasson BL.jpg",
+  "size": [
+   1587,
+   1686
+  ],
+  "license": "CC BY-SA 4.0",
+  "author": "Bertrand Labévue"
+ },
+ "bayer": {
+  "file": "An RGGB Bayer Colour Filter on a 1980's vintage Sony PAL Camcorder CCD.png",
+  "size": [
+   1369,
+   1054
+  ],
+  "license": "CC BY-SA 3.0",
+  "author": "Binarysequence"
+ },
+ "jpl": {
+  "file": "Active pixel sensor prototype.jpg",
+  "size": [
+   520,
+   420
+  ],
+  "license": "Public domain",
+  "author": "Uploaded by Michael Schmid"
+ },
+ "cmos": {
+  "file": "CMOS image sensor chip-scale package oblique.jpg",
+  "size": [
+   4602,
+   4963
+  ],
+  "license": "CC BY-SA 4.0",
+  "author": "Phiarc"
+ },
+ "eht": {
+  "file": "Event Horizon Telescope Collaboration (testing-general-relativity-with-the-event-horizon).jpg",
+  "size": [
+   2358,
+   1762
+  ],
+  "license": "CC BY 4.0",
+  "author": "D. Marrone/UofA"
+ },
+ "m87days": {
+  "file": "Apjlab0e85f15 EHT-images-M87-four-days.jpg",
+  "size": [
+   2170,
+   514
+  ],
+  "license": "CC BY 3.0",
+  "author": "The Event Horizon Telescope Collaboration"
+ },
+ "m87": {
+  "file": "Black hole - Messier 87 crop max res.jpg",
+  "size": [
+   4320,
+   4320
+  ],
+  "license": "CC BY 4.0",
+  "author": "Event Horizon Telescope, uploader cropped and converted TIF to JPG"
+ },
+ "sgr": {
+  "file": "Sag A*.jpg",
+  "size": [
+   4076,
+   4076
+  ],
+  "license": "CC BY 4.0",
+  "author": "EHT Collaboration"
+ },
+ "mozi": {
+  "file": "Mozi.jpg",
+  "size": [
+   268,
+   355
+  ],
+  "license": "Public domain",
+  "author": "Iflwlou"
+ },
+ "descartes": {
+  "file": "1755 james ayscough.jpg",
+  "size": [
+   4456,
+   2640
+  ],
+  "license": "Public domain",
+  "author": "James Ayscough"
+ },
+ "collodion": {
+  "file": "Colodión húmedo, collodion wet plate process, el colodión se vierte en una placa de vidrio, IPCE, Madrid, España.jpg",
+  "size": [
+   4896,
+   3672
+  ],
+  "license": "CC BY-SA 4.0",
+  "author": "CARLOS TEIXIDOR CADENAS"
+ },
+ "niepcecam": {
+  "file": "Nicéphore Niépce camera, c. 1820-1830 - Musée Nicéphore Niépce - DSC06018.JPG",
+  "size": [
+   4320,
+   3240
+  ],
+  "license": "Public domain",
+  "author": "Daderot"
+ },
+ "saone": {
+  "file": "Maison Niépce 004.JPG",
+  "size": [
+   1600,
+   1200
+  ],
+  "license": "CC BY-SA 3.0",
+  "author": "Arnaud 25"
+ },
+ "boulevards": {
+  "file": "A View of the Boulevards at Paris.jpg",
+  "size": [
+   3007,
+   2214
+  ],
+  "license": "Public domain",
+  "author": "William Henry Fox Talbot"
+ },
+ "kodak1": {
+  "file": "Kodak nr 1.jpg",
+  "size": [
+   3992,
+   4024
+  ],
+  "license": "CC0",
+  "author": "Bronger"
+ },
+ "kodakad2": {
+  "file": "Kodak Handcamera Anzeige 1888.jpg",
+  "size": [
+   611,
+   781
+  ],
+  "license": "Public domain",
+  "author": "Unknown authorUnknown author"
+ },
+ "eastman": {
+  "file": "George Eastman founder of Eastman Kodak Company.jpg",
+  "size": [
+   6879,
+   10787
+  ],
+  "license": "Public domain",
+  "author": "Paul Nadar"
+ },
+ "maxwell": {
+  "file": "YoungJamesClerkMaxwell.jpg",
+  "size": [
+   2417,
+   3000
+  ],
+  "license": "Public domain",
+  "author": "Unknown authorUnknown author"
+ },
+ "archer": {
+  "file": "Rochester Cathedral, England by Frederick Scott Archer.jpg",
+  "size": [
+   669,
+   768
+  ],
+  "license": "Public domain",
+  "author": "Frederick Scott Archer"
+ },
+ "seac": {
+  "file": "SEACComputer 031.jpg",
+  "size": [
+   5933,
+   4869
+  ],
+  "license": "Public domain",
+  "author": "National Institute of Standards and Technology"
+ },
+ "place": {
+  "file": "Paris - 2017-12-01 - Place de la République - 5517.jpg",
+  "size": [
+   4215,
+   3165
+  ],
+  "license": "CC BY 4.0",
+  "author": "Pierre-Selim Huard"
+ },
+ "potatoes": {
+  "file": "Prokudin-Gorskii-39.jpg",
+  "size": [
+   3306,
+   2664
+  ],
+  "license": "Public domain",
+  "author": "Sergei Prokudin-Gorskii"
+ },
+ "pgself": {
+  "file": "Prokudin-Gorskii-12.jpg",
+  "size": [
+   3284,
+   2993
+  ],
+  "license": "Public domain",
+  "author": "Unknown authorUnknown author, digital rendering for the Library of Congress by Walter Fran"
+ },
+ "petzval": {
+  "file": "Joseph Petzval.jpg",
+  "size": [
+   467,
+   665
+  ],
+  "license": "Public domain",
+  "author": "Adolf Dauthage"
+ },
+ "mania": {
+  "file": "Theodore Maurisset (French, active about 1839) - Daguerreotypomania - Google Art Project.jpg",
+  "size": [
+   4365,
+   3199
+  ],
+  "license": "Public domain",
+  "author": "Théodore Maurisset"
+ },
+ "earthrise": {
+  "file": "NASA-Apollo8-Dec24-Earthrise.jpg",
+  "size": [
+   2400,
+   2400
+  ],
+  "license": "Public domain",
+  "author": "NASA/Bill Anders"
+ },
+ "curiosity": {
+  "file": "PIA16239 High-Resolution Self-Portrait by Curiosity Rover Arm Camera square.jpg",
+  "size": [
+   5233,
+   5233
+  ],
+  "license": "Public domain",
+  "author": "NASA/JPL-Caltech/Malin Space Science Systems Derivative work including grading, distortion"
+ },
+ "snap3": {
+  "file": "Baby elephant at the zoo (2781021952).jpg",
+  "size": [
+   1200,
+   1184
+  ],
+  "license": "No restrictions",
+  "author": "National Media Museum from UK"
+ },
+ "snap4": {
+  "file": "Two young girls (2781022364).jpg",
+  "size": [
+   1183,
+   1200
+  ],
+  "license": "Public domain",
+  "author": "National Media Museum from UK"
+ },
+ "snap5": {
+  "file": "Girl looking in a rock pool (2780164291).jpg",
+  "size": [
+   1194,
+   1200
+  ],
+  "license": "No restrictions",
+  "author": "National Media Museum from UK"
+ },
+ "sydney": {
+  "file": "North Sydney and Sydney Harbour, by C Bayliss B Holtermann, 1875, XR 45a positive.jpg",
+  "size": [
+   3500,
+   2490
+  ],
+  "license": "Public domain",
+  "author": "Charles Bayliss Bernhardt Holtermann"
+ },
+ "door": {
+  "file": "-Dandelion Seeds- MET DP106960.jpg",
+  "size": [
+   2935,
+   3818
+  ],
+  "license": "Public domain",
+  "author": "William Henry Fox Talbot"
+ },
+ "talbot": {
+  "file": "Talbot by Claudet.jpg",
+  "size": [
+   888,
+   1055
+  ],
+  "license": "Public domain",
+  "author": "Antoine Claudet"
+ },
+ "selfie": {
+  "file": "Bill Nye, Barack Obama and Neil deGrasse Tyson selfie 2014.jpg",
+  "size": [
+   1162,
+   929
+  ],
+  "license": "Public domain",
+  "author": "Pete Souza, The White House"
+ }
+}

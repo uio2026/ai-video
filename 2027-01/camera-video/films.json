@@ -1,0 +1,20 @@
+{
+ "pentax": {
+  "file": "Pentax-K1000-shutter.ogv",
+  "size": [
+   1280,
+   720
+  ],
+  "license": "CC BY 3.0",
+  "author": "Sebastian Oliva"
+ },
+ "prontor": {
+  "file": "VID20240601163749.mp4.webm",
+  "size": [
+   1920,
+   1080
+  ],
+  "license": "CC0",
+  "author": "Jærv"
+ }
+}

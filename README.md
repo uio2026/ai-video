@@ -13,7 +13,7 @@ This is a showcase and not a ranking. Every film has its own subject, length and
 | Model | Coding tool | Films | Code only | Pictures | Footage | Recordings | Sampled instruments | Generated images |
 |---|---|---|---|---|---|---|---|---|
 | Claude Opus 5.5 | Claude Code | 27 | 8 | 19 | 4 | 2 | 3 | 0 |
-| Claude Opus 5.6 | Claude Code | 66 | 24 | 8 | 1 | 5 | 41 | 0 |
+| Claude Opus 5.6 | Claude Code | 67 | 24 | 9 | 2 | 5 | 42 | 0 |
 | `gpt-6-luna` | Codex | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
 | `gpt-6.2-astra` | Codex | 3 | 3 | 0 | 0 | 0 | 0 | 0 |
 | `gpt-6.3-astra` | Codex | 12 | 2 | 6 | 1 | 0 | 7 | 6 |
@@ -155,7 +155,11 @@ Origin says whose idea a film was:
 | 113 | **Catherine the Great in Ten Portraits** · 叶卡捷琳娜大帝：十幅肖像 · Екатерина Великая в десяти портретах | History & culture | the life of Catherine II in depth, in Russian, told through real portraits, her own letters and the places as they are today, and through what each portrait leaves out | 15:52 | [`2027-01/catherine-portraits-video`](2027-01/catherine-portraits-video/) | Code + pictures + sampled instruments | Requested | Claude Code | Claude Opus 5.6 | Finished |
 | 114 | **The Renaissance** · 文艺复兴 | History & culture | what the Renaissance was, why it began where and when it did, and what of it is still with us | to be decided | [`2027-01/renaissance-video`](2027-01/renaissance-video/) | Code + pictures + sampled instruments | Requested | Claude Code | Claude Opus 5.6 | Not started |
 | 115 | **Flowers, from the Outside In** · 花：从外向里看 | Science | what a flower is, when it opens, who it is for, where flowers came from and what people have made of them, told by taking one apart ring by ring, in real photographs and footage | ~15 min | [`2027-01/flowers-video`](2027-01/flowers-video/) | Code + pictures + footage + sampled instruments | Requested | Claude Code | Claude Opus 5.6 | Not started |
-| 116 | **The Camera: How It Works and Where It Came From** · 相机：原理与历史 | Science | how a camera makes a picture, and its history from the dark room with a hole in the wall to the phone | to be decided | [`2027-01/camera-video`](2027-01/camera-video/) | Code + pictures + sampled instruments | Requested | Claude Code | Claude Opus 5.6 | Not started |
+| 116 | **Hold Still: How the Camera Works and Where It Came From** · 别动！相机的原理与历史 | Science | a camera built from nothing, one part at a time, with the people who needed each part, in real photographs and a studio with one pair of red boots, by a film that leaves its own shutter open until the end | 15:40 | [`2027-01/camera-video`](2027-01/camera-video/) | Code + pictures + footage + sampled instruments | Requested | Claude Code | Claude Opus 5.6 | Finished |
+
+### Hold Still: How the Camera Works and Where It Came From · 别动！相机的原理与历史
+
+One of the busiest streets in Paris, around 1838, and it is empty. Everybody moved, and the plate was too slow for them, except for one man who was having his boots polished. From there the film builds a camera out of nothing, one part at a time: a dark box, a hole, an old man's spectacle lens, asphalt, silver, blades, a roll of film, potatoes, and a chip that counts light. Each part is there because somebody had a problem, and each one has to photograph the same pair of red rubber boots, which turn black for eighty years because the early plates can't see red. Real daguerreotypes, snapshots and machines stand beside a studio with one soft light. The narrator has opened a shutter at the beginning and asks us to forget about it. At the end she closes it and adds up every frame of the film. It looks like nothing, so she develops it. Uio asked for a film about the camera, both how it works and its history.
 
 ### Catherine the Great in Ten Portraits · 叶卡捷琳娜大帝：十幅肖像
 

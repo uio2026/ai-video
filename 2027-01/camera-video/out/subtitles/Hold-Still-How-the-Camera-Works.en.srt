@@ -1,0 +1,875 @@
+1
+00:00:01,700 --> 00:00:04,320
+This is one of the busiest streets in Paris.
+
+2
+00:00:04,320 --> 00:00:08,036
+It’s eight o’clock on a spring morning, around 1838.
+
+3
+00:00:08,386 --> 00:00:12,686
+There should be carriages here, and crowds, and people selling things.
+
+4
+00:00:12,686 --> 00:00:14,277
+So where is everybody?
+
+5
+00:00:15,027 --> 00:00:17,987
+They’re all there. They’re just moving.
+
+6
+00:00:17,987 --> 00:00:20,787
+The camera had to stare at this street for several minutes,
+
+7
+00:00:20,787 --> 00:00:23,503
+and whatever moved was gone before it had noticed.
+
+8
+00:00:23,853 --> 00:00:29,313
+Except here. Down in the corner, a man has stopped to have his boots polished.
+
+9
+00:00:29,313 --> 00:00:31,834
+He stood still, and so he stayed.
+
+10
+00:00:32,284 --> 00:00:34,904
+He’s probably the first person in any photograph.
+
+11
+00:00:34,904 --> 00:00:37,615
+Nobody knows his name, and he never found out.
+
+12
+00:00:37,965 --> 00:00:42,445
+As for the one doing the polishing, some people think it’s really a water pump.
+
+13
+00:00:42,445 --> 00:00:45,392
+In that case, it was very good at holding still, too.
+
+14
+00:00:45,842 --> 00:00:49,782
+In October 2026, Paris put up a plaque on the spot.
+
+15
+00:00:49,782 --> 00:00:52,245
+It calls them an unforeseen detail.
+
+16
+00:00:59,195 --> 00:01:03,295
+We’re going to build a camera, from nothing, one part at a time.
+
+17
+00:01:03,295 --> 00:01:05,960
+Every part is there because somebody had a problem.
+
+18
+00:01:06,310 --> 00:01:11,870
+And one more thing. I’ve just opened a shutter, and I’m going to leave it open until the end.
+
+19
+00:01:11,870 --> 00:01:13,322
+Please forget about it.
+
+20
+00:01:14,872 --> 00:01:17,352
+This is our model. Red rubber boots.
+
+21
+00:01:17,352 --> 00:01:20,961
+They don’t need polishing, and they are extremely good at holding still.
+
+22
+00:01:21,411 --> 00:01:24,491
+Light falls on them, and flies off in every direction.
+
+23
+00:01:24,491 --> 00:01:29,435
+Some of it lands on this sheet of paper. So why is there no picture on the paper?
+
+24
+00:01:29,885 --> 00:01:33,945
+Because every spot on the paper gets a little light from every part of the boots.
+
+25
+00:01:33,945 --> 00:01:37,390
+All the pictures are there at once, and together they look like nothing.
+
+26
+00:01:38,840 --> 00:01:42,420
+So we take nearly all of the light away. A dark box,
+
+27
+00:01:42,420 --> 00:01:45,266
+and in the front of it, one small hole.
+
+28
+00:01:45,816 --> 00:01:49,596
+Now the light from the top of a boot can reach only one place.
+
+29
+00:01:49,596 --> 00:01:51,936
+The light from the toe can only reach another.
+
+30
+00:01:51,936 --> 00:01:55,885
+And because the rays cross in the hole, the picture is upside down.
+
+31
+00:01:56,535 --> 00:02:00,735
+No lens, no film, no battery. A box with a hole in it.
+
+32
+00:02:00,735 --> 00:02:02,813
+That is already a camera.
+
+33
+00:02:04,263 --> 00:02:08,343
+It’s so simple that nobody invented it. People noticed it.
+
+34
+00:02:08,343 --> 00:02:14,073
+In China, more than two thousand years ago, the followers of Mozi wrote down why the picture turns over.
+
+35
+00:02:14,523 --> 00:02:19,303
+In Cairo, about a thousand years ago, Ibn al-Haytham worked it out with lamps,
+
+36
+00:02:19,303 --> 00:02:21,423
+and called it the dark room.
+
+37
+00:02:21,423 --> 00:02:24,029
+In Latin, that became camera obscura.
+
+38
+00:02:24,379 --> 00:02:26,679
+So the word camera just means room.
+
+39
+00:02:26,679 --> 00:02:29,442
+We kept the room, and forgot the dark.
+
+40
+00:02:29,992 --> 00:02:34,472
+You own two of them, by the way. In each of your eyes the picture is standing on its head,
+
+41
+00:02:34,472 --> 00:02:36,846
+and your brain has never mentioned it.
+
+42
+00:02:37,396 --> 00:02:43,036
+It still happens by itself. This is a temple in Thailand. There’s a small hole in the wall,
+
+43
+00:02:43,036 --> 00:02:46,296
+and the pagoda outside is hanging upside down in the dark.
+
+44
+00:02:46,746 --> 00:02:50,586
+In 1544 Gemma Frisius used one in Louvain to watch an eclipse,
+
+45
+00:02:50,586 --> 00:02:52,656
+and to keep his eyesight.
+
+46
+00:02:53,106 --> 00:02:58,086
+And look what’s in it. Colour. Movement. Every single leaf.
+
+47
+00:02:58,086 --> 00:03:03,775
+A picture that has everything, except a memory. Cover the hole, and it never happened.
+
+48
+00:03:05,425 --> 00:03:08,725
+It has one other flaw. It’s terribly dark.
+
+49
+00:03:08,725 --> 00:03:13,662
+So make the hole bigger. Now it’s bright, and you can’t tell what it is.
+
+50
+00:03:14,112 --> 00:03:19,312
+Small hole: sharp, but dark. Big hole: bright, but blurred.
+
+51
+00:03:19,312 --> 00:03:21,728
+For a long time, that was the choice.
+
+52
+00:03:23,078 --> 00:03:29,038
+Then in 1568, a Venetian called Daniele Barbaro told his readers to take a lens
+
+53
+00:03:29,038 --> 00:03:32,340
+from an old man’s spectacles, and put it in the hole.
+
+54
+00:03:32,890 --> 00:03:36,290
+Glass bends light, and this shape bends it most at the edge.
+
+55
+00:03:36,290 --> 00:03:41,980
+So all the light that left one point of the boot meets again in one point, however big the hole is.
+
+56
+00:03:42,530 --> 00:03:44,490
+And that’s what a lens is for.
+
+57
+00:03:44,490 --> 00:03:47,436
+It lets you have a big hole, and a sharp picture.
+
+58
+00:03:47,886 --> 00:03:52,926
+But only at one distance. Everything nearer or farther away is a blur,
+
+59
+00:03:52,926 --> 00:03:55,723
+so from now on, somebody has to focus.
+
+60
+00:03:56,173 --> 00:03:59,493
+And when there’s light to spare, you can make the hole small again,
+
+61
+00:03:59,493 --> 00:04:02,253
+with a ring of metal blades. That’s the aperture.
+
+62
+00:04:02,253 --> 00:04:04,847
+The smaller it is, the more of the picture is sharp.
+
+63
+00:04:05,397 --> 00:04:11,197
+For two and a half centuries painters carried boxes like this about, and traced the picture by hand.
+
+64
+00:04:11,197 --> 00:04:14,875
+Everything was ready. Only the paper couldn’t remember anything.
+
+65
+00:04:16,625 --> 00:04:23,645
+Burgundy, 1826 or 1827. Nicéphore Niépce coats a metal plate with a kind of asphalt,
+
+66
+00:04:23,645 --> 00:04:26,800
+puts it in the box, and points the box out of his window.
+
+67
+00:04:27,250 --> 00:04:31,570
+Where the light falls, the asphalt goes hard. He washes the rest away,
+
+68
+00:04:31,570 --> 00:04:33,392
+and he is left with this.
+
+69
+00:04:34,142 --> 00:04:39,182
+Look at it from the right side, and there’s a roof, and a tower, and a yard.
+
+70
+00:04:39,182 --> 00:04:42,322
+It’s the oldest photograph from a camera that still exists.
+
+71
+00:04:42,772 --> 00:04:46,192
+It took at least eight hours, and perhaps several days.
+
+72
+00:04:46,192 --> 00:04:49,726
+That’s why the sun is shining on both sides of the yard at once.
+
+73
+00:04:50,276 --> 00:04:54,376
+So now the picture has a memory. But it has cost us the colour.
+
+74
+00:04:54,376 --> 00:04:59,163
+The boots are still red. You’ll have to take my word for it, for about eighty years.
+
+75
+00:05:00,913 --> 00:05:06,493
+His partner was called Louis Daguerre. He ran a theatre of illusions, and he was in a hurry.
+
+76
+00:05:06,493 --> 00:05:10,133
+He took a plate of polished silver, and made it sensitive with iodine.
+
+77
+00:05:10,583 --> 00:05:16,363
+Now comes the strange part. After a few minutes he takes the plate out, and there is nothing on it.
+
+78
+00:05:16,363 --> 00:05:20,492
+Then he holds it over warm mercury, and Paris comes out of the metal.
+
+79
+00:05:21,142 --> 00:05:25,242
+The picture had been there all along, much too faint for anybody to see.
+
+80
+00:05:25,242 --> 00:05:29,645
+It’s called a latent image. Please remember that. We’re going to need it.
+
+81
+00:05:30,195 --> 00:05:35,355
+Photographic film does the same thing. It’s full of tiny crystals of a silver salt.
+
+82
+00:05:35,355 --> 00:05:41,097
+Where light hits one, it knocks a few atoms of silver loose. About four are enough.
+
+83
+00:05:41,547 --> 00:05:47,907
+Nobody could ever see four atoms. But the developer finds them, and turns the whole crystal into silver.
+
+84
+00:05:47,907 --> 00:05:50,605
+That makes the trace about a billion times stronger.
+
+85
+00:05:51,255 --> 00:05:57,175
+In August 1839, France gave his invention to the whole world, for nothing.
+
+86
+00:05:57,175 --> 00:06:01,852
+Except to England, where his agent had taken out a patent five days earlier.
+
+87
+00:06:02,302 --> 00:06:06,082
+But each plate was one picture, and there was no second one.
+
+88
+00:06:06,082 --> 00:06:08,722
+In England, Henry Talbot was working on paper,
+
+89
+00:06:08,722 --> 00:06:14,307
+and his pictures came out the wrong way round: light was dark, and dark was light.
+
+90
+00:06:14,757 --> 00:06:22,157
+This one is from 1835. It’s the size of a postage stamp, and it’s the oldest negative that we have.
+
+91
+00:06:22,157 --> 00:06:25,690
+From one negative, you can print as many pictures as you like.
+
+92
+00:06:27,340 --> 00:06:33,180
+Now everybody wanted a portrait. Philadelphia, autumn of 1839.
+
+93
+00:06:33,180 --> 00:06:35,920
+Robert Cornelius takes the cap off the lens,
+
+94
+00:06:35,920 --> 00:06:39,780
+sits down in front of it, and holds still. For minutes.
+
+95
+00:06:40,230 --> 00:06:44,510
+On the back he wrote: the first light picture ever taken. It wasn’t.
+
+96
+00:06:44,510 --> 00:06:46,668
+But it may well be the first selfie.
+
+97
+00:06:47,218 --> 00:06:49,818
+If you couldn’t hold still, there was help.
+
+98
+00:06:49,818 --> 00:06:54,126
+This iron stand stood behind you, out of sight, and held your head.
+
+99
+00:06:54,576 --> 00:06:58,916
+That’s one reason why everybody’s great-great-grandparents look so cross.
+
+100
+00:06:58,916 --> 00:07:01,117
+Try keeping up a smile for a minute.
+
+101
+00:07:01,667 --> 00:07:05,187
+And this is Willy, in Wales, around 1853.
+
+102
+00:07:05,187 --> 00:07:07,009
+Willy wasn’t listening.
+
+103
+00:07:08,659 --> 00:07:10,699
+So from here on, it’s a race.
+
+104
+00:07:10,699 --> 00:07:12,201
+How short can it get?
+
+105
+00:07:12,551 --> 00:07:20,031
+In Vienna, Joseph Petzval calculates a much brighter lens, with the help of soldiers from the artillery.
+
+106
+00:07:20,031 --> 00:07:21,848
+Gunners were good at sums.
+
+107
+00:07:22,298 --> 00:07:27,018
+In London, Frederick Scott Archer pours sticky collodion on a sheet of glass,
+
+108
+00:07:27,018 --> 00:07:30,938
+and now a few seconds can be enough. But only while it’s wet,
+
+109
+00:07:30,938 --> 00:07:35,426
+so the darkroom has to come along. This one went to the Crimean War.
+
+110
+00:07:35,876 --> 00:07:41,856
+In 1871 a doctor called Richard Maddox tries gelatine, and the plates can be dry.
+
+111
+00:07:41,856 --> 00:07:44,265
+Soon they need only a fraction of a second.
+
+112
+00:07:45,615 --> 00:07:47,675
+And that’s a new kind of problem.
+
+113
+00:07:47,675 --> 00:07:52,975
+Until now you took the cap off the lens, you counted, and you put it back.
+
+114
+00:07:52,975 --> 00:07:55,801
+No hand can do that in a fiftieth of a second.
+
+115
+00:07:56,251 --> 00:08:03,111
+This is an early shutter, from 1875. In the museum, it happens to stand next to a boot polish outfit.
+
+116
+00:08:03,111 --> 00:08:05,242
+I promise that I didn’t arrange that.
+
+117
+00:08:05,792 --> 00:08:10,852
+So the camera gets a shutter: a few thin blades in the lens, that spring open, and shut.
+
+118
+00:08:10,852 --> 00:08:16,027
+Or two curtains in front of the film, that run across one after the other, with a gap between them.
+
+119
+00:08:17,377 --> 00:08:24,137
+California, June 1878. A horse gallops past twelve cameras, and breaks twelve threads.
+
+120
+00:08:24,137 --> 00:08:25,914
+Every thread fires a shutter.
+
+121
+00:08:26,464 --> 00:08:31,064
+And there it is. There’s a moment when all four hooves are off the ground.
+
+122
+00:08:31,064 --> 00:08:34,344
+It just doesn’t look the way that painters had always painted it.
+
+123
+00:08:34,894 --> 00:08:39,314
+Show the pictures quickly, one after the other, and the horse runs.
+
+124
+00:08:39,314 --> 00:08:44,482
+That’s the cinema. It’s also what you’re looking at right now: thirty pictures a second.
+
+125
+00:08:45,932 --> 00:08:48,612
+So now there are three ways to pay for a picture:
+
+126
+00:08:48,612 --> 00:08:52,452
+the size of the hole, the time, and how sensitive the film is.
+
+127
+00:08:52,452 --> 00:08:55,522
+Save on one of them, and you pay more with another.
+
+128
+00:08:55,972 --> 00:09:02,732
+Here’s some rain. At a fifteenth of a second it’s lines. At a thousandth of a second, it’s drops.
+
+129
+00:09:02,732 --> 00:09:04,537
+The boots don’t mind either way.
+
+130
+00:09:06,087 --> 00:09:09,267
+All this still took a chemist and a strong back.
+
+131
+00:09:09,267 --> 00:09:14,587
+Then in 1888, George Eastman sells a box with a roll of film in it:
+
+132
+00:09:14,587 --> 00:09:17,407
+a hundred pictures, for twenty-five dollars.
+
+133
+00:09:17,857 --> 00:09:23,237
+You press the button, they do the rest. When it’s full, you post the whole camera to the factory,
+
+134
+00:09:23,237 --> 00:09:26,162
+and it comes back with your pictures, and a new film.
+
+135
+00:09:26,612 --> 00:09:30,152
+And for the first time, people photograph nothing in particular.
+
+136
+00:09:30,152 --> 00:09:33,705
+A day at the beach. A small elephant. Each other.
+
+137
+00:09:34,255 --> 00:09:39,055
+Oskar Barnack loved photography, but he had asthma, and cameras were heavy.
+
+138
+00:09:39,055 --> 00:09:44,857
+So he built a small one, for a strip of cinema film. That’s the Leica, from 1925.
+
+139
+00:09:45,407 --> 00:09:50,227
+Others put a mirror behind the lens, so that you see exactly what the film is going to see.
+
+140
+00:09:50,227 --> 00:09:54,027
+And when you press the button, the mirror jumps up, the curtains run,
+
+141
+00:09:54,027 --> 00:09:58,148
+and the mirror falls down again. That’s the sound a camera makes.
+
+142
+00:09:59,098 --> 00:10:06,938
+In 1943 Edwin Land takes a picture of his daughter, who is three. Why can’t she see it now, she asks.
+
+143
+00:10:06,938 --> 00:10:10,128
+Five years later, she can. It takes a minute.
+
+144
+00:10:11,978 --> 00:10:13,758
+There’s still something missing.
+
+145
+00:10:13,758 --> 00:10:15,198
+You’ve probably noticed.
+
+146
+00:10:15,848 --> 00:10:18,748
+Your eye sees colour with three kinds of cells.
+
+147
+00:10:18,748 --> 00:10:24,228
+So in 1861, the physicist James Clerk Maxwell has a ribbon photographed three times,
+
+148
+00:10:24,228 --> 00:10:27,942
+through a red filter, a green one, and a blue one.
+
+149
+00:10:28,392 --> 00:10:34,472
+Three grey pictures. Shine each of them through its own filter again, lay them on top of each other,
+
+150
+00:10:34,472 --> 00:10:36,048
+and the colour is back.
+
+151
+00:10:36,598 --> 00:10:40,658
+It should never have worked, because his plates couldn’t see red.
+
+152
+00:10:40,658 --> 00:10:44,298
+Most probably the red cloth also reflected ultraviolet,
+
+153
+00:10:44,298 --> 00:10:47,591
+which nobody in the room could see, and the plates could.
+
+154
+00:10:48,241 --> 00:10:52,721
+Fifty years later, Sergei Prokudin-Gorskii travels through the Russian Empire,
+
+155
+00:10:52,721 --> 00:10:57,121
+and photographs everything three times, one after the other.
+
+156
+00:10:57,121 --> 00:11:00,728
+This isn’t a painted postcard. This is 1911.
+
+157
+00:11:01,378 --> 00:11:05,658
+And what did everybody have to do in the meantime? They had to hold still.
+
+158
+00:11:05,658 --> 00:11:07,926
+The people did. The water didn’t.
+
+159
+00:11:09,576 --> 00:11:15,856
+Meanwhile, in Lyon, the Lumière brothers had found a way to do it in one go. With potatoes.
+
+160
+00:11:15,856 --> 00:11:19,376
+They dyed grains of potato starch orange, green and violet,
+
+161
+00:11:19,376 --> 00:11:21,952
+and spread millions of them over a glass plate.
+
+162
+00:11:22,402 --> 00:11:25,562
+Every grain is a filter for the bit of film behind it.
+
+163
+00:11:25,562 --> 00:11:29,639
+Take a few steps back, and they all melt into one picture.
+
+164
+00:11:30,489 --> 00:11:31,649
+There you are.
+
+165
+00:11:31,649 --> 00:11:33,211
+I told you they were red.
+
+166
+00:11:35,261 --> 00:11:38,001
+One part of our camera is still a chemist.
+
+167
+00:11:38,001 --> 00:11:39,394
+Let’s take that out.
+
+168
+00:11:39,944 --> 00:11:46,324
+Washington, 1957. A computer sees a photograph, probably for the first time.
+
+169
+00:11:46,324 --> 00:11:52,486
+This is Walden, who is three months old, in a hundred and seventy-six dots by a hundred and seventy-six.
+
+170
+00:11:52,936 --> 00:12:00,136
+In 1969, at Bell Labs, Willard Boyle and George Smith sketch a chip that was meant to be a memory.
+
+171
+00:12:00,136 --> 00:12:05,951
+Light falls on the silicon, knocks electrons loose, and they collect in rows of tiny buckets.
+
+172
+00:12:06,401 --> 00:12:12,621
+Then the buckets are emptied into each other, from one to the next, and counted at the end of the row.
+
+173
+00:12:12,621 --> 00:12:16,111
+Light used to leave a mark. Now it leaves a number.
+
+174
+00:12:16,761 --> 00:12:24,541
+Kodak, 1975. Steven Sasson, who is twenty-five, builds this. It weighs as much as a newborn baby,
+
+175
+00:12:24,541 --> 00:12:28,086
+and it saves a picture on a cassette, in twenty-three seconds.
+
+176
+00:12:28,536 --> 00:12:35,676
+He shows it to his bosses. As he remembers it, they said: that’s cute, but don’t tell anyone about it.
+
+177
+00:12:35,676 --> 00:12:37,645
+They were selling film, after all.
+
+178
+00:12:38,195 --> 00:12:43,915
+His camera had a hundred dots by a hundred. These are our boots, the way it would have seen them.
+
+179
+00:12:43,915 --> 00:12:46,096
+You can very nearly recognise them.
+
+180
+00:12:46,646 --> 00:12:53,466
+And silicon can’t see colour, either. So Bryce Bayer, also at Kodak, puts a filter on every dot:
+
+181
+00:12:53,466 --> 00:12:57,786
+one red, one blue, two green, over and over again.
+
+182
+00:12:57,786 --> 00:13:00,561
+It’s the potatoes again, only tidier.
+
+183
+00:13:01,011 --> 00:13:05,791
+So every dot knows one colour, and the other two are worked out from its neighbours.
+
+184
+00:13:05,791 --> 00:13:10,540
+Two thirds of the colour, in nearly every picture you take, is an educated guess.
+
+185
+00:13:12,290 --> 00:13:16,150
+In the nineteen-nineties Eric Fossum’s team, at a NASA laboratory,
+
+186
+00:13:16,150 --> 00:13:20,630
+puts nearly the whole camera on one small chip, that needs hardly any power.
+
+187
+00:13:20,630 --> 00:13:22,912
+And so it moves into your pocket.
+
+188
+00:13:23,362 --> 00:13:28,882
+Here it is. And look: a dark box, a few millimetres deep. A hole.
+
+189
+00:13:28,882 --> 00:13:34,102
+A lens, or rather six or seven of them, made of plastic. And a plate.
+
+190
+00:13:34,102 --> 00:13:36,456
+Every part that we’ve built is still in there.
+
+191
+00:13:37,106 --> 00:13:43,106
+But in such a small box there’s very little light. So at night, the phone takes a whole row of pictures,
+
+192
+00:13:43,106 --> 00:13:46,784
+lays them on top of each other, and leaves out whatever has moved.
+
+193
+00:13:47,234 --> 00:13:49,274
+Just like a certain street in Paris.
+
+194
+00:13:49,274 --> 00:13:54,426
+And for those few seconds, says Google’s help page, there’s one thing that you have to do.
+
+195
+00:13:54,976 --> 00:13:56,062
+Hold still.
+
+196
+00:13:58,312 --> 00:14:01,392
+Meanwhile, cameras have been nearly everywhere.
+
+197
+00:14:01,392 --> 00:14:06,585
+One looked back from the Moon. One lives on Mars, and takes pictures of itself.
+
+198
+00:14:07,035 --> 00:14:14,075
+In 2017, telescopes all around the Earth worked together as one, and stared at two black holes.
+
+199
+00:14:14,075 --> 00:14:17,875
+One of them is so enormous that it hardly changes from one day to the next.
+
+200
+00:14:17,875 --> 00:14:19,873
+Its picture was ready in two years.
+
+201
+00:14:20,323 --> 00:14:25,763
+The other one, in our own galaxy, changes within minutes. That picture took three years longer.
+
+202
+00:14:25,763 --> 00:14:27,066
+It wouldn’t hold still.
+
+203
+00:14:29,116 --> 00:14:30,516
+Which reminds me.
+
+204
+00:14:30,516 --> 00:14:32,216
+Our shutter is still open.
+
+205
+00:14:32,766 --> 00:14:37,606
+For nearly a quarter of an hour, every picture in this film has been falling on the same plate,
+
+206
+00:14:37,606 --> 00:14:42,392
+one on top of the other. There are more than twenty thousand of them. Let’s close it.
+
+207
+00:14:43,942 --> 00:14:47,122
+This is all of them together. It looks like nothing.
+
+208
+00:14:47,122 --> 00:14:51,631
+But so did the plate that Daguerre took out of his camera. So let’s develop it.
+
+209
+00:14:56,781 --> 00:15:03,301
+Everything that moved is gone. The horse, the ribbon, the rain. Even the boots.
+
+210
+00:15:03,301 --> 00:15:09,018
+That pale stripe along the bottom is the subtitles. They never held still, but they never left.
+
+211
+00:15:10,268 --> 00:15:11,791
+And there is somebody there.
+
+212
+00:15:13,841 --> 00:15:16,861
+He’s been in every single picture since the beginning,
+
+213
+00:15:16,861 --> 00:15:20,421
+right in front of you, and much too faint to notice.
+
+214
+00:15:20,421 --> 00:15:21,811
+A latent image.
+
+215
+00:15:22,961 --> 00:15:24,761
+He didn’t do anything special.
+
+216
+00:15:24,761 --> 00:15:26,194
+He just held still.
+
+217
+00:15:30,144 --> 00:15:33,524
+This video was created by Uio and Claude Code.
+
+218
+00:15:33,524 --> 00:15:35,100
+Thank you for watching.
+
+219
+00:15:36,250 --> 00:15:37,507
+You can move now.
