@@ -13,7 +13,7 @@ This is a showcase and not a ranking. Every film has its own subject, length and
 | Model | Coding tool | Films | Code only | Pictures | Footage | Recordings | Sampled instruments | Generated images |
 |---|---|---|---|---|---|---|---|---|
 | Claude Opus 5.5 | Claude Code | 27 | 8 | 19 | 4 | 2 | 3 | 0 |
-| Claude Opus 5.6 | Claude Code | 67 | 24 | 9 | 2 | 5 | 42 | 0 |
+| Claude Opus 5.6 | Claude Code | 68 | 24 | 10 | 2 | 5 | 43 | 0 |
 | `gpt-6-luna` | Codex | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
 | `gpt-6.2-astra` | Codex | 3 | 3 | 0 | 0 | 0 | 0 | 0 |
 | `gpt-6.3-astra` | Codex | 12 | 2 | 6 | 1 | 0 | 7 | 6 |
@@ -153,9 +153,13 @@ Origin says whose idea a film was:
 | 111 | **The Dark Layer** · 深色的那一层 · Тёмный слой | History & culture | Catherine the Great, in Russian, cut into a stone with three layers by an old gem cutter who leaves the place for "the Great" empty, because she asked us to decide | 7:12 | [`2026-12/catherine-video`](2026-12/catherine-video/) | Code + sampled instruments | Requested | Claude Code | Claude Opus 5.6 | Finished |
 | 112 | **Why Do the Years Speed Up?** · 为什么一年比一年快 | Science | why last year has vanished and a childhood summer seems endless, and how much of that has been measured, told on a carousel where every turn is a year and the speed never changes | ~6 min | [`2027-01/years-video`](2027-01/years-video/) | Code + sampled instruments | Recommended | Claude Code | Claude Opus 5.6 | Not started |
 | 113 | **Catherine the Great in Ten Portraits** · 叶卡捷琳娜大帝：十幅肖像 · Екатерина Великая в десяти портретах | History & culture | the life of Catherine II in depth, in Russian, told through real portraits, her own letters and the places as they are today, and through what each portrait leaves out | 15:52 | [`2027-01/catherine-portraits-video`](2027-01/catherine-portraits-video/) | Code + pictures + sampled instruments | Requested | Claude Code | Claude Opus 5.6 | Finished |
-| 114 | **The Renaissance** · 文艺复兴 | History & culture | what the Renaissance was, why it began where and when it did, and what of it is still with us | to be decided | [`2027-01/renaissance-video`](2027-01/renaissance-video/) | Code + pictures + sampled instruments | Requested | Claude Code | Claude Opus 5.6 | Not started |
+| 114 | **The Renaissance in a Dozen Eggs** · 一打鸡蛋里的文艺复兴 | History & culture | what the Renaissance was, why it began where and when it did and who is missing from the story, told through twelve eggs that somebody then painted, wrote about, opened or argued over, and one that is left over | 14:54 | [`2027-01/renaissance-video`](2027-01/renaissance-video/) | Code + pictures + sampled instruments | Requested | Claude Code | Claude Opus 5.6 | Finished |
 | 115 | **Flowers, from the Outside In** · 花：从外向里看 | Science | what a flower is, when it opens, who it is for, where flowers came from and what people have made of them, told by taking one apart ring by ring, in real photographs and footage | ~15 min | [`2027-01/flowers-video`](2027-01/flowers-video/) | Code + pictures + footage + sampled instruments | Requested | Claude Code | Claude Opus 5.6 | Not started |
 | 116 | **Hold Still: How the Camera Works and Where It Came From** · 别动！相机的原理与历史 | Science | a camera built from nothing, one part at a time, with the people who needed each part, in real photographs and a studio with one pair of red boots, by a film that leaves its own shutter open until the end | 15:40 | [`2027-01/camera-video`](2027-01/camera-video/) | Code + pictures + footage + sampled instruments | Requested | Claude Code | Claude Opus 5.6 | Finished |
+
+### The Renaissance in a Dozen Eggs · 一打鸡蛋里的文艺复兴
+
+Around 1418, in Florence, somebody used an egg to win a building contract. The word Renaissance means being born again, so the narrator, who keeps hens, tells it with eggs, and all of them are on record: the yolk in the paint (a town hen for young faces, a country hen for old ones), the egg that Piero della Francesca hung on a chain, the egg that van Eyck didn't need, the one on a dry wall in Milan that began to spoil, the one that is told of Columbus and was Brunelleschi's, the one that Erasmus laid and Luther hatched, the one that was the path of Mars. Each stands on the same marble shelf in front of a wall of its own colour, while the sun goes from morning to evening and a wooden tray fills up. One of them is black, and nobody makes a joke about it. Beside them are 112 real paintings, prints, books and buildings. Then the box is full, and there is one egg left over, for everybody who isn't in the story. Uio asked for a film about the Renaissance. See [the film and production notes](2027-01/renaissance-video/).
 
 ### Hold Still: How the Camera Works and Where It Came From · 别动！相机的原理与历史
 
