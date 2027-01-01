@@ -13,7 +13,7 @@ This is a showcase and not a ranking. Every film has its own subject, length and
 | Model | Coding tool | Films | Code only | Pictures | Footage | Recordings | Sampled instruments | Generated images |
 |---|---|---|---|---|---|---|---|---|
 | Claude Opus 5.5 | Claude Code | 27 | 8 | 19 | 4 | 2 | 3 | 0 |
-| Claude Opus 5.6 | Claude Code | 64 | 24 | 7 | 1 | 5 | 39 | 0 |
+| Claude Opus 5.6 | Claude Code | 65 | 24 | 7 | 1 | 5 | 40 | 0 |
 | `gpt-6-luna` | Codex | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
 | `gpt-6.2-astra` | Codex | 3 | 3 | 0 | 0 | 0 | 0 | 0 |
 | `gpt-6.3-astra` | Codex | 12 | 2 | 6 | 1 | 0 | 7 | 6 |
@@ -150,6 +150,11 @@ Origin says whose idea a film was:
 | 108 | **Who Has the Key?** · 谁有钥匙？ | News | what people in tech discussed on Hacker News in December 2026, told as an Advent calendar of chocolate that is sorted by subject, with doors as big as their votes | 10:31 | [`2026-12/hn-2026-12-video`](2026-12/hn-2026-12-video/) | Code + sampled instruments | Requested | Claude Code | Claude Opus 5.6 | Finished |
 | 109 | **The Edge of Nothing** · 刀锋之末 | Guide | how to sharpen a kitchen knife on a stone, seen from the hand and from so near that the edge is a mountain range, with a tomato that has been waiting since the first shot | ~6 min | [`2027-01/knife-video`](2027-01/knife-video/) | Code + sampled instruments | Recommended | Claude Code | Claude Opus 5.6 | Not started |
 | 110 | **Why Always Six?** · 为什么总是六 | Science | why snow crystals have six arms and what each one says about the cloud it came through, told on one crystal that grows through the whole film, from Kepler's sleeve to Nakaya's laboratory | ~6 min | [`2027-01/snow-video`](2027-01/snow-video/) | Code + sampled instruments | Recommended | Claude Code | Claude Opus 5.6 | Not started |
+| 111 | **The Dark Layer** · 深色的那一层 · Тёмный слой | History & culture | Catherine the Great, in Russian, cut into a stone with three layers by an old gem cutter who leaves the place for "the Great" empty, because she asked us to decide | 7:12 | [`2026-12/catherine-video`](2026-12/catherine-video/) | Code + sampled instruments | Requested | Claude Code | Claude Opus 5.6 | Finished |
+
+### The Dark Layer · 深色的那一层
+
+*Тёмный слой.* "The order says: one cameo. Portrait of an empress, in profile. And an inscription: Catherine the Great." The profile an old gem cutter can do. The inscription is a difficulty, because she didn't accept that word herself. So he tells her life in Russian while he cuts it: a German girl who learns Russian at night with bare feet, a rat that is court-martialled for eating two sentries, a carriage that waits in case the doctor has to run, and two baskets of carved stones. Every scene begins as an uncut stone with a white layer, a honey-coloured one and a dark one, and the colour is only ever how deep he has gone. A white profile shows because there is dark behind it, and when the light falls lower, the dark is full of people. Russian and Chinese captions, with an English file beside them. See [the film and production notes](2026-12/catherine-video/).
 
 ### A Hundred Thousand Sheep · 十万只羊
 
