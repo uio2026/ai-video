@@ -13,7 +13,7 @@ This is a showcase and not a ranking. Every film has its own subject, length and
 | Model | Coding tool | Films | Code only | Pictures | Footage | Recordings | Sampled instruments | Generated images |
 |---|---|---|---|---|---|---|---|---|
 | Claude Opus 5.5 | Claude Code | 27 | 8 | 19 | 4 | 2 | 3 | 0 |
-| Claude Opus 5.6 | Claude Code | 65 | 24 | 7 | 1 | 5 | 40 | 0 |
+| Claude Opus 5.6 | Claude Code | 66 | 24 | 8 | 1 | 5 | 41 | 0 |
 | `gpt-6-luna` | Codex | 2 | 0 | 0 | 0 | 0 | 0 | 2 |
 | `gpt-6.2-astra` | Codex | 3 | 3 | 0 | 0 | 0 | 0 | 0 |
 | `gpt-6.3-astra` | Codex | 12 | 2 | 6 | 1 | 0 | 7 | 6 |
@@ -152,6 +152,11 @@ Origin says whose idea a film was:
 | 110 | **Why Always Six?** · 为什么总是六 | Science | why snow crystals have six arms and what each one says about the cloud it came through, told on one crystal that grows through the whole film, from Kepler's sleeve to Nakaya's laboratory | ~6 min | [`2027-01/snow-video`](2027-01/snow-video/) | Code + sampled instruments | Recommended | Claude Code | Claude Opus 5.6 | Not started |
 | 111 | **The Dark Layer** · 深色的那一层 · Тёмный слой | History & culture | Catherine the Great, in Russian, cut into a stone with three layers by an old gem cutter who leaves the place for "the Great" empty, because she asked us to decide | 7:12 | [`2026-12/catherine-video`](2026-12/catherine-video/) | Code + sampled instruments | Requested | Claude Code | Claude Opus 5.6 | Finished |
 | 112 | **Why Do the Years Speed Up?** · 为什么一年比一年快 | Science | why last year has vanished and a childhood summer seems endless, and how much of that has been measured, told on a carousel where every turn is a year and the speed never changes | ~6 min | [`2027-01/years-video`](2027-01/years-video/) | Code + sampled instruments | Recommended | Claude Code | Claude Opus 5.6 | Not started |
+| 113 | **Catherine the Great in Ten Portraits** · 叶卡捷琳娜大帝：十幅肖像 · Екатерина Великая в десяти портретах | History & culture | the life of Catherine II in depth, in Russian, told through real portraits, her own letters and the places as they are today, and through what each portrait leaves out | 15:52 | [`2027-01/catherine-portraits-video`](2027-01/catherine-portraits-video/) | Code + pictures + sampled instruments | Requested | Claude Code | Claude Opus 5.6 | Finished |
+
+### Catherine the Great in Ten Portraits · 叶卡捷琳娜大帝：十幅肖像
+
+*Екатерина Великая в десяти портретах.* The first portrait can't be shown. She wrote it herself at fifteen, called it "Portrait of a Philosopher of Fifteen", and burned it at twenty-nine. The other nine hang on a palace wall in daylight, and each time the film goes up close and asks what isn't in the picture: a loyal servant who sets his own house on fire, a ruin in the woods, people advertised in the newspaper, a handsome Pole whom she made a king and whose country then disappeared. In one of them she stands before a mirror, and the woman in the mirror is somebody else. Real paintings, her own handwriting and photographs of the places, in Russian with Russian and Chinese captions, and her letters are read by a second voice. At the end she grows old in front of us, and her eyes don't move. It was made because Uio wanted more about her than [The Dark Layer](2026-12/catherine-video/) tells, and real pictures. See [the film and production notes](2027-01/catherine-portraits-video/).
 
 ### The Dark Layer · 深色的那一层
 
