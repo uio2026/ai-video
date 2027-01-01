@@ -71,6 +71,14 @@ Starting points for a plain stage, to be tinted for the film:
 - **Let calm and movement take turns.** Begin with something simple, and end on a still, nearly empty picture. A film that teaches needs longer calm stretches than an advertisement: nothing should move beside an explanation unless it explains.
 - **Something is always alive,** even in the calm: light, a slow approach of the camera, breath.
 
+## Pictures that carry a documentary
+
+Uio's review of *The Flower Calendar*: some generated pictures stayed too long during the narration, some weren't good enough, and the content was sparse and not systematic.
+
+- **Change the picture with the thought.** About every 4 to 6 seconds is a good average. Hold one longer than 8 seconds only when something happens in it, or when the voice leads the eye through it. A slow zoom is not an event. Measure it on the finished timeline: dissolves and new framings of the same picture don't count as new pictures.
+- **Show the real thing where it exists.** Use photographs, footage, documents and scans for real plants, people, places and objects. Generate a picture only for what nobody could photograph, look at it at full size, and throw it away if it isn't as good as the real pictures beside it.
+- **Cover the subject in an order.** When a film introduces a whole subject, write the list of what it must cover before the script, give it an order that the viewer can follow, and check the finished narration against the list.
+
 ## Type and on-screen elements
 
 - One family for everything that is read, and at most one display face. [Inter](https://fonts.google.com/specimen/Inter) with Noto Sans SC is a good plain choice. Apple's San Francisco is licensed for work on Apple's own platforms only.
