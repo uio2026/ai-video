@@ -1,0 +1,824 @@
+1
+00:00:01,300 --> 00:00:03,580
+How many flowers are there in this picture?
+这张照片里有几朵花？
+
+2
+00:00:03,580 --> 00:00:06,172
+One. That’s what everybody says.
+一朵。人人都这么说。
+
+3
+00:00:06,622 --> 00:00:10,702
+Look again. The yellow middle isn’t a middle. It’s a crowd.
+再看看。中间的黄色不是花心，而是一大群。
+
+4
+00:00:10,702 --> 00:00:16,401
+Every one of these has petals of its own, its own pollen, and its own chance of a seed.
+其中每一个都有自己的花瓣、自己的花粉，和自己结籽的机会。
+
+5
+00:00:16,751 --> 00:00:20,731
+And the white petals aren’t petals. Each of them is a flower, too.
+白色的花瓣也不是花瓣。每一片也是一朵花，
+
+6
+00:00:20,731 --> 00:00:22,479
+Its job is to be looked at.
+它的工作是让人看见。
+
+7
+00:00:22,829 --> 00:00:26,089
+So one daisy is usually more than a hundred flowers,
+所以，一朵雏菊通常是一百多朵花，
+
+8
+00:00:26,089 --> 00:00:29,612
+standing very close together and pretending to be one.
+紧紧挤在一起，假装自己是一朵。
+
+9
+00:00:30,062 --> 00:00:33,160
+And that raises a question. What is a flower?
+这就带来一个问题：花，到底是什么？
+
+10
+00:00:39,710 --> 00:00:43,530
+Most flowers are built in four rings, one inside the other.
+大多数花由四个环组成，一环套着一环：
+
+11
+00:00:43,530 --> 00:00:47,168
+Sepals. Petals. Stamens. Carpels.
+萼片、花瓣、雄蕊、心皮。
+
+12
+00:00:47,518 --> 00:00:48,878
+We’re going in from the outside,
+我们从外面往里走，
+
+13
+00:00:48,878 --> 00:00:51,774
+and at each ring there’s one question.
+每到一环，就问一个问题。
+
+14
+00:00:52,024 --> 00:00:57,244
+Not every flower has all four. In a lily, you can’t tell the first two apart.
+并不是每种花都四环齐全。百合的前两环，你分不出来。
+
+15
+00:00:57,244 --> 00:01:01,584
+A grass has hardly any of them to show. That’s when it gets interesting.
+草的花，几乎什么都看不见。有意思的地方就在这里。
+
+16
+00:01:01,934 --> 00:01:05,994
+And one warning before we start. A flower is a message.
+出发前先提醒一句。花是一封信，
+
+17
+00:01:05,994 --> 00:01:07,657
+It isn’t addressed to you.
+但收信人不是你。
+
+18
+00:01:09,407 --> 00:01:15,047
+The first ring: sepals. They’re usually green, and hardly anybody ever paints them.
+第一环：萼片。它们通常是绿色的，几乎没有人去画它们。
+
+19
+00:01:15,047 --> 00:01:16,988
+They’re the coat that the bud wears.
+它们是花苞穿的外套。
+
+20
+00:01:17,238 --> 00:01:19,918
+A poppy drops its coat in the moment when it opens,
+罂粟在开放的那一刻把外套脱掉，
+
+21
+00:01:19,918 --> 00:01:24,173
+and the petals come out creased, like a shirt from a suitcase.
+花瓣出来时皱巴巴的，像刚从行李箱里拿出来的衬衫。
+
+22
+00:01:24,523 --> 00:01:26,263
+The question here is: when?
+这里的问题是：什么时候开？
+
+23
+00:01:26,263 --> 00:01:31,500
+Too early, and the frost gets you. Too late, and your visitors have gone.
+太早，会被霜打；太晚，客人已经走了。
+
+24
+00:01:31,750 --> 00:01:36,170
+So a plant has to know what day it is. Many of them measure the night.
+所以，植物得知道今天是几号。很多植物靠测量夜的长短。
+
+25
+00:01:36,170 --> 00:01:38,450
+If you switch on a lamp in the middle of it,
+如果你半夜开一会儿灯，
+
+26
+00:01:38,450 --> 00:01:41,482
+a chrysanthemum thinks that it’s still summer, and waits.
+菊花会以为还是夏天，就继续等。
+
+27
+00:01:41,832 --> 00:01:46,512
+Others count the cold. Winter wheat has to be chilled for weeks before it will flower,
+另一些则计算寒冷。冬小麦要冻上好几个星期才肯开花，
+
+28
+00:01:46,512 --> 00:01:50,232
+so that one warm afternoon in January can’t fool it.
+这样，一月里某个暖和的下午就骗不了它。
+
+29
+00:01:50,582 --> 00:01:55,322
+It’s the leaves that do the measuring. But the flower is made at the tip of the stem.
+负责测量的是叶子，花却长在茎的顶端。
+
+30
+00:01:55,322 --> 00:01:57,538
+So somebody has to carry the message.
+所以，得有谁去送信。
+
+31
+00:01:57,788 --> 00:02:03,408
+In 1936 a Russian botanist gave the messenger a name: florigen.
+1936年，一位俄国植物学家给这个信使起了名字：成花素。
+
+32
+00:02:03,408 --> 00:02:10,293
+It took seventy years to find it. It’s a small protein. It travels up the stem, and it says: now.
+找到它用了七十年。那是一种很小的蛋白质，它沿着茎往上走，说：就是现在。
+
+33
+00:02:10,843 --> 00:02:15,223
+And some are very exact. This cactus is called the queen of the night.
+有些花非常准时。这种仙人掌叫“夜之女王”。
+
+34
+00:02:15,223 --> 00:02:18,308
+She opens after dark, and by the morning it’s over.
+她天黑后开放，到早上就结束了。
+
+35
+00:02:18,758 --> 00:02:22,618
+There’s a bamboo that flowers once in a hundred and twenty years.
+有一种竹子，一百二十年才开一次花。
+
+36
+00:02:22,618 --> 00:02:28,246
+Then all of them do it together, and then they die. Nobody quite knows how they count.
+到时候它们一起开，然后一起死去。没有人完全明白它们是怎么数的。
+
+37
+00:02:29,996 --> 00:02:33,676
+The second ring is the one that we give to each other. Petals.
+第二环，是我们互相赠送的那一环：花瓣。
+
+38
+00:02:33,676 --> 00:02:35,878
+And the question is: for whom?
+问题是：给谁看？
+
+39
+00:02:36,328 --> 00:02:40,928
+Nine out of ten flowering plants depend on animals to carry their pollen.
+十种开花植物里有九种，要靠动物来搬运花粉。
+
+40
+00:02:40,928 --> 00:02:43,081
+A petal is the sign over the shop.
+花瓣就是店铺门口的招牌。
+
+41
+00:02:43,431 --> 00:02:47,831
+A bee can’t see red. But she can see ultraviolet, and you can’t.
+蜜蜂看不见红色，却看得见紫外线，而你看不见。
+
+42
+00:02:47,831 --> 00:02:50,071
+So here’s the same flower twice.
+这是同一朵花的两张照片：
+
+43
+00:02:50,071 --> 00:02:54,680
+Once for you, and once with the ultraviolet put into colours that we can see.
+一张给你看，一张把紫外线换成了我们看得见的颜色。
+
+44
+00:02:55,030 --> 00:02:56,370
+There’s a target on it.
+上面有一个靶心。
+
+45
+00:02:56,370 --> 00:02:59,548
+It was there all the time. It just wasn’t for you.
+它一直都在，只是不是给你看的。
+
+46
+00:03:00,098 --> 00:03:04,058
+Red is for birds. A hummingbird sees it from a long way off,
+红色是给鸟看的。蜂鸟老远就能看见，
+
+47
+00:03:04,058 --> 00:03:08,555
+and she doesn’t need anywhere to sit, so nobody has built her a landing place.
+而且她用不着坐下，所以也就没有谁给她修停机坪。
+
+48
+00:03:08,905 --> 00:03:13,625
+At night, colour is no use. So the flowers of the night are pale, and they smell.
+夜里，颜色派不上用场。所以夜里开的花颜色浅，而且有香味。
+
+49
+00:03:13,625 --> 00:03:17,117
+This is a hawk moth. It drinks standing still in the air.
+这是一只天蛾，它悬停在半空中喝。
+
+50
+00:03:17,467 --> 00:03:19,447
+A bat comes by ear.
+蝙蝠靠耳朵找。
+
+51
+00:03:19,447 --> 00:03:24,187
+In Cuba there’s a vine that hangs a leaf above its flowers, shaped like a dish,
+古巴有一种藤本植物，在花的上方挂着一片碟子形的叶子，
+
+52
+00:03:24,187 --> 00:03:28,055
+and it throws the bat’s own voice straight back: over here.
+把蝙蝠自己的声音直接送回去：在这儿。
+
+53
+00:03:28,505 --> 00:03:34,885
+And flies like meat. This is the dead-horse arum, and it smells of exactly that.
+而苍蝇喜欢肉。这叫“死马海芋”，闻起来也名副其实。
+
+54
+00:03:34,885 --> 00:03:37,685
+They crawl in to lay their eggs, they’re shut in,
+苍蝇爬进去产卵，被关在里面，
+
+55
+00:03:37,685 --> 00:03:40,881
+and when they’re let out again, they’re covered in pollen.
+等放出来的时候，全身都沾满了花粉。
+
+56
+00:03:41,431 --> 00:03:46,971
+The biggest flower in the world does the same thing. Rafflesia, up to a metre across.
+世界上最大的花也是这一套：大花草，直径可达一米。
+
+57
+00:03:46,971 --> 00:03:49,318
+Nobody has ever been pleased to get one.
+从来没有人收到它会高兴。
+
+58
+00:03:49,868 --> 00:03:54,408
+An honest flower pays its visitors, with nectar or with pollen.
+诚实的花会付给客人报酬，用花蜜，或者用花粉。
+
+59
+00:03:54,408 --> 00:03:56,840
+About a third of all orchids don’t.
+大约三分之一的兰花不付。
+
+60
+00:03:57,090 --> 00:04:01,830
+To a young male bee, this one smells like a female, and feels like one, too.
+在年轻的雄蜂闻来，这一朵就是雌蜂，摸上去也像。
+
+61
+00:04:01,830 --> 00:04:07,360
+He does his best. Then he leaves, with a packet of pollen on his head, and falls for the next one.
+他尽了全力，然后头顶一包花粉离开，又爱上了下一朵。
+
+62
+00:04:07,910 --> 00:04:12,370
+In 1862 somebody sent Charles Darwin an orchid from Madagascar.
+1862年，有人给查尔斯·达尔文寄来一朵马达加斯加的兰花。
+
+63
+00:04:12,370 --> 00:04:16,319
+It keeps its nectar at the bottom of a spur, nearly thirty centimetres down.
+它把花蜜藏在一根将近三十厘米长的花距底部。
+
+64
+00:04:16,569 --> 00:04:20,449
+Then there must be a moth, he wrote, with a tongue as long as that.
+他写道：那么，一定有一种蛾子，舌头也有那么长。
+
+65
+00:04:20,449 --> 00:04:22,449
+Nobody had ever seen one.
+谁也没见过这样的蛾子。
+
+66
+00:04:22,799 --> 00:04:25,759
+It was described in 1903.
+1903年，它被正式命名。
+
+67
+00:04:25,759 --> 00:04:28,431
+Darwin had been dead for twenty-one years.
+那时，达尔文已经去世二十一年了。
+
+68
+00:04:29,081 --> 00:04:33,341
+And then there are the flowers that don’t advertise at all. Grasses.
+还有一些花，根本不打广告：草。
+
+69
+00:04:33,341 --> 00:04:36,340
+They have no petals, because the wind can’t see.
+它们没有花瓣，因为风看不见。
+
+70
+00:04:36,790 --> 00:04:39,030
+That’s what hay fever is, by the way.
+顺便说一句，花粉过敏就是这么回事：
+
+71
+00:04:39,030 --> 00:04:41,362
+Somebody has mistaken you for a flower.
+有谁把你错当成一朵花了。
+
+72
+00:04:43,212 --> 00:04:47,552
+The third ring: the stamens. And now we come to what it’s all about.
+第三环：雄蕊。现在说到正题了。
+
+73
+00:04:47,552 --> 00:04:49,697
+How do you meet somebody if you can’t walk?
+如果你不会走路，要怎么和别人见面？
+
+74
+00:04:50,147 --> 00:04:53,787
+You send dust. Every grain of pollen carries two sperm cells,
+你可以寄出灰尘。每一粒花粉都带着两个精细胞，
+
+75
+00:04:53,787 --> 00:04:58,218
+in a box so strong that it can last in the mud for millions of years.
+装在一只极其结实的盒子里，能在淤泥里保存几百万年。
+
+76
+00:04:58,468 --> 00:05:02,368
+Under an electron microscope, no two kinds are the same.
+在电子显微镜下，没有两种花粉是一样的。
+
+77
+00:05:02,368 --> 00:05:07,124
+The ones with spikes hold on to a bee. The smooth, dry ones are for the wind.
+带刺的，是为了抓住蜜蜂；光滑干燥的，是给风的。
+
+78
+00:05:07,574 --> 00:05:10,854
+A sage has a lever. The bee pushes in after the nectar,
+鼠尾草有一根杠杆。蜜蜂往里钻，去够花蜜，
+
+79
+00:05:10,854 --> 00:05:13,814
+and the stamens come down and pat her on the back.
+雄蕊就落下来，拍拍她的背。
+
+80
+00:05:14,164 --> 00:05:18,864
+A tomato keeps its pollen locked up. A bumblebee knows the password:
+番茄把花粉锁了起来。熊蜂知道暗号：
+
+81
+00:05:18,864 --> 00:05:22,972
+she holds on tight, and hums. Honeybees have never learned it.
+她紧紧抱住，然后嗡嗡地哼。蜜蜂一直没学会。
+
+82
+00:05:23,523 --> 00:05:27,663
+And there’s one thing that most flowers try to avoid, and that’s themselves.
+还有一样东西，是大多数花都想避开的，那就是它们自己。
+
+83
+00:05:27,663 --> 00:05:32,640
+Some of them let the pollen out first, and only get ready to receive it a few days later.
+有些花先放出花粉，过几天才准备好接收花粉。
+
+84
+00:05:32,990 --> 00:05:38,470
+Primroses come in two kinds. Half of them wear it long, and half of them wear it short,
+报春花分两种：一半是长花柱，一半是短花柱，
+
+85
+00:05:38,470 --> 00:05:41,210
+and pollen from one only fits the other.
+一种的花粉只适合另一种。
+
+86
+00:05:41,210 --> 00:05:45,036
+Darwin said that few things had ever pleased him as much as working that out.
+达尔文说，很少有什么事比弄明白这一点更让他高兴。
+
+87
+00:05:46,786 --> 00:05:49,626
+The fourth ring, right in the middle: the carpels.
+第四环，正中央：心皮。
+
+88
+00:05:49,626 --> 00:05:50,793
+What comes of it?
+结果会怎样？
+
+89
+00:05:51,143 --> 00:05:56,163
+A grain lands on the sticky tip. If it’s the right kind, it drinks, and swells, and grows a tube,
+一粒花粉落在有黏性的柱头上。如果品种对，它就吸水、膨胀，长出一根管子，
+
+90
+00:05:56,163 --> 00:06:00,356
+all the way down through the neck of the flower, towards one cell in the dark.
+一路穿过花的颈部，伸向黑暗中的一个细胞。
+
+91
+00:06:00,706 --> 00:06:06,026
+In maize that can be thirty centimetres. Every silk on a cob is the neck of one flower.
+在玉米身上，这段路可以长达三十厘米。每一根玉米须，都是一朵花的颈。
+
+92
+00:06:06,026 --> 00:06:07,937
+One silk, one grain.
+一根须，一粒玉米。
+
+93
+00:06:08,287 --> 00:06:13,747
+Two sperm cells go down. One makes the new plant. The other one makes its packed lunch.
+两个精细胞一起下去。一个变成新的植物，另一个变成它的便当。
+
+94
+00:06:13,747 --> 00:06:17,660
+And that’s what we live on. Flour is somebody else’s lunch.
+我们就靠它活着。面粉，是别人的午饭。
+
+95
+00:06:18,210 --> 00:06:22,270
+Then the petals fall. The party’s over, and the middle begins to grow.
+然后花瓣落下。派对结束了，中间的部分开始长大。
+
+96
+00:06:22,270 --> 00:06:24,823
+A fruit is a flower that has finished its work.
+果实，就是完成了工作的花。
+
+97
+00:06:25,173 --> 00:06:30,493
+Take an apple, and turn it over. Those dry little leaves are the first ring, the sepals.
+拿一个苹果，翻过来。底下那些干枯的小叶子，就是第一环：萼片。
+
+98
+00:06:30,493 --> 00:06:34,463
+Cut it across, and there are the carpels. Five, in a star.
+横着切开，心皮就在那里。五个，排成一颗星。
+
+99
+00:06:34,813 --> 00:06:39,273
+A strawberry carries its fruits on the outside: all the little yellow specks.
+草莓把果实背在外面，就是那些黄色的小点。
+
+100
+00:06:39,273 --> 00:06:43,786
+And a fig keeps its flowers on the inside, hundreds of them, in the dark.
+无花果则把花藏在里面，好几百朵，待在黑暗里。
+
+101
+00:06:45,536 --> 00:06:50,856
+So where do they come from? For most of the Earth’s history, there wasn’t one flower anywhere.
+那么，花是从哪里来的？地球历史的大部分时间里，一朵花也没有。
+
+102
+00:06:50,856 --> 00:06:54,081
+Ferns, conifers, dinosaurs, and nothing to smell.
+只有蕨类、松柏、恐龙，没有什么可闻的。
+
+103
+00:06:54,431 --> 00:06:59,151
+Then they appear in the rocks, and before long they’re nearly everywhere.
+后来，它们在岩石里出现了，没过多久，几乎到处都是。
+
+104
+00:06:59,151 --> 00:07:03,544
+In 1879 Darwin called it an abominable mystery.
+1879年，达尔文称之为“可恶的谜”。
+
+105
+00:07:03,894 --> 00:07:09,334
+The oldest flowers that nearly everybody accepts are about a hundred and thirty million years old.
+大多数人公认的最古老的花，大约有一亿三千万年。
+
+106
+00:07:09,334 --> 00:07:14,600
+The genes say that the story began long before that. Somewhere, a chapter is missing.
+而基因说，故事开始得还要早得多。中间不知在哪儿，缺了一章。
+
+107
+00:07:15,050 --> 00:07:20,990
+In 2017 botanists worked backwards from hundreds of living kinds, and drew the first one.
+2017年，植物学家从几百种现存的花往回推算，画出了最早的那一朵。
+
+108
+00:07:20,990 --> 00:07:26,226
+It has everything in one flower, in circles of three. Nobody has ever seen it.
+它一朵花里什么都有，三个三个地围成圈。没有人见过它。
+
+109
+00:07:26,676 --> 00:07:32,296
+This is the nearest that we can get. Amborella, a shrub on the island of New Caledonia.
+这是我们能找到的最接近的了：无油樟，新喀里多尼亚岛上的一种灌木。
+
+110
+00:07:32,296 --> 00:07:36,278
+Its branch of the family left all the others before they had even started.
+它这一支，早在其他各支还没开始分家时，就已经离开了。
+
+111
+00:07:36,728 --> 00:07:40,028
+Today there are about three hundred and thirty thousand kinds.
+今天，开花植物大约有三十三万种。
+
+112
+00:07:40,028 --> 00:07:42,556
+Nearly every green thing that you can think of.
+你能想到的绿色的东西，差不多都是。
+
+113
+00:07:44,206 --> 00:07:46,206
+And you can sort most of them by counting.
+它们大多可以靠数数来分类。
+
+114
+00:07:46,206 --> 00:07:50,346
+Three, three, and six. That’s the lilies, and their cousins:
+三、三、六：这是百合和它的亲戚：
+
+115
+00:07:50,346 --> 00:07:53,910
+irises, orchids, palms, and every kind of grass.
+鸢尾、兰花、棕榈，还有所有的草。
+
+116
+00:07:54,360 --> 00:07:58,813
+Four petals in a cross: that’s a cabbage, or somebody from its family.
+四片花瓣排成十字：那是卷心菜，或者它家里的什么人。
+
+117
+00:07:59,163 --> 00:08:05,023
+Five is nearly everybody else. Five petals, and a great many stamens: the rose family.
+五，差不多是其余所有的花。五片花瓣，很多很多雄蕊：蔷薇科。
+
+118
+00:08:05,023 --> 00:08:07,794
+Cherries, apples, strawberries.
+樱桃、苹果、草莓。
+
+119
+00:08:08,144 --> 00:08:13,624
+Peas have five, too. One flag, two wings, and two stuck together into a boat.
+豌豆也是五片：一面旗，两只翅膀，还有两片粘成一条船。
+
+120
+00:08:13,624 --> 00:08:17,006
+And in the mint family, five have grown together into a mouth.
+而在薄荷家，五片长到了一起，成了一张嘴。
+
+121
+00:08:17,456 --> 00:08:20,856
+And the daisies, more than thirty thousand kinds of them,
+还有雏菊这一家，三万多种，
+
+122
+00:08:20,856 --> 00:08:25,356
+who found out that a hundred small flowers do better business as one big one.
+它们发现：一百朵小花合开一朵大花，生意更好。
+
+123
+00:08:27,106 --> 00:08:31,446
+And what have we done with them? First of all, we ate them.
+那我们拿花做了什么？首先，吃。
+
+124
+00:08:31,446 --> 00:08:34,502
+Broccoli is a bunch of buds that never got their chance.
+西兰花，就是一束永远没有机会开放的花苞。
+
+125
+00:08:34,852 --> 00:08:38,232
+Saffron is three red threads from the middle of a crocus.
+藏红花，是番红花正中央的三根红丝。
+
+126
+00:08:38,232 --> 00:08:42,058
+It takes about a hundred and fifty flowers to make one gram.
+大约一百五十朵花，才能做成一克。
+
+127
+00:08:42,408 --> 00:08:46,668
+And the flowers that nobody ever looks at, wheat, rice and maize,
+而那些谁也不看一眼的花，小麦、水稻和玉米，
+
+128
+00:08:46,668 --> 00:08:49,389
+give us about half of everything that we eat.
+给了我们大约一半的食物。
+
+129
+00:08:49,839 --> 00:08:55,219
+Vanilla is an orchid. Away from Mexico it flowered, and nothing came of it.
+香草是一种兰花。离开墨西哥以后，它只开花，不结果。
+
+130
+00:08:55,219 --> 00:09:00,439
+In 1841, on the island of Réunion, a boy of twelve found out how to do it,
+1841年，在留尼汪岛，一个十二岁的男孩找到了办法，
+
+131
+00:09:00,439 --> 00:09:02,489
+with a little stick and his thumb.
+只用一根小棍和他的拇指。
+
+132
+00:09:02,839 --> 00:09:06,059
+His name was Edmond Albius, and he was a slave.
+他叫埃德蒙·阿尔比乌斯，是一名奴隶。
+
+133
+00:09:06,059 --> 00:09:09,161
+Others tried to take the credit. He died poor.
+有人想抢走他的功劳。他死时很穷。
+
+134
+00:09:09,411 --> 00:09:14,259
+Nearly every vanilla pod in the world is still made with that movement of the thumb.
+直到今天，世界上几乎每一根香草荚，都还是靠拇指的这个动作得来的。
+
+135
+00:09:15,009 --> 00:09:17,349
+Then we began to change them.
+后来，我们开始改变花。
+
+136
+00:09:17,349 --> 00:09:22,709
+A wild rose has five petals. A garden rose can have more than a hundred.
+野蔷薇有五片花瓣，花园里的玫瑰可以有一百多片。
+
+137
+00:09:22,709 --> 00:09:26,080
+Where did they come from? They used to be stamens.
+它们是从哪儿来的？它们本来是雄蕊。
+
+138
+00:09:26,530 --> 00:09:29,790
+We liked the sign so much that we got rid of the shop.
+我们太喜欢那块招牌，结果把店铺拆了。
+
+139
+00:09:29,790 --> 00:09:31,702
+A bee flies straight past.
+蜜蜂径直飞了过去。
+
+140
+00:09:32,252 --> 00:09:37,932
+And we let them speak for us. Lotus, for something clean that has come out of the mud.
+我们还让花替我们说话。莲花，说的是出淤泥而不染。
+
+141
+00:09:37,932 --> 00:09:40,192
+Poppies, for the dead of a war.
+虞美人，说的是战争中的死者。
+
+142
+00:09:40,192 --> 00:09:44,807
+In Lisbon, in 1974, carnations, in the barrels of the guns.
+1974年，在里斯本，康乃馨插进了枪管。
+
+143
+00:09:45,357 --> 00:09:49,837
+Whatever we can’t say, we hand over with the stalks wrapped in paper.
+说不出口的话，我们就用纸包住花茎，递过去。
+
+144
+00:09:49,837 --> 00:09:53,232
+The flower has no idea. It’s waiting for a fly.
+花什么也不知道。它在等一只苍蝇。
+
+145
+00:09:54,982 --> 00:09:58,562
+Now it’s your turn. Five flowers, and no help.
+现在轮到你了。五朵花，没有提示。
+
+146
+00:09:58,562 --> 00:09:59,718
+Who is it for?
+它是给谁的？
+
+147
+00:10:00,068 --> 00:10:03,918
+Number one. A tube, with spots on the floor.
+第一朵。一根管子，地板上有斑点。
+
+148
+00:10:05,568 --> 00:10:09,317
+Bumblebees. The spots say: this way, and wipe your feet.
+熊蜂。斑点的意思是：这边走，请擦脚。
+
+149
+00:10:09,667 --> 00:10:14,543
+Number two. White, very long, and it has no smell until the evening.
+第二朵。白色，很长，到傍晚才有香味。
+
+150
+00:10:16,193 --> 00:10:18,456
+A moth, with a long tongue.
+一只蛾子，舌头很长。
+
+151
+00:10:18,806 --> 00:10:23,031
+Number three. No petals, no scent, no colour.
+第三朵。没有花瓣，没有香味，没有颜色。
+
+152
+00:10:24,681 --> 00:10:27,539
+Nobody. That one is for the wind.
+谁也不给。这是给风的。
+
+153
+00:10:27,889 --> 00:10:31,113
+Number four. Red, and nowhere to sit down.
+第四朵。红色，而且没有地方可坐。
+
+154
+00:10:32,763 --> 00:10:33,680
+A bird.
+一只鸟。
+
+155
+00:10:34,030 --> 00:10:37,232
+And number five. How many flowers is that?
+第五朵。这是几朵花？
+
+156
+00:10:39,082 --> 00:10:42,112
+Oh, very good. You’ve been listening.
+哦，很好。你一直在听。
+
+157
+00:10:43,862 --> 00:10:46,882
+There’s an old game that people play with a daisy.
+人们爱拿雏菊玩一个古老的游戏。
+
+158
+00:10:46,882 --> 00:10:49,279
+She loves me. She loves me not.
+她爱我。她不爱我。
+
+159
+00:10:49,929 --> 00:10:51,909
+You’ve been picking whole flowers all along.
+原来你一直在摘的，是一整朵一整朵的花。
+
+160
+00:10:51,909 --> 00:10:55,699
+And you’ve been asking somebody who is only interested in flies.
+而你问的那位，只对苍蝇感兴趣。
+
+161
+00:10:56,349 --> 00:10:59,669
+But it does do one thing that you can rely on.
+不过，有一件事它从不让人失望。
+
+162
+00:10:59,669 --> 00:11:03,509
+In the evening it folds the white ones up over the yellow ones.
+傍晚，它把白色的合起来，盖住黄色的。
+
+163
+00:11:03,509 --> 00:11:06,371
+And in the morning it opens its eye again.
+早上，它又重新睁开眼睛。
+
+164
+00:11:06,821 --> 00:11:10,395
+That’s what the name means. Daisy. The day’s eye.
+它的名字就是这个意思。Daisy：白昼之眼。
+
+165
+00:11:12,745 --> 00:11:17,086
+This video was created by Uio and Claude. Thanks for watching!
+本片由 Uio 和 Claude 制作。感谢观看！
