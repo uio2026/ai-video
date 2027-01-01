@@ -21,6 +21,7 @@ const STATUSES = ['Not started', 'In progress', 'Finished'];
 const INPUTS = ['pictures', 'footage', 'recordings', 'sampled instruments', 'generated images'];
 const ORIGINS = ['Requested', 'Recommended'];   // Uio asked for the film, or an AI model had the idea
 const NEW_RULES_FROM = 93;    // films from this number on also state their input and origin in their own README
+const NAME_RULE_FROM = 109;   // films from this number on spell the spoken name Uio as letters; older ones keep the voice they have
 const TWO_COVERS = no => (no < 45 && no !== 22 && no !== 23) || no === 78;   // these films still have the first two covers only; all others have four
 const MONTH = /^20\d\d-(0[1-9]|1[0-2])$/;
 const COVERS = [['out/cover.jpg', 1920, 1080], ['out/cover-vertical.jpg', 1080, 1920], ['out/cover-4x3.jpg', 1440, 1080], ['out/cover-3x4.jpg', 1080, 1440]];
@@ -179,12 +180,16 @@ const PERSONAL = [
   [/[\w.+-]+@[\w-]+\.(?:com|net|org|cn|io|me|edu)\b/i, 'an e-mail address'],
 ];
 const ALLOWED_MAIL = /noreply@|no-reply@|@example\.|@users\.noreply\./i;
+// Uio is said as three English letters. This respelling makes the I an E, and it was once copied from film to film.
+const WRONG_NAME = /\byoo[-\s]?ee[-\s]?oh\b/i;
+const newFolders = films.filter(r => r.folder && r.no >= NAME_RULE_FROM).map(r => `${r.folder}/`);
 for (const f of tracked) {
   if (MEDIA.test(f)) { err(`${f}: media files stay out of Git`); continue; }
   const full = path.join(root, f);
   if (!fs.existsSync(full) || fs.statSync(full).size > 2_000_000) continue;
   const text = fs.readFileSync(full, 'utf8');
   if (text.includes('\0')) continue;
+  if (newFolders.some(d => f.startsWith(d)) && WRONG_NAME.test(text)) err(`${f}: says the name Uio with an E; spell it for the voice as AGENTS.md describes`);
   for (const [re, what] of PERSONAL) {
     const g = new RegExp(re.source, re.flags.includes('g') ? re.flags : re.flags + 'g');
     for (const m of text.matchAll(g)) {
